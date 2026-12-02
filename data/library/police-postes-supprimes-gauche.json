@@ -192,13 +192,6 @@
       }
     ]
   },
-  "concepts": [
-    "emploi",
-    "identite",
-    "services_publics",
-    "gauche",
-    "fonctionnaires"
-  ],
   "repond_a": [],
   "ne_repond_pas": [],
   "synonymes": [
@@ -214,5 +207,12 @@
     "identite",
     "civilisation",
     "racines"
+  ],
+  "concepts": [
+    "emploi",
+    "identite",
+    "services_publics",
+    "gauche",
+    "fonctionnaires"
   ]
 }

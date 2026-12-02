@@ -221,12 +221,6 @@
       }
     ]
   },
-  "concepts": [
-    "prieres_rue",
-    "islam",
-    "laicite",
-    "mosquee"
-  ],
   "repond_a": [
     {
       "id": "prieres_rue_q1906",
@@ -241,5 +235,11 @@
     "burkini",
     "ramadan",
     "laicite"
+  ],
+  "concepts": [
+    "prieres_rue",
+    "islam",
+    "laicite",
+    "mosquee"
   ]
 }

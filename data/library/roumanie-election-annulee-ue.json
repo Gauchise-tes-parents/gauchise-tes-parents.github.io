@@ -239,13 +239,6 @@
       }
     ]
   },
-  "concepts": [
-    "roumanie_election",
-    "europe",
-    "loi_constitution",
-    "cedh",
-    "fraude_electorale"
-  ],
   "repond_a": [
     {
       "id": "roumanie_election_q1912",
@@ -262,5 +255,12 @@
     "conseil constitutionnel",
     "cour europeenne des droits de l homme",
     "convention europeenne des droits de l homme"
+  ],
+  "concepts": [
+    "roumanie_election",
+    "europe",
+    "loi_constitution",
+    "cedh",
+    "fraude_electorale"
   ]
 }

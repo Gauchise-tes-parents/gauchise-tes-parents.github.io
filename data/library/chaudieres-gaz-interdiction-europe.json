@@ -212,13 +212,6 @@
       }
     ]
   },
-  "concepts": [
-    "chaudieres_gaz",
-    "prestations",
-    "identite",
-    "renovation",
-    "europe"
-  ],
   "repond_a": [
     {
       "id": "chaudieres_gaz_q1912",
@@ -239,5 +232,12 @@
     "aide medicale",
     "qui profitent",
     "droit a tout"
+  ],
+  "concepts": [
+    "chaudieres_gaz",
+    "prestations",
+    "identite",
+    "renovation",
+    "europe"
   ]
 }

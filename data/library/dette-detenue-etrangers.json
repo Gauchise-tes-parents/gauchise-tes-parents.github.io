@@ -171,12 +171,6 @@
       }
     ]
   },
-  "concepts": [
-    "dette_etrangers",
-    "immigration",
-    "europe",
-    "dette"
-  ],
   "repond_a": [
     {
       "id": "dette_etrangers_q1912",
@@ -197,5 +191,11 @@
     "deficit",
     "faillite",
     "depenses publiques"
+  ],
+  "concepts": [
+    "dette_etrangers",
+    "immigration",
+    "europe",
+    "dette"
   ]
 }

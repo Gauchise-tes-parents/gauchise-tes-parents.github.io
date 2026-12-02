@@ -203,11 +203,6 @@
       }
     ]
   },
-  "concepts": [
-    "salaires",
-    "riches_entreprises",
-    "cout"
-  ],
   "repond_a": [],
   "ne_repond_pas": [],
   "synonymes": [
@@ -223,5 +218,10 @@
     "patronat",
     "grands groupes",
     "creent les emplois"
+  ],
+  "concepts": [
+    "salaires",
+    "riches_entreprises",
+    "cout"
   ]
 }

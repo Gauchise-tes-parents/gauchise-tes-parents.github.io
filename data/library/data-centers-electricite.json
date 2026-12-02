@@ -1,0 +1,246 @@
+{
+  "id": "data-centers-electricite",
+  "type": "idee_recue",
+  "affirmation": "Les data centers vont consommer toute notre électricité.",
+  "volet": "ecologie",
+  "sous_theme": "Industrie",
+  "rubriques": [],
+  "mots_cles": [
+    "data centers consommation electricite",
+    "centres de donnees electricite france",
+    "ia consomme trop d energie",
+    "data centers penurie electricite",
+    "aie energy and ai 415 twh",
+    "rte data centers raccordement",
+    "sommet ia 109 milliards data centers",
+    "data centers irlande electricite",
+    "contestation data centers marseille",
+    "ademe prospective data centers"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "estimation",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. Les data centers consomment environ 1 à 1,5 % de l'électricité en France (4,3 à 6 TWh en 2024) et autant dans le monde, et la France est en surcapacité de production selon RTE. Mais leur consommation croît vite : l'AIE prévoit un doublement mondial d'ici 2030, RTE une multiplication par deux à trois en France, et en Irlande ils absorbent déjà près d'un quart de l'électricité. Le vrai risque est local et politique : qui aura la priorité sur le réseau.",
+  "contexte": "Avec le boom de l'intelligence artificielle et les annonces d'investissements massifs en France depuis le sommet de février 2025, les projets de très grands centres de données se multiplient, suscitant des contestations locales (Marseille, Essonne, Indre).",
+  "explication": "On compare la consommation actuelle mesurée (SDES, RTE, AIE) aux projections (AIE, RTE, ADEME) et à un cas extrême déjà observé (Irlande).",
+  "faits": [
+    {
+      "fait": "Selon le SDES, les data centers de métropole ont consommé entre 4,3 et 6 TWh en 2024, soit environ 1 à 1,5 % de l'électricité consommée en France ; leur consommation a augmenté de 31 % entre 2018 et 2024.",
+      "periode": "2018-2024",
+      "perimetre": "France métropolitaine",
+      "explication": "On est très loin de « toute notre électricité », mais la tendance est à la hausse.",
+      "source": 1,
+      "fiabilite": "estimation",
+      "chiffre": "1 à 1,5 %"
+    },
+    {
+      "fait": "Selon l'AIE, les centres de données ont consommé environ 415 TWh dans le monde en 2024, soit environ 1,5 % de l'électricité mondiale, et pourraient atteindre environ 945 TWh en 2030, un peu moins de 3 %.",
+      "periode": "2024-2030",
+      "perimetre": "Monde",
+      "explication": "Même avec un doublement, la part mondiale resterait minoritaire.",
+      "source": 0,
+      "fiabilite": "estimation",
+      "chiffre": "415 → 945 TWh"
+    },
+    {
+      "fait": "Selon RTE, la France est entrée dans « une période de surcapacité de production », la consommation stagne et les exportations nettes ont atteint un record de 89 TWh en 2024 ; la hausse attendue pour les data centers d'ici 2030 est de 6 à 10 TWh.",
+      "periode": "2024-2030",
+      "perimetre": "France",
+      "explication": "Le système électrique français a aujourd'hui de la marge ; les data centers en absorberaient une partie, pas la totalité.",
+      "source": 2,
+      "fiabilite": "estimation",
+      "chiffre": "+6 à +10 TWh"
+    },
+    {
+      "fait": "Fait défavorable : selon l'AIE, la consommation des centres de données croît d'environ 15 % par an, plus de quatre fois plus vite que le reste de la demande, et augmenterait de 130 % aux États-Unis entre 2024 et 2030 ; ces installations se concentrent dans des lieux précis, ce qui complique leur raccordement.",
+      "periode": "2024-2030",
+      "perimetre": "Monde, États-Unis",
+      "explication": "Le problème n'est pas la part nationale, mais la vitesse de croissance et la concentration locale.",
+      "source": 0,
+      "fiabilite": "estimation",
+      "chiffre": "+15 %/an"
+    },
+    {
+      "fait": "Fait défavorable : selon l'office statistique irlandais cité par The Irish Times, les data centres ont absorbé 23 % de l'électricité consommée en Irlande en 2025, contre 5 % en 2015, au point qu'un moratoire de fait sur les raccordements a été appliqué de 2021 à fin 2025.",
+      "periode": "2015-2025",
+      "perimetre": "Irlande",
+      "explication": "Dans un petit pays qui attire massivement les géants du numérique, la menace sur le réseau est bien réelle.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "23 %"
+    },
+    {
+      "fait": "Selon l'AFP, citant RTE, les droits d'accès au réseau de transport attribués atteignaient environ 30 GW fin 2025, dont 14 GW pour les centres de données ; selon RTE, les data centers déjà raccordés n'utilisent que 20 % de leur puissance contractuelle.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Les capacités réservées ne sont pas des consommations réelles, mais elles mobilisent le réseau et l'argent public pour le renforcer.",
+      "source": 4,
+      "fiabilite": "estimation",
+      "chiffre": "14 GW"
+    },
+    {
+      "fait": "Selon la prospective de l'ADEME présentée par Connaissance des Énergies, la consommation des data centers en France pourrait, en 2060, aller d'une division par deux à une multiplication par sept selon les choix de société ; le scénario tendanciel donne environ 36,7 TWh pour les data centers situés en France vers 2035.",
+      "periode": "2024-2060",
+      "perimetre": "France",
+      "explication": "L'avenir n'est pas écrit : il dépend de choix politiques sur les usages numériques.",
+      "source": 3,
+      "fiabilite": "estimation",
+      "chiffre": "÷2 à ×7"
+    }
+  ],
+  "argumentaires": {
+    "court": "Non : les data centers consomment environ 1 à 1,5 % de l'électricité française, et la France produit aujourd'hui plus qu'elle ne consomme. Mais leur consommation pourrait doubler voire tripler d'ici 2030, et en Irlande ils absorbent déjà près d'un quart du courant. Le vrai débat porte sur les priorités : à quoi doit servir notre électricité décarbonée ?",
+    "moyen": "L'affirmation exagère. Selon le service statistique du ministère, les data centers ont consommé 4,3 à 6 TWh en 2024, soit 1 à 1,5 % de l'électricité en France. Dans le monde, selon l'Agence internationale de l'énergie, c'est environ 1,5 %. Et RTE constate que la France est en surcapacité de production.\n\nMais la croissance est rapide : l'AIE prévoit un doublement mondial d'ici 2030, RTE une hausse de 6 à 10 TWh en France, et les projets d'IA réservent déjà 14 GW sur le réseau. L'Irlande montre où cela peut mener : 23 % de son électricité en 2025. Le risque est surtout local (réseau, foncier) et politique : faut-il réserver l'électricité décarbonée aux serveurs plutôt qu'aux transports ou à l'industrie ?",
+    "detaille": "Commençons par les ordres de grandeur. Selon le service statistique du ministère de la Transition écologique, les data centers de métropole ont consommé entre 4,3 et 6 TWh en 2024, soit environ 1 à 1,5 % de l'électricité consommée en France. Au niveau mondial, l'Agence internationale de l'énergie estime leur consommation à environ 415 TWh en 2024, soit 1,5 % du total. Et la France a de la marge : selon RTE, elle est entrée dans une période de surcapacité de production, sa consommation stagne et elle a exporté un record de 89 TWh en 2024. Dire que les data centers vont consommer « toute notre électricité » est donc faux.\n\nMais la tendance mérite d'être prise au sérieux. L'AIE prévoit un doublement mondial d'ici 2030, avec une croissance d'environ 15 % par an, quatre fois plus rapide que le reste de la demande, et une hausse de 130 % aux États-Unis. En France, RTE prévoit 6 à 10 TWh de plus d'ici 2030, et l'ADEME, dans son scénario tendanciel, une multiplication par 3,7 à l'horizon 2035. L'Irlande, qui a attiré massivement les géants du numérique, montre le scénario extrême : les data centres y ont absorbé 23 % de l'électricité en 2025, contre 5 % en 2015, au point de geler les raccordements pendant plusieurs années.\n\nLe vrai problème est local et politique. Ces installations se concentrent : l'Île-de-France représente 63 % de la consommation des data centers français. Selon l'AFP, les projets lancés depuis les annonces de 109 milliards d'euros de 2025 visent 28,6 GW de puissance, et RTE a déjà attribué 14 GW de droits d'accès au réseau pour les centres de données, avec des lignes à construire et des terres à artificialiser, comme à Châteauroux. Des collectifs s'y opposent à Marseille ou en Essonne. Le Shift Project avertit que cette trajectoire revient à donner la priorité aux serveurs sur d'autres usages, comme les véhicules électriques. L'ADEME montre que tout dépend de nos choix : entre la sobriété et la fuite en avant, la consommation de 2060 varie de un à quatorze. Ce sont des décisions démocratiques, pas une fatalité.",
+    "empathie": "Voir pousser des bâtiments géants qui consomment autant qu'une ville, au moment où l'on demande aux ménages de faire attention à leur facture, peut légitimement choquer. La crainte de coupures ou de hausses de prix pour financer les besoins des géants du numérique est compréhensible."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Avec l'IA, il n'y aura plus d'électricité pour les ménages.",
+      "reponse": "En France, les data centers représentent 1 à 1,5 % de la consommation, et RTE constate une surcapacité de production. La hausse prévue d'ici 2030 est de 6 à 10 TWh, quand le pays exporte près de 90 TWh par an."
+    },
+    {
+      "objection": "Les data centers, c'est une bonne nouvelle : ça rapporte des investissements.",
+      "reponse": "Peut-être, mais ils mobilisent des terres, des lignes électriques financées collectivement et une électricité décarbonée qui pourrait servir à décarboner les transports ou l'industrie. Ces choix doivent être débattus."
+    },
+    {
+      "objection": "Ce n'est pas grave, l'Irlande c'est différent.",
+      "reponse": "C'est vrai, l'Irlande est un cas extrême ; mais elle montre qu'une concentration de projets peut saturer un réseau en dix ans, d'où l'intérêt de planifier plutôt que de laisser faire le marché."
+    }
+  ],
+  "questions": [
+    "Si l'électricité devient rare un jour, qui devrait passer en premier : les hôpitaux, les trains, les usines ou les serveurs des géants du numérique ?",
+    "Savais-tu que les data centers français ne consomment aujourd'hui qu'environ 1 % de notre électricité, mais que leur part pourrait plusieurs fois doubler ?"
+  ],
+  "limites": [
+    "Le résumé exécutif et le communiqué de l'AIE n'ont pas pu être ouverts : les chiffres viennent du chapitre « Energy demand from AI », lu en anglais à travers un outil de lecture qui résume.",
+    "Les projections (AIE, RTE, ADEME) sont des scénarios très incertains ; la prospective de l'ADEME n'a été lue qu'à travers un article qui la présente.",
+    "La question de l'eau consommée par les data centers n'apparaît dans aucune des sources lues et n'est donc pas traitée ici.",
+    "Le chiffre de 90 euros par an ajoutés aux factures irlandaises vient d'un rapport commandé par une ONG, non vérifié.",
+    "La part des data centers dans la consommation nationale calculée par RTE (environ 5 TWh) diffère légèrement de celle du SDES (4,3 à 6 TWh) selon le périmètre retenu.",
+    "Toutes les pages ont été lues à travers un outil de lecture qui résume : les citations entre « » sont à revérifier mot pour mot."
+  ],
+  "sources": [
+    {
+      "titre": "Energy and AI – Energy demand from AI",
+      "organisme": "Agence internationale de l'énergie (AIE / IEA)",
+      "date_publication": "avril 2025",
+      "url": "https://iea.org/reports/energy-and-ai/energy-demand-from-ai",
+      "passage": "Les centres de données ont consommé « around 415 terawatt hours (TWh), or about 1.5% of global electricity consumption in 2024 ». Dans le scénario de base, leur consommation double pour atteindre environ 945 TWh en 2030, un peu moins de 3 % de la consommation mondiale ; elle « grows by around 15% per year », plus de quatre fois plus vite que le reste de la consommation électrique. Aux États-Unis, elle augmente d'environ 240 TWh (+130 %) entre 2024 et 2030 ; la consommation par habitant (540 kWh en 2024) devrait dépasser 1 200 kWh d'ici la fin de la décennie. Contrairement aux véhicules électriques, les centres de données « tend to concentrate in specific locations », ce qui peut compliquer leur raccordement au réseau.",
+      "pertinence": "Rapport de l'agence internationale de référence sur l'énergie (chapitre en anglais lu à travers un outil de lecture qui résume) ; le résumé exécutif et le communiqué n'ont pas pu être ouverts.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "La consommation d'électricité des data centers en 2024",
+      "organisme": "Service des données et études statistiques (SDES), ministère de la Transition écologique",
+      "date_publication": "2 juillet 2026",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/la-consommation-delectricite-des-data-centers-en-2024",
+      "passage": "Les 471 data centers consommant plus de 1 GWh par an ont consommé environ 4,3 TWh en 2024 ; l'ensemble des data centers de métropole est estimé entre 4,3 et 6 TWh, soit environ 1 à 1,5 % de l'électricité consommée en France. Hausse d'environ 7 % entre 2023 et 2024 et de 31 % entre 2018 et 2024. L'Île-de-France concentre 63 % de la consommation nationale des data centers.",
+      "pertinence": "Publication de la statistique publique (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Bilan prévisionnel 2025-2035 – Résumé exécutif",
+      "organisme": "RTE (Réseau de transport d'électricité)",
+      "date_publication": "décembre 2025",
+      "url": "https://assets.rte-france.com/prod/public/2025-12/2025-12-09-BP2025-resume-executif-synthese.pdf",
+      "passage": "La consommation des data centers est d'environ 5 TWh ; RTE prévoit d'ici 2030 une hausse de 6 TWh (trajectoire de décarbonation lente) à 10 TWh (rapide), avec 2,4 à 4,3 GW de projets concrétisés. Les data centers déjà raccordés n'utilisent « que 20% de leur puissance contractuelle ». La capacité réservée sur le réseau de transport pour l'industrie, l'hydrogène et le numérique est « de l'ordre de 30 GW ». Plus généralement, « La France est entrée dans une période de surcapacité de production » ; la consommation « stagne » et RTE juge « peu probable une inflexion significative à la hausse de la consommation avant 2028 » ; exports nets record de 89 TWh en 2024.",
+      "pertinence": "Document de référence du gestionnaire public du réseau (PDF lu à travers un outil de lecture qui résume ; chiffres pris dans une figure et dans le texte).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Data centers en France : quelle consommation d'électricité à venir ?",
+      "organisme": "Connaissance des Énergies, d'après la prospective de l'ADEME du 6 janvier 2026",
+      "date_publication": "12 janvier 2026",
+      "url": "https://www.connaissancedesenergies.org/data-centers-en-france-quelle-consommation-delectricite-venir",
+      "passage": "Selon la prospective de l'ADEME, la consommation d'électricité des data centers en France en 2060 pourrait aller d'« une division par 2 par rapport à aujourd'hui » à « une multiplication par un facteur 7 » selon les scénarios. Dans le scénario tendanciel, elle serait multipliée par 3,7 (4,4 en comptant les data centers étrangers utilisés par les Français) ; vers 2035, environ 105 TWh pour les usages numériques français, dont 36,7 TWh pour des data centers situés en France. L'ADEME invite à la prudence pour l'après-2035.",
+      "pertinence": "Site d'information sur l'énergie présentant l'étude de l'agence publique (lu à travers un outil de lecture qui résume) ; le rapport de l'ADEME lui-même n'a pas été ouvert.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "En France, l'arrivée d'énormes centres de données bouscule les territoires",
+      "organisme": "AFP, publié par Connaissance des Énergies",
+      "date_publication": "12 juin 2026",
+      "url": "https://www.connaissancedesenergies.org/afp/en-france-larrivee-denormes-centres-de-donnees-bouscule-les-territoires-260612",
+      "passage": "Une première vague d'environ 109 milliards d'euros d'investissements liés à l'IA a été annoncée il y a un an, suivie d'une nouvelle vague de 93 milliards. En janvier 2026, le gouvernement évaluait la puissance recherchée par les projets à 28,6 GW, dont 5,8 GW sécurisés. Selon RTE, les droits d'accès au réseau de transport attribués atteignaient environ 30 GW fin 2025, dont 14 GW pour les centres de données. Projets contestés à Marseille (une trentaine de groupes mobilisés), Wissous et Châteauroux (projet de 195 hectares, environ 90 km de ligne à construire). Le Shift Project estime que la trajectoire revient à prioriser l'électricité des data centers au détriment, par exemple, des véhicules électriques.",
+      "pertinence": "Dépêche AFP reprise par un site spécialisé (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Data centres account for almost a quarter of Irish electricity usage in 2025",
+      "organisme": "The Irish Times, d'après le Central Statistics Office (CSO)",
+      "date_publication": "7 juillet 2026",
+      "url": "https://www.irishtimes.com/business/2026/07/07/data-centres-account-for-almost-one-quarter-of-irish-electricity-usage-in-2025/",
+      "passage": "Selon l'office statistique irlandais, les data centres ont représenté 23 % de la consommation d'électricité mesurée en Irlande en 2025, contre 5 % en 2015 ; leur consommation est passée de 6 973 GWh en 2024 à 7 663 GWh en 2025 (+10 %), contre +2 % pour les autres utilisateurs. Un moratoire de fait sur les nouveaux raccordements était en vigueur depuis 2021 ; les data centres pourraient représenter un tiers de la consommation d'ici la fin de la décennie. Un rapport commandé par Friends of the Earth affirme que leur demande ajoute 90 euros par an à la facture moyenne des ménages.",
+      "pertinence": "Quotidien irlandais de référence reprenant la statistique officielle (en anglais, lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-02",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Nouveau bilan électrique de RTE, nouvelle publication du SDES sur la consommation des data centers en 2025 et mise à jour du rapport de l'AIE.",
+  "objections_legitimes": [
+    "La consommation des data centers croît beaucoup plus vite que le reste de la demande.",
+    "En Irlande, ils absorbent déjà près d'un quart de l'électricité.",
+    "Les projets en France mobilisent beaucoup de foncier et de capacités réseau, souvent sans débat local."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison de te méfier de ces projets géants qu'on impose aux habitants sans leur demander leur avis. Mais en France, les data centers consomment environ 1 % de notre électricité et le pays en produit plus qu'il n'en consomme, selon RTE. Le vrai sujet, ce n'est pas la panne générale, c'est de savoir qui décide : des multinationales qui choisissent où s'installer, ou les citoyens.",
+    "indecis": "Ton inquiétude est fondée sur un point : la consommation des data centers grimpe vite, et en Irlande ils prennent déjà près d'un quart de l'électricité. Mais en France on part de 1 à 1,5 %, et RTE prévoit une hausse gérable d'ici 2030. Les repères à suivre : les décisions de RTE sur les raccordements et les projets près de chez toi, qui doivent passer par un débat public."
+  },
+  "lecture": {
+    "valeurs": [
+      "democratie",
+      "services_publics",
+      "solidarite",
+      "vulnerables"
+    ],
+    "mecanismes": "Le slogan exagère une part encore faible de la consommation nationale, mais pointe un vrai problème : des projets géants décidés par des multinationales, concentrés localement, qui réservent des capacités de réseau et des terres sans débat public.",
+    "consequences": "Sans planification, l’électricité décarbonée et les investissements de réseau financés collectivement risquent d’être captés par les serveurs des géants du numérique, au détriment de la décarbonation des transports, de l’industrie et des ménages.",
+    "democratie": "L’usage d’une électricité produite par un système public et financée par tous doit faire l’objet de choix démocratiques, avec débat local sur chaque grand projet et priorités fixées par la loi.",
+    "propositions": [
+      "Planifier publiquement les raccordements en donnant la priorité aux usages essentiels et à la décarbonation.",
+      "Soumettre chaque grand centre de données à un débat public, à une évaluation environnementale complète et à la transparence sur l’eau et l’énergie consommées.",
+      "Faire payer aux opérateurs le coût complet des renforcements de réseau qu’ils exigent."
+    ],
+    "defavorables": [
+      {
+        "fait": "En Irlande, les centres de données absorbent déjà près d’un quart de l’électricité, au point d’avoir gelé les raccordements pendant plusieurs années.",
+        "integration": "C’est la preuve que la menace devient réelle quand on laisse le marché décider seul : la France a encore de la marge, raison de plus pour planifier dès maintenant."
+      }
+    ]
+  },
+  "concepts": [
+    "data_centers",
+    "penurie",
+    "demographie",
+    "statistiques"
+  ],
+  "repond_a": [
+    {
+      "id": "data_centers_q0212",
+      "label": "Centres de données et électricité"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "plus d offres d emploi que",
+    "trouvent personne",
+    "trouve personne",
+    "trouvent pas de candidats",
+    "natalite",
+    "enfants par femme",
+    "font des gosses",
+    "font plus d enfants",
+    "un tiers de la population",
+    "population",
+    "de plus en plus d",
+    "trop d"
+  ]
+}

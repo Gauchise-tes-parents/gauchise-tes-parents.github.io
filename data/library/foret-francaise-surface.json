@@ -182,11 +182,6 @@
       }
     ]
   },
-  "concepts": [
-    "foret_surface",
-    "ecologie",
-    "co2_plantes"
-  ],
   "repond_a": [
     {
       "id": "foret_surface_q1912",
@@ -197,5 +192,10 @@
   "synonymes": [
     "autant d arbres",
     "nucleaire"
+  ],
+  "concepts": [
+    "foret_surface",
+    "ecologie",
+    "co2_plantes"
   ]
 }

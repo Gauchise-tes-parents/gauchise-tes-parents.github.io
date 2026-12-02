@@ -221,15 +221,6 @@
       }
     ]
   },
-  "concepts": [
-    "journalistes_gauche",
-    "france_inter",
-    "riches_entreprises",
-    "services_publics",
-    "medias",
-    "gauche",
-    "c8_arcom"
-  ],
   "repond_a": [
     {
       "id": "journalistes_gauche_q1906",
@@ -250,5 +241,14 @@
     "presse",
     "cachent la verite",
     "nous cachent"
+  ],
+  "concepts": [
+    "journalistes_gauche",
+    "france_inter",
+    "riches_entreprises",
+    "services_publics",
+    "medias",
+    "gauche",
+    "c8_arcom"
   ]
 }

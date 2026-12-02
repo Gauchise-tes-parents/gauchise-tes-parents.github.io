@@ -202,12 +202,6 @@
       }
     ]
   },
-  "concepts": [
-    "trump_washington",
-    "delinquance",
-    "patriotisme",
-    "homicide"
-  ],
   "repond_a": [
     {
       "id": "trump_washington_q1906",
@@ -228,5 +222,11 @@
     "haine de la france",
     "drapeau",
     "marseillaise"
+  ],
+  "concepts": [
+    "trump_washington",
+    "delinquance",
+    "patriotisme",
+    "homicide"
   ]
 }

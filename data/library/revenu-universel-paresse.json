@@ -1,0 +1,253 @@
+{
+  "id": "revenu-universel-paresse",
+  "type": "idee_recue",
+  "affirmation": "Un revenu universel pousserait les gens à arrêter de travailler.",
+  "volet": "social",
+  "sous_theme": "Minimum social et niveau de vie",
+  "rubriques": [],
+  "mots_cles": [
+    "revenu universel paresse",
+    "revenu de base arreter de travailler",
+    "revenu universel assistanat",
+    "experimentation finlandaise revenu de base",
+    "revenu garanti etats-unis etude",
+    "grundeinkommen allemagne resultats",
+    "givedirectly kenya revenu universel",
+    "revenu de base departements experimentation",
+    "trappe a inactivite",
+    "argent sans condition travail"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "debat",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. Aucune expérimentation sérieuse ne montre que les gens arrêtent massivement de travailler. En Finlande, les chômeurs bénéficiaires ont travaillé légèrement plus ; en Allemagne, aucun recul. Mais une grande étude américaine (2020-2023) a mesuré une baisse réelle, quoique modeste : 1 à 2 heures de travail en moins par semaine et une participation à l'emploi en recul de 4 points. Et aucun vrai revenu universel, financé par l'impôt, n'a jamais été testé.",
+  "contexte": "Le revenu universel revient régulièrement dans le débat (proposition de loi soutenue par 18 départements, rejetée par l'Assemblée nationale en 2019 ; nouvelles expérimentations à l'étranger). L'argument le plus courant contre lui est qu'un revenu sans condition détruirait l'envie de travailler.",
+  "explication": "On examine les principales expérimentations avec groupe témoin (Finlande, États-Unis, Allemagne, Kenya) et ce qu'elles peuvent ou non dire d'un vrai revenu universel, ainsi que le rapport du Sénat de 2016.",
+  "faits": [
+    {
+      "fait": "Selon le ministère finlandais des Affaires sociales et Kela, 2 000 chômeurs tirés au sort ont reçu 560 euros par mois sans condition en 2017-2018 ; ils ont travaillé en moyenne 6 jours de plus que le groupe témoin entre novembre 2017 et octobre 2018, et se sont déclarés plus satisfaits de leur vie et moins stressés.",
+      "periode": "2017-2018",
+      "perimetre": "Finlande",
+      "explication": "Recevoir un revenu sans condition n'a pas fait reculer l'emploi de ces chômeurs, au contraire.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "+6 jours"
+    },
+    {
+      "fait": "Selon l'économiste Guillaume Allègre (OFCE), l'expérimentation finlandaise ne portait que sur des chômeurs et n'était pas financée par l'impôt : elle apporte « few lessons » sur un revenu universel pour toute la population.",
+      "periode": "2020",
+      "perimetre": "Finlande",
+      "explication": "Les expérimentations rassurantes ne disent pas comment réagiraient les salariés ni les contribuables qui financeraient le dispositif.",
+      "source": 1,
+      "fiabilite": "interpretation"
+    },
+    {
+      "fait": "Fait défavorable : selon une étude du NBER sur environ 1 000 adultes à bas revenus de l'Illinois et du Texas ayant reçu 1 000 dollars par mois pendant trois ans, la participation au marché du travail a baissé de 4,2 points, les heures travaillées de 1 à 2 heures par semaine (conjoints compris), et le revenu hors transferts d'environ 1 900 dollars par an ; le temps libéré est allé surtout aux loisirs.",
+      "periode": "2020-2023",
+      "perimetre": "États-Unis",
+      "explication": "Il y a bien un effet sur le travail : modeste, mais réel et mesuré avec rigueur. On ne peut pas dire qu'il est nul.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "-1 à 2 h/semaine"
+    },
+    {
+      "fait": "Selon le DIW Berlin, 107 jeunes actifs allemands ayant reçu 1 200 euros par mois pendant trois ans (2021-2024) n'ont ni quitté leur emploi ni réduit significativement leurs heures : environ 90 % travaillaient en moyenne 40 heures par semaine, comme le groupe témoin ; leur santé mentale s'est améliorée.",
+      "periode": "2021-2024",
+      "perimetre": "Allemagne",
+      "explication": "Chez des personnes déjà en emploi, un revenu supplémentaire important n'a pas provoqué de retrait du travail.",
+      "source": 3,
+      "fiabilite": "estimation",
+      "chiffre": "1 200 €/mois"
+    },
+    {
+      "fait": "Selon J-PAL, au Kenya, un revenu de base versé dans des villages entiers a surtout conduit les bénéficiaires à créer ou développer des activités non agricoles, sans changement notable de leurs revenus salariés.",
+      "periode": "2018-2020",
+      "perimetre": "Kenya",
+      "explication": "Dans un pays pauvre, un revenu sûr sert souvent à prendre le risque de travailler à son compte, pas à cesser de travailler.",
+      "source": 5,
+      "fiabilite": "estimation"
+    },
+    {
+      "fait": "Fait défavorable : selon le rapport du Sénat de 2016, un revenu de base de 500 à 1 000 euros par mois coûterait « brut » entre 300 et 700 milliards d'euros par an, le coût net dépendant des prestations remplacées et de son financement par l'impôt.",
+      "periode": "2016",
+      "perimetre": "France",
+      "explication": "La question du financement, et de ses effets sur le travail des contribuables, reste entière : aucune expérimentation ne l'a testée.",
+      "source": 4,
+      "fiabilite": "estimation",
+      "chiffre": "300 à 700 Md€"
+    },
+    {
+      "fait": "Selon la même source, le revenu de base, cumulable avec un salaire, permettrait selon ses promoteurs de mieux lutter contre les « trappes à inactivité » ; le Sénat recommandait une expérimentation dans des départements volontaires ; une proposition de loi en ce sens a été rejetée par l'Assemblée en 2019 (64 voix contre 49).",
+      "periode": "2016-2019",
+      "perimetre": "France",
+      "explication": "Contrairement aux minima actuels, qui baissent quand on reprend un emploi, un revenu universel ne pénalise pas le retour au travail.",
+      "source": 6,
+      "fiabilite": "interpretation"
+    }
+  ],
+  "argumentaires": {
+    "court": "Les expérimentations ne montrent pas d'arrêt massif du travail. En Finlande, les chômeurs bénéficiaires ont même un peu plus travaillé ; en Allemagne, aucun recul. Mais aux États-Unis, une grande étude a mesuré 1 à 2 heures de travail en moins par semaine. L'effet est donc faible, pas nul, et un vrai revenu universel financé par l'impôt n'a jamais été testé.",
+    "moyen": "L'idée que l'argent sans condition rend paresseux a été testée plusieurs fois, avec des groupes témoins tirés au sort. En Finlande (2017-2018), 2 000 chômeurs ont reçu 560 euros par mois : ils ont travaillé en moyenne 6 jours de plus que les autres et allaient mieux. En Allemagne (2021-2024), des jeunes actifs ayant reçu 1 200 euros par mois ont continué à travailler autant.\n\nMais il faut être honnête : aux États-Unis, une étude portant sur 1 000 personnes recevant 1 000 dollars par mois pendant trois ans a constaté une baisse de 1 à 2 heures de travail par semaine et une participation à l'emploi en recul de 4 points. Personne n'arrête de travailler en masse, mais l'effet existe. Et aucune expérience n'a testé un revenu vraiment universel, financé par l'impôt.",
+    "detaille": "L'argument est intuitif : si on reçoit de l'argent sans rien faire, pourquoi travailler ? Plusieurs expérimentations rigoureuses, avec un groupe témoin tiré au sort, permettent de le vérifier.\n\nEn Finlande, de 2017 à 2018, 2 000 chômeurs ont reçu 560 euros par mois, cumulables avec un salaire. Selon le rapport final publié en 2020, ils ont travaillé en moyenne 6 jours de plus que le groupe témoin la deuxième année, et se sentaient mieux et moins stressés. En Allemagne, le DIW Berlin a suivi 107 jeunes actifs ayant reçu 1 200 euros par mois pendant trois ans : ils n'ont ni quitté leur emploi ni réduit significativement leurs heures. Au Kenya, un revenu de base versé à des villages entiers a surtout servi à développer de petites activités non agricoles.\n\nMais toutes les études ne vont pas dans le même sens. La plus vaste étude américaine, publiée par le NBER, a suivi environ 1 000 adultes à bas revenus qui ont reçu 1 000 dollars par mois de 2020 à 2023. Résultat : une participation au marché du travail en baisse de 4,2 points, 1 à 2 heures travaillées en moins par semaine, et un temps libéré consacré surtout aux loisirs. C'est un effet modeste, mais réel.\n\nSurtout, aucune de ces expériences n'a testé un vrai revenu universel : versé à toute la population, sur une longue durée, et financé par l'impôt. Comme le souligne l'économiste Guillaume Allègre (OFCE), le financement est « la moitié du mécanisme ». Le rapport du Sénat de 2016 estimait le coût brut entre 300 et 700 milliards d'euros par an selon le montant.\n\nEn résumé : rien ne montre que les gens arrêteraient massivement de travailler, mais on ne peut pas dire non plus que l'effet serait nul. Le débat sur le revenu universel est légitime et porte surtout sur son montant, son financement et ce qu'il remplacerait, plus que sur une supposée paresse.",
+    "empathie": "Il est légitime de se demander qui financerait un revenu versé à tous et si cela reste juste pour ceux qui travaillent dur. Cette inquiétude mérite une réponse fondée sur des expériences réelles plutôt que sur des préjugés dans un sens ou dans l'autre."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Si on donne de l'argent sans condition, plus personne ne voudra travailler.",
+      "reponse": "Les expérimentations ne le montrent pas : en Finlande, les chômeurs bénéficiaires ont même travaillé un peu plus, et en Allemagne, des jeunes actifs ayant reçu 1 200 euros par mois ont continué à travailler 40 heures par semaine."
+    },
+    {
+      "objection": "Une étude américaine a bien montré que les gens travaillaient moins.",
+      "reponse": "C'est vrai : 1 à 2 heures de moins par semaine en moyenne. C'est un effet réel mais modeste, loin d'un arrêt du travail, et il s'agissait de personnes à bas revenus qui ont aussi pris du temps pour leur famille ou leur repos."
+    },
+    {
+      "objection": "De toute façon, c'est impayable.",
+      "reponse": "Le coût brut serait élevé, entre 300 et 700 milliards selon le Sénat, mais le coût net dépend des prestations remplacées et de l'impôt. C'est un vrai débat de financement, pas une preuve que les gens deviendraient paresseux."
+    }
+  ],
+  "questions": [
+    "Si tu recevais quelques centaines d'euros de plus par mois, arrêterais-tu de travailler, ou ferais-tu autre chose ?",
+    "Aujourd'hui, une personne au RSA perd une partie de ses aides si elle reprend un emploi : est-ce plus incitatif qu'un revenu cumulable avec un salaire ?"
+  ],
+  "limites": [
+    "Aucune expérimentation n'a testé un revenu vraiment universel, versé à toute une population et financé par l'impôt : les résultats ne sont pas directement transposables.",
+    "L'expérimentation finlandaise ne concernait que des chômeurs et a été perturbée par une réforme de l'indemnisation en 2018 ; l'étude allemande porte sur 107 volontaires et n'est pas encore évaluée par des pairs.",
+    "L'étude américaine est un document de travail ; seule la synthèse et l'introduction ont été lues, à travers un outil de lecture qui résume.",
+    "Le rapport du Sénat date de 2016 et ses estimations de coût sont anciennes.",
+    "La fiche J-PAL sur le Kenya ne donne pas de chiffre direct sur les heures travaillées ; la note de la Fondation Jean-Jaurès sur l'expérimentation en Gironde n'a pas été ouverte."
+  ],
+  "sources": [
+    {
+      "titre": "Results of the basic income experiment: small employment effects, better perceived economic security and mental wellbeing",
+      "organisme": "Ministère finlandais des Affaires sociales et de la Santé / Kela",
+      "date_publication": "6 mai 2020",
+      "url": "https://stm.fi/en/-/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi",
+      "passage": "De 2017 à 2018, « 2,000 unemployed persons were paid a monthly tax-exempt basic income of 560 euros », cumulable avec un revenu d'activité, tirés au sort parmi les chômeurs indemnisés ; la participation était obligatoire. Entre novembre 2017 et octobre 2018, « the basic income increased the number of days of employment by 6 days » (78 jours en moyenne pour les bénéficiaires) ; aucun effet la première année. Les bénéficiaires étaient plus satisfaits de leur vie et moins stressés. Les effets de la deuxième année ne peuvent pas être séparés du « modèle d'activation » introduit en 2018.",
+      "pertinence": "Communiqué officiel présentant le rapport final de l'expérimentation (en anglais, lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "What can we learn from the Finnish experiment with a universal income?",
+      "organisme": "OFCE – Sciences Po (Guillaume Allègre), billet de blog",
+      "date_publication": "2020 (date non affichée ; postérieur au rapport final du 6 mai 2020)",
+      "url": "https://ofce.sciences-po.fr/blog/what-can-we-learn-from-the-finnish-experiment-with-a-universal-income/?print=pdf",
+      "passage": "Les participants ont travaillé environ 6 jours (8,3 %) de plus que le groupe témoin, effet jugé « not very significant » (intervalle de confiance de 1,09 à 10,96 jours). L'échantillon de chômeurs « is not representative of the Finnish population » ; « by construction, an experimental universal income is not financed », alors que « funding is half the mechanism » : les effets désincitatifs d'un financement par l'impôt ne sont pas testés. L'expérimentation apporte « few lessons » sur un revenu universel pour tous.",
+      "pertinence": "Analyse d'un économiste d'un centre de recherche public (en anglais, lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States (NBER Working Paper 32719)",
+      "organisme": "NBER (E. Vivalt, E. Rhodes, A. Bartik, D. Broockman, P. Krause, S. Miller)",
+      "date_publication": "juillet 2024 (révisé en 2026)",
+      "url": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+      "passage": "Environ 1 000 adultes à bas revenus de l'Illinois et du Texas ont reçu 1 000 dollars par mois sans condition pendant trois ans (novembre 2020 à octobre 2023) ; environ 2 000 témoins recevaient 50 dollars. Le revenu individuel hors transferts baisse d'environ 1 900 dollars par an ; la participation au marché du travail baisse de 4,2 points ; « Participants reduced their work hours as a result of the transfers by 1-2 hours/week », et leurs conjoints d'autant. Le temps libéré va surtout aux loisirs ; aucun effet sur la qualité de l'emploi ni sur les diplômes ; création d'entreprise non significative.",
+      "pertinence": "Étude expérimentale de chercheurs universitaires, document de travail (en anglais, lu partiellement à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Pilotprojekt Grundeinkommen: kein Rückzug vom Arbeitsmarkt, aber bessere mentale Gesundheit (DIW Wochenbericht 15/2025)",
+      "organisme": "DIW Berlin (S. Bohmann, S. Fiedler, M. Kasy, J. Schupp, F. Schwerter)",
+      "date_publication": "avril 2025",
+      "url": "https://www.diw.de/de/diw_01.c.945347.de/publikationen/wochenberichte/2025_15_1/pilotprojekt_grundeinkommen__kein_rueckzug_vom_arbeitsmarkt__aber_bessere_mentale_gesundheit.html",
+      "passage": "107 personnes de 21 à 40 ans, vivant seules et gagnant 1 100 à 2 600 euros nets, ont reçu 1 200 euros par mois de juin 2021 à mai 2024, comparées à 1 580 témoins. Dans les deux groupes, environ 90 % travaillaient en moyenne 40 heures par semaine ; les versements n'ont entraîné ni abandon de l'emploi ni réduction significative des heures. La santé mentale et la satisfaction de vie étaient meilleures ; les bénéficiaires ont épargné en moyenne 447 euros de plus par mois. Limites : petit échantillon de volontaires, financement par l'association Mein Grundeinkommen, résultats non encore évalués par des pairs.",
+      "pertinence": "Publication d'un grand institut de recherche économique allemand (en allemand, lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Le revenu de base en France : de l'utopie à l'expérimentation (rapport n° 35, synthèse)",
+      "organisme": "Sénat, mission commune d'information (rapporteur Daniel Percheron)",
+      "date_publication": "13 octobre 2016",
+      "url": "https://conferenceconsensuslogement.senat.fr/rap/r16-035/r16-035-syn.pdf",
+      "passage": "Pour un montant de 500 à 1 000 euros par mois, le coût « brut » d'un revenu de base serait « compris entre 300 et 700 milliards € par an », le coût net dépendant des prestations remplacées. Cumulable avec les revenus du travail, il permettrait selon ses promoteurs de « lutter de manière plus efficace contre les trappes à inactivité ». La mission recommande une expérimentation de trois ans dans des départements volontaires, auprès de 20 000 à 30 000 personnes, pour 100 à 150 millions d'euros par an.",
+      "pertinence": "Rapport parlementaire (synthèse PDF lue à travers un outil de lecture qui résume) ; données anciennes.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "The Effects of a Universal Basic Income during the Covid-19 Pandemic in Kenya (fiche d'évaluation)",
+      "organisme": "J-PAL (A. Banerjee, M. Faye, A. Krueger, P. Niehaus, T. Suri)",
+      "date_publication": "non datée (données 2019-2020)",
+      "url": "https://www.povertyactionlab.org/fr/print/pdf/node/2375",
+      "passage": "Expérimentation avec GiveDirectly dans 295 villages (comtés de Siaya et Bomet) : environ 0,75 dollar par adulte et par jour pendant 12 ans ou 2 ans, ou un versement unique d'environ 500 dollars, comparés à 100 villages témoins. Avant la pandémie, les bénéficiaires ont développé des activités non agricoles dont les profits ont fortement augmenté, sans changement notable des revenus salariés ou agricoles ; les transferts ont accru les « risk-taking commercial activities ». Ils ont réduit la faim de 5 à 11 points.",
+      "pertinence": "Fiche de présentation d'une évaluation aléatoire par un laboratoire universitaire de référence (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Revenu de base : la proposition de loi rejetée en séance",
+      "organisme": "Banque des Territoires (Localtis)",
+      "date_publication": "31 janvier 2019",
+      "url": "https://www.banquedesterritoires.fr/revenu-de-base-la-proposition-de-loi-rejetee-en-seance",
+      "passage": "La proposition de loi du groupe socialiste visant à expérimenter un revenu de base pendant trois ans dans des départements volontaires a été rejetée par 64 voix contre 49 le 31 janvier 2019. 18 départements, représentant « 12 millions d'habitants », y travaillaient depuis trois ans. Le gouvernement invoquait une « divergence de fond majeure » sur l'inconditionnalité : la prestation ne devait pas être dissociée d'un accompagnement vers l'emploi.",
+      "pertinence": "Article de presse spécialisée des collectivités (lu à travers un outil de lecture qui résume) ; données anciennes.",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-02",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Publication attendue des données administratives de l'étude allemande et de la version définitive de l'étude américaine.",
+  "objections_legitimes": [
+    "Une grande étude américaine a mesuré une baisse modeste des heures travaillées.",
+    "Aucune expérimentation n'a testé un revenu universel financé par l'impôt à l'échelle d'un pays.",
+    "Le coût brut d'un revenu universel serait considérable."
+  ],
+  "publics": {
+    "convaincus": "Ton intuition, beaucoup la partagent. Mais quand on a testé pour de vrai, avec des groupes tirés au sort, les gens n'ont pas arrêté de travailler : en Finlande, des chômeurs ont même un peu plus travaillé, et en Allemagne des jeunes payés 1 200 euros de plus par mois ont continué à faire leurs 40 heures. Une étude américaine trouve une à deux heures de moins par semaine : on est loin d'un pays de fainéants.",
+    "indecis": "La question est sérieuse et les études ne disent pas toutes la même chose : certaines ne trouvent aucun recul du travail, une grande étude américaine trouve une petite baisse. Ce qui est sûr, c'est que personne n'a observé d'arrêt massif. Le vrai débat porte plutôt sur le coût, le financement et ce que ce revenu remplacerait."
+  },
+  "lecture": {
+    "valeurs": [
+      "dignite",
+      "solidarite",
+      "universalite",
+      "emancipation"
+    ],
+    "mecanismes": "Le préjugé selon lequel les pauvres travailleraient seulement sous la contrainte est présenté comme une évidence, alors que les expérimentations avec groupe témoin montrent des effets faibles sur le travail.",
+    "consequences": "Ce soupçon justifie le conditionnement croissant des minima sociaux, le contrôle des allocataires et le non-recours, au détriment de la santé et de la sécurité économique des plus fragiles.",
+    "democratie": "Une réforme aussi importante qu’un revenu de base mérite des expérimentations sérieuses et un débat public éclairé sur son montant et son financement, plutôt qu’un refus de principe.",
+    "propositions": [
+      "Autoriser des expérimentations territoriales rigoureuses d’un revenu de base, évaluées par des chercheurs indépendants.",
+      "Rendre les minima sociaux cumulables avec les revenus du travail pour supprimer les trappes à inactivité.",
+      "Lutter contre le non-recours par le versement automatique des droits."
+    ],
+    "defavorables": [
+      {
+        "fait": "Une grande étude américaine a mesuré une baisse réelle, bien que modeste, des heures travaillées et de la participation à l’emploi chez les bénéficiaires d’un revenu garanti.",
+        "integration": "Il faut le reconnaître : l’effet n’est pas nul, mais il reste faible, et le temps libéré peut aussi servir au repos, à la famille ou à la recherche d’un meilleur emploi."
+      }
+    ]
+  },
+  "concepts": [
+    "revenu_universel",
+    "emploi",
+    "prestations",
+    "travail_effort",
+    "statistiques"
+  ],
+  "repond_a": [
+    {
+      "id": "revenu_universel_q0212",
+      "label": "Revenu universel et travail"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "allocation universelle",
+    "travail",
+    "travailler",
+    "taf",
+    "bosser",
+    "marche du travail",
+    "pole emploi",
+    "france travail",
+    "droits sociaux",
+    "rsa",
+    "caf",
+    "apl"
+  ]
+}

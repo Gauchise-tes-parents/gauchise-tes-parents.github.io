@@ -1,0 +1,253 @@
+{
+  "id": "intelligence-artificielle-emplois",
+  "type": "idee_recue",
+  "affirmation": "L'intelligence artificielle va supprimer la plupart des emplois.",
+  "volet": "social",
+  "sous_theme": "Emploi et salaires",
+  "rubriques": [],
+  "mots_cles": [
+    "ia va supprimer les emplois",
+    "intelligence artificielle chomage de masse",
+    "chatgpt remplace les salaries",
+    "emplois exposes a l ia",
+    "fmi 40 % emplois ia",
+    "oit ia generative emploi",
+    "ia jeunes diplomes embauches",
+    "robots prennent nos emplois",
+    "gains de productivite ia salaires",
+    "dialogue social intelligence artificielle"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "interpretation",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. Les grandes institutions parlent d'emplois « exposés » à l'IA (40 % dans le monde selon le FMI, 25 % selon l'OIT), ce qui ne veut pas dire supprimés : l'OIT juge la transformation des métiers plus probable que leur disparition. Mais les premiers effets sont visibles chez les débutants : en France, les embauches en CDI des 21-29 ans ont reculé bien plus fortement dans les métiers les plus exposés depuis fin 2022. Le vrai enjeu est de savoir qui captera les gains de productivité.",
+  "contexte": "Depuis l'arrivée de ChatGPT fin 2022, les annonces de « fin du travail » se multiplient, relayées parfois par les entreprises de l'IA elles-mêmes. Le chiffre de 40 % d'emplois touchés, publié par le FMI en janvier 2024, circule souvent comme s'il s'agissait d'emplois détruits.",
+  "explication": "On distingue l'exposition potentielle des métiers (FMI, OIT, OCDE), les effets déjà mesurés sur l'emploi (Banque de France, Stanford) et la question du partage des gains (FMI, CESE).",
+  "faits": [
+    {
+      "fait": "Selon le FMI, environ 40 % des emplois dans le monde et 60 % dans les économies avancées sont exposés à l'IA ; dans ces économies, environ la moitié des emplois exposés pourrait au contraire gagner en productivité grâce à elle.",
+      "periode": "2024",
+      "perimetre": "Monde",
+      "explication": "« Exposé » signifie que des tâches peuvent être touchées, dans un sens favorable ou défavorable, pas que l'emploi disparaît.",
+      "source": 0,
+      "fiabilite": "estimation",
+      "chiffre": "40 %"
+    },
+    {
+      "fait": "Selon l'étude OIT–NASK de mai 2025, 25 % des emplois dans le monde sont potentiellement exposés à l'IA générative (34 % dans les pays à revenu élevé) ; la transformation des emplois est le scénario le plus probable et ces chiffres ne mesurent pas des « pertes d'emplois réelles ».",
+      "periode": "2025",
+      "perimetre": "Monde",
+      "explication": "L'organisation internationale du travail ne prédit pas une disparition de la plupart des emplois.",
+      "source": 1,
+      "fiabilite": "estimation",
+      "chiffre": "25 %"
+    },
+    {
+      "fait": "Selon l'OCDE, en 2023, les professions les plus exposées au risque d'automatisation représentaient 27 % des emplois, mais « les effets négatifs sur l'emploi sont rares dans les entreprises qui ont adopté l'IA ».",
+      "periode": "2023",
+      "perimetre": "Pays de l'OCDE",
+      "explication": "Même les professions à haut risque restent loin de « la plupart des emplois », et les destructions constatées étaient rares.",
+      "source": 2,
+      "fiabilite": "estimation",
+      "chiffre": "27 %"
+    },
+    {
+      "fait": "Fait défavorable : selon la Banque de France, en mars 2026, les embauches en CDI des 21-29 ans dans les métiers les plus exposés à l'IA générative étaient environ 28 % sous leur niveau de novembre 2022, contre 8 % dans les métiers les moins exposés ; l'écart disparaît presque après 50 ans.",
+      "periode": "2022-2026",
+      "perimetre": "France",
+      "explication": "Les jeunes qui entrent sur le marché du travail sont les premiers touchés, même si l'effet propre de l'IA n'est pas isolé des autres causes.",
+      "source": 3,
+      "fiabilite": "estimation",
+      "chiffre": "-28 % / -8 %"
+    },
+    {
+      "fait": "Fait défavorable : selon le Stanford Digital Economy Lab, aux États-Unis, l'emploi des 22-25 ans dans les métiers les plus exposés à l'IA était environ 19 % sous le niveau attendu en juin 2026, alors que les travailleurs expérimentés ne présentent pas d'écart comparable ; les auteurs précisent qu'il s'agit de corrélations, non d'un effet causal démontré.",
+      "periode": "2022-2026",
+      "perimetre": "États-Unis",
+      "explication": "Le risque d'une génération privée de premier emploi qualifié est réel et doit être pris au sérieux.",
+      "source": 4,
+      "fiabilite": "estimation",
+      "chiffre": "-19 %"
+    },
+    {
+      "fait": "Selon la Banque de France, l'emploi total des entreprises françaises qui utilisent intensivement l'IA « ne s'écarte pas nettement » de celui des autres entreprises : l'ajustement passe par moins d'embauches de jeunes plutôt que par des licenciements.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "À ce stade, on n'observe pas de destruction massive d'emplois, mais une fermeture de la porte d'entrée.",
+      "source": 3,
+      "fiabilite": "estimation"
+    },
+    {
+      "fait": "Selon le FMI, les gains de productivité liés à l'IA devraient stimuler le rendement du capital, au profit des hauts revenus, et « dans la plupart des scénarios, l'IA aggravera probablement l'inégalité globale ».",
+      "periode": "2024",
+      "perimetre": "Monde",
+      "explication": "Le danger principal n'est pas la fin du travail, mais une captation des gains par les détenteurs du capital.",
+      "source": 0,
+      "fiabilite": "interpretation"
+    },
+    {
+      "fait": "Selon le CESE, depuis 2017, moins d'un accord d'entreprise sur mille mentionne l'IA, et il « n'est pas acquis que ces gains profiteront à l'emploi et aux salaires ».",
+      "periode": "2017-2024",
+      "perimetre": "France",
+      "explication": "L'introduction de l'IA se fait presque sans négociation collective : c'est là que se joue le partage des gains.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "< 1 ‰"
+    }
+  ],
+  "argumentaires": {
+    "court": "Non, rien ne montre que l'IA va supprimer la plupart des emplois : le FMI et l'OIT parlent d'emplois « exposés », c'est-à-dire transformés, pas détruits. Mais l'IA freine déjà l'embauche des jeunes dans les métiers les plus exposés, et le FMI prévient qu'elle risque d'enrichir surtout les détenteurs du capital. La question est politique : qui décide de son usage et qui en profite.",
+    "moyen": "Les chiffres qui font peur sont des chiffres d'exposition. Selon le FMI, 40 % des emplois dans le monde sont exposés à l'IA ; selon l'OIT, 25 % le sont à l'IA générative. Mais l'OIT juge la transformation des métiers plus probable que leur disparition, et le FMI estime que la moitié des emplois exposés dans les pays riches pourrait gagner en productivité.\n\nCela ne veut pas dire qu'il ne se passe rien. Selon la Banque de France, les embauches en CDI des 21-29 ans ont reculé d'environ 28 % depuis fin 2022 dans les métiers les plus exposés, contre 8 % dans les autres ; Stanford observe la même tendance aux États-Unis. L'effet propre de l'IA reste difficile à isoler. Le vrai risque, selon le FMI, est une hausse des inégalités : les gains iraient au capital. D'où l'enjeu de la négociation collective, aujourd'hui quasi absente.",
+    "detaille": "L'affirmation repose sur une confusion fréquente entre « exposition » et « suppression ». Quand le FMI écrit en janvier 2024 que 40 % des emplois dans le monde, et 60 % dans les économies avancées, sont exposés à l'IA, il précise aussitôt que l'IA « remplacera certains emplois et en complétera d'autres » : dans les pays riches, environ la moitié des emplois exposés pourrait gagner en productivité. L'Organisation internationale du travail, dans une étude de mai 2025, estime à 25 % la part des emplois potentiellement exposés à l'IA générative, et juge la transformation des métiers plus probable que leur disparition. L'OCDE notait en 2023 que les professions à haut risque d'automatisation représentaient 27 % des emplois, mais que les effets négatifs étaient rares dans les entreprises ayant adopté l'IA.\n\nIl serait pourtant faux de dire que l'IA n'a aucun effet. En France, une étude de la Banque de France publiée en octobre 2026 montre qu'en mars 2026 les embauches en CDI des 21-29 ans dans les métiers les plus exposés étaient environ 28 % sous leur niveau de novembre 2022, contre 8 % dans les métiers les moins exposés. Aux États-Unis, les chercheurs de Stanford observent un écart d'environ 19 % pour les 22-25 ans. Dans les deux cas, les salariés expérimentés ne sont presque pas touchés, et l'emploi total des entreprises utilisatrices ne décroche pas : ce sont surtout les portes d'entrée qui se ferment. Les auteurs restent prudents : la hausse des taux d'intérêt et la correction du secteur numérique jouent aussi, et l'effet propre de l'IA n'est pas démontré.\n\nLe débat utile n'est donc pas « l'IA va-t-elle tout détruire ? », mais « au profit de qui ? ». Le FMI lui-même prévoit que, dans la plupart des scénarios, l'IA aggravera les inégalités, parce que les gains de productivité iront d'abord au rendement du capital. Le CESE constate que moins d'un accord d'entreprise sur mille mentionne l'IA et qu'il n'est « pas acquis » que les gains profitent à l'emploi et aux salaires. Négocier l'introduction de l'IA, former les salariés, partager les gains par les salaires ou la réduction du temps de travail : ce sont des choix politiques, pas une fatalité technologique.",
+    "empathie": "La peur de voir son métier remplacé par une machine est compréhensible, surtout quand des entreprises annoncent elles-mêmes vouloir réduire leurs effectifs grâce à l'IA. Et les jeunes diplômés qui peinent à trouver un premier poste ont raison de s'inquiéter : les premières données leur donnent en partie raison."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Le FMI dit que 40 % des emplois vont disparaître.",
+      "reponse": "Le FMI dit que 40 % des emplois sont « exposés », et précise que dans les pays riches la moitié d'entre eux pourrait au contraire gagner en productivité. Exposé ne veut pas dire supprimé."
+    },
+    {
+      "objection": "Les entreprises qui utilisent l'IA licencient en masse.",
+      "reponse": "Selon la Banque de France, l'emploi total des entreprises françaises qui utilisent intensivement l'IA ne s'écarte pas nettement de celui des autres. Ce qui baisse, ce sont surtout les embauches de jeunes."
+    },
+    {
+      "objection": "De toute façon, on ne peut rien faire contre le progrès technique.",
+      "reponse": "L'usage de l'IA se négocie : formation, organisation du travail, partage des gains. Le CESE constate que ce dialogue est presque inexistant aujourd'hui, ce qui laisse les décisions aux seuls employeurs."
+    }
+  ],
+  "questions": [
+    "Si l'IA permet de produire autant avec moins d'heures de travail, qui devrait en profiter : les actionnaires, les salariés, ou tout le monde par la réduction du temps de travail ?",
+    "Dans ton entreprise ou ton secteur, les salariés ont-ils été consultés sur l'arrivée des outils d'IA ?"
+  ],
+  "limites": [
+    "Les estimations d'exposition (FMI, OIT, OCDE) mesurent un potentiel technique, pas des emplois réellement transformés ou supprimés ; celle de l'OCDE date de 2023.",
+    "L'étude de l'OIT a été lue à travers un article de presse ; la page de l'ONU qui la présentait n'a pas pu être ouverte, et le rapport original n'a pas été lu.",
+    "Les études de la Banque de France et de Stanford sont descriptives : leurs auteurs ne démontrent pas un effet causal de l'IA, d'autres facteurs (taux d'intérêt, correction de la tech) jouant en même temps.",
+    "Le rapport de la Commission de l'intelligence artificielle (mars 2024) n'a pas pu être ouvert et n'est pas cité ; l'étude du CESE n'a été lue qu'en partie.",
+    "Toutes les pages ont été lues à travers un outil de lecture qui résume : les citations entre « » sont à revérifier mot pour mot."
+  ],
+  "sources": [
+    {
+      "titre": "L'IA transformera l'économie mondiale. Faisons en sorte que l'humanité y soit gagnante",
+      "organisme": "Fonds monétaire international (blog de Kristalina Georgieva)",
+      "date_publication": "14 janvier 2024",
+      "url": "https://www.imf.org/fr/blogs/articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity/index.md",
+      "passage": "Environ 40 % des emplois dans le monde sont exposés à l'IA ; environ 60 % dans les économies avancées, 40 % dans les économies émergentes et 26 % dans les pays à faible revenu. L'IA « remplacera certains emplois et en complétera d'autres » : dans les économies avancées, environ la moitié des emplois exposés pourrait gagner en productivité ; pour l'autre moitié, la demande de main-d'œuvre, les salaires et les embauches pourraient baisser et, dans les cas extrêmes, certains emplois disparaître. Les gains de productivité devraient stimuler le rendement du capital, au profit des hauts revenus : « Dans la plupart des scénarios, l'IA aggravera probablement l'inégalité globale. » Le FMI recommande une protection sociale complète et des programmes de reconversion.",
+      "pertinence": "Analyse officielle de la directrice générale du FMI, résumant une note de ses services (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Un emploi sur quatre exposé à la transformation par l'IA générative",
+      "organisme": "Le Matin (Maroc), présentant une étude OIT–NASK",
+      "date_publication": "mai 2025 (étude publiée le 26 mai 2025)",
+      "url": "https://lematin.ma/monde/un-emploi-sur-quatre-expose-a-la-transformation-par-lia-generative/281921",
+      "passage": "L'étude de l'Organisation internationale du travail et de l'institut polonais NASK, « IA générative et emploi : un indice mondial affiné de l'exposition professionnelle », estime que 25 % des emplois dans le monde sont potentiellement exposés à l'IA générative, et 34 % dans les pays à revenu élevé. La transformation des emplois est présentée comme le scénario le plus probable, l'automatisation complète restant limitée ; les chiffres mesurent une exposition potentielle, « non des pertes d'emplois réelles ». Dans les pays à revenu élevé, les emplois les plus exposés à l'automatisation représentent 9,6 % de l'emploi féminin contre 3,5 % de l'emploi masculin. Le rapport appelle à « un dialogue social actif ».",
+      "pertinence": "Article de presse présentant le rapport de l'OIT (lu à travers un outil de lecture qui résume) ; la page de l'ONU (UNRIC) présentant l'étude n'a pas pu être ouverte.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Les marchés du travail de l'OCDE restent tendus, mais l'inflation pèse sur les salaires réels (communiqué sur les Perspectives de l'emploi 2023)",
+      "organisme": "OCDE",
+      "date_publication": "11 juillet 2023",
+      "url": "https://www.oecd.org/fr/about/news/press-releases/2023/07/oecd-job-markets-remain-tight-though-inflation-is-hitting-real-wages.html",
+      "passage": "En tenant compte des progrès de l'IA, les professions les plus exposées au risque d'automatisation « représentent 27 % des emplois » ; ce sont surtout des emplois peu et moyennement qualifiés. Jusqu'à présent, « les effets négatifs sur l'emploi sont rares dans les entreprises qui ont adopté l'IA ». Trois travailleurs sur cinq craignent de perdre leur emploi à cause de l'IA d'ici dix ans, et une proportion comparable redoute une baisse des salaires dans leur secteur.",
+      "pertinence": "Communiqué officiel de l'OCDE présentant son rapport annuel (lu à travers un outil de lecture qui résume) ; données de 2023, antérieures à la diffusion massive de l'IA générative en entreprise.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "IA générative : les premiers changements du marché du travail sur les jeunes (billet n° 463)",
+      "organisme": "Banque de France (M. G. Palladino, A. Bergeaud, A. Bertheau, S. Bunel, O. Degos)",
+      "date_publication": "8 octobre 2026 (mis à jour le 13 octobre 2026)",
+      "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ia-generative-les-premiers-changements-du-marche-du-travail-sur-les-jeunes",
+      "passage": "À partir des déclarations de mouvements de main-d'œuvre (janvier 2019 à mars 2026), les auteurs observent qu'en mars 2026 les embauches en CDI des 21-29 ans dans le quintile de métiers le plus exposé à l'IA générative sont environ 28 % sous leur niveau de novembre 2022, contre 8 % dans le quintile le moins exposé. L'écart se réduit avec l'âge et devient « presque inexistant » à partir de 50 ans. L'emploi total des entreprises à usage intensif de l'IA « ne s'écarte pas nettement » de celui des autres. Réserves : l'indice mesure une capacité technique potentielle ; le recul coïncide avec le resserrement monétaire et la correction post-Covid de la tech ; l'effet propre de l'IA n'est pas isolé ; les résultats étrangers sont contrastés (recul aux États-Unis, rien de détecté en Norvège).",
+      "pertinence": "Billet de recherche de la banque centrale française sur données administratives françaises (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence (version révisée)",
+      "organisme": "Stanford Digital Economy Lab (E. Brynjolfsson, B. Chandar, R. Chen)",
+      "date_publication": "12 août 2026 (version initiale août 2025)",
+      "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+      "passage": "Sur des données de paie de l'entreprise ADP (États-Unis), l'emploi des 22-25 ans dans les métiers les plus exposés à l'IA est environ 19 % sous le niveau attendu en juin 2026, par rapport aux jeunes des métiers moins exposés (15 % dans la version de juillet 2025). Les travailleurs plus expérimentés ne présentent pas d'écart comparable. Les baisses se concentrent dans les métiers où l'IA automatise des tâches ; là où elle complète le travail, l'emploi est stable ou en hausse. L'ajustement passe surtout par une baisse des embauches de jeunes. Les auteurs préviennent : « These are descriptive patterns, not causal estimates of the effect of AI. »",
+      "pertinence": "Page de présentation d'un document de travail universitaire (en anglais, lue à travers un outil de lecture qui résume) ; le PDF complet n'a pas été lu.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Analyse de controverses : intelligence artificielle, travail et emploi (étude, rapporteur Jean-Marie Truffat)",
+      "organisme": "Conseil économique, social et environnemental (CESE)",
+      "date_publication": "janvier 2025",
+      "url": "https://www.lecese.fr/sites/default/files/pdf/Avis/2025/2025_01_IA_travail_emploi.pdf",
+      "passage": "L'étude juge « incontestable » que des emplois seront perdus par effet de substitution, sans pouvoir en chiffrer le nombre ; l'IA peut aussi créer des activités et transformer le contenu de nombreux emplois, avec un « risque d'accroissement de l'intensité du travail ». Les estimations d'emplois créés ou détruits présentent des « écarts importants ». Il « n'est pas acquis que ces gains profiteront à l'emploi et aux salaires ». Depuis 2017, moins d'un accord d'entreprise sur mille mentionne l'IA (Cnam-Ceet, 2024) ; le dialogue et la négociation sur l'introduction de l'IA « restent encore très limités », alors que « les collectifs de travail ont un rôle majeur à jouer ».",
+      "pertinence": "Étude de l'assemblée consultative réunissant syndicats, patronat et associations (PDF lu partiellement, environ les quatre cinquièmes, à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-02",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Nouvelles données de la Banque de France, de l'OIT et de l'OCDE sur l'emploi des jeunes et l'IA générative.",
+  "objections_legitimes": [
+    "Les embauches de jeunes reculent davantage dans les métiers les plus exposés à l'IA, en France comme aux États-Unis.",
+    "Le FMI estime que l'IA risque d'aggraver les inégalités.",
+    "L'introduction de l'IA se fait presque sans négociation avec les salariés."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison de te méfier : l'IA ferme déjà des portes aux jeunes dans certains métiers, la Banque de France le mesure. Mais aucune institution sérieuse ne prédit la disparition de la plupart des emplois ; le FMI parle d'emplois exposés, dont la moitié pourrait même en profiter. Le vrai danger, selon le FMI lui-même, c'est que les gains aillent aux plus riches : là-dessus, ce ne sont pas les immigrés ou l'Europe qui décident, ce sont les actionnaires.",
+    "indecis": "C'est normal de s'inquiéter, surtout si tu as des enfants qui cherchent un premier emploi : les embauches de jeunes reculent bien dans les métiers les plus exposés. Mais les études ne montrent pas de chômage de masse à ce stade ; elles montrent des métiers qui se transforment. Ce qui fera la différence, c'est la formation et la place des salariés dans les décisions."
+  },
+  "lecture": {
+    "valeurs": [
+      "travailleurs",
+      "repartition",
+      "democratie",
+      "egalite"
+    ],
+    "mecanismes": "Le discours de la fin du travail confond emplois exposés et emplois supprimés, et présente comme une fatalité technique ce qui relève de choix d’entreprise : qui décide de l’usage de l’IA, et qui en capte les gains de productivité.",
+    "consequences": "La peur du remplacement affaiblit les salariés face aux employeurs, ferme d’abord la porte aux jeunes débutants et risque, selon le FMI lui-même, de concentrer les gains sur les revenus du capital et d’aggraver les inégalités.",
+    "democratie": "L’introduction de l’IA dans le travail doit se négocier avec les salariés et leurs représentants, au lieu d’être décidée unilatéralement par les directions et les fournisseurs de technologie.",
+    "propositions": [
+      "Rendre obligatoire la négociation collective et la consultation des représentants du personnel avant tout déploiement d’IA modifiant l’organisation du travail.",
+      "Partager les gains de productivité par des hausses de salaires et une réduction du temps de travail.",
+      "Garantir l’accès des jeunes à un premier emploi qualifié et financer la formation des salariés exposés."
+    ],
+    "defavorables": [
+      {
+        "fait": "Les embauches de jeunes reculent nettement plus dans les métiers les plus exposés à l’IA, en France comme aux États-Unis.",
+        "integration": "C’est un signal sérieux qu’il faut regarder en face : il ne prouve pas une disparition générale du travail, mais il montre que, laissée au marché, l’IA fait payer la transition aux plus précaires."
+      }
+    ]
+  },
+  "concepts": [
+    "ia_emplois",
+    "emploi",
+    "salaires",
+    "identite",
+    "fmi"
+  ],
+  "repond_a": [
+    {
+      "id": "ia_emplois_q0212",
+      "label": "Intelligence artificielle et emploi"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "travail",
+    "travailler",
+    "taf",
+    "bosser",
+    "marche du travail",
+    "pole emploi",
+    "france travail",
+    "paient moins",
+    "payent moins",
+    "smic",
+    "dumping",
+    "baisser les salaires"
+  ]
+}

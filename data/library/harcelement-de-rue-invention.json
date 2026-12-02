@@ -221,13 +221,6 @@
       }
     ]
   },
-  "concepts": [
-    "harcelement_rue",
-    "delinquance",
-    "femmes",
-    "feminisme",
-    "femmes_sortir"
-  ],
   "repond_a": [
     {
       "id": "harcelement_rue_q1906_feminisme",
@@ -260,5 +253,12 @@
     "sexisme",
     "patriarcat",
     "egalite salariale"
+  ],
+  "concepts": [
+    "harcelement_rue",
+    "delinquance",
+    "femmes",
+    "feminisme",
+    "femmes_sortir"
   ]
 }

@@ -219,14 +219,6 @@
       }
     ]
   },
-  "concepts": [
-    "tva_sociale",
-    "emploi",
-    "salaires",
-    "fiscalite",
-    "riches_entreprises",
-    "cout"
-  ],
   "repond_a": [
     {
       "id": "tva_sociale_q1906",
@@ -247,5 +239,13 @@
     "payent moins",
     "smic",
     "dumping"
+  ],
+  "concepts": [
+    "tva_sociale",
+    "emploi",
+    "salaires",
+    "fiscalite",
+    "riches_entreprises",
+    "cout"
   ]
 }

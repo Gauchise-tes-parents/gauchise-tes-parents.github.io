@@ -203,12 +203,6 @@
       }
     ]
   },
-  "concepts": [
-    "tig",
-    "emploi",
-    "prison",
-    "justice"
-  ],
   "repond_a": [
     {
       "id": "tig_q1912",
@@ -229,5 +223,11 @@
     "taule",
     "zonzon",
     "barreaux"
+  ],
+  "concepts": [
+    "tig",
+    "emploi",
+    "prison",
+    "justice"
   ]
 }

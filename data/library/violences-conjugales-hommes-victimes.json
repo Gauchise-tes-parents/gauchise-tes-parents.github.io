@@ -184,13 +184,6 @@
       }
     ]
   },
-  "concepts": [
-    "violences_conj_hommes",
-    "delinquance",
-    "femmes",
-    "statistiques",
-    "feminisme"
-  ],
   "repond_a": [
     {
       "id": "violences_conj_hommes_q1906",
@@ -211,5 +204,12 @@
     "patriarcat",
     "pourcentage",
     "insee"
+  ],
+  "concepts": [
+    "violences_conj_hommes",
+    "delinquance",
+    "femmes",
+    "statistiques",
+    "feminisme"
   ]
 }

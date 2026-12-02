@@ -192,13 +192,6 @@
       }
     ]
   },
-  "concepts": [
-    "prestations",
-    "cout",
-    "dette",
-    "retraite",
-    "capitalisation"
-  ],
   "repond_a": [],
   "ne_repond_pas": [],
   "synonymes": [
@@ -214,5 +207,12 @@
     "aide medicale",
     "qui profitent",
     "droit a tout"
+  ],
+  "concepts": [
+    "prestations",
+    "cout",
+    "dette",
+    "retraite",
+    "capitalisation"
   ]
 }

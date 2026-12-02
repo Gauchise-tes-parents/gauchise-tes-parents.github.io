@@ -229,11 +229,6 @@
       }
     ]
   },
-  "concepts": [
-    "hartz",
-    "emploi",
-    "pauvrete"
-  ],
   "repond_a": [
     {
       "id": "hartz_q1906",
@@ -252,5 +247,10 @@
     "pauvrete",
     "misere",
     "coutent trop cher"
+  ],
+  "concepts": [
+    "hartz",
+    "emploi",
+    "pauvrete"
   ]
 }

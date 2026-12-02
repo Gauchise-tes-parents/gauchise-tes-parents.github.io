@@ -204,12 +204,6 @@
       }
     ]
   },
-  "concepts": [
-    "delinquants_jeunes",
-    "delinquance",
-    "excuse_minorite",
-    "couteau"
-  ],
   "repond_a": [
     {
       "id": "delinquants_jeunes_q1906",
@@ -230,5 +224,11 @@
     "delinquance des mineurs",
     "justice des mineurs",
     "arme blanche"
+  ],
+  "concepts": [
+    "delinquants_jeunes",
+    "delinquance",
+    "excuse_minorite",
+    "couteau"
   ]
 }

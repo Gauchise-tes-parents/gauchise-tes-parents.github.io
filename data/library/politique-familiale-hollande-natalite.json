@@ -219,11 +219,6 @@
       }
     ]
   },
-  "concepts": [
-    "politique_familiale",
-    "prestations",
-    "demographie"
-  ],
   "repond_a": [
     {
       "id": "politique_familiale_q1906",
@@ -244,5 +239,10 @@
     "vivent des",
     "vivre des",
     "ame"
+  ],
+  "concepts": [
+    "politique_familiale",
+    "prestations",
+    "demographie"
   ]
 }

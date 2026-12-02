@@ -1,0 +1,239 @@
+{
+  "id": "immigration-ocde-hausse-2026",
+  "type": "idee_recue",
+  "affirmation": "L'immigration explose : l'OCDE annonce encore une hausse de 9 % en France.",
+  "volet": "immigration",
+  "sous_theme": "Immigration et démographie",
+  "rubriques": [],
+  "mots_cles": [
+    "immigration explose ocde",
+    "hausse de 9 % immigration france",
+    "perspectives des migrations internationales 2026",
+    "ocde immigration permanente 2025",
+    "334 000 immigres permanents",
+    "premiers titres de sejour 2025",
+    "submersion migratoire chiffres",
+    "immigres pour 1 000 habitants",
+    "titres humanitaires hausse 65 %",
+    "part des immigres insee 2025"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. Le chiffre existe : selon l'OCDE, la France a accueilli 334 000 immigrés permanents en 2025, soit 8,9 % de plus qu'en 2024. Mais « explose » est faux : cela représente environ 5 nouveaux immigrés pour 1 000 habitants, contre 8,5 en moyenne dans l'OCDE ; un cinquième sont des Européens en libre circulation ; et la hausse vient surtout de la protection des réfugiés, alors que l'immigration de travail recule.",
+  "contexte": "Le 12 novembre 2026, l'OCDE a publié ses Perspectives des migrations internationales. L'AFP a titré sur la baisse des flux dans les pays développés et la hausse de 9 % en France ; ce dernier chiffre a circulé seul sur les réseaux comme la preuve d'une « explosion » migratoire.",
+  "explication": "On lit la note France de l'OCDE (ce que recouvre le chiffre, par motif), on la compare aux autres pays et à la population, puis on recoupe avec les titres de séjour du ministère de l'Intérieur et la part des immigrés mesurée par l'Insee.",
+  "faits": [
+    {
+      "fait": "Selon la note France de l'OCDE, 334 000 personnes sont arrivées en France en 2025 pour un séjour de longue durée ou permanent, soit 8,9 % de plus qu'en 2024 (306 000 selon l'AFP).",
+      "periode": "2024-2025",
+      "perimetre": "France",
+      "explication": "La hausse est réelle : environ 28 000 personnes de plus qu'en 2024.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "+8,9 %"
+    },
+    {
+      "fait": "Selon la même note, ces entrées se répartissent ainsi : 32 % de famille, 22 % d'humanitaire, 21 % de libre circulation (citoyens européens notamment) et 16 % de travail ; les étudiants (environ 109 000 permis) ne sont pas comptés dans ce total.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Un cinquième de ces « immigrés » sont des Européens qui circulent librement, et près d'un quart sont des personnes protégées au titre de l'asile.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "21 % libre circulation"
+    },
+    {
+      "fait": "Selon l'AFP, la France compte environ 5 nouveaux immigrés permanents pour 1 000 habitants, contre 8,5 en moyenne dans l'OCDE ; l'Espagne (+25 %), l'Italie (+46 %) et le Portugal (+139 %) ont connu des hausses bien plus fortes.",
+      "periode": "2025",
+      "perimetre": "Pays de l'OCDE",
+      "explication": "Rapportée à sa population, la France accueille nettement moins que la moyenne des pays développés.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "5 pour 1 000"
+    },
+    {
+      "fait": "Selon l'OCDE, l'immigration permanente a reculé de 1,6 % en 2025 dans l'ensemble des pays de l'OCDE, deuxième année de baisse, et les migrations humanitaires y ont chuté de 26 %.",
+      "periode": "2024-2025",
+      "perimetre": "Pays de l'OCDE",
+      "explication": "Le titre de l'OCDE et de l'AFP parlait d'abord d'une baisse générale ; l'exception française ne fait pas une « explosion ».",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "-1,6 %"
+    },
+    {
+      "fait": "Selon les chiffres du ministère de l'Intérieur repris par l'AFP, les premiers titres de séjour ont augmenté de 11 % en 2025 (384 230), portés par les titres humanitaires (+65 %, 92 600), tandis que les titres pour motif économique ont baissé de 13 % et les régularisations de 10 %.",
+      "periode": "2024-2025",
+      "perimetre": "France",
+      "explication": "La hausse correspond surtout à des personnes reconnues comme ayant besoin de protection, pas à une ouverture des frontières au travail.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "+65 % humanitaire"
+    },
+    {
+      "fait": "Selon l'OCDE, les premières demandes d'asile ont baissé d'environ 10 % en France en 2025 ; le ministère compte 151 665 demandes (-3,7 %).",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Les arrivées de demandeurs d'asile ne s'emballent pas : la hausse des titres humanitaires traduit surtout des décisions de protection.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "-10 %"
+    },
+    {
+      "fait": "Fait défavorable : selon l'Insee, les immigrés représentent 11,6 % de la population en 2025 (chiffre provisoire), contre 9,3 % en 2015 ; selon l'OCDE, la population née à l'étranger a augmenté de 23 % en dix ans.",
+      "periode": "2015-2025",
+      "perimetre": "France",
+      "explication": "La part des immigrés progresse bien de façon continue ; c'est une évolution graduelle, à discuter avec des chiffres, pas une explosion d'une année sur l'autre (et l'Insee signale une rupture de série en 2024).",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "11,6 %"
+    },
+    {
+      "fait": "Selon l'OCDE, 108 000 Français ont émigré vers un autre pays de l'OCDE en 2024, en hausse de 3 %.",
+      "periode": "2024",
+      "perimetre": "France",
+      "explication": "Les migrations vont dans les deux sens : la France est aussi un pays de départ.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "108 000"
+    }
+  ],
+  "argumentaires": {
+    "court": "Le chiffre de +9 % est exact, mais « explose » est faux. Selon l'OCDE, la France a accueilli 334 000 immigrés permanents en 2025, environ 5 pour 1 000 habitants, contre 8,5 en moyenne dans l'OCDE. Un cinquième sont des Européens, et la hausse vient surtout de la protection des réfugiés ; l'immigration de travail, elle, baisse.",
+    "moyen": "Le 12 novembre 2026, l'OCDE a publié son rapport annuel sur les migrations. Pour la France, elle compte 334 000 nouveaux immigrés permanents en 2025, soit 8,9 % de plus qu'en 2024. Le chiffre est vrai.\n\nMais il faut le lire en entier. Rapporté à la population, cela fait environ 5 arrivées pour 1 000 habitants, contre 8,5 en moyenne dans l'OCDE, où l'immigration a d'ailleurs baissé pour la deuxième année. Dans ce total, 21 % sont des Européens en libre circulation, 32 % des familles, 22 % des personnes protégées et 16 % des travailleurs. Selon le ministère de l'Intérieur, la hausse vient surtout des titres humanitaires (+65 %), tandis que les titres de travail et les régularisations reculent. La part des immigrés augmente bien, à 11,6 % de la population selon l'Insee, mais progressivement.",
+    "detaille": "Le chiffre vient bien de l'OCDE. Dans sa note sur la France, publiée le 12 novembre 2026, l'organisation compte 334 000 nouveaux immigrés « pour un séjour de longue durée ou à titre permanent » en 2025, soit 8,9 % de plus qu'en 2024. L'AFP a repris ce chiffre, mais son titre parlait d'abord d'une baisse des flux dans l'ensemble des pays développés.\n\nQue recouvre ce total ? Selon l'OCDE, 32 % sont des membres de famille, 22 % des personnes admises pour raisons humanitaires, 21 % des personnes en libre circulation (essentiellement des Européens) et 16 % des travailleurs. Les étudiants, environ 109 000, sont comptés à part. Les chiffres du ministère de l'Intérieur, publiés en janvier 2026, vont dans le même sens : les premiers titres de séjour ont augmenté de 11 %, mais cette hausse vient surtout des titres humanitaires (+65 %), alors que les titres pour motif économique reculent de 13 % et les régularisations de 10 %. Les demandes d'asile, elles, baissent.\n\nComparée aux autres pays, la France n'est pas une exception. Avec environ 5 nouveaux immigrés permanents pour 1 000 habitants, elle reste bien en dessous de la moyenne de l'OCDE (8,5). L'Espagne (+25 %), l'Italie (+46 %) ou le Portugal (+139 %) ont connu des hausses bien plus fortes, et l'ensemble de l'OCDE a vu ses flux baisser de 1,6 %.\n\nIl ne faut pas pour autant nier l'évolution de fond. Selon l'Insee, les immigrés représentent 11,6 % de la population en 2025, contre 9,3 % en 2015. C'est une hausse réelle et régulière, qui mérite un débat sur l'accueil, le logement et l'intégration. Mais une hausse de 9 % d'une année, venue surtout de la protection de réfugiés, ne fait pas une « explosion ». Notons enfin que 108 000 Français ont eux-mêmes émigré vers un autre pays de l'OCDE en 2024.",
+    "empathie": "Il est normal de s'interroger quand on lit qu'un chiffre augmente de 9 % en un an, surtout quand les services publics et le logement sont sous tension. La question de l'accueil mérite des chiffres complets, pas des titres choc."
+  },
+  "contre_arguments": [
+    {
+      "objection": "334 000 personnes en un an, c'est énorme.",
+      "reponse": "Rapporté à la population, cela fait environ 5 pour 1 000 habitants, contre 8,5 en moyenne dans l'OCDE. Et un cinquième sont des Européens en libre circulation."
+    },
+    {
+      "objection": "Ce sont surtout des gens qui viennent profiter du système.",
+      "reponse": "La hausse de 2025 vient surtout des titres humanitaires, c'est-à-dire de personnes reconnues comme menacées. Les régularisations ont baissé de 10 % et les titres de travail de 13 %."
+    },
+    {
+      "objection": "Ailleurs en Europe, ils ferment les frontières, nous on ouvre.",
+      "reponse": "L'Espagne, l'Italie et le Portugal ont connu des hausses bien plus fortes que la France. Et la France a durci en 2025-2026 les conditions de langue et de naturalisation."
+    }
+  ],
+  "questions": [
+    "Savais-tu qu'un cinquième des immigrés comptés par l'OCDE en France sont des Européens en libre circulation ?",
+    "Si la hausse vient surtout de personnes protégées comme réfugiés, lesquelles aurait-il fallu refuser ?"
+  ],
+  "limites": [
+    "Les pages de l'OCDE, de l'AFP et de l'Insee ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Les chiffres du ministère de l'Intérieur viennent d'une dépêche AFP (et de Public Sénat) : la page officielle de la DGEF sur les titres de séjour 2025 n'a pas pu être ouverte ; ce sont des chiffres provisoires.",
+    "L'OCDE et le ministère ne comptent pas la même chose (l'OCDE inclut la libre circulation et exclut les étudiants) : leurs évolutions ne sont pas directement comparables.",
+    "Les chiffres de l'Insee pour 2024-2025 sont en rupture de série et provisoires ; la population « née à l'étranger » de l'OCDE inclut des Français nés à l'étranger.",
+    "Les raisons précises de la hausse des titres humanitaires (nationalités, types de protection) n'ont pas été vérifiées dans une source ouverte."
+  ],
+  "sources": [
+    {
+      "titre": "France : Perspectives des migrations internationales 2026 (note par pays)",
+      "organisme": "OCDE",
+      "date_publication": "12 novembre 2026",
+      "url": "https://www.oecd.org/fr/publications/2026/11/international-migration-outlook-2026_3430dee0/full-report/france_2ea0aca6.html",
+      "passage": "En 2025, la France a accueilli « 334 000 nouveaux immigrés pour un séjour de longue durée ou à titre permanent » (libre circulation comprise), soit « 8.9 % de plus qu'en 2024 ». Répartition : 21 % libre circulation, 16 % migrations de travail, 32 % famille (y compris famille accompagnante), 22 % humanitaire. Environ 109 000 permis ont été délivrés à des étudiants du supérieur et 35 000 à des travailleurs temporaires ou saisonniers (hors intra-UE) ; 472 000 détachements intra-UE en 2024. Les primo-demandes d'asile ont baissé d'environ 10 % en 2025 (environ 116 000). La population née à l'étranger représente « 14.5 % de la population » en 2025 (9,6 millions), en hausse de 23 % depuis 2015. Émigration de Français vers les pays de l'OCDE : 108 000 personnes en 2024. La note mentionne aussi des exigences de français plus strictes depuis le 1er janvier 2026 et une amende portée à 30 000 euros pour l'emploi d'un travailleur sans titre.",
+      "pertinence": "Note officielle de l'OCDE sur la France (lue à travers un outil de lecture qui résume, en plusieurs passages de la page).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "L'immigration dans les pays de l'OCDE recule pour la deuxième année consécutive, mais reste à des niveaux historiquement élevés (communiqué de presse)",
+      "organisme": "OCDE",
+      "date_publication": "12 novembre 2026",
+      "url": "https://www.oecd.org/fr/about/news/press-releases/2026/11/migration-to-oecd-countries-declines-for-second-consecutive-year-but-remains-high-by-historical-standards.html",
+      "passage": "« L'immigration permanente dans les pays de l'OCDE a reculé de 1.6 % en 2025, pour la deuxième année consécutive » : 6,1 millions de nouveaux immigrés permanents, soit 12,5 % de plus qu'en 2019. La famille est le premier motif (45 % des flux), le travail représente 20 % (en hausse), l'humanitaire 10 % (en baisse de 26 %). Les nouveaux étudiants internationaux passent de 1,9 à 1,6 million. Hors États-Unis, les demandes d'asile ont baissé de plus de 20 %. Les immigrés représentent 12 % de la population de l'OCDE en 2025 (9 % en 2015) et 16 % de l'emploi.",
+      "pertinence": "Communiqué officiel accompagnant le rapport (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Baisse des flux migratoires autorisés dans les pays développés, augmentation de 9 % en France, selon l'OCDE",
+      "organisme": "AFP, publié par DH (dhnet.be)",
+      "date_publication": "12 novembre 2026",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/11/12/baisse-des-flux-migratoires-autorises-dans-les-pays-developpes-augmentation-de-9-en-france-selon-locde-BWIFU5D62REETLWKKLHEQ37HKU/",
+      "passage": "La France compte 334 000 arrivées permanentes en 2025 contre 306 000 en 2024 (+9 %) ; elle fait partie d'une douzaine de pays en hausse, nettement moins que l'Espagne (+25 %), l'Italie (+46 %) ou le Portugal (+139 %, rattrapage de titres en attente). Baisses aux États-Unis (-14 %), au Royaume-Uni (-32 %), au Canada (-19 %) et en Allemagne (-6 %). Principaux pays d'accueil : États-Unis (1,232 million), Allemagne (538 000), Espagne (460 000), Canada (394 000), France (334 000). La moyenne de l'OCDE est de 8,5 nouveaux immigrés permanents pour 1 000 habitants, contre 5 pour la France. Taux d'emploi des immigrés en France : 62,8 % ; chômage : 11,9 %.",
+      "pertinence": "Dépêche AFP reprise par un quotidien belge (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Immigration : plus de titres de séjour et moins de régularisations en France en 2025",
+      "organisme": "AFP, publié par Le Petit Journal (chiffres du ministère de l'Intérieur, DGEF)",
+      "date_publication": "27 janvier 2026",
+      "url": "https://lepetitjournal.com/fil-afp/immigration-plus-de-titres-de-sejour-et-moins-de-regularisations-en-france-en-2025-433266",
+      "passage": "Selon les chiffres annuels du ministère de l'Intérieur, 384 230 premiers titres de séjour ont été délivrés en 2025 (376 364 hors Britanniques), en hausse de 11 %. Les titres étudiants restent les premiers (environ 118 000) ; les titres humanitaires augmentent de 65 % (92 600) ; les titres pour motif économique baissent de 13 % (51 190). Les régularisations baissent de 10 % (28 610). Les demandes d'asile s'établissent à 151 665 (-3,7 %). 4,47 millions de titres de séjour étaient valides au 31 décembre 2025.",
+      "pertinence": "Dépêche AFP reprenant les chiffres provisoires de la DGEF (lue à travers un outil de lecture qui résume) ; Public Sénat (27 janvier 2026) donne les mêmes chiffres.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Population immigrée et étrangère en France – Données annuelles",
+      "organisme": "Insee",
+      "date_publication": "4 juin 2026",
+      "url": "https://www.insee.fr/fr/statistiques/2381757",
+      "passage": "En 2025 (provisoire), 7 970 000 immigrés vivent en France, soit 11,6 % de la population (« en 2025, les immigrés représentent 11,6 % de la population totale ») ; 11,3 % en 2024 ; 9,3 % en 2015. Les étrangers représentent 9,1 % de la population en 2025. Les données 2024 et 2025 sont en rupture de série et « ne sont pas directement comparables » aux années antérieures.",
+      "pertinence": "Série officielle de l'Insee (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-02",
+  "a_actualiser_le": "2027-01-31",
+  "raison_actualisation": "Publication des chiffres annuels 2026 de la DGEF (titres de séjour, asile) en janvier 2027.",
+  "objections_legitimes": [
+    "L'immigration permanente a bien augmenté de près de 9 % en France en 2025, à rebours de la moyenne de l'OCDE.",
+    "La part des immigrés dans la population progresse depuis dix ans.",
+    "L'accueil suppose des moyens (logement, apprentissage du français, emploi) qui manquent souvent."
+  ],
+  "publics": {
+    "convaincus": "Le chiffre de 9 % est vrai, je ne le conteste pas. Mais l'OCDE dit aussi que la France accueille environ 5 personnes pour 1 000 habitants, bien moins que la moyenne des pays riches, qu'un cinquième sont des Européens, et que la hausse vient surtout de réfugiés reconnus, pas du travail. Parler d'explosion, c'est prendre un chiffre et cacher le reste du rapport.",
+    "indecis": "C'est vrai que l'immigration a augmenté en 2025 et que la part des immigrés progresse doucement depuis dix ans : ce n'est pas une illusion. Mais le rapport de l'OCDE montre une France en dessous de la moyenne des pays développés, avec une hausse liée surtout à l'asile. Le vrai débat porte sur les moyens d'accueillir et d'intégrer, pas sur une invasion."
+  },
+  "lecture": {
+    "valeurs": [
+      "antiracisme",
+      "dignite",
+      "internationalisme",
+      "democratie"
+    ],
+    "mecanismes": "Un seul pourcentage est extrait d’un rapport qui parle d’abord d’une baisse générale, puis présenté sans rapport à la population, sans comparaison internationale et sans détail des motifs, pour fabriquer l’image d’une explosion.",
+    "consequences": "Ce cadrage alimente la peur d’une submersion, justifie le durcissement des conditions d’accueil et détourne le débat des vrais besoins : logement, apprentissage du français, accès à l’emploi des personnes protégées.",
+    "democratie": "Le débat sur l’immigration doit partir des chiffres complets des statistiques publiques, avec leurs définitions, et non de titres choc qui prennent un chiffre isolé.",
+    "propositions": [
+      "Présenter systématiquement les flux migratoires rapportés à la population et par motif d’admission.",
+      "Donner aux personnes protégées un accès rapide aux cours de français, au logement et à l’emploi.",
+      "Mieux faire connaître les chiffres de l’émigration des Français et la part des Européens dans les flux."
+    ],
+    "defavorables": [
+      {
+        "fait": "L’immigration permanente a bien augmenté en France en un an, à rebours de la moyenne des pays de l’OCDE, et la part des immigrés dans la population progresse depuis dix ans.",
+        "integration": "C’est réel et doit être dit : cette hausse vient surtout de la protection de réfugiés, reste inférieure à la moyenne des pays riches rapportée à la population, et appelle des moyens d’accueil plutôt que des slogans."
+      }
+    ]
+  },
+  "concepts": [
+    "immigration",
+    "identite",
+    "demographie",
+    "statistiques"
+  ],
+  "repond_a": [],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "faire venir",
+    "on fait venir",
+    "ils arrivent",
+    "arrivent encore",
+    "qui debarquent",
+    "ils prennent nos",
+    "chez nous",
+    "plus chez nous",
+    "identite",
+    "civilisation",
+    "racines",
+    "grand remplacement"
+  ]
+}

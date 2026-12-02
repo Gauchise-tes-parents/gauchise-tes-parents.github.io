@@ -1,0 +1,261 @@
+{
+  "id": "police-proximite-inutile",
+  "type": "idee_recue",
+  "affirmation": "La police de proximité, ça ne sert à rien, c'est de l'angélisme.",
+  "volet": "securite",
+  "sous_theme": "Police et gendarmerie",
+  "rubriques": [],
+  "mots_cles": [
+    "police de proximite inutile",
+    "police de proximite angelisme",
+    "policiers travailleurs sociaux",
+    "sarkozy match de rugby toulouse",
+    "police de securite du quotidien",
+    "quartiers de reconquete republicaine",
+    "confiance police population",
+    "community policing efficacite",
+    "police jospin 1998",
+    "relation police jeunes quartiers"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "interpretation",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. Les évaluations internationales montrent que la police de proximité améliore la satisfaction des habitants et la légitimité de la police, même si ses effets directs sur la délinquance sont limités. En France, l'expérience lancée en 1998 a été abandonnée en 2003 sans évaluation sérieuse, et la police de sécurité du quotidien (2018) n'a pas non plus été évaluée sur ses résultats, selon la Cour des comptes. La confiance dans la police reste plus faible en France qu'en Allemagne.",
+  "contexte": "Le reproche d'angélisme remonte à février 2003, quand Nicolas Sarkozy, ministre de l'Intérieur, a lancé à Toulouse aux policiers qu'ils n'étaient « pas des travailleurs sociaux ». Le débat revient régulièrement : retour de la police de proximité promis par la gauche, police de sécurité du quotidien d'Emmanuel Macron en 2018.",
+  "explication": "On rapproche l'histoire du dispositif français, les bilans publics de la police de sécurité du quotidien (Cour des comptes, statistique du ministère de l'Intérieur) et la littérature scientifique internationale sur la police de proximité.",
+  "faits": [
+    {
+      "fait": "Selon La Vie des idées, la police de proximité a été mise en œuvre par le gouvernement Jospin en 1998 : des policiers installés dans les quartiers, « au contact permanent de la population », pour prévenir la délinquance et instaurer une relation de confiance ; elle a été abandonnée en 2003.",
+      "periode": "1998-2003",
+      "perimetre": "France",
+      "explication": "L'expérience a duré cinq ans, trop peu pour en mesurer les effets de long terme.",
+      "source": 7,
+      "fiabilite": "etabli",
+      "chiffre": "1998-2003"
+    },
+    {
+      "fait": "Selon Public Sénat et Maire-info, Nicolas Sarkozy a lancé à Toulouse, le 3 février 2003, « vous n'êtes pas des travailleurs sociaux », jugeant qu'organiser un match de rugby pour les jeunes n'était pas « la mission première de la police » ; trois semaines plus tard, il assurait pourtant aux préfets qu'il n'avait « jamais été question de remettre en cause le principe ».",
+      "periode": "2003",
+      "perimetre": "France",
+      "explication": "L'abandon a reposé sur une formule politique, pas sur un bilan évalué.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "2003"
+    },
+    {
+      "fait": "Selon une revue systématique publiée en 2014 (Gill, Weisburd et al.), la police de proximité a des « positive effects on citizen satisfaction, perceptions of disorder, and police legitimacy », mais des « limited effects on crime and fear of crime ».",
+      "periode": "études antérieures à 2014",
+      "perimetre": "International (surtout États-Unis)",
+      "explication": "Elle n'est pas une solution miracle contre la délinquance, mais elle améliore ce qui fonde l'autorité de la police : la confiance.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Fait défavorable : selon le SSMSI, entre 2016 et 2022, la délinquance enregistrée dans les quartiers de reconquête républicaine (police de sécurité du quotidien) a suivi la même tendance que dans les territoires comparables ; leur lancement en 2018 ne marque pas d'inflexion.",
+      "periode": "2016-2022",
+      "perimetre": "France, 62 QRR",
+      "explication": "Aucun effet mesurable sur la délinquance n'est démontré pour la version récente de la police de proximité.",
+      "source": 2,
+      "fiabilite": "estimation",
+      "chiffre": "1,4 fois"
+    },
+    {
+      "fait": "Selon la Cour des comptes (2023), le succès de la sécurité du quotidien dans les QRR est « certain » pour les policiers, gendarmes et partenaires, mais la Cour déplore « l'absence d'instrument de mesure efficace » : aucun indicateur de réussite ni évaluation des résultats.",
+      "periode": "2018-2022",
+      "perimetre": "France",
+      "explication": "Personne ne peut affirmer, chiffres à l'appui, que la proximité « ne sert à rien » : l'État ne s'est pas donné les moyens de le mesurer.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "1 154 postes"
+    },
+    {
+      "fait": "Fait défavorable : selon une note du centre de recherche de la gendarmerie (2020), la police de proximité « n'affecte que marginalement la perception de la police par la population » dans les pays qui l'appliquent, qui ont déjà une confiance élevée ; la qualité de l'accueil des victimes serait un levier plus durable.",
+      "periode": "2020",
+      "perimetre": "Europe",
+      "explication": "La proximité seule ne suffit pas : il faut aussi changer les pratiques (accueil, contrôles).",
+      "source": 3,
+      "fiabilite": "interpretation"
+    },
+    {
+      "fait": "Selon le politiste Sebastian Roché (CNRS), la France se situe dans le tiers inférieur de l'Union européenne pour la confiance dans la police, plus près de la Grèce et de la Bulgarie que de l'Allemagne ou du Danemark, avec une culture policière de « confrontation ».",
+      "periode": "avant 2018",
+      "perimetre": "Union européenne",
+      "explication": "Le modèle de police français ne produit pas plus de confiance que des modèles plus tournés vers le dialogue.",
+      "source": 4,
+      "fiabilite": "interpretation"
+    }
+  ],
+  "argumentaires": {
+    "court": "Faux de dire que ça ne sert à rien : selon les évaluations internationales, la police de proximité améliore la satisfaction des habitants et la légitimité de la police. Elle a peu d'effet direct sur la délinquance, c'est vrai. Mais en France, elle a été abandonnée en 2003 sur une formule politique, sans évaluation, et la confiance dans la police reste parmi les plus faibles d'Europe.",
+    "moyen": "La police de proximité, lancée en 1998 par le gouvernement Jospin, a été abandonnée en 2003 après une sortie de Nicolas Sarkozy à Toulouse : « vous n'êtes pas des travailleurs sociaux ». Aucun bilan sérieux n'avait été fait.\n\nQue disent les études ? Une revue systématique de 2014 conclut qu'elle améliore la satisfaction des habitants et la légitimité de la police, mais a des effets limités sur la délinquance. En France, la police de sécurité du quotidien lancée en 2018 n'a pas non plus été évaluée sur ses résultats, regrette la Cour des comptes, et la délinquance dans les quartiers concernés a suivi la même tendance qu'ailleurs. Conclusion : ce n'est pas un remède miracle, mais ce n'est pas de l'angélisme. C'est une manière de rétablir la confiance, qui est justement faible en France.",
+    "detaille": "L'accusation d'angélisme a une date de naissance. Le 3 février 2003, à Toulouse, Nicolas Sarkozy, ministre de l'Intérieur, lance aux policiers de proximité : « vous n'êtes pas des travailleurs sociaux », jugeant qu'organiser un match de rugby avec les jeunes n'est pas « la mission première de la police ». Trois semaines plus tard, il assure aux préfets qu'il n'a « jamais été question de remettre en cause le principe ». Le dispositif, lancé en 1998, est pourtant abandonné en 2003. Aucune évaluation publique de ses résultats n'avait été menée.\n\nQue sait-on de son efficacité ? La meilleure synthèse disponible, une revue systématique publiée en 2014 par des criminologues (Gill, Weisburd et coll.), conclut que la police de proximité a des effets positifs sur la satisfaction des habitants, le sentiment de désordre et la légitimité de la police, mais des effets limités sur la délinquance et la peur du crime. Il faut le reconnaître : ce n'est pas un outil miracle contre la délinquance.\n\nEn France, la police de sécurité du quotidien, lancée en 2018, en est une version récente. La Cour des comptes, en 2023, a jugé son succès « certain » auprès des policiers et des partenaires, tout en regrettant l'absence d'indicateurs et d'évaluation des résultats. Le service statistique du ministère de l'Intérieur constate que, dans les quartiers de reconquête républicaine, la délinquance a évolué comme dans les territoires comparables entre 2016 et 2022. La Cour note aussi que l'échec de la police de proximité des années 2000 tenait en partie à la rigidité des consignes nationales.\n\nPourquoi alors s'y intéresser ? Parce que la confiance est une condition de l'efficacité : une population qui fait confiance à sa police porte plainte, témoigne, coopère. Or, selon le politiste Sebastian Roché, la France est dans le tiers inférieur de l'Union pour la confiance dans la police, loin de l'Allemagne, avec une culture de la « confrontation » et des contrôles d'identité qui « empoisonnent » les relations. La proximité seule ne suffit pas : il faut aussi changer les pratiques de contrôle et d'accueil des victimes. Mais l'opposer à une « vraie » police relève du slogan, pas du bilan.",
+    "empathie": "Quand on vit dans un quartier où les trafics s'installent, on veut d'abord que la police intervienne et interpelle. Cette attente est légitime, et personne ne propose de remplacer les interpellations par des matchs de foot."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Le rôle de la police, c'est d'arrêter les délinquants, pas de jouer au foot.",
+      "reponse": "La police de proximité n'a jamais exclu les interpellations. Les études montrent qu'elle renforce la confiance des habitants, ce qui facilite les plaintes, les témoignages et donc les enquêtes."
+    },
+    {
+      "objection": "Elle a été supprimée parce qu'elle ne marchait pas.",
+      "reponse": "Elle a été abandonnée en 2003 après une formule politique, sans évaluation publique de ses résultats. Le ministre lui-même assurait alors ne pas remettre en cause son principe."
+    },
+    {
+      "objection": "Macron a essayé avec la police du quotidien, ça n'a rien changé.",
+      "reponse": "La délinquance n'a pas évolué différemment dans les quartiers concernés, c'est vrai. Mais la Cour des comptes souligne qu'aucun indicateur n'avait été prévu pour mesurer les résultats, et les moyens sont restés en deçà de l'objectif."
+    }
+  ],
+  "questions": [
+    "Si tu étais victime d'un vol, préférerais-tu porter plainte auprès d'un policier que tu connais ou d'un inconnu ?",
+    "Pourquoi, selon toi, les Allemands font-ils davantage confiance à leur police que les Français ?"
+  ],
+  "limites": [
+    "Le rapport de la Cour des comptes (2023) et l'Info Rapide n° 40 du SSMSI n'ont pas été ouverts directement : ils sont cités à travers des articles de la Banque des Territoires.",
+    "La revue systématique de 2014 a été lue via son seul résumé ; elle porte surtout sur des études nord-américaines.",
+    "Les données de confiance (Cevipof 2020, entretien de Sebastian Roché en 2018) sont anciennes ; aucune enquête européenne récente (ESS, Eurobaromètre) n'a été lue directement.",
+    "Aucune évaluation chiffrée de la police de proximité française de 1998-2003 n'a été trouvée.",
+    "La citation de Toulouse est connue par des articles de presse ; aucun enregistrement n'a été consulté. Toutes les pages ont été lues à travers un outil de lecture qui résume."
+  ],
+  "sources": [
+    {
+      "titre": "Community-oriented policing to reduce crime, disorder and fear and increase satisfaction and legitimacy among citizens: a systematic review",
+      "organisme": "Journal of Experimental Criminology (C. Gill, D. Weisburd, C. W. Telep et al.), vol. 10, p. 399-428",
+      "date_publication": "2014",
+      "url": "https://link.springer.com/10.1007/s11292-014-9210-y",
+      "passage": "Revue systématique (Campbell Collaboration) des évaluations de la police de proximité (« community-oriented policing »). Résultat : « community-oriented policing strategies have positive effects on citizen satisfaction, perceptions of disorder, and police legitimacy, but limited effects on crime and fear of crime ». Les auteurs jugent l'ensemble des résultats ambigu et soulignent que le lien entre bénéfices à court terme et prévention du crime à long terme reste à établir.",
+      "pertinence": "Méta-analyse universitaire de référence, en anglais ; seul le résumé a été lu (à travers un outil de lecture qui résume). Études majoritairement nord-américaines.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Quartiers de reconquête républicaine : un succès d'estime certain, des résultats concrets encore flous",
+      "organisme": "Banque des Territoires (Localtis), à partir d'un rapport de la Cour des comptes",
+      "date_publication": "27 avril 2023",
+      "url": "https://www.banquedesterritoires.fr/quartiers-de-reconquete-republicaine-un-succes-destime-certain-des-resultats-concrets-encore-flous",
+      "passage": "Selon la Cour des comptes, « Le succès de la démarche de sécurité du quotidien dans ces QRR est certain » (bonne opinion des policiers et gendarmes, satisfaction des partenaires) et « le développement des partenariats est l'une des grandes réussites de la PSQ ». La déconcentration est présentée comme une raison du succès, à l'inverse de la rigidité des consignes nationales jugée responsable de l'échec de la police de proximité vingt ans plus tôt. 62 QRR ; 1 154 postes créés fin 2022, 12 % de moins que l'objectif de 1 300. Mais la Cour déplore « l'absence d'instrument de mesure efficace » : aucun indicateur de réussite, aucune évaluation des résultats de la PSQ, et les enquêtes ne permettent « aucune déduction ou analyse » sur les relations police-population.",
+      "pertinence": "Article de presse spécialisée des collectivités résumant le rapport de la Cour des comptes (le rapport lui-même n'a pas été ouvert ; lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Quartiers de reconquête républicaine : des résultats peu probants",
+      "organisme": "Banque des Territoires (Localtis), à partir du SSMSI (ministère de l'Intérieur)",
+      "date_publication": "18 juillet 2024",
+      "url": "https://www.banquedesterritoires.fr/quartiers-de-reconquete-republicaine-des-resultats-peu-probants",
+      "passage": "D'après l'Info Rapide n° 40 du SSMSI (infractions enregistrées 2016-2022), le taux d'infraction dans les QRR est « 1,4 fois plus élevé que dans les grandes aires urbaines ». Entre 2016 et 2022, la tendance dans les QRR est proche de celle des territoires comparables ; 2018, année de lancement, ne marque pas d'inflexion. Les cambriolages baissent nettement à partir de 2018, mais pas plus vite dans les QRR qu'ailleurs. L'article conclut que la crise sanitaire semble avoir davantage pesé sur la délinquance que les moyens nouveaux déployés.",
+      "pertinence": "Article de presse spécialisée résumant une publication de la statistique publique du ministère de l'Intérieur (publication du SSMSI non ouverte directement ; lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Relation police-population : quelle(s) stratégie(s) d'amélioration ? (Note n° 54)",
+      "organisme": "Centre de recherche de l'École des officiers de la gendarmerie nationale (CREOGN), colonel Dominique Schoenher",
+      "date_publication": "octobre 2020",
+      "url": "https://gendarmerie.interieur.gouv.fr/crgn/content/download/43423/file/Note_54%20Relation%20police%20population.pdf",
+      "passage": "La police de proximité, née dans les pays anglo-saxons, vise un policier plus accessible, autonome et proactif, appuyé sur des partenariats ; en France, elle a été rejetée au début des années 2000 et son appellation reste « bannie ». Son efficacité en prévention est difficile à mesurer ; elle « n'affecte que marginalement la perception de la police par la population », probablement parce que les pays qui l'appliquent ont déjà une confiance élevée. La qualité de la prise en charge des victimes est un levier durable. Selon le Cevipof (février 2020), la confiance des Français envers la police s'établit à 66 %, en baisse de 14 points en cinq ans.",
+      "pertinence": "Note d'un centre de recherche de la gendarmerie (lue à travers un outil de lecture qui résume) ; données de 2018-2020, anciennes.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "How to Improve Police-Citizen Relations",
+      "organisme": "CNRS News (entretien avec Sebastian Roché, CNRS / Sciences Po Grenoble)",
+      "date_publication": "15 février 2018",
+      "url": "https://news.cnrs.fr/node/1248",
+      "passage": "Sebastian Roché, politiste au laboratoire PACTE, présente une étude comparative coécrite avec Dietrich Oberwittler. Pour la confiance dans la police, la France est « in the bottom third of the EU 27, and much closer to Greece and Bulgaria than to Germany or Denmark ». Il pointe un ciblage excessif des minorités et des interventions plus autoritaires ; « The prevailing culture among police officers in France is one of confrontation », contre une approche allemande plus dialoguée, où la confiance de la minorité turque et musulmane est pratiquement la même que celle du reste de la population. Les contrôles d'identité « effectively poison relations between the police and the population » sans résultats probants sur la sécurité.",
+      "pertinence": "Entretien publié par le CNRS (en anglais, lu à travers un outil de lecture qui résume) ; données antérieures à 2018.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "De Mélenchon à Macron, la police de proximité fait son retour dans le débat",
+      "organisme": "Public Sénat (Gregory Danel)",
+      "date_publication": "13 avril 2017",
+      "url": "https://www.publicsenat.fr/actualites/politique/de-melenchon-a-macron-la-police-de-proximite-fait-son-retour-dans-le-debat-58712",
+      "passage": "La police de proximité est une mesure phare de la politique de sécurité du gouvernement Jospin (1997-2002), destinée à rapprocher police et population. Le 3 février 2003 à Toulouse, Nicolas Sarkozy, ministre de l'Intérieur, la critique publiquement devant les caméras en lançant aux policiers « vous n'êtes pas des travailleurs sociaux » et en jugeant qu'organiser un match de rugby pour les jeunes, « c'est bien mais ce n'est pas la mission première de la police ». Le politiste Jacques de Maillard estime que Nicolas Sarkozy a réussi un coup symbolique en assimilant la proximité à une « police faible ». Jean-Claude Delage (syndicat Alliance) juge le modèle des années 1990 inefficace faute de lien avec le suivi judiciaire.",
+      "pertinence": "Article de la chaîne parlementaire retraçant l'histoire du dispositif (lu à travers un outil de lecture qui résume ; citations à revérifier mot pour mot).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Devant les préfets, le ministre de l'Intérieur dément avoir remis en cause le principe de la police de proximité",
+      "organisme": "Maire-info",
+      "date_publication": "26 février 2003",
+      "url": "https://www.maire-info.com/devant-les-prefets-le-ministre-de-linterieur-dement-avoir-remis-en-cause-le-principe-de-la-police-de-proximite-article2-2777",
+      "passage": "Devant les préfets, Nicolas Sarkozy affirme : « Je n'ai jamais dit et il n'a jamais été question de remettre en cause le principe de la police de proximité ». Il estime que la priorité est d'interpeller les délinquants et dit avoir voulu « corriger certains excès » d'une application trop rigide. L'article rappelle que, le 3 février à Toulouse, il avait déclaré que le rôle de la police n'était « pas d'organiser » des rencontres sportives avec les jeunes ; syndicats de police et opposition l'accusaient de vouloir remettre en cause la réforme.",
+      "pertinence": "Quotidien des maires, article d'époque (lu à travers un outil de lecture qui résume) : il montre que la « suppression » n'a pas été annoncée comme telle à Toulouse.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "La police de proximité, un projet ancien ?",
+      "organisme": "La Vie des idées (Quentin Deluermoz, historien)",
+      "date_publication": "25 février 2011",
+      "url": "https://laviedesidees.fr/La-police-de-proximite-un-projet.html",
+      "passage": "Le gouvernement Jospin a mis en œuvre la police de proximité en 1998 : des policiers en uniforme installés dans les quartiers, « au contact permanent de la population », pour prévenir la délinquance, répondre aux demandes locales et instaurer une relation de confiance. Nicolas Sarkozy la dénonce cinq ans après son lancement, les policiers ne devant pas être, selon la formule rapportée, des « travailleurs sociaux » ; « Elle a été abandonnée en 2003. » L'article ne fournit pas d'évaluation chiffrée de l'expérience.",
+      "pertinence": "Revue de sciences humaines (Collège de France), article d'historien (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-02",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Nouvelles données du SSMSI sur les quartiers prioritaires et éventuelle évaluation publique de la police de sécurité du quotidien.",
+  "objections_legitimes": [
+    "Les effets directs de la police de proximité sur la délinquance sont limités selon les évaluations internationales.",
+    "La police de sécurité du quotidien n'a pas montré d'effet mesurable sur la délinquance dans les quartiers concernés.",
+    "Une police de proximité mal dotée peut se réduire à une présence symbolique sans suivi judiciaire."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison sur un point : la police de proximité ne fait pas baisser la délinquance à elle seule, les études le montrent. Mais elles montrent aussi qu'elle rend la police plus légitime aux yeux des habitants, et une police à qui on fait confiance reçoit plus de plaintes et de témoignages. En France, on l'a supprimée en 2003 sur une petite phrase, sans jamais l'évaluer.",
+    "indecis": "Vouloir une police qui interpelle les délinquants est légitime. Les études disent que la proximité n'est pas une baguette magique contre la délinquance, mais qu'elle améliore la confiance entre police et habitants, qui est faible en France. Le vrai problème, c'est que ni la police de proximité ni la police du quotidien n'ont été sérieusement évaluées."
+  },
+  "lecture": {
+    "valeurs": [
+      "services_publics",
+      "democratie",
+      "libertes"
+    ],
+    "mecanismes": "L’accusation d’angélisme a permis d’abandonner une police tournée vers la confiance au profit d’une police d’interpellation et de chiffre, sans jamais évaluer ce qu’on supprimait.",
+    "consequences": "La confiance dans la police reste faible, surtout chez les jeunes des quartiers populaires et les minorités visées par des contrôles répétés, ce qui nuit aux plaintes, aux témoignages et donc à la sécurité de tous.",
+    "democratie": "Une police républicaine tient son autorité du consentement des habitants : sa doctrine devrait reposer sur des évaluations publiques et indépendantes, pas sur des petites phrases.",
+    "propositions": [
+      "Créer une police de proximité stable, implantée dans les quartiers, avec des effectifs garantis et une évaluation indépendante dès le départ.",
+      "Encadrer strictement les contrôles d’identité et en assurer la traçabilité.",
+      "Améliorer l’accueil des victimes et mesurer régulièrement la confiance des habitants dans la police."
+    ],
+    "defavorables": [
+      {
+        "fait": "Les évaluations montrent des effets limités de la police de proximité sur la délinquance, et la police de sécurité du quotidien n’a pas eu d’effet mesurable dans les quartiers concernés.",
+        "integration": "La proximité n’est pas une baguette magique contre la délinquance : elle sert d’abord à restaurer la confiance, et doit s’accompagner de moyens d’enquête et d’un suivi judiciaire."
+      }
+    ]
+  },
+  "concepts": [
+    "police_proximite",
+    "delinquance",
+    "gauche",
+    "demographie"
+  ],
+  "repond_a": [
+    {
+      "id": "police_proximite_q0212",
+      "label": "Police de proximité"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "mis en cause",
+    "insecurite",
+    "en surete",
+    "peur de sortir",
+    "pas en securite",
+    "criminalite",
+    "caillera",
+    "ensauvagement",
+    "gauche",
+    "gauchos",
+    "melenchon",
+    "lfi"
+  ]
+}

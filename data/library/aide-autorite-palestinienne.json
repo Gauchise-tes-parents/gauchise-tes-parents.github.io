@@ -230,13 +230,6 @@
       }
     ]
   },
-  "concepts": [
-    "salaires",
-    "prestations",
-    "europe",
-    "aide_dev",
-    "unrwa"
-  ],
   "repond_a": [],
   "ne_repond_pas": [],
   "synonymes": [
@@ -252,5 +245,12 @@
     "droits sociaux",
     "rsa",
     "caf"
+  ],
+  "concepts": [
+    "salaires",
+    "prestations",
+    "europe",
+    "aide_dev",
+    "unrwa"
   ]
 }

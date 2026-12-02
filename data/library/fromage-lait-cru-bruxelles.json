@@ -209,11 +209,6 @@
       }
     ]
   },
-  "concepts": [
-    "lait_cru",
-    "europe",
-    "ecologie"
-  ],
   "repond_a": [
     {
       "id": "lait_cru_q1912",
@@ -226,5 +221,10 @@
     "bruxelles",
     "union europeenne",
     "nucleaire"
+  ],
+  "concepts": [
+    "lait_cru",
+    "europe",
+    "ecologie"
   ]
 }

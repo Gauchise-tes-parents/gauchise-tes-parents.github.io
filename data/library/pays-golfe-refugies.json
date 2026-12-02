@@ -185,13 +185,6 @@
       }
     ]
   },
-  "concepts": [
-    "golfe_refugies",
-    "immigration",
-    "origine",
-    "riches_entreprises",
-    "europe"
-  ],
   "repond_a": [
     {
       "id": "golfe_refugies_q1912",
@@ -212,5 +205,12 @@
     "creent l emploi",
     "bruxelles",
     "union europeenne"
+  ],
+  "concepts": [
+    "golfe_refugies",
+    "immigration",
+    "origine",
+    "riches_entreprises",
+    "europe"
   ]
 }

@@ -14,6 +14,17 @@ export const CA_CONCEPTS = {
   zones_non_droit: { label: 'Zones de non-droit', central: true, motifs: ['(zones?|quartiers?|cites|banlieues?|territoires?) (de |du )?non droit', 'non droit .*(zones?|quartiers?|cites|banlieues?|territoires?)', 'territoires perdus de la republique', '(police|policiers|flics|pompiers) (ne peu\\w* (plus|pas)|n os\\w* plus|n entre\\w* plus|ne va plus|ne vont plus) (y )?(entrer|aller|rentrer)'] },
   rn_petites_gens: { label: 'Le RN, défenseur des petites gens', central: true, motifs: ['(\\brn\\b|rassemblement national|le pen|bardella|front national|\\bfn\\b) .*(defend\\w*|proteg\\w*|pense\\w* a|se bat\\w* pour|est pour|est du cote) .*(petites gens|petits|travailleurs|ouvriers|classes? populaires?|pauvres|peuple|gens modestes|smicards|france d en bas|ceux qui bossent)'] },
   gauche_ruine: { label: 'La gauche aurait ruiné le pays', central: true, motifs: ['(la gauche|les socialistes|le ps|hollande|mitterrand|jospin|les gauchistes|les gauchos) (a|ont|avait|avaient) (\\w+ )?(ruine|detruit|coule|massacre|plombe|mis a genoux) (la france|le pays|l economie|les finances|nos finances|tout)', '(la france|le pays|l economie) (a ete|est) (ruinee?|detruite?|coulee?) par (la gauche|les socialistes|hollande|mitterrand)'] },
+  // fiches hebdomadaires (2 décembre 2026)
+  classes_moyennes: { label: 'Les classes moyennes paieraient pour tout le monde', central: true, motifs: ['classes? moyennes? .*(pai\\w*|payent|cotis\\w*|touch\\w*|rien|tout le monde|vach\\w*|matraqu\\w*|oubli\\w*|aid\\w*)', '(pai\\w*|payent|matraqu\\w*|vach\\w* a lait) .*classes? moyennes?'] },
+  voile_universite: { label: 'Voile à l’université', central: true, motifs: ['(voile\\w*|hijab|foulard|signes? religieux) .*(universit\\w*|facs?\\b|facultes?|etudiant\\w*|enseignement superieur)', '(universit\\w*|facs?\\b|facultes?|etudiant\\w*|enseignement superieur) .*(voile\\w*|hijab|foulard|signes? religieux)'] },
+  extreme_droite_europe: { label: 'Progression de l’extrême droite en Europe', central: true, motifs: ['(partout en europe|toute l europe|dans toute l europe|en europe) .*(extreme droite|droite nationale|nationalist\\w*|populist\\w*|patriotes?)', '(extreme droite|droite nationale|nationalist\\w*|patriotes?) .*(partout en europe|toute l europe|sens de l histoire|inevitable|ineluctable|inexorable)', 'sens de l histoire .*(extreme droite|nationalist\\w*|patriotes?)'] },
+  revenu_universel: { label: 'Revenu universel et travail', central: true, motifs: ['revenu (universel|de base|d existence)', 'allocation universelle'] },
+  ia_emplois: { label: 'Intelligence artificielle et emploi', central: true, motifs: ['(intelligence artificielle|\\bia\\b|chatgpt|robots?|automatisation) .*(emplois?|boulots?|travail\\w*|metiers?|chomage|remplac\\w*|supprim\\w*|postes?)', '(emplois?|boulots?|metiers?|travailleurs?) .*(intelligence artificielle|\\bia\\b|chatgpt)'] },
+  data_centers: { label: 'Centres de données et électricité', central: true, motifs: ['data ?cent(er|re)s?', 'centres? de donnees'] },
+  import_alimentation: { label: 'Part de l’alimentation importée', central: true, motifs: ['(import\\w*) .*(moitie|la plupart|tout) .*(mange\\w*|nourriture|alimentation|bouffe|assiette)', '(moitie|la plupart) .*(nourriture|alimentation|bouffe|assiette|ce qu on mange) .*import\\w*', 'souverainete alimentaire'] },
+  harcelement_scolaire: { label: 'Harcèlement scolaire', central: true, motifs: ['harcel\\w* .*(scolaire|a l ecole|au college|au lycee|en classe|eleves?|gamins?|enfants?)', '(scolaire|ecole|college|lycee|eleves?) .*harcel\\w*'] },
+  sante_cout_resultats: { label: 'Coût et résultats du système de santé', central: true, motifs: ['(systeme de (sante|soins)|depenses? de sante|notre sante) .*(cher|coute|fortune|mediocre\\w*|nul\\w*|resultats?)'] },
+  police_proximite: { label: 'Police de proximité', central: true, motifs: ['police de (proximite|securite du quotidien)', '\\bpsq\\b', '(flics?|policiers?) .*(jou\\w* au (foot|ballon)|matchs? de (foot|rugby))'] },
   // fiches hebdomadaires (25 novembre 2026)
   lfi_nucleaire: { label: 'Programme de LFI sur le nucléaire', central: true, motifs: ['(\\blfi\\b|insoumis\\w*|melenchon|france insoumise|avenir en commun) .*nucleaire\\w*', 'nucleaire\\w* .*(\\blfi\\b|insoumis\\w*|melenchon|france insoumise)'] },
   cop_climat: { label: 'Utilité des conférences sur le climat (COP)', central: true, motifs: ['\\bcops?\\b ?\\d* .*(climat\\w*|servent|sert|inutile\\w*|rien|bla|grand messe|echec\\w*)', '\\bcop ?\\d+\\b', '(conferences?|sommets?) (de l onu |mondiaux? |internationa\\w* )?(sur le|du|pour le) climat', 'accord de paris .*(inutile|rien|sert a rien|servi a rien)'] },
@@ -417,6 +428,9 @@ export const CA_CONCEPTS = {
 export const CA_DOMAINES = {
   // retour d’un testeur (25 novembre 2026)
   zones_non_droit: ['securite'], rn_petites_gens: ['politique', 'social'], gauche_ruine: ['politique'],
+  // fiches hebdomadaires (2 décembre 2026)
+  classes_moyennes: ['economie', 'social'], voile_universite: ['droits'], extreme_droite_europe: ['politique', 'international'],
+  revenu_universel: ['social'], ia_emplois: ['social', 'economie'], data_centers: ['ecologie'], import_alimentation: ['ecologie'], harcelement_scolaire: ['services'], sante_cout_resultats: ['services'], police_proximite: ['securite'],
   // fiches hebdomadaires (25 novembre 2026)
   lfi_nucleaire: ['politique', 'ecologie'], cop_climat: ['ecologie', 'international'], voitures_chinoises: ['ecologie', 'economie'], arcelor_nationalisation: ['economie', 'politique'], fiches_s: ['securite'], armee_quartiers: ['securite'], assos_retention: ['immigration'], fecondite_immigrees: ['immigration'], logement_immigres: ['immigration', 'social'], depenses_sociales_record: ['social', 'economie'], fonctionnaires_malades: ['services', 'social'], rn_capitalisation: ['politique', 'social'], smic_majorite: ['economie', 'social'], dimanche_emplois: ['economie', 'droits'],
   // fiches quotidiennes (19 novembre 2026, passage de 12 h 15)
@@ -508,6 +522,27 @@ export const CA_ARGUMENTS = [
     implicite: 'Le Rassemblement national serait le parti qui défend les travailleurs et les gens modestes.', verifier: 'Les votes des députés RN sur les salaires, le Smic et les mesures sociales.' },
   { id: 'gauche_ruine_t2511', label: 'La gauche aurait ruiné le pays', famille: 'Politique', tous: ['gauche_ruine'], fiches: ['gauche-au-pouvoir-bilan'],
     implicite: 'La gauche aurait ruiné la France chaque fois qu\'elle a gouverné.', verifier: 'Le bilan des gouvernements de gauche : lois sociales, finances publiques, emploi.' },
+  // fiches hebdomadaires (2 décembre 2026) — placées en tête
+  { id: 'classes_moyennes_q0212', label: 'Les classes moyennes paieraient pour tout le monde', famille: 'Économie et fiscalité', tous: ['classes_moyennes'], fiches: ['classes-moyennes-paient-tout'],
+    implicite: 'Les classes moyennes financeraient tout sans rien recevoir en retour.', verifier: 'L\'étude de l\'Insee sur la redistribution élargie (2026) et les travaux de la Drees.' },
+  { id: 'voile_universite_q0212', label: 'Voile à l’université', famille: 'Laïcité', tous: ['voile_universite'], fiches: ['voile-universite-interdiction'],
+    implicite: 'La laïcité imposerait d\'interdire le voile aux étudiantes comme aux élèves.', verifier: 'La loi du 15 mars 2004, le Code de l\'éducation et l\'avis de l\'Observatoire de la laïcité (2015).' },
+  { id: 'extreme_droite_europe_q0212', label: 'Progression de l’extrême droite en Europe', famille: 'Politique', tous: ['extreme_droite_europe'], fiches: ['extreme-droite-europe-sens-histoire'],
+    implicite: 'La victoire de l\'extrême droite partout en Europe serait inévitable.', verifier: 'Les résultats électoraux récents (Pologne, Pays-Bas, Hongrie) et les travaux de politistes.' },
+  { id: 'revenu_universel_q0212', label: 'Revenu universel et travail', famille: 'Social', tous: ['revenu_universel'], fiches: ['revenu-universel-paresse'],
+    implicite: 'Un revenu universel ferait arrêter de travailler.', verifier: 'Les expérimentations en Finlande, en Allemagne et aux États-Unis.' },
+  { id: 'ia_emplois_q0212', label: 'Intelligence artificielle et emploi', famille: 'Économie et fiscalité', tous: ['ia_emplois'], fiches: ['intelligence-artificielle-emplois'],
+    implicite: 'L’intelligence artificielle supprimerait la plupart des emplois.', verifier: 'La différence entre emplois exposés et supprimés (FMI, OIT) et les données de la Banque de France sur les jeunes.' },
+  { id: 'data_centers_q0212', label: 'Centres de données et électricité', famille: 'Écologie', tous: ['data_centers'], fiches: ['data-centers-electricite'],
+    implicite: 'Les centres de données accapareraient l’électricité du pays.', verifier: 'Les chiffres de l’AIE, du SDES et le bilan prévisionnel de RTE.' },
+  { id: 'import_alimentation_q0212', label: 'Part de l’alimentation importée', famille: 'Écologie', tous: ['import_alimentation'], fiches: ['france-importe-moitie-alimentation'],
+    implicite: 'La France importerait la moitié de ce qu’elle mange.', verifier: 'Les taux d’auto-approvisionnement de FranceAgriMer et l’Insee sur le commerce extérieur.' },
+  { id: 'harcelement_scolaire_q0212', label: 'Harcèlement scolaire', famille: 'Services publics', tous: ['harcelement_scolaire'], fiches: ['harcelement-scolaire-exagere'],
+    implicite: 'Le harcèlement scolaire serait exagéré.', verifier: 'Les enquêtes de la DEPP et le rapport du Sénat de 2021.' },
+  { id: 'sante_cout_resultats_q0212', label: 'Coût et résultats du système de santé', famille: 'Services publics', tous: ['sante_cout_resultats'], fiches: ['sante-depenses-resultats-mediocres'],
+    implicite: 'Le système de santé coûterait très cher pour des résultats médiocres.', verifier: 'Les comptes de la santé de la Drees et le Panorama de la santé de l’OCDE.' },
+  { id: 'police_proximite_q0212', label: 'Police de proximité', famille: 'Sécurité', tous: ['police_proximite'], fiches: ['police-proximite-inutile'],
+    implicite: 'La police de proximité ne servirait à rien.', verifier: 'Les évaluations internationales et le rapport de la Cour des comptes.' },
   // fiches hebdomadaires (25 novembre 2026) — placées en tête
   { id: 'lfi_nucleaire_q2511_melenchon_lfi_gauche', label: 'Programme de LFI sur le nucléaire', famille: 'Politique', tous: ['lfi_nucleaire', 'melenchon_lfi', 'gauche'], fiches: ['lfi-sortie-nucleaire-programme'],
     implicite: 'La France insoumise voudrait fermer brutalement les centrales nucléaires.', verifier: 'Le programme L\'Avenir en commun et les scénarios « Futurs énergétiques 2050 » de RTE.' },

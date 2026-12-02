@@ -191,11 +191,6 @@
       }
     ]
   },
-  "concepts": [
-    "co2_quantite",
-    "ecologie",
-    "climat_origine"
-  ],
   "repond_a": [
     {
       "id": "co2_quantite_q1912",
@@ -207,5 +202,10 @@
     "nucleaire",
     "changement climatique",
     "climat a toujours change"
+  ],
+  "concepts": [
+    "co2_quantite",
+    "ecologie",
+    "climat_origine"
   ]
 }

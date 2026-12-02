@@ -200,11 +200,6 @@
       }
     ]
   },
-  "concepts": [
-    "salles_shoot",
-    "delinquance",
-    "identite"
-  ],
   "repond_a": [
     {
       "id": "salles_shoot_q1906",
@@ -225,5 +220,10 @@
     "plus chez nous",
     "identite",
     "civilisation"
+  ],
+  "concepts": [
+    "salles_shoot",
+    "delinquance",
+    "identite"
   ]
 }

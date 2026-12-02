@@ -195,12 +195,6 @@
       }
     ]
   },
-  "concepts": [
-    "retraite_deputes",
-    "prestations",
-    "retraite",
-    "deputes_indemnite"
-  ],
   "repond_a": [
     {
       "id": "retraite_deputes_q1912",
@@ -221,5 +215,11 @@
     "aide medicale",
     "qui profitent",
     "droit a tout"
+  ],
+  "concepts": [
+    "retraite_deputes",
+    "prestations",
+    "retraite",
+    "deputes_indemnite"
   ]
 }

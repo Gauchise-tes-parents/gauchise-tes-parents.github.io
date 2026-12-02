@@ -2202,3 +2202,66 @@ Pour corriger les autres cas, il faudrait connaître les phrases exactes qui ont
 - **Écrans étroits.** Le titre d'accueil se réduit un peu plus sur les écrans très étroits (`clamp(1.7rem, 0.9rem + 5vw, 3.4rem)`) et peut couper un mot trop long.
 - **Vérifié avec Playwright** sur sept largeurs, de 280 px (écran externe des premiers Fold) à 673 px (Fold ouvert) : aucun débordement. Avec une barre d'état simulée de 40 px, l'en-tête ne recouvre plus le contenu.
 - **Tests** : unitaires 509 sur 509 ; bout en bout 45 sur 46 (l'échec « liens Tipeee » existait déjà avant).
+
+
+## Semaine du 2 décembre 2026 — passage hebdomadaire du mercredi
+
+**Moteur interne.** `data/moteur/file.json` est vide et `data/moteur/pistes.md` n'existe pas (dernier passage du moteur : 19 novembre, aucune question « à écrire à la main »). Aucune piste du moteur n'a donc pu servir ; les questions viennent de la recherche de la semaine. `file.json` est inchangé.
+
+**Questions testées : 12** (toutes menaient à une « LACUNE » ou à une fiche hors sujet avant ce passage).
+1. L'immigration explose : l'OCDE annonce encore une hausse de 9 % en France.
+2. Les classes moyennes paient pour tout le monde et ne touchent rien.
+3. Un revenu universel pousserait les gens à arrêter de travailler.
+4. Le système de santé français est l'un des plus chers du monde pour des résultats médiocres.
+5. Le harcèlement scolaire, on en fait trop : ça a toujours existé.
+6. Il faut interdire les réseaux sociaux aux moins de 15 ans.
+7. L'intelligence artificielle va supprimer la plupart des emplois.
+8. Les data centers vont consommer toute notre électricité.
+9. La France importe la moitié de ce qu'elle mange.
+10. La police de proximité, ça ne sert à rien, c'est de l'angélisme.
+11. Il faut interdire le voile à l'université, comme à l'école.
+12. Partout en Europe l'extrême droite gagne : c'est le sens de l'histoire.
+
+Avant ce passage : 10 « LACUNE » et 2 fiches hors sujet (`rsa-smic` pour les classes moyennes, `rn-voile-espace-public` / `laicite-loi-1905` pour le voile à l'université ; `souverainete-populaire` pour l'extrême droite en Europe). Une centaine de phrases candidates ont été testées avec `scripts/verifier-couverture.mjs` : la bibliothèque couvre déjà la plupart des affirmations courantes (référendum de sortie de l'UE, Restos du cœur, éoliennes et oiseaux, radars, TVA sociale, Mercosur, uniforme, mosquées, cartes Vitale, prénoms des agresseurs, juges de gauche, gouvernement des juges, sanctions contre la Russie, retraite à 60 ans, héritages, Venezuela, ZFE, cannabis, euro et prix, peine de mort, Milei, Meloni, Danemark, Suède, OTAN, etc.). Écartées comme quasi-doublons d'une fiche existante, alors même qu'elles menaient à une fiche hors sujet : semaine de quatre jours (`semaine-32-heures`), déserts médicaux (`regulation-installation-medecins`), loup (`loups-troupeaux`), grèves SNCF (`sncf-greves`), étudiants étrangers (`etudiants-etrangers-immigration`), riches qui partent (`taxe-zucman-exil`), retraités plus riches (`retraites-niveau-vie-actifs`), « l'Algérie doit tout à la France » (`colonisation-routes-ecoles`, `algerie-avant-colonisation`). Ces renvois hors sujet de la cartographie restent à corriger lors d'un prochain passage.
+
+Actualité de la semaine prise en compte : Perspectives des migrations internationales 2026 de l'OCDE (12 novembre), article du Grand Continent du 30 novembre sur le niveau record de l'extrême droite dans les cinq pays les plus peuplés de l'UE, censure par le Conseil constitutionnel (août 2026) de l'article 1er de la loi sur les réseaux sociaux avant 15 ans, note de la Banque de France sur l'IA et l'embauche des jeunes (octobre 2026), étude de l'Insee sur la redistribution élargie (avril 2026), étude de l'Insee sur le commerce extérieur et la souveraineté (octobre 2026).
+
+**Fiches créées : 12.**
+- Générateur : `scripts/fiches/quotidien_20261202_0750.py`.
+- Chaque fiche a le champ `publics` et une entrée dans `scripts/lectures-gauche.js` (sans chiffre dans le texte).
+- Les sources ont été ouvertes et lues le 2 décembre 2026 par quatre agents de recherche (trois fiches chacun), avec un outil de lecture qui résume : les citations entre « » sont courtes et à revérifier mot pour mot. Chaque lot a été contrôlé avant assemblage (validation de la bibliothèque, sous-thème existant, champ `publics`, au moins deux sources, fait défavorable, identifiant nouveau, lectures sans chiffre).
+
+Trois premières sources de chacune :
+- `immigration-ocde-hausse-2026` (trompeur, 5 sources) : OCDE (12 novembre 2026) ; OCDE (12 novembre 2026) ; AFP, publié par DH (dhnet.be) (12 novembre 2026).
+- `classes-moyennes-paient-tout` (contredit, 5 sources) : Insee (M. André, A. Barrau, T. Renaud) (16 avril 2026) ; Observatoire des inégalités (25 août 2026) ; Banque des Territoires (Localtis) (20 avril 2026).
+- `revenu-universel-paresse` (trompeur, 7 sources) : Ministère finlandais des Affaires sociales et de la Santé / Kela (6 mai 2020) ; OFCE – Sciences Po (Guillaume Allègre), billet de blog (2020 (date non affichée ; postérieur au rapport final du 6 mai 2020)) ; NBER (E. Vivalt, E. Rhodes, A. Bartik, D. Broockman, P. Krause, S. Miller) (juillet 2024 (révisé en 2026)).
+- `sante-depenses-resultats-mediocres` (trompeur, 5 sources) : DREES (décembre 2025) ; OCDE (13 novembre 2025) ; DREES (octobre 2025 (données 2023)).
+- `harcelement-scolaire-exagere` (contredit, 6 sources) : DEPP, ministère de l'Éducation nationale (1er juillet 2025 (corrigée le 11 septembre 2025)) ; DEPP, ministère de l'Éducation nationale (octobre 2026) ; Sénat, mission d'information (rapporteure Colette Mélot) (22 septembre 2021).
+- `reseaux-sociaux-interdiction-moins-15-ans` (opinion, 8 sources) : Banque des Territoires (Localtis) (13 janvier 2026) ; LCP (La Chaîne parlementaire) (14 août 2026) ; Al Jazeera, d'après une étude de l'eSafety Commissioner (3 août 2026).
+- `intelligence-artificielle-emplois` (trompeur, 6 sources) : Fonds monétaire international (blog de Kristalina Georgieva) (14 janvier 2024) ; Le Matin (Maroc), présentant une étude OIT–NASK (mai 2025 (étude publiée le 26 mai 2025)) ; OCDE (11 juillet 2023).
+- `data-centers-electricite` (trompeur, 6 sources) : Agence internationale de l'énergie (AIE / IEA) (avril 2025) ; Service des données et études statistiques (SDES), ministère de la Transition écologique (2 juillet 2026) ; RTE (Réseau de transport d'électricité) (décembre 2025).
+- `france-importe-moitie-alimentation` (trompeur, 6 sources) : Insee (15 octobre 2026) ; FranceAgriMer (2026) ; Pleinchamp, d'après Agreste (service statistique du ministère de l'Agriculture) (16 février 2026).
+- `police-proximite-inutile` (trompeur, 8 sources) : Journal of Experimental Criminology (C. Gill, D. Weisburd, C. W. Telep et al.), vol. 10, p. 399-428 (2014) ; Banque des Territoires (Localtis), à partir d'un rapport de la Cour des comptes (27 avril 2023) ; Banque des Territoires (Localtis), à partir du SSMSI (ministère de l'Intérieur) (18 juillet 2024).
+- `voile-universite-interdiction` (opinion, 6 sources) : Observatoire de la laïcité (Premier ministre) (15 décembre 2015) ; Sénat (ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche) (10 septembre 2015) ; Cour européenne des droits de l'homme (septembre 2024).
+- `extreme-droite-europe-sens-histoire` (trompeur, 6 sources) : Le Grand Continent (Marin Saillofest) (30 novembre 2026) ; Institut Jacques Delors (Lukas Macek) (23 octobre 2023) ; Fondation Jean-Jaurès (Matthieu Boisdron) (11 mai 2026).
+
+**Points fragiles signalés dans les limites des fiches :**
+- **Lus à travers un article ou un résumé :** étude OIT–NASK sur l'IA (via la presse) ; décision du Conseil constitutionnel sur la loi « réseaux sociaux », avis de l'Anses et étude australienne d'eSafety (via la presse) ; rapport 2023 de la Cour des comptes sur les quartiers de reconquête républicaine et note du SSMSI (via la Banque des Territoires) ; prospective de l'ADEME sur le numérique (via Connaissance des Énergies) ; chiffres 2025 de la DGEF sur les titres de séjour (via l'AFP et Public Sénat, la page officielle ne s'ouvrant pas).
+- **Données anciennes :** avis de l'Observatoire de la laïcité (2015) ; enquêtes de confiance dans la police (2018-2020) ; données de dépistage (2015-2020) ; expérimentation finlandaise (2017-2018).
+- **À manier avec prudence :** l'OCDE et la DGEF ne mesurent pas la même chose (libre circulation incluse, étudiants exclus chez l'OCDE) ; redistribution élargie de l'Insee : séries expérimentales, données 2023, retraites comptées comme transferts ; étude allemande sur le revenu de base (107 personnes, pas encore évaluée par les pairs) et étude américaine NBER (synthèse lue seulement) ; solde agroalimentaire 2025 discordant selon les sources (+181 M€ Agreste, environ 200 M€ Insee, solde provisoire négatif cité par le Sénat en janvier 2026) ; moyenne de 27,9 % du Grand Continent dont la méthode n'est pas détaillée ; classement du PiS et du Fidesz comme « extrême droite » variable selon les auteurs ; sort des propositions de loi RN sur le voile à l'université non vérifié au-delà de leur dépôt ; suite du nouveau projet de loi sur les réseaux sociaux après le 14 septembre 2026 non vérifiée ; la question de l'eau des data centers n'est pas traitée (aucune source lue).
+
+**Pages non ouvertes, donc non citées :** pages Légifrance (loi de 2004, Code de l'éducation, loi du 2 mars 2022 — leur contenu vient de sources officielles secondaires) ; pages Vie publique (exigent JavaScript) ; page de la DGEF sur les titres de séjour 2025 ; page de l'Anses (vérification anti-robot) ; rapport de la Commission de l'IA (mars 2024) ; résumé exécutif de l'AIE ; rapport de l'ADEME ; publication Agreste ; rapport complet du Sénat de 2022 sur la ferme France ; rapport original de la Cour des comptes sur les QRR.
+
+**Reconnaissance des questions.** Après génération, 9 questions menaient déjà à leur fiche. `public/js/cartographie.js` reçoit 10 concepts (`classes_moyennes`, `voile_universite`, `extreme_droite_europe`, `revenu_universel`, `ia_emplois`, `data_centers`, `import_alimentation`, `harcelement_scolaire`, `sante_cout_resultats`, `police_proximite`), leurs domaines et un argument placé en tête pour chacun. Comparaison avant/après sur 1 032 phrases de contrôle (affirmations de la bibliothèque et questions numérotées de ce journal) : aucune phrase ne change. Les 12 questions et les 12 affirmations des nouvelles fiches mènent chacune à leur fiche.
+
+Variantes familières vérifiées (toutes mènent à la bonne fiche) : « La classe moyenne, c'est la vache à lait du pays » ; « Les étudiantes voilées à la fac, c'est contraire à la laïcité » ; « Les patriotes gagnent partout en Europe, c'est inévitable » ; « Avec l'IA, il n'y aura plus de boulot pour personne » ; « Les datacenters vont nous piquer toute l'électricité » ; « On importe la moitié de notre bouffe » ; « Le harcèlement à l'école, c'est des histoires de gamins » ; « Notre système de santé coûte une fortune pour des résultats médiocres » ; « La police de proximité de Jospin, c'était les flics qui jouaient au foot avec les dealers » ; « Interdire TikTok aux gamins de moins de 15 ans ». Non reconnue : « Le RU, il faudrait le donner à tout le monde… » (abréviation trop ambiguë, laissée de côté).
+
+**Fiches existantes adaptées aux deux publics : aucune.** Toutes les fiches ont déjà le champ `publics`, sauf les fiches « Science du dialogue » (`sci-…`), volontairement laissées sans.
+
+**Questions écartées pour sources invérifiables : aucune.**
+
+**Correction avant publication.** Le premier `npm test` (520 tests, 519 réussis) a signalé un scénario du banc de personnalisation : « La laïcité interdit les signes religieux dans la rue » menait à `voile-universite-interdiction` au lieu de `laicite-loi-1905`, à cause de deux mots-clés trop larges de la nouvelle fiche (« signes religieux enseignement superieur », « laicite etudiants »). Ils ont été resserrés (« voile enseignement superieur », « voile etudiantes laicite ») ; la phrase mène de nouveau à `laicite-loi-1905`, la comparaison des 1 032 phrases de contrôle a été refaite (aucun changement) et les tests ont été relancés.
+
+**Jauge Tipeee : non mise à jour.** L'API publique `https://api.tipeee.com/v2.0/projects/martyducanda` n'a pas pu être lue : la demande d'accès est restée sans réponse dans cette session automatique, comme aux passages précédents. Aucun chiffre relevé ; `public/js/soutien.js` est inchangé (571 € / mois et 77 tipeurs, relevé du 19 novembre).
+
+**Vérifications.** `npm test` : 520 tests, 520 réussis (après la correction ci-dessus). Tests de bout en bout : 46 tests, 45 réussis. Le seul échec est le même que la semaine dernière : « liens Tipeee » (`tests/e2e/ui.test.js`), qui attend 3 liens Tipeee sur l'accueil et n'en trouve que 2. Il était déjà présent sur la version publiée avant le passage du 25 novembre : il vient de l'interface, pas des fiches, et n'a pas été corrigé ici (ce passage ne touche ni au design ni aux tests). Toujours à examiner.

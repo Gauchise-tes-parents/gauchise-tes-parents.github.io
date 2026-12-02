@@ -202,15 +202,6 @@
       }
     ]
   },
-  "concepts": [
-    "retraites_agricoles",
-    "salaires",
-    "pauvrete",
-    "gauche",
-    "ecologie",
-    "salaire_minimum",
-    "retraite"
-  ],
   "repond_a": [
     {
       "id": "retraites_agricoles_q1912_gauche_retraite",
@@ -243,5 +234,14 @@
     "au noir",
     "pauvrete",
     "misere"
+  ],
+  "concepts": [
+    "retraites_agricoles",
+    "salaires",
+    "pauvrete",
+    "gauche",
+    "ecologie",
+    "salaire_minimum",
+    "retraite"
   ]
 }

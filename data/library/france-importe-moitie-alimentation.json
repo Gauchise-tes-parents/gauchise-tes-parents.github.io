@@ -1,0 +1,245 @@
+{
+  "id": "france-importe-moitie-alimentation",
+  "type": "idee_recue",
+  "affirmation": "La France importe la moitié de ce qu'elle mange.",
+  "volet": "ecologie",
+  "sous_theme": "Agriculture",
+  "rubriques": [],
+  "mots_cles": [
+    "france importe la moitie de son alimentation",
+    "souverainete alimentaire france",
+    "un poulet sur deux importe",
+    "taux d auto approvisionnement",
+    "fruits et legumes importes",
+    "balance commerciale agroalimentaire 2025",
+    "franceagrimer souverainete alimentaire",
+    "la france ne se nourrit plus",
+    "importations alimentaires france",
+    "ferme france declin"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. Aucune statistique publique ne montre que la France importe la moitié de son alimentation : elle produit plus qu'elle ne consomme en céréales, sucre, pommes de terre, lait, vin ou porc. C'est vrai en revanche pour certains produits : environ la moitié du poulet, la quasi-totalité du riz, les trois quarts des poissons, et une part croissante des fruits. Et l'excédent agroalimentaire s'est effondré en 2025 à environ 200 millions d'euros, son plus bas niveau depuis la fin des années 1970.",
+  "contexte": "L'affirmation circule dans les débats sur la souveraineté alimentaire, les accords de libre-échange (Mercosur) et les mobilisations agricoles. Elle généralise souvent un chiffre réel, celui du poulet (« un poulet sur deux importé », rapport du Sénat de 2022), à toute l'alimentation.",
+  "explication": "On compare la production et la consommation filière par filière (FranceAgriMer, Insee), puis on regarde la balance commerciale (Agreste, Sénat), qui mesure autre chose : la valeur des échanges.",
+  "faits": [
+    {
+      "fait": "Selon FranceAgriMer, en moyenne 2022-2024, la production française couvre largement la consommation pour le blé tendre (182 %), l'orge (220 %), le sucre (160 %), le vin (136 %), les pommes de terre (125 %), les fromages (116 %) et le porc (102 %).",
+      "periode": "2022-2024",
+      "perimetre": "France",
+      "explication": "Pour les produits de base, la France produit plus qu'elle ne consomme : l'idée qu'elle importerait la moitié de tout est fausse.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "182 % (blé tendre)"
+    },
+    {
+      "fait": "Selon FranceAgriMer, la production nationale couvre 86 % de la consommation de légumes frais, 83 % pour les fruits tempérés et 90 % pour la viande bovine sur 2022-2024.",
+      "periode": "2022-2024",
+      "perimetre": "France",
+      "explication": "Pour ces produits, la dépendance existe mais reste loin de la moitié.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "86 %"
+    },
+    {
+      "fait": "Fait défavorable : selon FranceAgriMer, la production française ne couvre plus que 72 % de la consommation de poulet en 2022-2024, contre 104 % en 2012-2014 ; le rapport du Sénat de 2022 estimait que « 1 poulet sur 2 » consommé en France serait importé.",
+      "periode": "2012-2024",
+      "perimetre": "France",
+      "explication": "Pour la volaille, la perte de souveraineté est rapide et réelle, notamment dans la restauration et les produits transformés.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "104 % → 72 %"
+    },
+    {
+      "fait": "Selon FranceAgriMer, la production nationale ne couvre que 7 % de la consommation de riz, 15 % des fruits tropicaux, 24 % des poissons, 49 % de la viande ovine et 5 % de l'huile d'olive.",
+      "periode": "2022-2024",
+      "perimetre": "France",
+      "explication": "Pour certains produits, la dépendance est massive, souvent pour des raisons de climat ou de ressources.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "7 % (riz)"
+    },
+    {
+      "fait": "Selon l'Insee, la France n'est pas autosuffisante pour le poulet, l'agneau, les produits de la mer et les pâtes, et dépend aussi des importations de soja pour l'alimentation animale ; la publication ne donne pas de part globale de l'alimentation importée.",
+      "periode": "2024-2026",
+      "perimetre": "France",
+      "explication": "La statistique publique raisonne filière par filière : le chiffre global de « la moitié » ne vient d'aucune source officielle.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Fait défavorable : selon Agreste cité par Pleinchamp, l'excédent agroalimentaire français est tombé à 181 millions d'euros en 2025, contre 4,9 milliards en 2024, le plus bas niveau depuis la fin des années 1970 ; les importations ont progressé de 8 % et les exportations de 2 %.",
+      "periode": "2024-2025",
+      "perimetre": "France",
+      "explication": "La tendance est réellement préoccupante, même si la balance commerciale mesure des valeurs échangées et non la part de l'alimentation importée.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "+181 M€"
+    },
+    {
+      "fait": "Selon Agreste cité par Pleinchamp, en 2025, les fruits (-3,6 Md€), les fruits et légumes transformés (-4,0 Md€), les produits de la pêche préparés (-3,9 Md€) et la viande (-3,8 Md€) sont les principaux postes déficitaires, tandis que les boissons alcoolisées restent excédentaires de 13,5 Md€.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Le solde global est porté par le vin et les spiritueux, qui masquent une dépendance croissante pour des produits du quotidien.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "13,5 Md€"
+    },
+    {
+      "fait": "Selon la Fondation Terre de Liens, citée par la Banque des Territoires, environ un tiers des fruits (hors tropicaux) et légumes consommés en France sont importés, ainsi que les trois quarts des pâtes et semoules.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Le problème n'est pas que la France produise trop peu au total, mais qu'elle exporte des matières premières et importe des produits transformés et du quotidien.",
+      "source": 5,
+      "fiabilite": "estimation",
+      "chiffre": "1/3"
+    }
+  ],
+  "argumentaires": {
+    "court": "Non : aucune statistique officielle ne dit que la France importe la moitié de ce qu'elle mange. Elle produit plus qu'elle ne consomme en céréales, sucre, lait, vin ou pommes de terre. Mais elle importe environ la moitié de son poulet, presque tout son riz et de plus en plus de fruits, et son excédent agroalimentaire s'est effondré en 2025.",
+    "moyen": "Le chiffre de « la moitié » ne figure dans aucune statistique publique. Selon FranceAgriMer, la France produit 182 % de sa consommation de blé tendre, 160 % de son sucre, 125 % de ses pommes de terre, 102 % de son porc, et couvre 86 % de ses légumes frais.\n\nMais la dépendance est forte et croissante sur certains produits : 72 % seulement du poulet consommé est produit en France (contre 104 % il y a dix ans), 7 % du riz, 24 % des poissons. Et selon Agreste, l'excédent agroalimentaire est tombé à 181 millions d'euros en 2025, son plus bas depuis la fin des années 1970, porté surtout par le vin et les spiritueux. La France est une puissance agricole qui exporte des céréales et importe une partie croissante de ce qu'on met dans l'assiette au quotidien.",
+    "detaille": "Pour savoir si un pays se nourrit lui-même, on compare filière par filière ce qu'il produit à ce qu'il consomme : c'est le taux d'auto-approvisionnement. Selon FranceAgriMer, sur la période 2022-2024, la France produit 182 % de sa consommation de blé tendre, 220 % pour l'orge, 160 % pour le sucre, 136 % pour le vin, 125 % pour les pommes de terre, 116 % pour les fromages et 102 % pour le porc. Elle couvre aussi 86 % de ses légumes frais, 83 % des fruits tempérés et 90 % de la viande bovine. L'Insee confirme que la France couvre la plupart des céréales, les produits laitiers, le porc et le sucre. Aucune de ces sources ne mentionne un chiffre global de « la moitié ».\n\nCela ne veut pas dire que tout va bien. Pour le poulet, la production française ne couvre plus que 72 % de la consommation, contre 104 % dix ans plus tôt ; le Sénat estimait en 2022 qu'un poulet sur deux consommés en France était importé, notamment dans la restauration et les plats préparés. La France dépend presque entièrement de l'étranger pour le riz, les fruits tropicaux ou l'huile d'olive, et largement pour le poisson, l'agneau et les pâtes. Selon la Fondation Terre de Liens, environ un tiers des fruits et légumes consommés sont importés.\n\nLa balance commerciale, elle, s'est effondrée : selon Agreste, l'excédent agroalimentaire est tombé à 181 millions d'euros en 2025, contre 4,9 milliards en 2024, du jamais vu depuis la fin des années 1970. Il ne tient plus que grâce au vin et aux spiritueux. Attention toutefois : ce solde mesure des valeurs échangées, pas la part de l'alimentation importée.\n\nLe vrai problème n'est donc pas que la France ne produise pas assez au total, mais qu'elle se soit spécialisée dans l'exportation de matières premières (céréales, vin) tout en important ce qui remplit les assiettes au quotidien. Le Sénat y voit un défaut de compétitivité et réclame moins de normes ; Terre de Liens y voit le résultat d'une agriculture « commandée par le marché international ». Relocaliser une partie de l'alimentation suppose de choisir quelle agriculture on soutient, pas seulement de baisser les coûts.",
+    "empathie": "Voir des tomates marocaines ou du poulet brésilien dans les rayons alors que des agriculteurs français disparaissent peut légitimement donner le sentiment que le pays ne se nourrit plus lui-même. Cette inquiétude sur la souveraineté alimentaire est partagée bien au-delà d'un camp politique."
+  },
+  "contre_arguments": [
+    {
+      "objection": "On importe la moitié de ce qu'on mange, c'est connu.",
+      "reponse": "Aucune statistique publique ne donne ce chiffre. Selon FranceAgriMer, la France produit plus qu'elle ne consomme en blé, sucre, pommes de terre, porc, fromages ou vin, et couvre 86 % de ses légumes frais."
+    },
+    {
+      "objection": "Un poulet sur deux est importé, donc c'est pareil pour le reste.",
+      "reponse": "Le poulet est justement l'un des cas les plus dégradés. Pour la plupart des produits de base, la dépendance est bien plus faible ; elle est en revanche très forte pour le riz, le poisson ou les fruits tropicaux."
+    },
+    {
+      "objection": "C'est la faute des normes écologiques si on importe plus.",
+      "reponse": "Le Sénat le soutient, mais d'autres facteurs jouent : spécialisation dans l'exportation de céréales et de vin, concurrence de pays européens, concentration de la distribution. Et baisser les normes reviendrait à aligner nos assiettes sur les produits importés qu'on critique."
+    }
+  ],
+  "questions": [
+    "Savais-tu que la France produit presque deux fois le blé qu'elle consomme, mais seulement les trois quarts du poulet ?",
+    "Pour retrouver notre souveraineté alimentaire, vaut-il mieux baisser les normes ou garantir des prix rémunérateurs aux producteurs qui nourrissent le pays ?"
+  ],
+  "limites": [
+    "Aucune source officielle lue ne calcule une part globale de l'alimentation importée : on ne peut donc pas donner un chiffre unique pour remplacer « la moitié ».",
+    "La publication Agreste sur le solde 2025 n'a pas été ouverte directement ; le chiffre de 181 millions d'euros vient d'un média agricole, et l'Insee donne « environ 200 millions » ; le Sénat, en janvier 2026, citait un solde provisoire négatif sur douze mois glissants.",
+    "Le document de FranceAgriMer a été lu à travers un outil de lecture qui résume ; certains tableaux annexes n'ont pas pu être lus de façon fiable.",
+    "Le rapport complet du Sénat de 2022 n'a pas été ouvert : le chiffre d'« un poulet sur deux » est cité d'après Public Sénat ; il diffère du taux de 72 % de FranceAgriMer, qui porte sur une autre période et une autre méthode.",
+    "Les fact-checks de presse annoncés (Libération, franceinfo, AFP Factuel, Le Monde) n'ont pas été trouvés sous une forme ouvrable sur ce chiffre précis ; une copie d'un article de Libération hébergée par un site tiers n'a pas été retenue comme source.",
+    "Les chiffres de Terre de Liens viennent d'une fondation engagée, lus à travers un article de presse."
+  ],
+  "sources": [
+    {
+      "titre": "Commerce extérieur, souveraineté et autonomie (partie 5 : « Produisons-nous ce que nous mangeons ? »)",
+      "organisme": "Insee",
+      "date_publication": "15 octobre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/8996948",
+      "passage": "Le taux d'auto-approvisionnement rapporte la production à la consommation ; le taux de dépendance aux importations mesure « la part des importations dans la consommation ». La France couvre la plupart des céréales, les pommes de terre, les produits laitiers, la viande de porc et le sucre (taux nettement supérieurs à 100 % pour les céréales et le sucre de betterave) ; œufs : 98 % en 2024. Elle n'est pas autosuffisante pour le poulet, l'agneau, les produits de la mer et les pâtes ; elle dépend des importations pour le riz (dépendance proche de 100 %), les fruits tropicaux, les crustacés, la viande ovine, certains fruits et légumes comme la tomate, les fromages « ingrédients » et le soja pour l'alimentation animale. En 2025, le solde agroalimentaire se dégrade d'environ 5 milliards d'euros et n'atteint qu'environ 200 millions d'euros d'excédent, son plus bas niveau depuis au moins 2000.",
+      "pertinence": "Publication de la statistique publique (lue à travers un outil de lecture qui résume) ; elle ne donne pas de part globale des importations dans l'alimentation.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Souveraineté alimentaire : taux d'auto-approvisionnement par filière, mise à jour 2022-2024",
+      "organisme": "FranceAgriMer",
+      "date_publication": "2026",
+      "url": "https://www.franceagrimer.fr/sites/default/files/2026-06/DIA-MUL-Souverainete_alimentaire-MAJ_2022-2024.pdf",
+      "passage": "Taux de couverture de la consommation par la production nationale, moyenne 2022-2024 (contre 2012-2014) : blé tendre 182 % (200 %), blé dur 123 % (192 %), orge 220 %, maïs 152 %, sucre 160 %, vins 136 %, pommes de terre 125 %, porc 102 %, bovin 90 % (92 %), poulet 72 % (104 %), œufs 92 %, fromages 116 %, yaourts 110 %, légumes frais 86 % (85 %), fruits tempérés 83 % (91 %), fruits tropicaux 15 %, ovin 49 %, riz 7 %, huile d'olive 5 %, poissons 24 %, crustacés 8 %, soja (graines) 50 %.",
+      "pertinence": "Document statistique de l'établissement public des produits agricoles (PDF lu à travers un outil de lecture qui résume ; certains tableaux annexes n'ont pas pu être lus de façon fiable).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "En 2025, l'excédent agroalimentaire dégringole à 181 millions d'euros, le plus faible depuis 1978",
+      "organisme": "Pleinchamp, d'après Agreste (service statistique du ministère de l'Agriculture)",
+      "date_publication": "16 février 2026",
+      "url": "https://www.pleinchamp.com/actualite/en-2025-l-excedent-agroalimentaire-degringole-a-181-millions-d-euros-le-plus-faible-depuis-1978",
+      "passage": "L'excédent agroalimentaire de la France s'établit à +181 millions d'euros en 2025, contre 4,9 milliards en 2024 ; il faut remonter à la fin des années 1970 pour trouver de tels niveaux. Les importations progressent de 6,5 milliards d'euros (+8 %), les exportations de 1,6 milliard (+2 %). Produits déficitaires : fruits (-3,6 Md€), café, cacao et thé (-2,6 Md€), pêche et aquaculture (-1,2 Md€), légumes (-895 M€), fruits et légumes transformés (-4,0 Md€), produits préparés de la pêche (-3,9 Md€), viande (-3,8 Md€), dont volaille (-1,3 Md€) et bovins (-780 M€). Les boissons alcoolisées restent excédentaires de 13,5 Md€.",
+      "pertinence": "Média agricole reprenant les chiffres officiels d'Agreste (lu à travers un outil de lecture qui résume) ; la publication Agreste elle-même n'a pas été ouverte.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Balance commerciale agricole : chronique d'une chute annoncée (synthèse du rapport d'information n° 317)",
+      "organisme": "Sénat, commission des affaires économiques (rapporteur Laurent Duplomb)",
+      "date_publication": "28 janvier 2026",
+      "url": "https://www.senat.fr/rap/r25-317/r25-317-syn.pdf",
+      "passage": "Le solde agricole et agroalimentaire français est passé de 7,7 milliards d'euros en 2019 à 3,9 milliards en 2024 (-49 %). Les importations augmenteraient d'environ 7,7 % en 2025 contre 1,7 % pour les exportations (estimation de l'Inrae). Six filières, dont les fruits et les volailles, voient leur solde reculer de plus de 350 millions d'euros. Le rapport évoque un risque pour la souveraineté alimentaire concernant les fruits et légumes et un manque de poulaillers face à une demande croissante en volaille. Il ne donne pas de part globale de l'alimentation importée.",
+      "pertinence": "Synthèse d'un rapport parlementaire, d'orientation productiviste (lue à travers un outil de lecture qui résume) ; les montants de solde peuvent différer de ceux d'Agreste selon le périmètre.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Compétitivité : un rapport sénatorial dresse un constat sévère sur l'état de l'agriculture française",
+      "organisme": "Public Sénat",
+      "date_publication": "3 octobre 2022",
+      "url": "https://www.publicsenat.fr/actualites/politique/competitivite-un-rapport-senatorial-dresse-un-constat-severe-sur-l-etat-de-l",
+      "passage": "Le rapport « Compétitivité : une urgence pour redresser la Ferme France » (Laurent Duplomb, Serge Mérillou, Pierre Louault), adopté le 28 septembre 2022, décrit une production en déclin, des exportations en baisse et des importations en hausse ; il indique que « 1 poulet sur 2 consommés en France serait importé ». Il préconise d'alléger les contraintes et charges et de mieux protéger le marché contre la « concurrence déloyale ».",
+      "pertinence": "Article de la chaîne parlementaire présentant le rapport (lu à travers un outil de lecture qui résume) ; le rapport complet n'a pas été ouvert.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "La France, « une championne agricole qui ne remplit pas nos assiettes »",
+      "organisme": "Banque des Territoires (Localtis), présentant le rapport de la Fondation Terre de Liens",
+      "date_publication": "17 février 2025",
+      "url": "https://www.banquedesterritoires.fr/la-france-une-championne-agricole-qui-ne-remplit-pas-nos-assiettes",
+      "passage": "Selon le 4e rapport annuel de Terre de Liens, « Souveraineté alimentaire : un scandale made in France », environ un tiers des fruits (hors tropicaux) et légumes consommés en France sont importés, et « la France importe trois quarts des pâtes et semoules qui nourrissent sa population » ; 4 millions de tonnes de soja sont importées chaque année pour l'alimentation animale. La fondation reproche au projet de loi d'orientation agricole de s'appuyer sur la balance commerciale plutôt que sur la capacité à se nourrir : « Un pays dont l'agriculture est commandée par le marché international a perdu sa souveraineté alimentaire. »",
+      "pertinence": "Article de presse spécialisée des collectivités présentant le rapport d'une fondation engagée pour l'agriculture paysanne (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-02",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Nouvelle mise à jour des taux d'auto-approvisionnement de FranceAgriMer et bilan du commerce extérieur agroalimentaire 2026.",
+  "objections_legitimes": [
+    "La France n'est plus autosuffisante pour le poulet, dont environ la moitié serait importée selon le Sénat.",
+    "L'excédent agroalimentaire s'est effondré en 2025, à son plus bas niveau depuis la fin des années 1970.",
+    "La dépendance aux importations de fruits, de poisson et de produits transformés augmente."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison sur un point : on importe environ la moitié de notre poulet, et notre excédent agricole s'est effondré en 2025. Mais pour le pain, le sucre, le lait, les pommes de terre ou le porc, la France produit plus qu'elle ne mange. Si tu veux défendre nos paysans, regarde qui les met en concurrence : les accords de libre-échange et la grande distribution, pas les normes qui protègent ce qu'il y a dans ton assiette.",
+    "indecis": "Ton inquiétude est fondée : la France dépend de plus en plus de l'étranger pour le poulet, les fruits ou le poisson. Mais elle reste largement autosuffisante pour les céréales, le lait ou les pommes de terre, donc « la moitié de ce qu'on mange » est exagéré. Le bon repère, c'est le taux d'auto-approvisionnement par produit publié par FranceAgriMer."
+  },
+  "lecture": {
+    "valeurs": [
+      "solidarite",
+      "travailleurs",
+      "internationalisme",
+      "democratie"
+    ],
+    "mecanismes": "Un chiffre spectaculaire généralise à toute l’alimentation la situation réelle de quelques produits, comme le poulet, et sert souvent à réclamer moins de normes environnementales et sociales plutôt qu’à interroger le libre-échange et la spécialisation exportatrice.",
+    "consequences": "Désigner les normes comme coupables pousse à aligner nos assiettes sur les produits importés que l’on critique, sans traiter les vraies causes : prix trop bas payés aux producteurs, pouvoir de la grande distribution, accords commerciaux.",
+    "democratie": "La souveraineté alimentaire est un choix collectif : décider de ce que l’on produit, comment et pour qui, plutôt que de laisser le marché mondial organiser l’agriculture.",
+    "propositions": [
+      "Garantir des prix rémunérateurs aux producteurs par des prix planchers et l’encadrement des marges de la distribution.",
+      "Orienter la restauration collective vers des produits locaux et durables, notamment pour la volaille et les fruits et légumes.",
+      "Refuser les accords de libre-échange qui mettent en concurrence des agricultures aux normes inégales."
+    ],
+    "defavorables": [
+      {
+        "fait": "L’excédent agroalimentaire de la France s’est effondré et elle importe désormais une part importante de son poulet, de ses fruits et de son poisson.",
+        "integration": "C’est vrai et préoccupant ; mais cela ne justifie pas le chiffre de la moitié, et la réponse est de relocaliser une agriculture rémunératrice et durable, pas de sacrifier les normes."
+      }
+    ]
+  },
+  "concepts": [
+    "import_alimentation",
+    "europe",
+    "ecologie"
+  ],
+  "repond_a": [
+    {
+      "id": "import_alimentation_q0212",
+      "label": "Part de l’alimentation importée"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "souverainete alimentaire",
+    "bruxelles",
+    "union europeenne",
+    "nucleaire"
+  ]
+}

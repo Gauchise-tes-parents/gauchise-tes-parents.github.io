@@ -188,11 +188,6 @@
       }
     ]
   },
-  "concepts": [
-    "dissuasion_partage",
-    "europe",
-    "ecologie"
-  ],
   "repond_a": [
     {
       "id": "dissuasion_partage_q1912",
@@ -205,5 +200,10 @@
     "bruxelles",
     "union europeenne",
     "nucleaire"
+  ],
+  "concepts": [
+    "dissuasion_partage",
+    "europe",
+    "ecologie"
   ]
 }

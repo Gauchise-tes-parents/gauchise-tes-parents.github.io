@@ -1,0 +1,243 @@
+{
+  "id": "sante-depenses-resultats-mediocres",
+  "type": "idee_recue",
+  "affirmation": "Le système de santé français est l'un des plus chers du monde pour des résultats médiocres.",
+  "volet": "services",
+  "sous_theme": "Assurance maladie",
+  "rubriques": [],
+  "mots_cles": [
+    "systeme de sante trop cher",
+    "depenses de sante part du pib",
+    "sante francaise resultats mediocres",
+    "mortalite evitable france ocde",
+    "reste a charge le plus faible",
+    "panorama de la sante 2025",
+    "esperance de vie france europe",
+    "gaspillage secu",
+    "comptes de la sante drees",
+    "prevention sante france retard"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. La France dépense beaucoup pour sa santé (11,4 % du PIB en 2024, 3e de l'Union européenne selon la DREES), mais ses résultats ne sont pas médiocres : selon l'OCDE, sa mortalité évitable est nettement inférieure à la moyenne (114 contre 145 décès pour 100 000) et son reste à charge est parmi les plus bas d'Europe. Les vraies faiblesses sont ailleurs : prévention, tabac et alcool, mortalité des hommes et inégalités sociales.",
+  "contexte": "L'argument sert souvent à justifier des économies sur l'Assurance maladie, des déremboursements ou une place accrue des assurances privées. Il mélange un constat juste (la dépense est élevée) et un jugement non étayé sur les résultats.",
+  "explication": "On compare la dépense de santé française aux autres pays (DREES, OCDE), puis les principaux indicateurs de résultat : espérance de vie, mortalité évitable, accès financier aux soins, et les points faibles relevés par les mêmes sources.",
+  "faits": [
+    {
+      "fait": "Selon la DREES, la dépense courante de santé représente 11,4 % du PIB en France en 2024, contre 10,3 % en moyenne dans l'UE-27, 12,3 % en Allemagne et 17,2 % aux États-Unis ; la France est 3e de l'UE derrière l'Allemagne et l'Autriche.",
+      "periode": "2024",
+      "perimetre": "France, UE-27, États-Unis",
+      "explication": "La dépense est élevée, mais pas la plus élevée : l'Allemagne dépense plus, et les États-Unis beaucoup plus.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "11,4 % du PIB"
+    },
+    {
+      "fait": "Selon l'OCDE, la mortalité évitable en France est de 114 décès pour 100 000 habitants, contre 145 en moyenne dans l'OCDE ; la mortalité évitable par des traitements est de 48 contre 77.",
+      "periode": "dernière année disponible (note 2025)",
+      "perimetre": "France, pays de l'OCDE",
+      "explication": "Le système de soins évite nettement plus de décès que la moyenne : c'est l'indicateur le plus direct de son efficacité.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "48 contre 77"
+    },
+    {
+      "fait": "Selon l'OCDE, l'espérance de vie en France atteint 83 ans, 1,9 an de plus que la moyenne de l'OCDE ; selon l'Insee, celle des femmes (85,9 ans en 2025) est l'une des plus élevées de l'Union européenne.",
+      "periode": "2024-2025",
+      "perimetre": "France, UE",
+      "explication": "Sur l'indicateur de santé le plus global, la France est bien placée.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "85,9 ans"
+    },
+    {
+      "fait": "Selon la DREES, le reste à charge des ménages représente 10,2 % de la dépense de santé en France en 2023, « un des plus bas de l'Union européenne », où la moyenne est de 14,8 %.",
+      "periode": "2023",
+      "perimetre": "France, UE",
+      "explication": "Une partie de la dépense achète une protection financière : les malades paient peu de leur poche, ce qui fait aussi partie des résultats.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "10,2 %"
+    },
+    {
+      "fait": "Fait défavorable : selon l'Insee, l'espérance de vie des hommes n'est qu'au dixième rang de l'Union européenne, et selon l'OCDE le taux de suicide (13 pour 100 000) dépasse la moyenne (11).",
+      "periode": "2024",
+      "perimetre": "France, UE",
+      "explication": "La mortalité prématurée masculine, liée notamment au tabac, à l'alcool et aux conditions de travail, reste un point noir.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "10e rang"
+    },
+    {
+      "fait": "Fait défavorable : selon l'OCDE, la France ne consacre que 2,3 % de sa dépense de santé à la prévention (OCDE : 3,4 %), compte 23,1 % de fumeurs quotidiens (OCDE : 14,8 %) et une consommation d'alcool de 10,4 litres par habitant (OCDE : 8,5).",
+      "periode": "note 2025",
+      "perimetre": "France, pays de l'OCDE",
+      "explication": "Le système est centré sur le soin et sous-investit dans la prévention.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "2,3 %"
+    },
+    {
+      "fait": "Fait défavorable : selon l'OCDE, 4,1 % des Français déclarent des besoins de soins non satisfaits (OCDE : 3,4 %) et 60 % se disent satisfaits de la disponibilité de soins de qualité (OCDE : 64 %).",
+      "periode": "note 2025",
+      "perimetre": "France, pays de l'OCDE",
+      "explication": "Les difficultés d'accès (délais, déserts médicaux) sont réelles et ressenties.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "4,1 %"
+    },
+    {
+      "fait": "Selon l'Insee, le dépistage du cancer colorectal concerne 31,6 % des 10 % les plus aisés contre 16,5 % des 10 % les plus modestes (2015-2020).",
+      "periode": "2015-2020",
+      "perimetre": "France, 50-74 ans",
+      "explication": "Les inégalités sociales de santé sont fortes : les résultats moyens cachent de grands écarts selon le revenu.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "31,6 % contre 16,5 %"
+    }
+  ],
+  "argumentaires": {
+    "court": "La France dépense beaucoup pour sa santé (11,4 % du PIB, 3e de l'UE), mais ses résultats sont bons : selon l'OCDE, sa mortalité évitable par des soins est bien plus faible que la moyenne (48 contre 77 pour 100 000) et ses malades paient parmi les plus petits restes à charge d'Europe. Les vrais problèmes : prévention, tabac, alcool, mortalité des hommes et inégalités.",
+    "moyen": "La première moitié de la phrase est en partie vraie : selon la DREES, la France consacre 11,4 % de son PIB à la santé en 2024, au 3e rang de l'Union européenne, derrière l'Allemagne et l'Autriche, et très loin des États-Unis (17,2 %).\n\nMais « résultats médiocres » est faux. Selon l'OCDE, l'espérance de vie y dépasse la moyenne de près de deux ans, et la mortalité évitable par des traitements est de 48 décès pour 100 000 habitants contre 77 en moyenne. Le reste à charge des ménages, 10,2 % de la dépense, est l'un des plus bas d'Europe. Les faiblesses existent, mais elles sont précises : prévention sous-financée, tabac et alcool, mortalité prématurée des hommes, inégalités sociales et difficultés d'accès aux soins.",
+    "detaille": "L'affirmation mélange un constat et un jugement.\n\nLe constat : la France dépense beaucoup. Selon les comptes de la santé de la DREES, la dépense courante de santé atteint 11,4 % du PIB en 2024, contre 10,3 % en moyenne dans l'UE-27. La France est 3e de l'UE derrière l'Allemagne (12,3 %) et l'Autriche, et 2e par habitant. Mais « l'un des plus chers du monde » mérite nuance : les États-Unis dépensent 17,2 % de leur PIB, avec une espérance de vie plus faible.\n\nLe jugement : les résultats seraient médiocres. Les données disent l'inverse sur l'essentiel. Selon l'OCDE (Panorama de la santé 2025), l'espérance de vie française dépasse la moyenne de 1,9 an ; la mortalité évitable est de 114 décès pour 100 000 habitants contre 145, et celle qui est évitable grâce à des traitements, l'indicateur le plus directement lié au système de soins, de 48 contre 77. Selon l'Insee, l'espérance de vie des femmes, 85,9 ans en 2025, est l'une des plus élevées de l'Union. La dépense achète aussi une protection financière : selon la DREES, les ménages ne paient de leur poche que 10,2 % des dépenses de santé, l'un des plus faibles taux d'Europe, et toute la population est couverte.\n\nLes faiblesses sont réelles, mais ciblées. Les hommes ne sont qu'au dixième rang européen pour l'espérance de vie ; le tabagisme quotidien (23,1 %) et la consommation d'alcool dépassent nettement la moyenne de l'OCDE ; la prévention ne reçoit que 2,3 % des dépenses. Les besoins de soins non satisfaits (4,1 %) sont un peu au-dessus de la moyenne, signe des difficultés d'accès. Et les inégalités sociales sont fortes : les plus modestes se font deux fois moins dépister pour le cancer colorectal que les plus aisés.\n\nConclusion : le problème n'est pas que la France dépense trop pour rien, mais qu'elle dépense surtout pour soigner, pas assez pour prévenir, et que les bénéfices sont inégalement répartis. Réduire la dépense publique sans traiter ces causes ferait reculer la protection financière, l'un des points forts du système.",
+    "empathie": "Quand on attend des mois pour un rendez-vous ou qu'on voit les urgences saturées, il est difficile de croire que le système fonctionne bien, surtout en lisant qu'il coûte très cher. Ce ressenti est légitime : il correspond à des problèmes réels d'accès aux soins."
+  },
+  "contre_arguments": [
+    {
+      "objection": "On paie plus que partout ailleurs.",
+      "reponse": "Pas partout : l'Allemagne dépense plus en part du PIB et les États-Unis beaucoup plus (17,2 %), avec de moins bons résultats. Et en France, les ménages paient l'un des plus faibles restes à charge d'Europe."
+    },
+    {
+      "objection": "Les hôpitaux s'effondrent, les résultats sont forcément mauvais.",
+      "reponse": "Les difficultés de l'hôpital sont réelles, mais les indicateurs de résultat restent bons : selon l'OCDE, la mortalité évitable par des traitements est de 48 décès pour 100 000 contre 77 en moyenne."
+    },
+    {
+      "objection": "Il suffirait de faire comme les autres pays pour dépenser moins.",
+      "reponse": "Les pays qui dépensent moins ont souvent un reste à charge plus élevé : la moyenne européenne est de 14,8 % contre 10,2 % en France. Dépenser moins publiquement revient souvent à faire payer davantage les malades."
+    }
+  ],
+  "questions": [
+    "Savais-tu que les États-Unis dépensent beaucoup plus que la France pour la santé, avec une espérance de vie plus courte ?",
+    "Selon toi, faudrait-il dépenser moins, ou dépenser autrement, par exemple davantage pour la prévention ?"
+  ],
+  "limites": [
+    "Les comparaisons internationales de dépenses et de mortalité évitable reposent sur des conventions statistiques et des années de référence variables selon les pays ; les chiffres 2024 de la DREES sont provisoires.",
+    "La note pays de l'OCDE a été lue à travers un outil de lecture qui résume ; les années de référence de chaque indicateur n'y étaient pas toujours précisées.",
+    "Les données de dépistage selon le niveau de vie datent de 2015-2020.",
+    "La fiche ne mesure pas l'efficience fine (coût par résultat obtenu) ni l'évolution des déserts médicaux ; aucune donnée Eurostat sur la mortalité évitable n'a été ouverte.",
+    "Toutes les sources ont été lues à travers un outil de lecture qui résume : les citations courtes sont à revérifier mot pour mot."
+  ],
+  "sources": [
+    {
+      "titre": "Les dépenses de santé en 2024 – Résultats des comptes de la santé, édition 2025 : fiche 26, Comparaisons internationales de la dépense courante de santé en 2023 et 2024",
+      "organisme": "DREES",
+      "date_publication": "décembre 2025",
+      "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/CNS%20-%20Fiche%2026%20-%20Comparaisons%20internationales%20de%20la%20d%C3%A9pense%20courante%20de%20sant%C3%A9%20en%202023%20et%202024.pdf",
+      "passage": "En 2024 (estimations provisoires), la dépense courante de santé au sens international représente 11,4 % du PIB en France (comme en 2023), contre 10,3 % en moyenne dans l'UE-27, 12,3 % en Allemagne et 17,2 % aux États-Unis ; la France est 3e de l'UE-27 derrière l'Allemagne et l'Autriche (11,8 %). Par habitant, elle dépense 4 910 euros en parité de pouvoir d'achat, en « seconde position » dans l'UE derrière l'Allemagne (5 620), contre 3 780 en moyenne dans l'UE-27 ; les États-Unis dépensent 6 120 euros, « soit 25 % de plus qu'en France ».",
+      "pertinence": "Statistique publique de référence (fiche lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Panorama de la santé 2025 : France (note pays)",
+      "organisme": "OCDE",
+      "date_publication": "13 novembre 2025",
+      "url": "https://www.oecd.org/fr/publications/panorama-de-la-sante-2025_3e997212-fr/france_2f8a9e53-fr.html",
+      "passage": "Espérance de vie : 83 ans, 1,9 an de plus que la moyenne de l'OCDE. Mortalité évitable : 114 décès pour 100 000 habitants (OCDE : 145), dont mortalité évitable par des traitements : 48 (OCDE : 77). Suicide : 13 pour 100 000 (OCDE : 11). Tabagisme quotidien : 23,1 % (OCDE : 14,8 %) ; alcool : 10,4 litres par habitant (OCDE : 8,5) ; obésité déclarée : 14 % (OCDE : 19 %). Toute la population est couverte pour les services de base (OCDE : 98 %) ; 84 % des dépenses sont couvertes par le prépaiement obligatoire (OCDE : 75 %) ; besoins de soins non satisfaits : 4,1 % (OCDE : 3,4 %) ; satisfaction quant à la disponibilité de soins de qualité : 60 % (OCDE : 64 %). Dépense : 7 367 dollars PPA par habitant (OCDE : 5 967), 11,5 % du PIB (OCDE : 9,3 %), dont 2,3 % consacrés à la prévention (OCDE : 3,4 %). Médecins : 3,9 pour 1 000 habitants, comme la moyenne de l'OCDE.",
+      "pertinence": "Note pays officielle de l'OCDE (page longue lue en deux parties à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Les dépenses de santé en 2024 – Résultats des comptes de la santé, édition 2025 : fiche 28, Comparaisons internationales du reste à charge des ménages",
+      "organisme": "DREES",
+      "date_publication": "octobre 2025 (données 2023)",
+      "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-10/CNS%20-%20Fiche%2028%20-%20Comparaisons%20internationales%20du%20reste%20%C3%A0%20charge%20des%20m%C3%A9nages.pdf",
+      "passage": "En 2023, le reste à charge des ménages représente 10,2 % de la dépense courante de santé en France ; « c'est un des plus bas de l'Union européenne », où la moyenne est de 14,8 %. Seules la Croatie (9,4 %) et le Luxembourg (9,7 %) font mieux parmi les pays présentés ; l'Allemagne est à 11,1 %, la Grèce à 34,3 %. En 2022, la part française était de 9,2 %.",
+      "pertinence": "Statistique publique de référence (fiche lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Bilan démographique 2025 (Insee Première n° 2087)",
+      "organisme": "Insee",
+      "date_publication": "janvier 2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8719824/ip2087.pdf",
+      "passage": "En 2025, l'espérance de vie à la naissance atteint 85,9 ans pour les femmes et 80,3 ans pour les hommes (+0,1 an chacun), « un niveau historiquement élevé ». En 2024, l'espérance de vie des femmes en France (85,8 ans) est « une des plus élevées de l'UE » (moyenne UE : 84,4 ans ; Espagne en tête avec 86,6 ans) ; celle des hommes (80,2 ans, moyenne UE : 79,2 ans) « est en dixième position » (Suède en tête avec 82,6 ans).",
+      "pertinence": "Publication de référence de la statistique publique (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "État de santé de la population (France, portrait social, édition 2025)",
+      "organisme": "Insee",
+      "date_publication": "18 novembre 2025",
+      "url": "https://www.insee.fr/fr/statistiques/8612546",
+      "passage": "En 2024, l'espérance de vie est de 85,6 ans pour les femmes et de 80,0 ans pour les hommes ; en 2023, la France est au deuxième rang de l'UE pour les femmes et « au dixième rang pour les hommes ». Le taux de mortalité standardisé est de 1 028,2 pour 100 000 chez les hommes contre 628,5 chez les femmes (2023). Le dépistage du cancer colorectal (2015-2020, 50-74 ans) concerne 31,6 % des 10 % les plus aisés contre 16,5 % des 10 % les plus modestes ; pour le cancer du sein, 67,3 % contre 41,7 %.",
+      "pertinence": "Fiche de l'Insee (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-02",
+  "a_actualiser_le": "2027-10-31",
+  "raison_actualisation": "Nouvelle édition des comptes de la santé de la DREES (données 2025) et mise à jour des données de l'OCDE.",
+  "objections_legitimes": [
+    "La France est bien parmi les pays européens qui dépensent le plus pour la santé.",
+    "L'accès aux soins se dégrade dans certains territoires et les besoins non satisfaits dépassent la moyenne de l'OCDE.",
+    "La prévention est sous-financée et la mortalité prématurée des hommes reste élevée."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison sur un point : la France dépense beaucoup pour la santé, au 3e rang de l'Union européenne. Mais l'OCDE montre que notre système évite bien plus de décès que la moyenne, et que les malades y paient moins de leur poche que presque partout en Europe. Les Américains dépensent bien plus pour vivre moins longtemps : le problème n'est pas la Sécu, c'est ce qu'on ne finance pas assez, comme la prévention.",
+    "indecis": "Tu as raison de t'inquiéter des délais et des déserts médicaux : l'OCDE confirme que l'accès aux soins est un point faible. Mais, globalement, les résultats sont bons : espérance de vie élevée, mortalité évitable faible, reste à charge parmi les plus bas d'Europe. Les vrais chantiers sont la prévention, la santé des hommes et les inégalités sociales."
+  },
+  "lecture": {
+    "valeurs": [
+      "services_publics",
+      "universalite",
+      "solidarite"
+    ],
+    "mecanismes": "Le discours sur un système « trop cher pour rien » prépare les déremboursements et l’essor des assurances privées, en confondant une dépense élevée avec une dépense inutile.",
+    "consequences": "Réduire la prise en charge publique ferait monter le reste à charge des ménages, l’un des plus bas d’Europe, et frapperait d’abord les malades modestes et chroniques.",
+    "democratie": "La Sécurité sociale est un bien commun : les choix sur son financement doivent se faire au grand jour, à partir des résultats de santé réels et non de slogans comptables.",
+    "propositions": [
+      "Augmenter fortement la part de la dépense consacrée à la prévention, notamment contre le tabac et l’alcool.",
+      "Lutter contre les déserts médicaux par la régulation de l’installation et des centres de santé publics.",
+      "Réduire les inégalités sociales de santé par des campagnes de dépistage ciblées vers les plus modestes."
+    ],
+    "defavorables": [
+      {
+        "fait": "La France a une prévention sous-financée, une forte mortalité prématurée masculine et des besoins de soins non satisfaits supérieurs à la moyenne de l’OCDE.",
+        "integration": "Ces faiblesses sont réelles : elles appellent à dépenser autrement, davantage pour la prévention et l’accès aux soins, pas à réduire la protection collective."
+      }
+    ]
+  },
+  "concepts": [
+    "sante_cout_resultats",
+    "prestations",
+    "secu_sociale",
+    "europe"
+  ],
+  "repond_a": [
+    {
+      "id": "sante_cout_resultats_q0212",
+      "label": "Coût et résultats du système de santé"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "droits sociaux",
+    "rsa",
+    "caf",
+    "apl",
+    "minima sociaux",
+    "assistanat",
+    "vivent des",
+    "vivre des",
+    "ame",
+    "aide medicale",
+    "qui profitent",
+    "droit a tout"
+  ]
+}

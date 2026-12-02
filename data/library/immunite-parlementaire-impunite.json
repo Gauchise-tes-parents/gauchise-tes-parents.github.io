@@ -181,12 +181,6 @@
       }
     ]
   },
-  "concepts": [
-    "immunite_parl",
-    "delinquance",
-    "justice",
-    "loi_constitution"
-  ],
   "repond_a": [
     {
       "id": "immunite_parl_q1912",
@@ -207,5 +201,11 @@
     "justice",
     "par la loi",
     "referendum"
+  ],
+  "concepts": [
+    "immunite_parl",
+    "delinquance",
+    "justice",
+    "loi_constitution"
   ]
 }

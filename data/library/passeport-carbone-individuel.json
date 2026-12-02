@@ -216,12 +216,6 @@
       }
     ]
   },
-  "concepts": [
-    "delinquance",
-    "justice",
-    "dangerosite",
-    "ecologie"
-  ],
   "repond_a": [],
   "ne_repond_pas": [],
   "synonymes": [
@@ -237,5 +231,11 @@
     "fou",
     "cingle",
     "agressif"
+  ],
+  "concepts": [
+    "delinquance",
+    "justice",
+    "dangerosite",
+    "ecologie"
   ]
 }

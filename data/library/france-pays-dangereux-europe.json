@@ -202,15 +202,6 @@
       }
     ]
   },
-  "concepts": [
-    "france_dangereuse",
-    "delinquance",
-    "dangerosite",
-    "homicide",
-    "statistiques",
-    "europe",
-    "couteau"
-  ],
   "repond_a": [
     {
       "id": "france_dangereuse_q1912",
@@ -231,5 +222,14 @@
     "cingle",
     "agressif",
     "agressive"
+  ],
+  "concepts": [
+    "france_dangereuse",
+    "delinquance",
+    "dangerosite",
+    "homicide",
+    "statistiques",
+    "europe",
+    "couteau"
   ]
 }

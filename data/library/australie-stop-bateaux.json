@@ -224,12 +224,6 @@
       }
     ]
   },
-  "concepts": [
-    "australie_bateaux",
-    "immigration",
-    "prison",
-    "mer"
-  ],
   "repond_a": [
     {
       "id": "australie_bateaux_q1912",
@@ -250,5 +244,11 @@
     "zonzon",
     "barreaux",
     "en mer"
+  ],
+  "concepts": [
+    "australie_bateaux",
+    "immigration",
+    "prison",
+    "mer"
   ]
 }

@@ -1,0 +1,265 @@
+{
+  "id": "reseaux-sociaux-interdiction-moins-15-ans",
+  "type": "idee_recue",
+  "affirmation": "Il faut interdire les réseaux sociaux aux moins de 15 ans.",
+  "volet": "politique",
+  "sous_theme": "Médias",
+  "rubriques": [],
+  "mots_cles": [
+    "interdire reseaux sociaux moins de 15 ans",
+    "majorite numerique 15 ans",
+    "loi laure miller reseaux sociaux",
+    "censure conseil constitutionnel reseaux sociaux",
+    "verification de l age en ligne",
+    "australie interdiction moins de 16 ans",
+    "anses reseaux sociaux adolescents",
+    "commission enfants et ecrans",
+    "algorithmes addictifs mineurs",
+    "tiktok interdit aux ados"
+  ],
+  "verdict": "opinion",
+  "fiabilite": "debat",
+  "stabilite": "evolutive",
+  "resume": "C'est un choix politique, pas un fait. Les risques sont réels : selon l'Anses, les effets néfastes des réseaux sociaux sur la santé des 11-17 ans sont « nombreux » et « documentés », et liés à un modèle économique qui capte l'attention. Mais l'interdiction générale votée en France en juillet 2026 a été censurée par le Conseil constitutionnel, et en Australie plus de huit moins de 16 ans sur dix utilisent encore les réseaux. L'alternative : obliger les plateformes à changer leur conception.",
+  "contexte": "La France a voté le 21 juillet 2026 une loi interdisant les réseaux sociaux aux moins de 15 ans, dont l'article principal a été censuré le 14 août 2026 ; un nouveau projet, ciblant les fonctionnalités addictives, a été présenté à Bruxelles en septembre. L'Australie applique une interdiction aux moins de 16 ans depuis le 10 décembre 2025, et le Parlement européen a demandé en novembre 2025 un âge minimum de 16 ans.",
+  "explication": "On distingue l'état des preuves sur les effets des réseaux sociaux (Anses, commission « Enfants et écrans »), l'état du droit (loi de 2026, censure, contraintes européennes) et les premiers retours d'expérience (Australie), pour éclairer un choix qui reste politique.",
+  "faits": [
+    {
+      "fait": "Selon l'Anses (janvier 2026), après cinq ans de travaux et plus d'un millier d'études, les effets néfastes des réseaux sociaux sur la santé des 11-17 ans sont « nombreux » et « documentés » : sommeil, symptômes dépressifs, troubles alimentaires ; les filles sont plus touchées.",
+      "periode": "2026",
+      "perimetre": "France, 11-17 ans",
+      "explication": "Le problème de santé publique est sérieux et reconnu par l'expertise publique.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon l'Anses, ces effets découlent d'un modèle économique visant à « maximiser le temps d'utilisation » ; l'agence demande d'« agir à la source » en n'autorisant que des réseaux « conçus et paramétrés pour protéger leur santé », la responsabilité « incombant aux plateformes ».",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "L'expertise publique vise d'abord la conception des plateformes, pas seulement l'âge des utilisateurs.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon la commission « Enfants et écrans » (avril 2024), aucun accès aux réseaux sociaux ne devrait être possible avant 15 ans, puis seulement à des réseaux à « conception éthique » ; mais elle souligne que passer de corrélations à une causalité reste difficile et que les réseaux sont surtout un facteur de risque supplémentaire en cas de vulnérabilité préexistante.",
+      "periode": "2024",
+      "perimetre": "France",
+      "explication": "Les experts soutiennent un seuil d'âge, tout en reconnaissant que la science ne permet pas de tout attribuer aux réseaux.",
+      "source": 3,
+      "fiabilite": "interpretation",
+      "chiffre": "15 ans"
+    },
+    {
+      "fait": "Le 21 juillet 2026, le Parlement a adopté définitivement une loi interdisant les réseaux sociaux aux moins de 15 ans ; le 14 août 2026, le Conseil constitutionnel en a censuré l'article principal, jugeant l'atteinte à la liberté d'expression non « adaptée, nécessaire et proportionnée » et les garanties pour la vie privée insuffisantes.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Une interdiction générale et une vérification d'âge sans garde-fous se heurtent à des libertés fondamentales.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "14 août 2026"
+    },
+    {
+      "fait": "Selon Public Sénat, la vérification de l'âge relève de la compétence exclusive de l'Union européenne : un État peut fixer une majorité numérique mais pas imposer aux plateformes les moyens de l'appliquer ; la loi de 2023 sur la majorité numérique n'a jamais été appliquée.",
+      "periode": "2023-2026",
+      "perimetre": "France, UE",
+      "explication": "Sans action européenne, une loi nationale reste largement symbolique.",
+      "source": 5,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon l'AFP, le nouveau projet présenté en septembre 2026 ne vise plus tous les réseaux mais ceux qui hébergent des fonctionnalités addictives (défilement infini de vidéos courtes, notifications nocturnes, récompenses variables), avec une dérogation parentale possible pour les 13-15 ans.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Le débat se déplace de l'âge des enfants vers la conception des services.",
+      "source": 6,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Le Parlement européen a demandé le 26 novembre 2025, par 483 voix contre 92, un âge minimum de 16 ans (13 ans avec accord parental), l'interdiction des pratiques addictives et des recommandations fondées sur l'engagement pour les mineurs, et la responsabilité personnelle des dirigeants des plateformes.",
+      "periode": "2025",
+      "perimetre": "Union européenne",
+      "explication": "L'échelon européen, seul compétent pour contraindre les plateformes, s'oriente vers une régulation de leur conception.",
+      "source": 7,
+      "fiabilite": "etabli",
+      "chiffre": "483 voix"
+    },
+    {
+      "fait": "Fait défavorable : selon une étude du régulateur australien rapportée par Al Jazeera, plus de huit moins de 16 ans sur dix utilisaient encore les réseaux sociaux trois mois après l'interdiction entrée en vigueur le 10 décembre 2025 (plus de 81 % contre environ 86 % avant), faute de vérification d'âge efficace par les plateformes.",
+      "periode": "2025-2026",
+      "perimetre": "Australie",
+      "explication": "Une interdiction par l'âge, sans contrainte forte sur les plateformes, change peu les usages réels.",
+      "source": 2,
+      "fiabilite": "estimation",
+      "chiffre": "81 %"
+    }
+  ],
+  "argumentaires": {
+    "court": "C'est un choix politique. Les risques sont réels : l'Anses juge les effets des réseaux sur la santé des ados « nombreux » et « documentés », liés à un modèle qui capte l'attention. Mais l'interdiction française a été censurée en août 2026, et en Australie plus de 8 jeunes sur 10 contournent l'interdiction. Le plus efficace : obliger les plateformes à changer leurs algorithmes.",
+    "moyen": "Il n'y a pas de bonne réponse factuelle, mais des faits pour choisir. Les risques sont établis : selon l'Anses, les réseaux sociaux nuisent au sommeil et à la santé mentale des 11-17 ans, surtout des filles, parce que leur modèle économique cherche à « maximiser le temps d'utilisation ».\n\nL'interdiction pure pose pourtant problème. Votée en juillet 2026, elle a été censurée par le Conseil constitutionnel en août, pour atteinte disproportionnée à la liberté d'expression et faute de garanties pour la vie privée. En Australie, plus de huit moins de 16 ans sur dix utilisent encore les réseaux. L'Anses comme le Parlement européen insistent sur un autre levier : interdire les fonctionnalités addictives et rendre les plateformes responsables.",
+    "detaille": "L'affirmation exprime un choix politique : les faits peuvent l'éclairer, pas la trancher.\n\nCe qui est établi : les réseaux sociaux posent un vrai problème de santé publique. En janvier 2026, l'Anses a conclu, après cinq ans de travaux et plus d'un millier d'études, que leurs effets néfastes sur les 11-17 ans sont « nombreux » et « documentés » : manque de sommeil, symptômes dépressifs, troubles alimentaires, cyberharcèlement, avec des filles plus touchées. L'agence relie ces effets à un modèle économique qui vise à « maximiser le temps d'utilisation » par le défilement infini et des algorithmes qui peuvent pousser vers des contenus dangereux. La commission « Enfants et écrans » de 2024 recommandait déjà pas de réseaux sociaux avant 15 ans, tout en reconnaissant que la causalité est difficile à établir et que les réseaux aggravent surtout des vulnérabilités existantes.\n\nCe que dit le droit : la loi de la députée Laure Miller, adoptée le 21 juillet 2026, interdisait les réseaux aux moins de 15 ans. Le 14 août, le Conseil constitutionnel a censuré cet article : interdire tous les réseaux, y compris ceux dont les risques ne sont pas établis, porte une atteinte disproportionnée à la liberté d'expression, et la vérification d'âge de tous les utilisateurs manquait de garanties pour la vie privée. Surtout, selon les juristes cités par Public Sénat, seule l'Union européenne peut imposer aux plateformes des obligations de contrôle : la loi de 2023 sur la majorité numérique n'a jamais été appliquée pour cette raison. Le nouveau projet du gouvernement vise désormais les fonctionnalités addictives.\n\nCe que montre l'expérience : en Australie, où l'interdiction aux moins de 16 ans s'applique depuis le 10 décembre 2025, 4,7 millions de comptes ont été retirés ou restreints, mais plus de huit jeunes sur dix utilisent encore les réseaux, souvent parce que les plateformes n'ont pas vérifié leur âge.\n\nUne lecture de gauche : protéger les enfants est légitime, mais une interdiction qui fait peser la contrainte sur les jeunes et les familles, et qui peut conduire à un contrôle d'identité généralisé en ligne, laisse intact le modèle qui crée le problème. Le Parlement européen et l'Anses ouvrent une autre voie : interdire les mécanismes addictifs et les recommandations fondées sur l'engagement, et rendre les dirigeants des plateformes responsables.",
+    "empathie": "Beaucoup de parents se sentent démunis face à des applications conçues pour retenir leurs enfants des heures entières, et voient dans une interdiction un appui bienvenu. Cette inquiétude est fondée : l'expertise publique confirme les risques."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Une interdiction, c'est simple et clair : il suffit de l'appliquer.",
+      "reponse": "En Australie, plus de huit moins de 16 ans sur dix utilisent encore les réseaux après l'interdiction, faute de vérification d'âge efficace ; et en France, la vérification d'âge relève du droit européen."
+    },
+    {
+      "objection": "Le Conseil constitutionnel empêche de protéger les enfants.",
+      "reponse": "Il a reconnu l'exigence de protéger l'intérêt de l'enfant ; il a censuré une interdiction jugée trop large et une vérification d'âge sans garanties pour la vie privée. Une loi mieux ciblée reste possible."
+    },
+    {
+      "objection": "Réguler les algorithmes, c'est trop compliqué, autant interdire.",
+      "reponse": "C'est justement ce que demandent l'Anses et le Parlement européen : interdire le défilement infini et les recommandations fondées sur l'engagement pour les mineurs, et rendre les dirigeants responsables. C'est s'attaquer à la cause plutôt qu'aux symptômes."
+    }
+  ],
+  "questions": [
+    "Si les applications restaient conçues pour rendre accro, qu'est-ce qui changerait le jour des 15 ans de ton enfant ?",
+    "Serais-tu d'accord pour devoir prouver ton identité à chaque connexion à un réseau social, pour que l'âge des enfants soit vérifié ?"
+  ],
+  "limites": [
+    "Le sujet évolue vite : l'état du nouveau projet de loi après septembre 2026 n'a pas pu être vérifié, ni les mesures annoncées ensuite par la Commission européenne.",
+    "La décision du Conseil constitutionnel, l'avis de l'Anses et l'étude de l'eSafety australienne n'ont pas été ouverts directement : ils sont connus par la presse (LCP, Banque des Territoires, Al Jazeera) ; les pages de l'Anses et de Vie publique sur la loi du 24 août 2026 n'ont pas pu être ouvertes.",
+    "Le rapport « Enfants et écrans » n'a été lu que partiellement (début du PDF).",
+    "Les études sur les effets des réseaux sociaux sont surtout corrélationnelles ; leur causalité reste discutée, ce que reconnaît la commission de 2024.",
+    "Les chiffres australiens portent sur les trois premiers mois ; la méthode de l'enquête n'était pas détaillée dans l'article lu.",
+    "Toutes les sources ont été lues à travers un outil de lecture qui résume : les citations courtes sont à revérifier mot pour mot."
+  ],
+  "sources": [
+    {
+      "titre": "Les réseaux sociaux nuisent gravement à la santé des ados, alerte l'Anses",
+      "organisme": "Banque des Territoires (Localtis)",
+      "date_publication": "13 janvier 2026",
+      "url": "https://www.banquedesterritoires.fr/les-reseaux-sociaux-nuisent-gravement-la-sante-des-ados-alerte-lanses",
+      "passage": "Au terme de cinq ans de travaux et de plus d'un millier d'études, l'Anses juge les effets néfastes des réseaux sociaux sur la santé des 11-17 ans « nombreux » et « documentés » : sommeil, somnolence, irritabilité, tristesse, symptômes dépressifs, troubles alimentaires liés à des idéaux corporels irréalistes. Les filles sont plus touchées (pression des stéréotypes de genre, cyberharcèlement), ainsi que les jeunes LGBTQI+ et ceux ayant déjà des troubles psychiatriques. L'agence attribue ces effets à un modèle économique visant à « maximiser le temps d'utilisation » (défilement infini, contenus hyper-personnalisés, algorithmes pouvant exposer à des contenus incitant au suicide ou à l'automutilation). Elle demande d'« agir à la source » : n'autoriser que des réseaux « conçus et paramétrés pour protéger leur santé », interdire les contenus délétères, une vérification fiable de l'âge ; la responsabilité « incombe aux plateformes ».",
+      "pertinence": "Article de presse spécialisée des collectivités présentant l'avis de l'Anses (lu à travers un outil de lecture qui résume) ; la page de l'Anses n'a pas pu être ouverte.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Réseaux sociaux : pourquoi le Conseil constitutionnel a censuré l'interdiction pour les moins de 15 ans",
+      "organisme": "LCP (La Chaîne parlementaire)",
+      "date_publication": "14 août 2026",
+      "url": "https://lcp.fr/actualites/reseaux-sociaux-pourquoi-le-conseil-constitutionnel-a-censure-l-interdiction-pour-les",
+      "passage": "Le 14 août 2026, saisi par les députés socialistes et insoumis, le Conseil constitutionnel a censuré l'article 1er de la loi, qui interdisait les réseaux sociaux aux moins de 15 ans : il « porte une atteinte qui n'est pas adaptée, nécessaire et proportionnée » à la liberté d'expression, car il peut toucher des services dont les risques pour les mineurs « ne sont pas établis », tout en reconnaissant l'exigence de protection de l'intérêt supérieur de l'enfant. Faute de modalités encadrant la vérification de l'âge de tous les utilisateurs, « le législateur n'a pas prévu les garanties légales » de protection de la vie privée. L'interdiction du téléphone au lycée demeure. Emmanuel Macron a demandé au Premier ministre une « rédaction juridiquement robuste » de l'interdiction.",
+      "pertinence": "Média parlementaire public (lu à travers un outil de lecture qui résume) ; la décision elle-même n'a pas été ouverte.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Australia's under-16 social media ban failing, study shows: What it means",
+      "organisme": "Al Jazeera, d'après une étude de l'eSafety Commissioner",
+      "date_publication": "3 août 2026",
+      "url": "https://www.aljazeera.com/news/2026/8/3/australias-under-16-social-media-ban-failing-study-shows-what-it-means",
+      "passage": "Selon une étude du régulateur australien eSafety, plus de huit Australiens de moins de 16 ans sur dix continuent d'utiliser les réseaux sociaux après l'interdiction entrée en vigueur le 10 décembre 2025 : environ 86 % des enfants interrogés utilisaient au moins une plateforme concernée avant, plus de 81 % trois mois après ; l'usage quotidien est passé d'environ 60 % à 58 %. Environ la moitié de ceux qui ont gardé leur compte disent que la plateforme n'a pas vérifié leur âge ; l'eSafety cite « l'échec des plateformes à mettre en œuvre une vérification de l'âge efficace » comme principale raison. Les autorités mettent en avant 4,7 millions de comptes retirés ou restreints.",
+      "pertinence": "Média international (en anglais, lu à travers un outil de lecture qui résume) ; l'étude de l'eSafety elle-même n'a pas été ouverte.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Enfants et écrans. À la recherche du temps perdu (rapport de la commission d'experts sur l'impact de l'exposition des jeunes aux écrans)",
+      "organisme": "Commission présidée par Servane Mouton et Amine Benyamina, publié sur Vie publique",
+      "date_publication": "avril 2024",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/293978.pdf",
+      "passage": "La commission recommande pas de téléphone avant 11 ans, pas d'accès à Internet avant 13 ans, pas d'accès aux réseaux sociaux avant 15 ans, présenté comme « âge symbolique de la majorité numérique », puis seulement à des réseaux à « conception éthique » ; elle veut s'attaquer aux « conceptions addictogènes et enfermantes de certains services numériques ». Elle note que la « notion d'addiction aux écrans » « n'est pas encore reconnue par la science », que les réseaux sociaux sont des « facteurs de risque supplémentaires lorsqu'il y a une vulnérabilité préexistante » et que passer de corrélations à une causalité reste difficile.",
+      "pertinence": "Rapport remis au président de la République (PDF long, seule la partie initiale lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : ce que contient la loi qui vient d'être définitivement adoptée",
+      "organisme": "LCP (La Chaîne parlementaire)",
+      "date_publication": "21 juillet 2026",
+      "url": "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-la-loi-qui-vient-d",
+      "passage": "Le Parlement a adopté définitivement le 21 juillet 2026 la proposition de loi de la députée Laure Miller (Ensemble pour la République) interdisant les réseaux sociaux aux moins de 15 ans et le téléphone portable au lycée. Entrée en vigueur prévue le 1er septembre 2026 pour les nouveaux comptes et le 1er janvier 2027 pour les comptes existants ; les plateformes devaient vérifier l'âge de leurs utilisateurs. Le socialiste Arthur Delaporte juge que « les modalités de contrôle de l'âge restent largement imprécises » ; Louis Boyard (LFI) affirme : « Ce texte n'est pas applicable » et craint une vérification d'identité généralisée ; la communiste Soumya Bourouaha estime que « l'expérience internationale invite à la prudence ». Les socialistes annoncent saisir le Conseil constitutionnel.",
+      "pertinence": "Média parlementaire public (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : une loi impossible à appliquer ?",
+      "organisme": "Public Sénat",
+      "date_publication": "juillet 2026",
+      "url": "https://www.publicsenat.fr/article/politique/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-une-loi-impossible-a-appliquer",
+      "passage": "La vérification de l'âge relevant de la compétence exclusive de l'Union européenne (règlement sur les services numériques), la loi ne peut pas imposer d'obligations nouvelles aux plateformes ; l'avis de la Commission européenne précise que le texte « ne doit pas être interprété comme créant de nouvelles obligations pour les plateformes ». Selon la juriste Brunessen Bertrand, les États « peuvent imposer une majorité numérique, mais ne peuvent pas imposer des obligations pour la mettre en œuvre ». La rapporteure Catherine Morin-Desailly juge que « le texte n'aura qu'une portée très limitée ». L'article rappelle que la loi Marcangeli de 2023 sur la majorité numérique n'a jamais été appliquée après les objections de la Commission, et évoque des risques de contournement et les doutes sur l'efficacité en Australie.",
+      "pertinence": "Média parlementaire public (lu à travers un outil de lecture qui résume ; date exacte de publication non relevée).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Ce que l'on sait des nouvelles pistes pour interdire les réseaux sociaux aux ados",
+      "organisme": "AFP, publié par La DH",
+      "date_publication": "14 septembre 2026",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/09/14/ce-que-lon-sait-des-nouvelles-pistes-pour-interdire-les-reseaux-sociaux-aux-ados-PBBO7ZB7Z5HYFERNJ7IOTUGVMM/",
+      "passage": "Après la censure, le nouveau projet ne vise plus tous les réseaux sociaux mais ceux qui hébergent des fonctionnalités nocives ou addictives : défilement infini de vidéos courtes sélectionnées par algorithme, notifications nocturnes, communication avec des inconnus, récompenses variables (likes, vues, abonnés). Le gouvernement ne nomme pas les plateformes, ce que les règles européennes ne permettraient pas ; une dérogation avec autorisation parentale serait possible pour les 13-15 ans. Emmanuel Macron a présenté à Bruxelles une version amendée ; aucun calendrier d'adoption n'est indiqué.",
+      "pertinence": "Dépêche AFP reprise par un média belge (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Children should be at least 16 to access social media, say MEPs",
+      "organisme": "Parlement européen (communiqué de presse)",
+      "date_publication": "26 novembre 2025",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20251120IPR31496/",
+      "passage": "Par 483 voix contre 92 et 86 abstentions, le Parlement européen a adopté un rapport non législatif demandant un âge minimum harmonisé de 16 ans pour les réseaux sociaux, les plateformes de partage de vidéos et les compagnons d'IA, avec accès possible entre 13 et 16 ans avec consentement parental. Il demande d'interdire les pratiques addictives les plus nocives (défilement infini, lecture automatique, boucles de récompense) et les systèmes de recommandation fondés sur l'engagement pour les mineurs, et une responsabilité personnelle des dirigeants en cas de manquements graves. Les contrôles d'âge doivent protéger la vie privée et ne dispensent pas les plateformes de rendre leurs produits sûrs.",
+      "pertinence": "Communiqué officiel (en anglais, lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-02",
+  "a_actualiser_le": "2027-03-31",
+  "raison_actualisation": "Suite du nouveau projet de loi français, mesures européennes sur la protection des mineurs en ligne et évaluations de l'interdiction australienne.",
+  "objections_legitimes": [
+    "L'Anses juge les effets néfastes des réseaux sociaux sur les adolescents nombreux et documentés.",
+    "Une règle commune peut soulager les parents de la pression sociale (« tous mes copains y sont »).",
+    "Les plateformes n'ont pas fait la preuve qu'elles protègent les mineurs par elles-mêmes."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison de vouloir protéger les gosses : l'Anses confirme que ces applis abîment leur sommeil et leur moral. Mais l'interdiction seule ne marche pas bien : en Australie, plus de huit jeunes sur dix y sont toujours. Ce qui rend accro, ce sont les algorithmes des géants du numérique ; c'est à eux qu'il faut imposer des règles, pas seulement aux enfants et aux parents.",
+    "indecis": "Ton inquiétude est fondée : les risques des réseaux sociaux pour les ados sont établis par l'expertise publique. Mais la loi française a été censurée en août 2026, et l'exemple australien montre que l'interdiction est facile à contourner. Une piste soutenue par l'Anses et le Parlement européen : interdire les fonctionnalités addictives et rendre les plateformes responsables, en plus d'un âge minimum."
+  },
+  "lecture": {
+    "valeurs": [
+      "libertes",
+      "vulnerables",
+      "democratie"
+    ],
+    "mecanismes": "Le modèle économique des plateformes repose sur la captation de l’attention par des algorithmes et des fonctionnalités addictives, dont les adolescents sont les premières cibles.",
+    "consequences": "Une interdiction par l’âge, sans contrainte sur la conception des services, est facilement contournée et peut conduire à un contrôle d’identité généralisé en ligne.",
+    "democratie": "Protéger les enfants ne doit pas se faire au prix des libertés de tous : c’est aux plateformes, pas aux familles, de porter la responsabilité de services sûrs.",
+    "propositions": [
+      "Interdire au niveau européen le défilement infini et les recommandations fondées sur l’engagement pour les mineurs.",
+      "Rendre les dirigeants des plateformes personnellement responsables des manquements graves à la protection des mineurs.",
+      "Financer l’éducation aux médias et au numérique à l’école et le soutien aux parents."
+    ],
+    "defavorables": [
+      {
+        "fait": "L’expertise publique juge les effets néfastes des réseaux sociaux sur les adolescents nombreux et documentés, et beaucoup de parents réclament une interdiction.",
+        "integration": "Les risques justifient d’agir fermement ; un âge minimum peut compléter, mais pas remplacer, une régulation de la conception des plateformes."
+      }
+    ]
+  },
+  "concepts": [
+    "liberte_expression",
+    "medias",
+    "loi_constitution",
+    "conseil_constit"
+  ],
+  "repond_a": [],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "peut plus rien dire",
+    "liberte d expression",
+    "politiquement correct",
+    "on se fait traiter",
+    "merdias",
+    "tele",
+    "presse",
+    "cachent la verite",
+    "nous cachent",
+    "on nous cache",
+    "propagande",
+    "par la loi"
+  ]
+}

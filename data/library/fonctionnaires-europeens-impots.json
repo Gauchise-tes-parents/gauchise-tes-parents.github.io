@@ -208,15 +208,6 @@
       }
     ]
   },
-  "concepts": [
-    "fonctionnaires_ue",
-    "salaires",
-    "fiscalite",
-    "services_publics",
-    "solidarite",
-    "europe",
-    "fonctionnaires"
-  ],
   "repond_a": [
     {
       "id": "fonctionnaires_ue_q1906",
@@ -237,5 +228,14 @@
     "taxer",
     "isf",
     "tva"
+  ],
+  "concepts": [
+    "fonctionnaires_ue",
+    "salaires",
+    "fiscalite",
+    "services_publics",
+    "solidarite",
+    "europe",
+    "fonctionnaires"
   ]
 }

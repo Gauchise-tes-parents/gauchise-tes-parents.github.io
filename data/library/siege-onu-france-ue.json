@@ -197,11 +197,6 @@
       }
     ]
   },
-  "concepts": [
-    "siege_onu",
-    "delinquance",
-    "europe"
-  ],
   "repond_a": [
     {
       "id": "siege_onu_q1912",
@@ -220,5 +215,10 @@
     "ensauvagement",
     "bruxelles",
     "union europeenne"
+  ],
+  "concepts": [
+    "siege_onu",
+    "delinquance",
+    "europe"
   ]
 }
