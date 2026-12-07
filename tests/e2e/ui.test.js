@@ -113,7 +113,9 @@ describe('interface — mode démonstration', { skip }, () => {
   test('liens Tipeee : URL exacte, nouvel onglet, sur l’accueil, la jauge de soutien, le pied de page et « À propos »', async () => {
     const page = await newPage(browser, PHONE, errors);
     await page.goto(`${s.base}/#/`);
-    await page.locator('[data-tipeee]').first().waitFor();
+    // la jauge et le pied de page sont posés au démarrage, la carte de l'accueil un peu après : attendre l'accueil
+    await page.getByRole('heading', { level: 1, name: /ENVIE DE GAUCHISER/ }).waitFor();
+    await page.locator('#app [data-tipeee]').first().waitFor();
     const links = await page.locator('[data-tipeee]').evaluateAll((els) => els.map((a) => [a.getAttribute('href'), a.target, a.rel]));
     // accueil + jauge de soutien en haut à droite + pied de page
     assert.equal(links.length, 3);

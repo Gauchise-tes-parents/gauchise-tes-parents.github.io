@@ -2265,3 +2265,9 @@ Variantes familières vérifiées (toutes mènent à la bonne fiche) : « La cla
 **Jauge Tipeee : non mise à jour.** L'API publique `https://api.tipeee.com/v2.0/projects/martyducanda` n'a pas pu être lue : la demande d'accès est restée sans réponse dans cette session automatique, comme aux passages précédents. Aucun chiffre relevé ; `public/js/soutien.js` est inchangé (571 € / mois et 77 tipeurs, relevé du 19 novembre).
 
 **Vérifications.** `npm test` : 520 tests, 520 réussis (après la correction ci-dessus). Tests de bout en bout : 46 tests, 45 réussis. Le seul échec est le même que la semaine dernière : « liens Tipeee » (`tests/e2e/ui.test.js`), qui attend 3 liens Tipeee sur l'accueil et n'en trouve que 2. Il était déjà présent sur la version publiée avant le passage du 25 novembre : il vient de l'interface, pas des fiches, et n'a pas été corrigé ici (ce passage ne touche ni au design ni aux tests). Toujours à examiner.
+
+## 7 décembre 2026 — vérification de l'application (demande du propriétaire)
+
+- **Applications mobiles #13 et #14 (même version du code, `db1c81c`) :** les échecs viennent de GitHub, pas du code. Au n° 13, la compilation Android a échoué parce que Maven Central a refusé les téléchargements (« 429 Too Many Requests ») ; l'iOS était passé. Au n° 14, aucune machine macOS n'a été attribuée au job iOS, annulé au bout de 15 minutes sans avoir exécuté une seule étape ; l'Android était passé. Le job iOS du n° 14 a été relancé.
+- **Site publié :** en ligne (« Publier sur GitHub Pages » réussi le 7 décembre sur `db1c81c`).
+- **Test « liens Tipeee » corrigé (il échouait depuis le 25 novembre) :** l'application affiche bien les trois liens (jauge, carte de l'accueil, pied de page). Le test les comptait trop tôt, avant que la carte de l'accueil soit affichée. Il attend désormais l'accueil, et ses vérifications sont inchangées (3 liens, bonne adresse, nouvel onglet, `noopener`). Tests de bout en bout : 46 sur 46.
