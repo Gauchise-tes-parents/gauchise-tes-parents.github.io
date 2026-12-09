@@ -199,6 +199,7 @@
   ],
   "ne_repond_pas": [],
   "synonymes": [
+    "vacance des logements",
     "faire venir",
     "on fait venir",
     "ils arrivent",
@@ -209,8 +210,7 @@
     "trouvent personne",
     "trouve personne",
     "trouvent pas de candidats",
-    "loger",
-    "se loger"
+    "loger"
   ],
   "lecture": {
     "valeurs": [
@@ -235,6 +235,7 @@
     ]
   },
   "concepts": [
+    "logements_vides",
     "logement_immigres",
     "immigration",
     "penurie",

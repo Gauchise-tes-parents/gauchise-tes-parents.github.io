@@ -1,0 +1,292 @@
+{
+  "id": "logements-vides-sans-abri",
+  "type": "idee_recue",
+  "affirmation": "Il y a plus de logements vides que de sans-abri : il suffirait de les réquisitionner.",
+  "volet": "social",
+  "sous_theme": "Précarité",
+  "rubriques": [],
+  "mots_cles": [
+    "logements vides sans abri",
+    "requisitionner les logements vides",
+    "requisition logements vacants",
+    "3 millions de logements vacants",
+    "logements vacants sans domicile",
+    "vacance structurelle zones tendues",
+    "zero logement vacant",
+    "taxe sur les logements vacants",
+    "loi de requisition 1945",
+    "personnes sans domicile 350 000"
+  ],
+  "verdict": "plutot_exact",
+  "fiabilite": "estimation",
+  "stabilite": "evolutive",
+  "resume": "Plutôt exact sur les chiffres, trop simple sur la solution. La France compte environ 3,1 millions de logements vacants (Insee) pour environ 350 000 personnes sans domicile (Fondation pour le logement des défavorisés). Mais une grande partie de cette vacance est passagère, vétuste ou située là où personne ne cherche à se loger : seuls environ 300 000 logements sont vides depuis plus de deux ans en zone tendue. La réquisition existe en droit, mais n'a jamais suffi seule.",
+  "contexte": "La réquisition des logements vides pour loger les sans-abri est une revendication ancienne des associations et de la gauche ; le programme du Nouveau Front populaire de 2024 la reprenait. À droite, elle est souvent moquée comme une atteinte à la propriété ou une fausse solution. Les chiffres de la vacance et du sans-abrisme permettent d'en juger.",
+  "explication": "On compare le nombre de logements vacants (Insee, ministère) à celui des personnes sans domicile (Fondation pour le logement des défavorisés, enquête Insee de 2012), puis on regarde où et depuis quand ces logements sont vides, et ce qu'a donné la réquisition dans le passé.",
+  "faits": [
+    {
+      "fait": "Selon l'Insee, au 1er janvier 2024, la France hors Mayotte compte environ 3,06 millions de logements vacants, soit 8,0 % du parc ; cette part est passée de 6,3 % en 2005 à 8,2 % en 2019, puis s'est stabilisée.",
+      "periode": "2005-2024",
+      "perimetre": "France hors Mayotte",
+      "explication": "Le nombre de logements vides est très élevé et a augmenté en vingt ans.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "3,06 millions"
+    },
+    {
+      "fait": "Selon la Fondation pour le logement des défavorisés (rapport du 3 février 2026), 350 000 personnes sont sans domicile, contre 143 000 en 2012, et plus d'un million n'ont pas de logement personnel.",
+      "periode": "2012-2026",
+      "perimetre": "France",
+      "explication": "Même en comptant toutes les personnes sans logement personnel, il y a bien plus de logements vacants que de personnes à loger.",
+      "source": 4,
+      "fiabilite": "estimation",
+      "chiffre": "350 000"
+    },
+    {
+      "fait": "Selon l'Insee et la DREES, début 2012, 143 000 personnes sans domicile fréquentaient des services d'hébergement ou de distribution de repas ; environ un adulte sans domicile sur dix était à la rue. Une nouvelle enquête a été menée en 2025, avec des résultats attendus fin 2026.",
+      "periode": "2012",
+      "perimetre": "France métropolitaine",
+      "explication": "Le seul comptage public complet date de 2012 : les chiffres récents sont des estimations associatives.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "143 000 en 2012"
+    },
+    {
+      "fait": "Fait défavorable : selon le ministère du Logement, 1,1 million de logements privés sont vacants depuis au moins deux ans, dont environ 300 000 seulement en zone tendue ; les marchés détendus concentrent 74 % de cette vacance durable.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "La plupart des logements vides depuis longtemps sont là où la demande est faible, pas dans les villes où dorment les sans-abri.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "300 000 en zone tendue"
+    },
+    {
+      "fait": "Fait défavorable : selon l'Insee, une partie de la vacance est « frictionnelle » (le temps de vendre ou de relouer) et nécessaire au marché ; la vacance structurelle s'explique par la déprise démographique, la vétusté, l'insalubrité, des litiges ou des successions.",
+      "periode": "2023",
+      "perimetre": "France",
+      "explication": "Une partie des 3 millions de logements n'est pas mobilisable immédiatement : il faut des travaux, ou ils sont loin des besoins.",
+      "source": 1,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon le ministère (réponse de 2010), la réquisition prévue par l'ordonnance de 1945 « reste une solution très marginale », aux délais « relativement longs », et la campagne de 2001 « n'a pas donné de résultats significatifs ». En 2013, sur 5 048 logements examinés en Île-de-France, 75 % ont été reloués ou allaient l'être et 8 % relevaient de la réquisition.",
+      "periode": "2001-2013",
+      "perimetre": "France",
+      "explication": "La réquisition est surtout un levier de pression : la menace pousse des propriétaires à relouer, mais elle loge peu de personnes directement.",
+      "source": 7,
+      "fiabilite": "etabli",
+      "chiffre": "8 %"
+    },
+    {
+      "fait": "Selon la réponse du ministère de juin 2025, le service Zéro logement vacant a permis de contacter 100 000 propriétaires et de faire sortir 22 000 logements de la vacance ou de la passoire énergétique.",
+      "periode": "2020-2025",
+      "perimetre": "France",
+      "explication": "Remettre des logements vides sur le marché est possible, mais lentement et à petite échelle avec les outils actuels, jugés insuffisants par le ministère lui-même.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "22 000"
+    },
+    {
+      "fait": "Selon l'ANIL, depuis 1998, le préfet peut réquisitionner pour un à six ans (jusqu'à douze en cas de gros travaux) des logements appartenant à des personnes morales et vides depuis plus d'un an, contre une indemnité versée au propriétaire.",
+      "periode": "1998-2022",
+      "perimetre": "France",
+      "explication": "La réquisition est un outil légal, encadré et indemnisé, qui vise d'abord les propriétaires institutionnels, pas les particuliers.",
+      "source": 8,
+      "fiabilite": "etabli"
+    }
+  ],
+  "argumentaires": {
+    "court": "Les chiffres sont justes : environ 3,1 millions de logements vacants pour environ 350 000 personnes sans domicile. Mais « il suffirait » est trop simple : la plupart des logements vides depuis longtemps sont loin des villes en crise, souvent vétustes, et seuls environ 300 000 sont vides depuis plus de deux ans en zone tendue. La réquisition est utile comme levier, pas comme solution unique.",
+    "moyen": "Selon l'Insee, la France compte environ 3,1 millions de logements vacants, 8 % du parc. La Fondation pour le logement des défavorisés estime à 350 000 le nombre de personnes sans domicile. Le contraste est réel et choquant.\n\nMais tous ces logements ne sont pas disponibles. Une partie est vide quelques mois, le temps d'une vente ou d'un changement de locataire. Selon le ministère, 1,1 million sont vides depuis plus de deux ans, dont environ 300 000 seulement en zone tendue : les trois quarts se trouvent là où la demande est faible, souvent en mauvais état. La réquisition existe dans la loi depuis 1945 et 1998, mais elle a toujours été marginale. Elle doit s'ajouter à la construction de logements sociaux, à la taxation de la vacance et aux places d'hébergement, pas les remplacer.",
+    "detaille": "Commençons par les chiffres. Selon l'Insee, au 1er janvier 2024, la France compte environ 3,06 millions de logements vacants, soit 8 % du parc, une part qui a augmenté depuis 2005. De l'autre côté, la Fondation pour le logement des défavorisés estime en février 2026 que 350 000 personnes sont sans domicile, contre 143 000 lors de la dernière enquête de l'Insee en 2012, et que plus d'un million n'ont pas de logement personnel. Il y a donc bien beaucoup plus de logements vides que de personnes à la rue ou en hébergement.\n\nMais « logement vacant » ne veut pas dire « logement disponible ». L'Insee distingue la vacance « frictionnelle », le temps de vendre ou de relouer, nécessaire au marché, et la vacance structurelle, liée à la déprise démographique, à la vétusté, à l'insalubrité, à des litiges ou à des successions. Selon le ministère, 1,1 million de logements privés sont vides depuis au moins deux ans, mais 74 % se trouvent dans des marchés détendus, comme la « diagonale du vide » où la Creuse dépasse 15 % de vacance. En zone tendue, là où se concentrent les besoins, on parle d'environ 300 000 logements.\n\nLa réquisition, elle, existe. L'ordonnance de 1945 et la loi de 1998 permettent au préfet de réquisitionner des logements vides, contre indemnité, pour plusieurs années. Mais le ministère la jugeait dès 2010 « très marginale » : les délais sont longs et les travaux souvent lourds. En 2013, sur plus de 5 000 logements examinés en Île-de-France, les trois quarts ont été reloués par leurs propriétaires et seuls 8 % relevaient de la réquisition. C'est un levier de pression plus qu'une solution de masse.\n\nLa revendication reste donc juste dans son principe : laisser des logements vides pendant que des enfants dorment dehors est inacceptable, et 300 000 logements durablement vides en zone tendue, c'est autant que le nombre de sans-domicile. Mais pour sortir les gens de la rue, il faut combiner la réquisition et la taxation de la vacance avec la construction massive de logements sociaux et des places d'hébergement, qui stagnent à 203 000 depuis quatre ans.",
+    "empathie": "Voir des immeubles vides alors que des familles dorment dehors révolte presque tout le monde, quelles que soient ses opinions. Et on peut aussi comprendre l'inquiétude de petits propriétaires qui craignent pour leur bien."
+  },
+  "contre_arguments": [
+    {
+      "objection": "La réquisition, c'est voler les propriétaires.",
+      "reponse": "La loi existe depuis 1945, sous de Gaulle, et elle prévoit une durée limitée et une indemnité. Celle de 1998 vise des logements appartenant à des personnes morales et vides depuis plus d'un an, pas la maison d'un particulier."
+    },
+    {
+      "objection": "Les logements vides sont dans des villages où personne ne veut vivre.",
+      "reponse": "C'est vrai pour une bonne partie : 74 % de la vacance durable est en zone détendue. Mais il reste environ 300 000 logements vides depuis plus de deux ans en zone tendue, autant que le nombre de sans-domicile."
+    },
+    {
+      "objection": "De toute façon, ça n'a jamais marché.",
+      "reponse": "En 2013, la menace de réquisition a poussé les propriétaires à relouer les trois quarts des logements examinés en Île-de-France. Ce n'est pas une solution unique, mais c'est un levier."
+    }
+  ],
+  "questions": [
+    "Savais-tu que la loi de réquisition a été prise en 1945, sous le général de Gaulle ?",
+    "Si 300 000 logements sont vides depuis plus de deux ans dans les villes en crise, que proposerais-tu pour qu'ils servent à quelqu'un ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Le chiffre de 350 000 sans-domicile est une estimation de la Fondation pour le logement des défavorisés, lue à travers un article de Maire-info ; le dernier comptage officiel de l'Insee date de 2012 (143 000), et les résultats de l'enquête 2025 n'étaient pas publiés dans les sources lues.",
+    "Le chiffre de 300 000 logements vacants depuis plus de deux ans en zone tendue vient des fichiers fiscaux (LOVAC), qui ne couvrent que le parc privé ; l'état de ces logements n'est pas connu.",
+    "Les bilans de la réquisition (2001, 2013) sont anciens ; aucune évaluation récente n'a été trouvée.",
+    "Les pages de l'Insee et de Maire-info n'ont pas toutes pu être ouvertes dans leur version principale ; les versions lues sont citées."
+  ],
+  "sources": [
+    {
+      "titre": "Le parc de logements au 1er janvier 2024 (Insee Focus n° 332)",
+      "organisme": "Insee (Camille Freppel)",
+      "date_publication": "12 septembre 2024",
+      "url": "https://insee.fr/fr/statistiques/8251576",
+      "passage": "Au 1er janvier 2024, la France hors Mayotte compte environ 3,06 millions de logements vacants (3 062 milliers), soit 8,0 % du parc. La part des logements vacants est passée « de 6,3 % à 8,2 % » entre 2005 et 2019, puis s'est stabilisée. « La part des logements vacants est plus élevée en dehors des unités urbaines » : 8,4 % dans les communes hors unité urbaine, 7,4 % dans l'unité urbaine de Paris.",
+      "pertinence": "Publication statistique officielle (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "1,2 million de logements vacants supplémentaires en France depuis 1990, surtout dans les zones en déprise démographique (Insee Première n° 1979)",
+      "organisme": "Insee (Camille Hurard, Laurent Huault)",
+      "date_publication": "janvier 2024",
+      "url": "https://insee.fr/fr/statistiques/7727384",
+      "passage": "En 2023, 3,1 millions de logements vacants hors Mayotte (8,2 % du parc), contre 1,9 million (7,2 %) en 1990. Causes multiples : déprise démographique, inadéquation entre l'offre et la demande (localisation, taille, type), vétusté ou insalubrité, litiges, successions. La vacance « frictionnelle » (temps de vente ou de location) est « temporaire » et nécessaire au marché ; la vacance structurelle, plus longue, traduit des difficultés. Vacance plus forte le long de la « diagonale du vide » (Creuse 15,9 %), plus faible dans les grandes aires urbaines (aire de Paris : 7,0 %) et dans les zones touristiques (moins de 3 % dans certaines aires très touristiques). Le recensement ne permet pas de connaître la durée de la vacance.",
+      "pertinence": "Étude statistique officielle (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Plan national de lutte contre les logements vacants",
+      "organisme": "Ministère chargé du Logement (ecologie.gouv.fr)",
+      "date_publication": "18 janvier 2021, mis à jour le 5 mai 2025",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/plan-national-lutte-contre-logements-vacants",
+      "passage": "1,1 million de logements privés sont vacants depuis au moins deux ans, dont environ 300 000 en zone tendue ; « les marchés détendus concentrent 74 % » du parc privé durablement vacant. Outils : base LOVAC, service numérique « Zéro logement vacant » (1 120 établissements inscrits début 2025) ; les outils coercitifs comme la taxe sur la vacance sont jugés « insuffisants ».",
+      "pertinence": "Page officielle du ministère (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Question écrite n° 4226 sur la lutte contre la vacance des logements et réponse du ministère",
+      "organisme": "Assemblée nationale (Journal officiel)",
+      "date_publication": "question du 18 février 2025, réponse du 10 juin 2025",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE4226.pdf",
+      "passage": "La question rappelle 3,1 millions de logements vacants en 2023 (8,2 % du parc) et une vacance de plus de deux ans de 1,1 million de logements, dont 300 000 en zones tendues. Selon la réponse, Zéro logement vacant a aidé plus de 400 communes et 550 intercommunalités à contacter 100 000 propriétaires, ce qui a permis de faire sortir 22 000 logements de la vacance ou de la passoire énergétique ; « Les leviers fiscaux, notamment dans les zones tendues, peuvent notamment être une réponse, dans certains cas. »",
+      "pertinence": "Réponse ministérielle publiée au Journal officiel (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Mal-logement : face à une nouvelle « année noire », les candidats aux municipales interpellés",
+      "organisme": "Maire-info (quotidien de l'Association des maires de France), d'après le rapport de la Fondation pour le logement des défavorisés",
+      "date_publication": "4 février 2026",
+      "url": "https://www.maire-info.com/imprimer2.php?param=30444",
+      "passage": "Selon le rapport publié le 3 février 2026 par la Fondation pour le logement des défavorisés : 350 000 personnes sans domicile (contre 143 000 en 2012), hébergées de façon précaire, en centre d'hébergement ou à l'hôtel ; plus d'un million de personnes sans logement personnel ; près de 600 000 hébergées chez des tiers de manière contrainte ; 2 159 enfants sans solution après un appel au 115 fin août 2025 ; 4,2 millions de personnes sans logement ou mal logées. L'hébergement généraliste « stagne à 203 000 places depuis quatre ans ».",
+      "pertinence": "Article de presse des maires résumant le rapport annuel d'une fondation reconnue (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Enquête Sans domicile 2025 (dépliant de présentation)",
+      "organisme": "Insee et DREES",
+      "date_publication": "avril 2025",
+      "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-04/Depliant_presentation_EnqueteSD2025.pdf",
+      "passage": "« Début 2012, 143 000 personnes sans domicile fréquentaient des services d'hébergement ou de distribution de repas » en France métropolitaine ; parmi les adultes francophones sans domicile, environ 10 % étaient à la rue (sans-abri). L'enquête individus a eu lieu au printemps 2025, menée par l'Insee et la DREES.",
+      "pertinence": "Document officiel de présentation de l'enquête (PDF lu à travers un outil de lecture qui résume) ; données de 2012, anciennes.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Évolution des profils des personnes sans domicile : les résultats de l'enquête de l'Insee attendus en 2026",
+      "organisme": "AFP, publié par Weka",
+      "date_publication": "17 juin 2025",
+      "url": "https://www.weka.fr/actualite/?p=200785",
+      "passage": "L'enquête a débuté le 31 mars 2025 ; les premiers résultats sont attendus fin 2026. La précédente enquête de l'Insee, en 2012, comptait 143 000 sans-domicile, 50 % de plus qu'en 2001 ; 10 % des adultes sans domicile dormaient alors dans la rue.",
+      "pertinence": "Dépêche AFP (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Question écrite n° 42962 sur la réquisition des logements vacants et réponse du ministère du Logement",
+      "organisme": "Assemblée nationale (Journal officiel)",
+      "date_publication": "réponse du 16 février 2010",
+      "url": "https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE42962.pdf",
+      "passage": "La réquisition repose sur l'ordonnance n° 45-2394 du 11 octobre 1945 (article L. 641-1 du code de la construction et de l'habitation), dans les villes où sévit une « grave crise du logement ». Elle exige « des délais relativement longs » (recensement, travaux souvent lourds) ; « Cette procédure reste une solution très marginale » et la dernière campagne, en 2001, « n'a pas donné de résultats significatifs ».",
+      "pertinence": "Réponse ministérielle publiée au Journal officiel (PDF lu à travers un outil de lecture qui résume) ; donnée ancienne.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Réquisition des logements vacants avec attributaire (analyse juridique n° 2012-19)",
+      "organisme": "ANIL (Agence nationale pour l'information sur le logement)",
+      "date_publication": "à jour au 19 avril 2022",
+      "url": "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques/analyses-juridiques-2012/requisition-des-logements-vacants-avec-attributaire/",
+      "passage": "Depuis la loi du 29 juillet 1998, le préfet peut réquisitionner des locaux appartenant à des personnes morales, « vacants depuis plus de 12 mois », dans les communes où l'offre et la demande de logements sont très déséquilibrées, après avis du maire ; le propriétaire peut mettre fin à la vacance ou s'engager à faire les travaux. Durée : un à six ans, jusqu'à 12 ans en cas de travaux importants ; le propriétaire reçoit une indemnité. Un régime de droit commun (ordonnances de 1945 et 1958) existe en parallèle.",
+      "pertinence": "Analyse juridique d'un organisme public d'information (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Logements vacants : les procédures de réquisition progressent",
+      "organisme": "Batiweb (presse spécialisée du bâtiment)",
+      "date_publication": "29 avril 2013",
+      "url": "https://www.batiweb.com/actualites/legislation-et-reglements/logements-vacants-les-procedures-de-requisition-progressent-29-04-2013-22166.html",
+      "passage": "Bilan d'étape des procédures lancées fin 2012 à l'initiative de la ministre du Logement Cécile Duflot. En Île-de-France, fin mars 2013, 5 048 logements examinés : 228 démolis, 240 étaient des commerces ou bureaux, 389 jugés impropres à l'habitation, 3 784 (75 %) reloués ou en passe de l'être, 412 (8 %) relevant de la réquisition. Plus de 24 000 logements potentiellement vacants repérés au niveau national.",
+      "pertinence": "Article de presse spécialisée (lu à travers un outil de lecture qui résume) ; données anciennes.",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-09",
+  "a_actualiser_le": "2027-03-31",
+  "raison_actualisation": "Publication des résultats de l'enquête Sans domicile 2025 de l'Insee et de la DREES, et rapport 2027 de la Fondation pour le logement des défavorisés.",
+  "objections_legitimes": [
+    "Il y a bien plus de logements vacants que de personnes sans domicile en France.",
+    "Le nombre de personnes sans domicile a fortement augmenté depuis 2012 selon les associations.",
+    "Les outils actuels contre la vacance sont jugés insuffisants par le ministère lui-même."
+  ],
+  "publics": {
+    "convaincus": "Tu peux trouver l'idée excessive, mais regarde les chiffres officiels : environ 3 millions de logements vides selon l'Insee, et près de 300 000 vides depuis plus de deux ans dans les villes où on manque de logements. La loi de réquisition a été écrite en 1945, sous de Gaulle, avec indemnité pour le propriétaire. Ce n'est pas du vol, c'est une règle républicaine pour les temps de crise.",
+    "indecis": "C'est vrai qu'il y a beaucoup plus de logements vides que de sans-abri, mais beaucoup sont loin des besoins ou en mauvais état : la réquisition seule ne suffira pas. Elle a surtout servi à pousser des propriétaires à relouer. Pour sortir les gens de la rue, il faut aussi construire des logements sociaux et ouvrir des places d'hébergement."
+  },
+  "lecture": {
+    "valeurs": [
+      "dignite",
+      "vulnerables",
+      "solidarite"
+    ],
+    "mecanismes": "Des logements restent vides par spéculation, par succession bloquée ou parce qu’ils sont loin des emplois, pendant que la construction sociale et les places d’hébergement ne suivent pas les besoins.",
+    "consequences": "Des familles, des enfants et des travailleurs pauvres vivent à la rue, à l’hôtel ou chez des tiers, avec des effets durables sur leur santé, leur scolarité et leur emploi.",
+    "democratie": "Le droit au logement est un objectif reconnu par la loi : laisser des logements vides à côté de personnes sans abri interroge la capacité de l’État à faire respecter ce droit.",
+    "propositions": [
+      "Appliquer réellement la loi de réquisition aux logements durablement vides des grands propriétaires dans les villes en crise.",
+      "Renforcer la taxation de la vacance et accompagner les petits propriétaires pour rénover et relouer.",
+      "Construire massivement des logements sociaux et ouvrir des places d’hébergement dignes."
+    ],
+    "defavorables": [
+      {
+        "fait": "La plupart des logements vides depuis longtemps se trouvent dans des territoires où la demande est faible, et la réquisition a toujours été marginale.",
+        "integration": "La réquisition est un levier de pression utile, mais elle doit s’ajouter à la construction et à l’hébergement : c’est une politique d’ensemble qu’il faut défendre, pas un slogan."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "logements_vides_q0912",
+      "label": "Logements vides et sans-abri"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "vacance des logements",
+    "loger",
+    "se loger",
+    "hlm",
+    "logement social",
+    "appart",
+    "immobilier",
+    "sdf",
+    "taxer",
+    "isf",
+    "tva",
+    "pauvrete"
+  ],
+  "concepts": [
+    "logements_vides",
+    "logement",
+    "fiscalite",
+    "pauvrete",
+    "sdf_migrants"
+  ]
+}

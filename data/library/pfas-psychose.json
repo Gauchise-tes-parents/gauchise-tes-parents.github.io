@@ -1,0 +1,230 @@
+{
+  "id": "pfas-psychose",
+  "type": "idee_recue",
+  "affirmation": "Les PFAS, c'est une psychose montée par les écologistes.",
+  "volet": "ecologie",
+  "sous_theme": "Industrie",
+  "rubriques": [],
+  "mots_cles": [
+    "pfas psychose",
+    "polluants eternels",
+    "pfas ecologistes exagerent",
+    "tfa eau du robinet",
+    "pfoa cancerogene circ",
+    "pfas eau potable anses",
+    "loi pfas 2025",
+    "forever pollution project",
+    "pfas dans le sang",
+    "acide trifluoroacetique"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Contredit. La pollution aux PFAS est mesurée par des organismes publics, pas inventée par des militants : l'Anses trouve du TFA dans 92 % des échantillons d'eau brute testés, Santé publique France a quantifié deux PFAS chez 100 % des personnes testées, et le CIRC (OMS) classe le PFOA comme cancérogène pour l'homme. Il ne faut pas pour autant céder à la panique : la plupart des prélèvements restent sous les limites réglementaires, et le risque dépend des molécules et des doses.",
+  "contexte": "Les « polluants éternels » (PFAS) font l'objet de campagnes de mesure, d'enquêtes de presse et d'une loi votée en février 2025 à l'initiative d'un député écologiste. Une partie de la droite et de l'extrême droite, ainsi que certains industriels, dénoncent une « psychose » ou une « écologie punitive » qui menacerait l'industrie.",
+  "explication": "On regarde ce que disent les agences publiques (Anses, Santé publique France, CIRC, Agence européenne pour l'environnement), ce que contient la loi de 2025, et on distingue le danger (ce qu'une substance peut faire) du risque (ce qu'elle fait aux doses réellement mesurées).",
+  "faits": [
+    {
+      "fait": "Selon la campagne nationale de l'Anses (2023-2025), portant sur plus de 600 échantillons d'eau brute et autant d'eau distribuée, le TFA, le plus petit des PFAS, est présent dans 92 % des échantillons d'eau brute, avec une concentration médiane de 780 ng/L dans l'eau distribuée.",
+      "periode": "2023-2025",
+      "perimetre": "France (environ 20 % de l'eau potable)",
+      "explication": "La présence des PFAS dans l'eau est mesurée par une agence publique, pas affirmée par des militants.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "92 %"
+    },
+    {
+      "fait": "Selon le CIRC (agence cancer de l'OMS), le PFOA est classé depuis novembre 2023 « cancérogène pour l'homme » (Groupe 1), et le PFOS « peut-être cancérogène » (Groupe 2B).",
+      "periode": "2023",
+      "perimetre": "Monde",
+      "explication": "Le danger de certains PFAS est reconnu au plus haut niveau scientifique international.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "Groupe 1"
+    },
+    {
+      "fait": "Selon Santé publique France, le PFOA et le PFOS ont été quantifiés chez 100 % des enfants et des adultes testés dans l'étude Esteban (2014-2016) ; la toxicité suspectée porte sur le cancer, la perturbation endocrinienne, l'immunité, le cholestérol ou la thyroïde.",
+      "periode": "2014-2016",
+      "perimetre": "France",
+      "explication": "Toute la population est exposée : ce n'est pas une inquiétude de quelques riverains.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "100 %"
+    },
+    {
+      "fait": "Selon l'Agence européenne pour l'environnement, il existe plus de 4 700 PFAS, extrêmement persistants, et les coûts pour la société liés à la santé et à la dépollution se chiffrent en dizaines de milliards d'euros par an en Europe.",
+      "periode": "2019",
+      "perimetre": "Europe",
+      "explication": "Ne rien faire coûte cher aussi : la dépollution et les soins sont payés par la collectivité, pas par les pollueurs.",
+      "source": 3,
+      "fiabilite": "estimation",
+      "chiffre": "dizaines de milliards €/an"
+    },
+    {
+      "fait": "Selon l'enquête Forever Pollution Project, menée par 17 médias dont Le Monde, environ 17 000 sites sont contaminés en Europe, dont plus de 2 100 à des niveaux jugés dangereux pour la santé ; cinq des vingt usines de production de PFAS localisées sont en France.",
+      "periode": "2003-2023",
+      "perimetre": "Europe",
+      "explication": "La pollution est concentrée autour de sites industriels identifiables : c'est une question de responsabilité des producteurs.",
+      "source": 4,
+      "fiabilite": "estimation",
+      "chiffre": "17 000 sites"
+    },
+    {
+      "fait": "La loi du 27 février 2025 interdit les PFAS dans les cosmétiques, les farts de ski et les textiles d'habillement dès 2026, puis dans tous les textiles en 2030, et crée une redevance de 100 euros par cent grammes de PFAS rejetés dans l'eau.",
+      "periode": "2025-2030",
+      "perimetre": "France",
+      "explication": "Le Parlement a légiféré : ce n'est pas une lubie militante mais un problème reconnu par la loi, même si le texte a été affaibli.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "100 € / 100 g"
+    },
+    {
+      "fait": "Fait défavorable : selon l'Anses, seule une faible proportion des prélèvements dépasse la limite de qualité de 100 ng/L pour la somme de 20 PFAS ; et le CIRC rappelle que son classement « n'indique pas le niveau de risque » lié à une exposition donnée.",
+      "periode": "2023-2025",
+      "perimetre": "France",
+      "explication": "L'eau du robinet reste dans la grande majorité des cas conforme aux normes, et chaque PFAS n'a pas la même toxicité : il faut éviter les discours de panique comme ceux de déni.",
+      "source": 0,
+      "fiabilite": "etabli"
+    }
+  ],
+  "argumentaires": {
+    "court": "Ce n'est pas une psychose : l'Anses trouve du TFA dans 92 % des échantillons d'eau brute testés, Santé publique France a retrouvé deux PFAS dans le sang de 100 % des personnes testées, et l'OMS classe le PFOA cancérogène. Pour autant, la plupart des eaux restent sous les seuils réglementaires. Le vrai sujet, c'est d'arrêter la pollution à la source.",
+    "moyen": "Les PFAS, ou « polluants éternels », sont des milliers de substances chimiques très persistantes, utilisées dans les poêles, les textiles imperméables ou les mousses anti-incendie. Leur présence n'est pas une rumeur : l'Anses a mesuré du TFA dans 92 % des échantillons d'eau brute de sa campagne nationale, Santé publique France a quantifié le PFOA et le PFOS chez 100 % des enfants et adultes testés, et le CIRC (OMS) a classé le PFOA « cancérogène pour l'homme » en 2023.\n\nIl ne faut pas tomber pour autant dans la panique : selon l'Anses, seule une faible proportion des prélèvements dépasse la limite de qualité de l'eau, et le danger d'une molécule ne dit pas le risque à une dose donnée. Mais l'Agence européenne pour l'environnement chiffre les coûts sanitaires et de dépollution en dizaines de milliards d'euros par an. C'est pourquoi la loi de février 2025 commence à interdire certains usages et à faire payer les pollueurs.",
+    "detaille": "Les PFAS sont une famille de plus de 4 700 substances chimiques fabriquées par l'industrie, selon l'Agence européenne pour l'environnement. On les appelle « polluants éternels » parce qu'elles se dégradent extrêmement lentement : elles s'accumulent dans l'eau, les sols et les corps.\n\nLes mesures viennent d'organismes publics. La campagne nationale de l'Anses (2023-2025), sur plus de 600 échantillons d'eau brute et autant d'eau distribuée, a trouvé du TFA, le plus petit des PFAS, dans 92 % des échantillons d'eau brute, avec une médiane de 780 ng/L dans l'eau distribuée. Santé publique France, dans l'étude Esteban (2014-2016), a quantifié le PFOA et le PFOS chez 100 % des enfants et des adultes testés.\n\nLes effets sont pris au sérieux par la science. En 2023, le CIRC, l'agence de l'OMS sur le cancer, a classé le PFOA « cancérogène pour l'homme » et le PFOS « peut-être cancérogène ». Santé publique France cite aussi des effets suspectés sur les hormones, l'immunité, le cholestérol ou la thyroïde. L'enquête Forever Pollution Project, menée par 17 médias européens, a recensé environ 17 000 sites contaminés en Europe, souvent autour d'usines : cinq des vingt sites de production localisés sont en France.\n\nIl faut pourtant garder la tête froide. Selon l'Anses, seule une faible proportion des prélèvements dépasse la limite réglementaire de 100 ng/L pour la somme de 20 PFAS. Et le CIRC le rappelle : son classement indique un danger, pas le niveau de risque à une exposition donnée. Les effets dépendent des molécules et des doses, et beaucoup restent mal connus.\n\nLa conclusion n'est donc ni la panique ni le déni, mais la prévention. La loi du 27 février 2025 interdit les PFAS dans les cosmétiques, les farts et les vêtements dès 2026, et crée une redevance pour les industriels qui en rejettent. Selon l'Agence européenne pour l'environnement, les coûts de l'inaction se comptent en dizaines de milliards d'euros par an : c'est aux pollueurs, pas aux habitants, de les payer.",
+    "empathie": "On comprend la lassitude face aux alertes à répétition, et la peur qu'on interdise des produits ou ferme des usines sans raison. Personne n'a envie de vivre dans l'angoisse de son verre d'eau."
+  },
+  "contre_arguments": [
+    {
+      "objection": "C'est une invention des écologistes pour casser l'industrie.",
+      "reponse": "Les mesures viennent de l'Anses, de Santé publique France et du CIRC (OMS), des organismes publics et scientifiques, pas de partis politiques."
+    },
+    {
+      "objection": "Si c'était dangereux, l'eau serait interdite.",
+      "reponse": "La plupart des prélèvements sont sous la limite réglementaire, c'est vrai. Mais ces substances s'accumulent et ne disparaissent pas : la prévention coûte moins cher que la dépollution."
+    },
+    {
+      "objection": "On en a toujours eu, on n'en est pas morts.",
+      "reponse": "Le CIRC classe le PFOA cancérogène pour l'homme depuis 2023, et Santé publique France en a retrouvé chez toutes les personnes testées. L'absence d'effet visible immédiat ne prouve pas l'absence d'effet."
+    }
+  ],
+  "questions": [
+    "Qui devrait payer la dépollution de l'eau : les habitants par leur facture, ou les industriels qui ont rejeté ces substances ?",
+    "Savais-tu que deux PFAS ont été retrouvés dans le sang de toutes les personnes testées par Santé publique France ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Les pages de l'Anses et de Vie publique n'ont pas pu être ouvertes (vérification anti-robot ou erreur) : les résultats de l'Anses et le contenu de la loi sont cités d'après des articles de la Banque des Territoires.",
+    "Les données de Santé publique France datent de 2014-2016 et la brève de l'Agence européenne pour l'environnement de 2019 : elles sont anciennes.",
+    "Le pourcentage exact de prélèvements dépassant la limite de qualité n'a pas été lu ; seule la formule « faible proportion » est reprise.",
+    "Le Forever Pollution Project est une enquête journalistique, pas une étude officielle."
+  ],
+  "sources": [
+    {
+      "titre": "Le TFA, « polluant éternel », présent presque partout dans l'eau en France (résultats de la campagne nationale de l'Anses)",
+      "organisme": "Banque des Territoires (Localtis), d'après l'Anses",
+      "date_publication": "3 décembre 2025",
+      "url": "https://www.banquedesterritoires.fr/le-tfa-polluant-eternel-present-presque-partout-dans-leau-en-france",
+      "passage": "Campagne nationale de l'Anses (2023-2025) : plus de 600 échantillons d'eau brute et autant d'eau distribuée, soit environ 20 % de l'eau potable en France. Le TFA (acide trifluoroacétique) est présent « dans 92% des échantillons d'eau brute », avec une concentration médiane de 780 ng/L dans l'eau distribuée, qui « varie fortement d'un échantillon à l'autre ». Sur 35 PFAS recherchés, 20 sont détectés dans au moins un prélèvement d'eau brute et 19 dans l'eau distribuée. La directive fixe une limite de qualité de 100 ng/L pour la somme de 20 PFAS : « Seule une faible proportion des prélèvements dépasse cette valeur. »",
+      "pertinence": "Article de presse spécialisée des collectivités résumant la publication de l'Anses (la page de l'Anses n'a pas pu être ouverte : vérification anti-robot) ; lu à travers un outil de lecture qui résume.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Les Monographies du CIRC évaluent la cancérogénicité de l'APFO et du SPFO (questions-réponses, volume 135)",
+      "organisme": "Centre international de recherche sur le cancer (CIRC, OMS)",
+      "date_publication": "1er décembre 2023",
+      "url": "https://www.iarc.who.int/wp-content/uploads/2023/11/QA_Mono135_Fr.pdf",
+      "passage": "L'APFO (PFOA) est classé dans le Groupe 1, « cancérogène pour l'homme », et le SPFO (PFOS) dans le Groupe 2B, « peut-être cancérogène pour l'homme » (réunion de Lyon, 7-14 novembre 2023). Pour l'APFO : indications « limitées » chez l'homme (carcinome rénal, cancer du testicule), « suffisantes » chez l'animal, indications mécanistiques « fortes ». Exposition de la population générale surtout par l'alimentation et l'eau potable ; sur les sites contaminés, « l'eau potable constitue la principale source d'exposition ». Le CIRC précise que « la classification n'indique pas le niveau de risque de cancer associé à l'exposition ».",
+      "pertinence": "Document officiel de l'agence cancer de l'OMS (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Exposure of the French population to perfluorinated compounds: National Biomonitoring Program, Esteban 2014–2016",
+      "organisme": "Santé publique France",
+      "date_publication": "3 septembre 2019 (mis à jour le 22 janvier 2020)",
+      "url": "https://www.santepubliquefrance.fr/en/exposition-a-des-substances-chimiques/perturbateurs-endocriniens/reportsummary/exposure-french-population-perfluorinated-compounds-national-biomonitoring-program-esteban-2014-2016",
+      "passage": "Dans le sérum de 249 enfants et 744 adultes (prélèvements d'avril 2014 à mars 2016), le PFOA et le PFOS ont été « quantified at 100% in both children and adults ». Sept des 17 composés perfluorés recherchés sont quantifiés chez plus de 40 % des adultes. Toxicité suspectée : « carcinogenicity, endocrine disruption, immunotoxicity, effects on lipid metabolism or thyroid function ». L'exposition varie notamment avec la consommation de poisson et de fruits de mer.",
+      "pertinence": "Synthèse officielle de l'étude nationale de biosurveillance (lue à travers un outil de lecture qui résume) ; données de 2014-2016.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "PFAS pollution is widespread in Europe (brève)",
+      "organisme": "Agence européenne pour l'environnement (AEE)",
+      "date_publication": "12 décembre 2019",
+      "url": "https://www.eea.europa.eu/highlights/pfas-pollution-is-widespread-in",
+      "passage": "« Currently more than 4 700 different PFAS exist », des substances « extremely persistent and man-made », dont beaucoup « are known to be toxic ». Les coûts pour la société liés à la santé et à la dépollution sont estimés à « tens of billions of EUR annually » en Europe. Expositions : eau potable, alimentation et emballages, poussière, cosmétiques, textiles traités ; « Human biomonitoring has also detected a range of PFAS in the blood of European citizens ».",
+      "pertinence": "Publication de l'agence de l'Union européenne (lue à travers un outil de lecture qui résume) ; données de 2019.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Près de 17 000 sites contaminés aux polluants éternels PFAS en Europe, selon une enquête",
+      "organisme": "Maire-info (dépêche AFP sur le Forever Pollution Project)",
+      "date_publication": "23 février 2023",
+      "url": "https://www.maire-info.com/sante-publique/pres-de-17-000-sites-contamines-aux-polluants-eternels-pfas-en-europe-selon-une-enquete-art26-27240",
+      "passage": "Selon l'enquête Forever Pollution Project (17 médias dont Le Monde), environ 17 000 sites sont contaminés en Europe, dont plus de 2 100 « hotspots » à des niveaux jugés dangereux pour la santé (au-delà de 100 nanogrammes par litre) ; 21 500 sites sont « présumés contaminés ». Vingt usines de production de PFAS ont été localisées, dont cinq en France. Données issues de « milliers de prélèvements environnementaux » collectés de 2003 à 2023.",
+      "pertinence": "Dépêche AFP reprise par le quotidien des maires (lue à travers un outil de lecture qui résume) ; enquête journalistique, pas une étude officielle.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Polluants éternels : la loi visant à restreindre leurs usages industriels est promulguée",
+      "organisme": "Banque des Territoires (Localtis)",
+      "date_publication": "février 2025",
+      "url": "https://www.banquedesterritoires.fr/polluants-eternels-la-loi-visant-restreindre-leurs-usages-industriels-est-promulguee",
+      "passage": "La loi n° 2025-188 du 27 février 2025, adoptée définitivement par l'Assemblée nationale le 20 février, permet d'interdire la fabrication, l'importation et l'exportation de produits contenant des PFAS : cosmétiques, farts de ski et textiles d'habillement dès 2026, tous les textiles dès 2030 (exceptions par décret, dont textiles « nécessaires à des utilisations essentielles »). Les industriels paieront une redevance sur les PFAS rejetés dans l'eau, de 100 euros par cent grammes (principe « pollueur-payeur »). Le contrôle sanitaire de l'eau intègre une liste de PFAS. Le texte, issu d'une proposition du député écologiste Nicolas Thierry, a été « fortement amoindri » ; « de nombreux points restent donc à définir ».",
+      "pertinence": "Article de presse spécialisée des collectivités (lu à travers un outil de lecture qui résume) ; la page Vie publique sur la loi n'a pas pu être ouverte.",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-09",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Entrée en vigueur des interdictions de la loi PFAS et nouveaux résultats du contrôle sanitaire de l'eau .",
+  "objections_legitimes": [
+    "Les annonces alarmistes peuvent faire peur sans donner de repères sur les doses.",
+    "La plupart des eaux du robinet restent conformes aux limites réglementaires.",
+    "Les emplois industriels concernés par les restrictions méritent d'être protégés par une transition organisée."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison sur un point : la plupart des eaux restent sous les seuils, et il ne faut pas paniquer. Mais ce ne sont pas des militants qui mesurent les PFAS : c'est l'Anses, Santé publique France et l'OMS, qui classe le PFOA cancérogène. Défendre les gens, c'est demander aux industriels pollueurs de payer, pas faire comme si le problème n'existait pas.",
+    "indecis": "Ton inquiétude est légitime, et la prudence aussi face aux titres alarmistes. Les repères fiables : l'Anses trouve des PFAS presque partout, mais la plupart des prélèvements restent sous les limites ; le PFOA est reconnu cancérogène ; et une loi de 2025 commence à interdire certains usages. Le bon réflexe est de suivre les résultats publiés par ton agence régionale de santé et de soutenir l'arrêt de la pollution à la source."
+  },
+  "lecture": {
+    "valeurs": [
+      "vulnerables",
+      "services_publics",
+      "democratie"
+    ],
+    "mecanismes": "Parler de psychose permet aux industriels de repousser les restrictions et de laisser la collectivité payer la dépollution de l’eau et les soins, alors que la pollution est mesurée par des agences publiques.",
+    "consequences": "Les riverains des sites industriels et les ménages qui paient l’eau supportent le coût d’une pollution persistante dont ils ne sont pas responsables.",
+    "democratie": "La loi sur les polluants éternels montre que le Parlement peut imposer le principe pollueur-payeur, à condition que l’expertise publique soit indépendante et que ses résultats soient rendus publics.",
+    "propositions": [
+      "Faire payer aux industriels responsables le coût complet de la dépollution de l’eau.",
+      "Étendre rapidement les interdictions aux usages non essentiels des polluants éternels.",
+      "Renforcer les moyens des agences sanitaires et publier les résultats commune par commune."
+    ],
+    "defavorables": [
+      {
+        "fait": "La plupart des prélèvements d’eau restent sous les limites réglementaires, et chaque substance n’a pas la même toxicité.",
+        "integration": "Il faut refuser à la fois la panique et le déni : la prévention se justifie par la persistance de ces substances, pas par un danger immédiat dans chaque verre d’eau."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "pfas_q0912",
+      "label": "PFAS (polluants éternels)"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "nucleaire"
+  ],
+  "concepts": [
+    "pfas",
+    "ecologie"
+  ]
+}

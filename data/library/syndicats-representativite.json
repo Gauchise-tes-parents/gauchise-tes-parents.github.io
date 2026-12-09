@@ -1,0 +1,246 @@
+{
+  "id": "syndicats-representativite",
+  "type": "idee_recue",
+  "affirmation": "Les syndicats ne représentent personne : à peine 10 % des salariés sont syndiqués.",
+  "volet": "droits",
+  "sous_theme": "Droits des travailleurs",
+  "rubriques": [],
+  "mots_cles": [
+    "syndicats ne representent personne",
+    "taux de syndicalisation france",
+    "10 % de syndiques",
+    "representativite syndicale",
+    "audience syndicale 2025",
+    "elections professionnelles participation",
+    "couverture conventions collectives",
+    "syndicats sans adherents",
+    "legitimite des syndicats",
+    "cfdt cgt resultats audience"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. Le chiffre est exact : environ 10 % des salariés sont adhérents d'un syndicat (10,3 % en 2019 selon la Dares). Mais en France, la représentativité ne repose pas sur l'adhésion : elle se mesure par le vote. 5,2 millions de salariés ont voté lors du dernier cycle d'élections professionnelles, et les accords négociés par les syndicats couvrent environ 98 % des salariés. Le recul de l'adhésion et de la participation est réel, mais « personne » est faux.",
+  "contexte": "À chaque mobilisation sociale, l'idée revient que les syndicats seraient illégitimes parce que peu de salariés y adhèrent. Elle sert à contester leur place dans les négociations sur les salaires, les retraites ou le droit du travail.",
+  "explication": "On compare le taux d'adhésion (Dares) à ce qui fonde réellement la représentativité en droit français : les élections professionnelles, mesurées par le ministère du Travail, et la couverture des accords collectifs, mesurée par l'OCDE.",
+  "faits": [
+    {
+      "fait": "Fait défavorable : selon la Dares, 10,3 % des salariés étaient syndiqués en 2019 (dernier chiffre disponible), 18,4 % dans la fonction publique et 7,8 % dans le privé, contre 16,6 % en 1980.",
+      "periode": "1980-2019",
+      "perimetre": "France",
+      "explication": "Le taux d'adhésion est réellement faible et a fortement baissé : c'est une fragilité du syndicalisme français.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "10,3 %"
+    },
+    {
+      "fait": "Lors du cycle électoral 2021-2024, 5 235 632 salariés ont voté aux élections professionnelles prises en compte pour la représentativité, soit une participation de 36,63 % ; la CFDT a obtenu 26,64 % des suffrages, la CGT 22,17 %, FO 14,90 %, la CFE-CGC 12,94 % et la CFTC 9,61 %.",
+      "periode": "2021-2024",
+      "perimetre": "France (secteur privé)",
+      "explication": "Plus de cinq millions de salariés ont choisi un syndicat par leur vote : c'est ce vote, pas l'adhésion, qui fonde la représentativité.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "5,2 millions de votants"
+    },
+    {
+      "fait": "Pour être représentatif dans une entreprise, un syndicat doit notamment avoir obtenu au moins 10 % des suffrages exprimés au premier tour des élections du comité social et économique.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "La loi fait dépendre le poids des syndicats d'une élection où votent tous les salariés, adhérents ou non.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "10 %"
+    },
+    {
+      "fait": "Selon l'OCDE et AIAS, repris par Eurofound, 98 % des salariés français sont couverts par une convention collective, notamment grâce à l'extension des accords de branche à tout un secteur.",
+      "periode": "2018",
+      "perimetre": "France",
+      "explication": "Les accords signés par les syndicats (salaires minimaux de branche, primes, congés) s'appliquent à presque tous les salariés, syndiqués ou non.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "98 %"
+    },
+    {
+      "fait": "Selon la direction générale du Trésor, le poids des syndicats dépend des résultats électoraux et non du nombre d'adhérents, et adhérer apporte peu d'avantages propres, puisque les accords bénéficient à tous ; la faible adhésion ne signifie pas une absence sur le terrain.",
+      "periode": "2014",
+      "perimetre": "France",
+      "explication": "C'est le paradoxe français : peu d'adhérents parce que les acquis profitent à tous, y compris à ceux qui ne cotisent pas.",
+      "source": 3,
+      "fiabilite": "interpretation"
+    },
+    {
+      "fait": "Selon l'OCDE, la syndicalisation moyenne est passée de 30 % en 1985 à 15 % en 2023-2024 ; dans le privé, la France (7,8 %) est proche de la moyenne de l'OCDE (10,1 %).",
+      "periode": "1985-2024",
+      "perimetre": "Pays de l'OCDE",
+      "explication": "Le recul de l'adhésion est général dans les pays riches ; la France n'est pas une exception dans le privé.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "15 %"
+    },
+    {
+      "fait": "Selon une note de l'Institut des politiques publiques, la syndicalisation française atteignait « presque 40 % » dans les années 1970, comparable aux voisins européens, avant d'être divisée par plus de trois pendant les années 1980.",
+      "periode": "1970-1990",
+      "perimetre": "France",
+      "explication": "La faiblesse actuelle n'est pas une fatalité culturelle : elle date de l'effondrement des années 1980, avec la désindustrialisation et le chômage de masse.",
+      "source": 4,
+      "fiabilite": "estimation",
+      "chiffre": "presque 40 %"
+    },
+    {
+      "fait": "Fait défavorable : la participation aux élections professionnelles baisse : 42,8 % en 2017 et 36,63 % lors de la mesure de 2025 pour le privé ; 52,8 % en 2014 et 43,7 % en 2022 dans la fonction publique ; 5,44 % seulement dans les très petites entreprises en 2021.",
+      "periode": "2014-2025",
+      "perimetre": "France",
+      "explication": "La légitimité électorale des syndicats s'érode aussi, surtout dans les petites entreprises où ils sont peu présents : c'est un défi pour eux, pas une preuve qu'ils ne représentent personne.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "36,63 %"
+    }
+  ],
+  "argumentaires": {
+    "court": "Le chiffre est exact, la conclusion est fausse. Environ 10 % des salariés adhèrent à un syndicat, mais en France la représentativité se mesure par le vote : 5,2 millions de salariés ont voté lors du dernier cycle d'élections professionnelles. Et les accords signés par les syndicats couvrent environ 98 % des salariés.",
+    "moyen": "Selon la Dares, 10,3 % des salariés étaient syndiqués en 2019 : 18,4 % dans la fonction publique, 7,8 % dans le privé. C'est peu, et beaucoup moins qu'en 1980. Mais le droit français ne mesure pas la représentativité au nombre d'adhérents : un syndicat doit obtenir au moins 10 % des voix aux élections du CSE, où tous les salariés votent. Lors du dernier cycle, 5,2 millions de salariés ont voté, et la CFDT et la CGT ont obtenu respectivement 26,6 % et 22,2 % des suffrages.\n\nSurtout, les accords négociés par les syndicats s'appliquent à presque tout le monde : selon l'OCDE, 98 % des salariés sont couverts par une convention collective. C'est justement pour cela que peu de salariés adhèrent : les acquis profitent à tous. Le recul de l'adhésion et de la participation (36,6 % en 2025) est un vrai problème, mais dire que les syndicats ne représentent « personne » est faux.",
+    "detaille": "Le chiffre de 10 % est juste. Selon la Dares, 10,3 % des salariés étaient adhérents d'un syndicat en 2019, dernier chiffre disponible : 18,4 % dans la fonction publique et 7,8 % dans le privé. C'est bien moins qu'en 1980 (16,6 %), et une note de l'Institut des politiques publiques estime même que la syndicalisation approchait 40 % dans les années 1970, avant de s'effondrer pendant les années 1980.\n\nMais en France, ce n'est pas l'adhésion qui fait la représentativité. Depuis la loi de 2008, un syndicat doit, pour être représentatif dans une entreprise, obtenir au moins 10 % des voix au premier tour des élections du comité social et économique, où votent tous les salariés, syndiqués ou non. Au niveau national, le ministère du Travail additionne ces élections : lors du cycle 2021-2024, 5 235 632 salariés ont voté, et la CFDT (26,6 %), la CGT (22,2 %), FO (14,9 %), la CFE-CGC (12,9 %) et la CFTC (9,6 %) ont été reconnues représentatives.\n\nLes syndicats négocient en outre pour tout le monde. Grâce à l'extension des accords de branche, environ 98 % des salariés sont couverts par une convention collective selon l'OCDE, l'un des taux les plus élevés au monde. Minima salariaux de branche, primes, congés : les avancées obtenues profitent aussi aux non-syndiqués. La direction générale du Trésor y voyait dès 2014 l'explication du paradoxe français : adhérer apporte peu d'avantages propres, puisque tout le monde en bénéficie.\n\nIl ne faut pas pour autant nier les difficultés. La participation aux élections professionnelles recule : 36,6 % pour la mesure de 2025, contre 42,8 % en 2017 ; 43,7 % dans la fonction publique en 2022, contre 52,8 % en 2014 ; à peine 5,4 % dans les très petites entreprises. Le recul de l'adhésion touche d'ailleurs tous les pays riches : la moyenne de l'OCDE est passée de 30 % à 15 % en quarante ans. Renforcer les syndicats, c'est d'abord renforcer la présence syndicale dans les petites entreprises et la protection des militants, pas contester la légitimité de ceux qui, élus par des millions de salariés, négocient pour tous.",
+    "empathie": "Beaucoup de salariés n'ont jamais vu de syndicat dans leur entreprise, surtout dans les petites structures. Il est compréhensible de se demander au nom de qui parlent des organisations qui comptent peu d'adhérents."
+  },
+  "contre_arguments": [
+    {
+      "objection": "10 % de syndiqués, c'est la preuve qu'ils ne représentent personne.",
+      "reponse": "La représentativité se mesure au vote : 5,2 millions de salariés ont voté lors du dernier cycle. On ne dit pas qu'un député ne représente personne parce que peu d'électeurs sont adhérents de son parti."
+    },
+    {
+      "objection": "Les syndicats ne défendent que leurs adhérents.",
+      "reponse": "C'est l'inverse : les accords qu'ils signent s'appliquent à environ 98 % des salariés selon l'OCDE, syndiqués ou non."
+    },
+    {
+      "objection": "Les salariés ne votent même plus aux élections professionnelles.",
+      "reponse": "La participation baisse, c'est vrai (36,6 % en 2025), et c'est un défi pour les syndicats ; mais plus de cinq millions de salariés ont voté, et aucune autre organisation ne peut se prévaloir d'un tel mandat dans les entreprises."
+    }
+  ],
+  "questions": [
+    "Sais-tu quelle convention collective fixe ton salaire minimum, tes primes ou tes congés, et qui l'a négociée ?",
+    "Si les syndicats ne représentaient personne, pourquoi plus de cinq millions de salariés voteraient-ils pour eux ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Le dernier taux de syndicalisation de la Dares date de 2019 ; les publications de la Dares n'ont pas pu être ouvertes directement (page de vérification) et ont été lues à travers un article d'Acteurs publics qui compile ses chiffres.",
+    "Le taux de couverture conventionnelle de 98 % date de 2018 (OCDE et AIAS), et la note du Trésor de 2014 repose sur des données de 2008-2010.",
+    "L'article d'Acteurs publics donne aussi, pour 2025, une participation de 27,6 % rapportée à l'ensemble des salariés ; ce chiffre, calculé sur une autre base que le taux officiel de 36,63 %, n'a pas pu être vérifié.",
+    "Aucune source ouverte ici ne mesure la présence d'un syndicat sur le lieu de travail des salariés : cet indicateur n'est pas chiffré dans la fiche."
+  ],
+  "sources": [
+    {
+      "titre": "Élections professionnelles en France : le privé vote plus mais la fonction publique se syndique davantage",
+      "organisme": "Acteurs publics (Marie Malaterre, d'après les données de la Dares, de la DGAFP, de la DGT et de l'OCDE compilées par l'historien Laurent Frajerman)",
+      "date_publication": "16 novembre 2026",
+      "url": "https://acteurspublics.fr/articles/elections-professionnelles-en-france-le-prive-vote-plus-mais-la-fonction-publique-se-syndique-davantage/",
+      "passage": "Taux de syndicalisation (Dares) : 16,6 % en 1980, 9,8 % en 1990, environ 10,5 à 11 % de 1996 à 2013, 10,3 % en 2019 (dernier chiffre) ; 18,4 % dans la fonction publique et 7,8 % dans le privé en 2019. Participation aux élections de la fonction publique : 52,8 % (2014), 49,8 % (2018), 43,7 % (2022). Élections dans les très petites entreprises : 10,38 % (2012), 7,35 % (2017), 5,44 % (2021). Participation à la mesure d'audience du privé : 42,8 % (2017). Moyenne de l'OCDE : 30 % en 1985, 15 % en 2023-2024 ; fonction publique : 18,4 % en France contre 41,3 % en moyenne dans l'OCDE ; privé : 7,8 % contre 10,1 %. Comparer les taux « exige de préciser le dénominateur ».",
+      "pertinence": "Article de presse spécialisée compilant des statistiques publiques (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Résultats du calcul de l'audience syndicale 2025, niveau national et interprofessionnel (MARS, TPE, Agriculture)",
+      "organisme": "Ministère du Travail (Haut Conseil du dialogue social)",
+      "date_publication": "12 juin 2025",
+      "url": "https://www.elections-professionnelles.travail.gouv.fr/documents/20181/172416/Mesure-NI-2025-MARS-vdef.pdf/7fdccab4-08ea-455e-8c19-9bb33e25eeb0",
+      "passage": "Cycle électoral 2021-2024 : 14 294 639 salariés inscrits, 5 235 632 votants, 4 932 210 suffrages valablement exprimés, taux de participation de 36,63 %. Audience : CFDT 26,64 %, CGT 22,17 %, CGT-FO 14,90 %, CFE-CGC 12,94 %, CFTC 9,61 % (organisations au-dessus de 8 %) ; UNSA 6,35 %, Solidaires 3,74 %.",
+      "pertinence": "Document officiel du ministère du Travail (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Working life country profile for France – Collective bargaining",
+      "organisme": "Eurofound (agence de l'Union européenne), d'après l'OCDE et AIAS",
+      "date_publication": "1er novembre 2024",
+      "url": "https://www.eurofound.europa.eu/en/countries/france/collective-bargaining",
+      "passage": "Taux de couverture des conventions collectives en France : 98 % (2018, source OCDE et AIAS, 2021) ; « Recent OECD data also estimate the share at 98% ». L'extension est très utilisée : à la demande des partenaires sociaux, le ministère du Travail étend un accord de branche à tous les salariés et employeurs du secteur ; « A vast number of national sectoral wage agreements are extended ». Fin 2021, la Dares recensait environ 265 grandes conventions de branche couvrant chacune au moins 5 000 salariés.",
+      "pertinence": "Profil pays d'une agence européenne (en anglais, lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Trésor-Éco n° 129 : La syndicalisation en France : paradoxes, enjeux et perspectives",
+      "organisme": "Direction générale du Trésor",
+      "date_publication": "13 mai 2014",
+      "url": "https://www.tresor.economie.gouv.fr/Articles/2014/05/13/tresor-eco-n-129-la-syndicalisation-en-france-paradoxes-enjeux-et-perspectives",
+      "passage": "Taux de syndicalisation de 8 % en 2010, l'un des plus faibles de l'OCDE, mais taux de couverture conventionnelle de 93 % en 2008, « parmi les plus élevés ». Les syndicats négocient pour tous les salariés d'une branche grâce à l'extension des accords ; leur poids dépend des résultats aux élections professionnelles et non du nombre d'adhérents ; adhérer apporte peu d'avantages propres. La faible adhésion ne signifie pas une absence sur le terrain : les syndicats sont « très largement présent[s] » dans les entreprises.",
+      "pertinence": "Publication d'analyse économique du ministère de l'Économie (lue à travers un outil de lecture qui résume) ; données anciennes (2008-2010).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Recompter les syndiqués (Note IPP n° 78)",
+      "organisme": "Institut des politiques publiques (C. Batut, U. Lojkine, P. Santini)",
+      "date_publication": "janvier 2022",
+      "url": "https://www.ipp.eu/wp-content/uploads/2022/01/Note_IPP_Syndicalisation.pdf",
+      "passage": "La série officielle, fondée avant 1996 sur les cotisations déclarées, situe la syndicalisation vers 20 % en 1978 ; les enquêtes la situent vers 30 %, et les auteurs estiment le taux des années 1970 à « presque 40 % », comparable aux voisins européens. Le taux a été divisé par plus de trois pendant les années 1980. Les enquêtes postérieures à 2013 donnent des taux supérieurs à 10 %, une autre formulation donne 8 %.",
+      "pertinence": "Note de recherche d'un institut associé à l'École d'économie de Paris (PDF lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Syndicat représentatif dans l'entreprise",
+      "organisme": "Justice.fr (ministère de la Justice)",
+      "date_publication": "13 février 2026",
+      "url": "https://www.justice.fr/fiche/syndicat-representatif-entreprise",
+      "passage": "Un syndicat est représentatif dans l'entreprise s'il remplit sept critères, dont l'audience : il doit avoir obtenu « au moins 10 % des suffrages exprimés lors du 1er tour » des dernières élections des titulaires au comité social et économique (CSE). Les autres critères : respect des valeurs républicaines, indépendance, transparence financière, ancienneté d'au moins deux ans, influence, effectifs d'adhérents et cotisations.",
+      "pertinence": "Fiche pratique officielle (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-09",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Nouvelle publication de la Dares sur la syndicalisation et résultats des élections professionnelles en cours.",
+  "objections_legitimes": [
+    "Le taux d'adhésion syndicale est réellement faible en France, surtout dans le privé.",
+    "La participation aux élections professionnelles recule, notamment dans les très petites entreprises.",
+    "Dans beaucoup de petites entreprises, les salariés n'ont aucun interlocuteur syndical."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison, 10 % de syndiqués, c'est peu, et c'est un vrai problème. Mais en France, un syndicat n'est pas reconnu parce qu'il a des adhérents : il doit gagner des élections où tous les salariés votent, et plus de cinq millions l'ont fait. Les accords qu'ils signent couvrent 98 % des salariés, toi compris : sans eux, qui négocierait tes minima de branche ?",
+    "indecis": "C'est vrai que peu de gens adhèrent, et que dans beaucoup de petites boîtes il n'y a personne pour représenter les salariés. Mais la loi mesure la représentativité par le vote, et les conventions collectives négociées par les syndicats s'appliquent à presque tout le monde. Le vrai sujet, c'est de renforcer leur présence là où ils manquent, pas de les déclarer illégitimes."
+  },
+  "lecture": {
+    "valeurs": [
+      "travailleurs",
+      "democratie",
+      "solidarite",
+      "repartition"
+    ],
+    "mecanismes": "L’argument confond adhésion et représentativité : en France, les syndicats tirent leur légitimité du vote de tous les salariés, et les accords qu’ils signent s’appliquent à presque tous, ce qui rend l’adhésion moins nécessaire.",
+    "consequences": "Contester la légitimité des syndicats affaiblit la négociation collective, qui fixe les minima de branche, les primes et les congés de la grande majorité des salariés.",
+    "democratie": "Les élections professionnelles sont une forme de démocratie au travail : les syndicats représentatifs sont élus, comme le sont les représentants politiques malgré la faible adhésion aux partis.",
+    "propositions": [
+      "Renforcer la présence syndicale dans les petites entreprises, où les salariés n’ont souvent aucun représentant.",
+      "Mieux protéger les militants syndicaux contre la discrimination et les sanctions.",
+      "Associer davantage les syndicats aux décisions des entreprises, par exemple au sein des conseils d’administration."
+    ],
+    "defavorables": [
+      {
+        "fait": "Le taux d’adhésion syndicale est faible et a fortement reculé depuis les années soixante-dix, et la participation aux élections professionnelles baisse.",
+        "integration": "Le syndicalisme doit reconquérir les salariés, surtout dans les petites entreprises et les métiers précaires ; c’est une raison de le renforcer, pas de le déclarer illégitime."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "syndicats_representativite_q0912",
+      "label": "Représentativité des syndicats"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "taux de syndicalisation",
+    "justice",
+    "cgt",
+    "cfdt",
+    "force ouvriere",
+    "droit de greve"
+  ],
+  "concepts": [
+    "syndicats_representativite",
+    "justice",
+    "syndicats"
+  ]
+}

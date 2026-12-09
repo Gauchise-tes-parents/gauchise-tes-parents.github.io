@@ -1,0 +1,241 @@
+{
+  "id": "terrorisme-ultradroite-existe",
+  "type": "idee_recue",
+  "affirmation": "Le terrorisme d'extrême droite n'existe pas en France : l'attentat de Trappes, c'est l'acte d'un déséquilibré.",
+  "volet": "politique",
+  "sous_theme": "Droite et extrême droite",
+  "rubriques": [],
+  "mots_cles": [
+    "terrorisme extreme droite n existe pas",
+    "attentat trappes la verriere",
+    "attentat raciste trappes desequilibre",
+    "terrorisme ultradroite france",
+    "attentats ultradroite dejoues",
+    "parquet national antiterroriste ultradroite",
+    "loup solitaire raciste",
+    "meurtre puget sur argens terrorisme",
+    "europol te-sat 2026 extreme droite",
+    "hommage national trappes"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Contredit. Le terrorisme d'extrême droite existe en France et la justice le traite comme tel : pour l'attaque raciste de Trappes et La Verrière (un mort, sept blessés le 23 octobre 2026), le suspect a été mis en examen pour assassinat « en relation avec une entreprise terroriste ». Selon Europol, la France a connu en 2025 quatre attentats d'extrême droite commis ou déjoués. La thèse du « déséquilibré » n'est pas retenue à ce stade par l'enquête.",
+  "contexte": "Après l'attaque de Trappes et La Verrière (Yvelines) du 23 octobre 2026, confiée au parquet national antiterroriste, et l'hommage national du 4 décembre 2026 aux Invalides, une partie des réseaux d'extrême droite a présenté le suspect comme un simple « déséquilibré » et nié l'existence d'un terrorisme d'extrême droite.",
+  "explication": "On s'appuie sur ce que disent le parquet antiterroriste (via l'AFP et la presse juridique), les chiffres officiels d'Europol sur 2025, la réponse du ministère de l'Intérieur sur les projets déjoués, et des sociologues spécialistes, en respectant la présomption d'innocence.",
+  "faits": [
+    {
+      "fait": "Selon l'AFP, le suspect de l'attaque du 23 octobre 2026 à Trappes et La Verrière (un mort de 26 ans et sept blessés) a été mis en examen pour « assassinat » et « tentatives d'assassinats » « en relation avec une entreprise terroriste », avec la circonstance d'un mobile raciste, ethnique, national ou religieux.",
+      "periode": "octobre 2026",
+      "perimetre": "Yvelines",
+      "explication": "La justice antiterroriste qualifie les faits de terroristes ; le suspect reste présumé innocent jusqu'à son jugement.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "1 mort, 7 blessés"
+    },
+    {
+      "fait": "Selon le parquet national antiterroriste, cité par Le Club des juristes, le suspect aurait reconnu avoir visé des personnes « de type musulman ou nord-africain » et choisi Trappes, qu'il décrit comme un « repaire d'islamistes » ; il conteste toute intention terroriste et juge son action « légitime ».",
+      "periode": "octobre 2026",
+      "perimetre": "Yvelines",
+      "explication": "Le choix des cibles selon leur origine supposée ou leur religion est au cœur de la définition d'un attentat raciste.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon l'AFP, le parquet évoque une « très grande préparation de l'action criminelle » ; le suspect dit avoir des problèmes psychologiques, mais le médecin estime que le diagnostic de schizophrénie qu'il évoque relève d'« une interprétation de l'intéressé ».",
+      "periode": "octobre 2026",
+      "perimetre": "Yvelines",
+      "explication": "Des fragilités psychologiques n'empêchent pas un acte d'être idéologique et préparé ; à ce stade, l'enquête ne retient pas une abolition du discernement.",
+      "source": 1,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon le rapport TE-SAT 2026 d'Europol, la France a connu en 2025 quatre attentats d'extrême droite (un commis, qui a fait un mort, et trois déjoués) et cinq arrestations liées à l'extrême droite.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Le terrorisme d'extrême droite figure dans les statistiques officielles européennes : ce n'est pas une invention militante.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "4 attentats"
+    },
+    {
+      "fait": "Selon Public Sénat, en juin 2025, le parquet national antiterroriste s'est saisi pour la première fois d'un crime lié à l'extrême droite, le meurtre d'un Tunisien de 35 ans à Puget-sur-Argens (Var) ; les arrestations pour terrorisme d'ultradroite étaient passées de 7 en 2019 à 29 en 2021.",
+      "periode": "2019-2025",
+      "perimetre": "France",
+      "explication": "Trappes n'est pas un cas isolé : la justice antiterroriste traite désormais ce type de crime raciste comme du terrorisme.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "29 arrestations en 2021"
+    },
+    {
+      "fait": "Selon la réponse du ministère de l'Intérieur publiée au Journal officiel le 9 avril 2024, 12 projets d'action terroriste ont été déjoués depuis 2017 dans la lutte contre l'ultradroite, dont 2 en 2023 ; Public Sénat cite ensuite le chiffre de 13 donné par Gérald Darmanin.",
+      "periode": "2017-2023",
+      "perimetre": "France",
+      "explication": "Les services de renseignement eux-mêmes considèrent l'ultradroite comme une menace terroriste réelle.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "12 projets déjoués"
+    },
+    {
+      "fait": "Fait défavorable : selon Europol, sur les 14 attentats commis ou déjoués en France en 2025, 10 étaient djihadistes ; sur 84 arrestations pour terrorisme, 64 concernaient le djihadisme et 5 l'extrême droite.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Le djihadisme reste la première menace terroriste en volume ; reconnaître le terrorisme d'extrême droite ne revient pas à le présenter comme le principal.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "10 sur 14"
+    }
+  ],
+  "argumentaires": {
+    "court": "Faux. Pour l'attaque raciste de Trappes et La Verrière (un mort, sept blessés), le suspect est mis en examen pour assassinat en relation avec une entreprise terroriste ; selon le parquet, l'action était très préparée et ciblait des personnes perçues comme musulmanes ou africaines. Europol compte quatre attentats d'extrême droite commis ou déjoués en France en 2025. Le djihadisme reste la première menace, mais l'autre existe bel et bien.",
+    "moyen": "Le 23 octobre 2026, à Trappes et La Verrière, un homme de 26 ans a été tué et sept personnes blessées. Le parquet national antiterroriste s'est saisi de l'enquête et le suspect, présumé innocent, a été mis en examen pour assassinat « en relation avec une entreprise terroriste », avec un mobile raciste. Selon le parquet, il aurait reconnu avoir ciblé des personnes « de type musulman ou nord-africain », et l'action a fait l'objet d'une « très grande préparation ». Le diagnostic psychiatrique qu'il invoque est, selon le médecin, son « interprétation ».\n\nCe n'est pas un cas isolé. En juin 2025, le PNAT s'était saisi pour la première fois d'un meurtre raciste lié à l'extrême droite, dans le Var. Le ministère de l'Intérieur comptait 12 projets d'attentat d'ultradroite déjoués entre 2017 et 2023, et Europol recense quatre attentats d'extrême droite commis ou déjoués en France en 2025. Le djihadisme reste la première menace (10 attentats sur 14 en 2025), mais nier le terrorisme d'extrême droite, c'est nier les chiffres officiels.",
+    "detaille": "Le 23 octobre 2026, une attaque par arme à feu a frappé Trappes et La Verrière, dans les Yvelines : un jeune homme de 26 ans a été tué et sept personnes ont été blessées. Le parquet national antiterroriste (PNAT) s'est saisi de l'affaire. Le 29 octobre, le suspect a été mis en examen pour assassinat et tentatives d'assassinat « en relation avec une entreprise terroriste », avec la circonstance d'un mobile raciste, ethnique, national ou religieux, et placé en détention. Il reste présumé innocent.\n\nSelon le parquet, il aurait reconnu en garde à vue avoir « spécifiquement ciblé » des personnes « de type musulman ou africain ou nord-africain » et choisi Trappes, qu'il décrit comme un « repaire d'islamistes ». Il conteste toute intention terroriste et juge son action « légitime ». La thèse du « déséquilibré » ne tient pas à ce stade : le parquet parle d'une « très grande préparation », et le médecin estime que le diagnostic de schizophrénie évoqué par le suspect est une « interprétation de l'intéressé ». Des fragilités psychologiques ou une consommation de drogues n'empêchent d'ailleurs pas un acte d'être idéologique : la même question se pose pour bien des auteurs d'attentats djihadistes, et personne n'en conclut que le djihadisme n'existe pas.\n\nLe 4 décembre 2026, un hommage national a été rendu aux victimes aux Invalides. Le Premier ministre y a déclaré : « Aimer la France oblige à regarder en face le racisme qui tue ».\n\nTrappes s'inscrit dans une série. En juin 2025, le PNAT s'était saisi pour la première fois d'un crime lié à l'extrême droite : le meurtre d'un Tunisien de 35 ans à Puget-sur-Argens, dans le Var. Le ministère de l'Intérieur indiquait en 2024 avoir déjoué 12 projets d'action terroriste d'ultradroite depuis 2017. Selon le rapport annuel d'Europol publié en 2026, la France a connu en 2025 quatre attentats d'extrême droite, dont un commis qui a fait un mort et trois déjoués, et cinq arrestations dans cette mouvance.\n\nIl faut garder les proportions : selon le même rapport, 10 des 14 attentats commis ou déjoués en France en 2025 étaient djihadistes, et 64 des 84 arrestations pour terrorisme concernaient le djihadisme. Le terrorisme d'extrême droite n'est pas la menace principale en volume. Mais il tue, il est en progression depuis la fin des années 2010, et des sociologues comme Erwan Lecoeur estiment qu'il a longtemps été sous-qualifié. Le combattre suppose de prendre au sérieux aussi les discours qui désignent des populations entières comme des ennemis.",
+    "empathie": "Il est difficile d'admettre qu'un attentat puisse être commis au nom d'idées proches de celles qu'on entend autour de soi. Chercher l'explication de la folie est une réaction humaine. Mais les victimes de Trappes ont droit à ce que l'on nomme ce qui les a frappées."
+  },
+  "contre_arguments": [
+    {
+      "objection": "C'est un fou, ça n'a rien à voir avec la politique.",
+      "reponse": "Selon le parquet, l'action a été longuement préparée, les cibles choisies selon leur origine ou leur religion supposée, et le médecin ne retient pas le diagnostic de schizophrénie avancé par le suspect. La justice l'a mis en examen pour terrorisme."
+    },
+    {
+      "objection": "Le vrai terrorisme, c'est l'islamisme.",
+      "reponse": "Le djihadisme est la première menace, c'est vrai : 10 attentats sur 14 en France en 2025 selon Europol. Mais les 4 autres étaient d'extrême droite. Les deux existent et tuent."
+    },
+    {
+      "objection": "On parle de terrorisme d'extrême droite pour salir les patriotes.",
+      "reponse": "Ce sont le parquet antiterroriste, le ministère de l'Intérieur et Europol qui le constatent, avec 12 projets d'ultradroite déjoués entre 2017 et 2023. Personne n'accuse un électeur : on parle de personnes qui préparent des meurtres."
+    }
+  ],
+  "questions": [
+    "Si un attentat islamiste était commis par quelqu'un qui dit avoir des problèmes psychologiques, dirais-tu que ce n'est pas du terrorisme ?",
+    "Pourquoi, selon toi, le ministère de l'Intérieur compte-t-il des projets d'attentat d'ultradroite déjoués s'il n'y a pas de menace ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "L'enquête sur Trappes est en cours : les éléments viennent des déclarations du parquet relayées par la presse ; le suspect est présumé innocent et les qualifications peuvent évoluer.",
+    "La page officielle info.gouv.fr consacrée à l'hommage national n'a pas pu être ouverte ; l'hommage est documenté par Euronews.",
+    "Le chiffre de 12 projets déjoués date de 2024 et porte sur 2017-2023 ; le chiffre de 13 attribué à Gérald Darmanin vient de Public Sénat (2025), sans document officiel ouvert.",
+    "Le rapport d'Europol ne précise pas dans les passages lus quel attentat d'extrême droite a été commis en France en 2025 ; les catégories reposent sur les déclarations des États."
+  ],
+  "sources": [
+    {
+      "titre": "Attentat de Trappes : le Parquet national antiterroriste ouvre une information judiciaire",
+      "organisme": "Le Club des juristes",
+      "date_publication": "29 octobre 2026",
+      "url": "https://www.leclubdesjuristes.com/en-bref/attentat-de-trappes-le-parquet-national-antiterroriste-ouvre-une-information-judiciaire-18112/",
+      "passage": "Lors d'une conférence de presse du PNAT le 29 octobre 2026 : une personne tuée et sept blessées. Information judiciaire ouverte notamment pour « assassinat et tentative d'assassinat en relation avec une entreprise terroriste », commis en raison de l'appartenance vraie ou supposée des victimes à une race, une ethnie, une nation ou une religion, ainsi que pour association de malfaiteurs terroriste et détention d'armes et de matériel de guerre en relation avec une entreprise terroriste. Selon le procureur antiterroriste, le suspect aurait reconnu en garde à vue avoir visé des personnes « de type musulman ou nord-africain » et choisi Trappes, qu'il décrit comme un « repaire d'islamistes » ; il reconnaît la préméditation mais conteste « toute intention terroriste », considérant son action comme légitime.",
+      "pertinence": "Site d'information juridique résumant la conférence de presse du parquet national antiterroriste (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Attentat raciste dans les Yvelines : l'assaillant mis en examen à Paris et écroué",
+      "organisme": "AFP, publié par DH (dhnet.be)",
+      "date_publication": "29 octobre 2026",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/10/29/attentat-raciste-dans-les-yvelines-lassaillant-mis-en-examen-a-paris-et-ecroue-UBYVODLS4RD33ILKYQQBMOXV5M/",
+      "passage": "Le suspect a été mis en examen pour « assassinat » et « tentatives d'assassinats » « en relation avec une entreprise terroriste », avec la circonstance d'un mobile raciste, ethnique, national ou religieux, et placé en détention. Bilan : un mort, un Français de 26 ans originaire de RDC, et sept blessés à Trappes et La Verrière. Selon le parquet antiterroriste, il aurait reconnu avoir « spécifiquement ciblé » des personnes « de type musulman ou africain ou nord-africain » ; le parquet évoque une « très grande préparation de l'action criminelle ». Le suspect dit avoir des problèmes psychologiques et une forte consommation de stupéfiants ; selon le parquet, le médecin estime que le diagnostic de schizophrénie évoqué par le suspect relève d'« une interprétation de l'intéressé ». Un exemplaire de Mein Kampf a été trouvé lors de la perquisition.",
+      "pertinence": "Dépêche AFP reprise par un quotidien belge (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "L'hommage national aux victimes de l'attentat raciste de Trappes rendu avec émotion aux Invalides",
+      "organisme": "Euronews",
+      "date_publication": "4 décembre 2026",
+      "url": "https://fr.euronews.com/2026/12/04/lhommage-national-aux-victimes-de-lattentat-raciste-de-trappes-rendu-avec-emotion-aux-inva",
+      "passage": "Hommage national aux Invalides le 4 décembre 2026, présidé par le Premier ministre Sébastien Lecornu, pour les victimes de l'attentat du 23 octobre à Trappes et La Verrière : un jeune homme de 26 ans tué et sept blessés. Le Premier ministre a déclaré : « Aimer la France oblige à regarder en face le racisme qui tue ». La mère de la victime : « Notre fils Pengo a été tué dans un attentat terroriste à caractère raciste ».",
+      "pertinence": "Média d'information européen (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "EU Terrorism Situation and Trend Report 2026 (TE-SAT 2026)",
+      "organisme": "Europol",
+      "date_publication": "2026",
+      "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/EU-TE-SAT-2026.pdf",
+      "passage": "En 2025, 5 attentats d'extrême droite (« right-wing ») ont été recensés dans l'UE : 1 commis, en France, qui a fait un mort, et 4 déjoués (3 en France, 1 en Irlande) ; 43 arrestations liées à l'extrême droite dans neuf États membres, dont 5 en France. Pour la France en 2025 : 14 attentats (commis, échoués ou déjoués), dont 10 djihadistes et 4 d'extrême droite ; 84 arrestations, dont 64 djihadistes, 5 d'extrême droite, 2 d'extrême gauche et anarchistes, 7 ethno-nationalistes et séparatistes et 6 autres. Dans l'UE : 45 attentats (24 djihadistes, 12 d'extrême gauche et anarchistes, 5 d'extrême droite) et 486 arrestations.",
+      "pertinence": "Rapport annuel officiel de l'agence européenne de police, à partir des données transmises par les États (PDF lu à travers un outil de lecture qui résume ; recoupé avec la synthèse d'eucrim).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Meurtre raciste dans le Var : « le qualificatif de terrorisme aurait déjà dû être relevé pour d'autres attaques de l'extrême droite »",
+      "organisme": "Public Sénat",
+      "date_publication": "3 juin 2025",
+      "url": "https://www.publicsenat.fr/actualites/societe/meurtre-raciste-dans-le-var-le-qualificatif-de-terrorisme-aurait-deja-du-etre-releve-pour-dautres-attaques-de-lextreme-droite",
+      "passage": "À Puget-sur-Argens (Var), un homme de 53 ans a tiré sur deux voisins : un Tunisien de 35 ans est mort, un homme de 25 ans d'origine turque a été blessé. Le parquet national antiterroriste s'est saisi de l'affaire, une première pour un crime lié à l'extrême droite. Arrestations pour des faits de terrorisme liés à l'ultradroite : 29 en 2021, contre 5 en 2020 et 7 en 2019. Selon Gérald Darmanin, 13 attentats pouvant se rattacher à la mouvance ultradroite ont été déjoués depuis 2017. Le sociologue Erwan Lecoeur estime que « le qualificatif de terrorisme aurait déjà dû être relevé pour d'autres attaques de l'extrême droite » ; Emmanuel Casajus note que « la violence de l'extrême droite commence à être prise au sérieux ».",
+      "pertinence": "Média public du Sénat, interrogeant des sociologues spécialistes de l'extrême droite (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Question écrite n° 10244 (16e législature) et réponse du ministre de l'Intérieur sur l'ultradroite",
+      "organisme": "Assemblée nationale (Journal officiel)",
+      "date_publication": "9 avril 2024",
+      "url": "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE10244.pdf",
+      "passage": "Dans sa réponse publiée au JO le 9 avril 2024, le ministère de l'Intérieur indique que son action a « permis de déjouer 12 projets d'action terroriste depuis 2017, dont 2 en 2023 » dans le cadre de la lutte contre l'ultradroite, et cite les outils mobilisés : visites domiciliaires, signalements au procureur (article 40), dissolutions administratives, inscription au fichier des interdits d'armes (FINIADA) et dessaisissement d'armes.",
+      "pertinence": "Réponse officielle du gouvernement à un député (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-09",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Publication du rapport TE-SAT 2027 d'Europol et avancée de l'instruction sur l'attentat de Trappes.",
+  "objections_legitimes": [
+    "Le djihadisme reste, selon Europol, la première menace terroriste en France en nombre d'attentats et d'arrestations.",
+    "Le suspect de Trappes est présumé innocent et l'enquête n'est pas terminée.",
+    "Certains auteurs d'attentats, de toutes idéologies, ont des fragilités psychologiques ou des addictions."
+  ],
+  "publics": {
+    "convaincus": "Je comprends qu'on préfère croire à un fou isolé. Mais le parquet antiterroriste parle d'une action très préparée, visant des gens pour leur origine ou leur religion supposée, et le médecin ne retient pas la maladie mentale avancée par le suspect. Le djihadisme reste la première menace, personne ne le nie ; mais Europol compte aussi quatre attentats d'extrême droite en France en 2025, et ceux-là non plus, il ne faut pas les excuser.",
+    "indecis": "C'est normal d'être troublé : on entend surtout parler du terrorisme islamiste, qui reste effectivement le plus fréquent. Mais la justice et la police reconnaissent aussi un terrorisme d'extrême droite, avec des projets déjoués chaque année et désormais des crimes jugés par le parquet antiterroriste. Les deux menaces se nourrissent de la haine de l'autre : les combattre ensemble, c'est protéger tout le monde."
+  },
+  "lecture": {
+    "valeurs": [
+      "antifascisme",
+      "antiracisme",
+      "democratie"
+    ],
+    "mecanismes": "Réduire un attentat raciste à l’acte d’un déséquilibré permet de ne jamais interroger les idées qui désignent des populations entières comme des ennemis, alors que la justice antiterroriste retient une action préparée et ciblée.",
+    "consequences": "Minimiser le terrorisme d’extrême droite retarde la surveillance de ces réseaux et laisse les personnes visées pour leur origine ou leur religion supposée sans protection.",
+    "democratie": "Nommer toutes les formes de terrorisme avec les mêmes mots, sans deux poids deux mesures, est une condition de la confiance des citoyens dans la justice et dans la République.",
+    "propositions": [
+      "Donner au renseignement et au parquet antiterroriste les moyens de suivre l’ultradroite au même titre que les autres menaces.",
+      "Dissoudre les groupuscules violents et contrôler strictement l’accès aux armes de leurs membres.",
+      "Combattre dans le débat public les discours qui présentent des populations entières comme des envahisseurs ou des ennemis."
+    ],
+    "defavorables": [
+      {
+        "fait": "Le djihadisme reste, de loin, la première menace terroriste en France en nombre d’attentats et d’arrestations.",
+        "integration": "Le reconnaître renforce l’argument : les deux terrorismes se nourrissent de la haine de l’autre, et les combattre ensemble protège tout le monde."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "terrorisme_ultradroite_q0912",
+      "label": "Terrorisme d’extrême droite"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "trappes",
+    "la verriere",
+    "fierte",
+    "haine de la france",
+    "drapeau",
+    "marseillaise",
+    "de droite",
+    "testing",
+    "racisme",
+    "nom a consonance"
+  ],
+  "concepts": [
+    "terrorisme_ultradroite",
+    "patriotisme",
+    "homicide",
+    "discrimination",
+    "ultra_violence"
+  ]
+}

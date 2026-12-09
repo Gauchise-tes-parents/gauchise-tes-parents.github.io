@@ -1,0 +1,246 @@
+{
+  "id": "jeux-video-violence",
+  "type": "idee_recue",
+  "affirmation": "Les jeux vidéo violents rendent les jeunes violents.",
+  "volet": "securite",
+  "sous_theme": "Prévention et politiques publiques",
+  "rubriques": [],
+  "mots_cles": [
+    "jeux video violents rendent violents",
+    "jeux video violence jeunes",
+    "jeux video cause delinquance",
+    "jeux video emeutes 2023",
+    "intoxiques aux jeux video",
+    "gta violence adolescents",
+    "jeux video agressivite etude",
+    "apa jeux video violents",
+    "ecrans violence mineurs",
+    "jeux de guerre enfants"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "estimation",
+  "stabilite": "evolutive",
+  "resume": "Contredit pour l'essentiel. Selon l'Association américaine de psychologie (APA), les preuves sont « insuffisantes » pour établir un lien de causalité entre jeux vidéo violents et comportements violents. Une étude d'Oxford menée sur des adolescents britanniques n'a trouvé aucun lien avec l'agressivité. Certaines méta-analyses trouvent toutefois un effet modeste sur l'agressivité mesurée (bousculer, crier), qui ne se traduit pas en violence grave.",
+  "contexte": "L'idée revient après chaque fait divers ou épisode de violences urbaines. Lors des émeutes de l'été 2023, le président de la République avait lui-même évoqué des jeunes « intoxiqués » par les jeux vidéo. Elle circule aussi pour expliquer la violence des mineurs sans parler de leurs conditions de vie.",
+  "explication": "On distingue l'agressivité (crier, bousculer, mesurée par des questionnaires ou en laboratoire) et la violence (agressions, crimes), puis on compare les positions des sociétés savantes et les principales méta-analyses et études longitudinales.",
+  "faits": [
+    {
+      "fait": "Selon la résolution de l'Association américaine de psychologie mise à jour en mars 2020, les preuves scientifiques sont « insuffisantes » pour établir un lien de causalité entre jeux vidéo violents et comportements violents ; sa présidente juge qu'attribuer la violence aux jeux vidéo « n'est pas scientifiquement fondé ».",
+      "periode": "2020",
+      "perimetre": "États-Unis",
+      "explication": "La principale société savante de psychologie, qui avait pourtant pointé un lien avec l'agressivité, refuse de relier jeux vidéo et violence.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon l'université d'Oxford, une étude à protocole enregistré à l'avance portant sur des adolescents britanniques de 14-15 ans et leurs parents (2 008 personnes au total) n'a trouvé aucune relation entre le temps passé sur des jeux violents et le comportement agressif évalué par les parents.",
+      "periode": "2019",
+      "perimetre": "Royaume-Uni",
+      "explication": "Quand la méthode est fixée avant de voir les résultats, pour éviter les biais, le lien disparaît.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "2 008 personnes"
+    },
+    {
+      "fait": "Selon une réanalyse publiée en 2020 par Christopher Ferguson et ses collègues, les jeux vidéo violents « ne semblent pas liés à l'agressivité » des enfants ; selon eux, l'analyse antérieure de l'APA laissait de côté la plupart des études existantes.",
+      "periode": "2020",
+      "perimetre": "International",
+      "explication": "Les chercheurs restent divisés sur l'agressivité, mais les méta-analyses récentes trouvent des effets très faibles ou nuls.",
+      "source": 3,
+      "fiabilite": "debat"
+    },
+    {
+      "fait": "Fait défavorable : selon une méta-analyse publiée dans PNAS en 2018 (24 études, plus de 17 000 participants), la pratique de jeux violents est associée à une hausse ultérieure de l'agressivité physique, avec un effet que les auteurs qualifient de « modeste » (coefficient d'environ 0,11, 0,08 une fois d'autres facteurs pris en compte).",
+      "periode": "2018",
+      "perimetre": "International",
+      "explication": "Un petit lien statistique avec l'agressivité existe dans plusieurs études ; il ne prouve pas que les jeux rendent violents, mais il serait malhonnête de le cacher.",
+      "source": 2,
+      "fiabilite": "debat",
+      "chiffre": "≈ 0,11"
+    },
+    {
+      "fait": "Fait défavorable : selon l'APA, il existe bien une association « faible mais fiable » entre jeux violents et comportements agressifs comme crier ou bousculer, mais ces résultats sont « difficiles à étendre » à des actes plus violents.",
+      "periode": "2020",
+      "perimetre": "États-Unis",
+      "explication": "Agressivité passagère et violence ne sont pas la même chose ; c'est la confusion entre les deux qui nourrit l'idée reçue.",
+      "source": 0,
+      "fiabilite": "debat"
+    },
+    {
+      "fait": "Selon l'APA, la violence vient de multiples facteurs, et les antécédents de violence sont un prédicteur majeur de la violence future.",
+      "periode": "2020",
+      "perimetre": "États-Unis",
+      "explication": "Accuser les jeux vidéo détourne l'attention des causes établies : violences subies, conditions de vie, environnement.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon NPR, lors des émeutes de l'été 2023, le président de la République a évoqué des jeunes vivant dans la rue les jeux vidéo « qui les ont intoxiqués » ; le chercheur Christopher Ferguson a répondu que les preuves étaient « très claires » et que ces violences n'étaient pas dues aux jeux vidéo.",
+      "periode": "2023",
+      "perimetre": "France",
+      "explication": "L'argument permet aussi d'éviter de parler des causes sociales de la colère.",
+      "source": 4,
+      "fiabilite": "interpretation"
+    },
+    {
+      "fait": "Selon Santé publique France, la commission Enfants et Écrans (2024) alerte sur la pédocriminalité présente dans tous les espaces numériques fréquentés par les jeunes, dont les jeux vidéo, et sur la régulation insuffisante des contenus d'« extrême violence ».",
+      "periode": "2024-2026",
+      "perimetre": "France",
+      "explication": "Il y a de vraies raisons de protéger les enfants dans l'univers des jeux vidéo, mais elles tiennent à la sécurité et à la régulation des contenus, pas à une transformation des joueurs en personnes violentes.",
+      "source": 5,
+      "fiabilite": "etabli"
+    }
+  ],
+  "argumentaires": {
+    "court": "Pour l'essentiel, non. Selon l'Association américaine de psychologie, rien ne permet d'établir que les jeux vidéo violents causent des comportements violents, et une étude d'Oxford n'a trouvé aucun lien avec l'agressivité des adolescents. Certaines études trouvent un petit effet sur l'agressivité (crier, bousculer), mais pas sur la violence grave. Les causes de la violence sont ailleurs.",
+    "moyen": "Les chercheurs distinguent l'agressivité (s'énerver, crier, bousculer) de la violence (frapper, blesser, tuer). Sur la violence, la position de l'Association américaine de psychologie est claire depuis 2020 : les preuves sont « insuffisantes » pour établir un lien de causalité avec les jeux vidéo violents, et leur attribuer la violence « n'est pas scientifiquement fondé ». Une étude d'Oxford à protocole fixé à l'avance n'a trouvé aucun lien entre jeux violents et agressivité chez les adolescents britanniques.\n\nIl serait malhonnête de dire que la question est close sur l'agressivité : une méta-analyse de 2018 (24 études, 17 000 participants) trouve un effet « modeste », tandis que d'autres chercheurs ne trouvent rien. Mais un petit effet sur l'agressivité ne fait pas des jeunes violents. Les vrais facteurs de la violence sont connus : violences subies, environnement, conditions de vie. Accuser les jeux vidéo, comme après les émeutes de 2023, évite d'en parler.",
+    "detaille": "L'idée que les jeux vidéo violents fabriquent des jeunes violents revient régulièrement, après une fusillade, une rixe ou des violences urbaines. En juillet 2023, pendant les émeutes qui ont suivi la mort de Nahel, le président de la République avait lui-même évoqué des jeunes vivant dans la rue les jeux vidéo « qui les ont intoxiqués ». Que dit la recherche ?\n\nIl faut d'abord distinguer deux choses. L'agressivité, telle que la mesurent les psychologues, désigne des comportements comme crier, bousculer ou s'énerver, souvent évalués par questionnaire ou en laboratoire. La violence, c'est frapper, blesser ou tuer. Sur la violence, l'Association américaine de psychologie (APA) a mis à jour sa position en mars 2020 : les preuves scientifiques sont « insuffisantes » pour établir un lien de causalité entre jeux vidéo violents et comportements violents, et sa présidente estime qu'attribuer la violence aux jeux vidéo « n'est pas scientifiquement fondé ». Selon l'APA, la violence a de multiples causes, et les antécédents de violence en sont un prédicteur majeur.\n\nSur l'agressivité, le débat scientifique existe. Une méta-analyse publiée en 2018 dans la revue PNAS, sur 24 études et plus de 17 000 participants, trouve une hausse ultérieure de l'agressivité physique chez les joueurs de jeux violents, avec un effet que les auteurs qualifient eux-mêmes de « modeste ». L'APA reconnaît une association « faible mais fiable » avec des comportements comme crier ou bousculer. À l'inverse, une étude de l'université d'Oxford publiée en 2019, menée selon un protocole fixé à l'avance sur des adolescents de 14-15 ans et leurs parents, n'a trouvé aucun lien ; et une réanalyse de 2020 conclut que les jeux violents « ne semblent pas liés à l'agressivité ». Ses auteurs suggèrent que des biais ont pu gonfler les résultats d'études plus anciennes.\n\nIl y a de vraies raisons de s'intéresser aux jeux vidéo : selon la commission Enfants et Écrans, citée par Santé publique France, les pédocriminels sont présents dans tous les espaces numériques fréquentés par les jeunes, jeux vidéo compris, et les contenus d'extrême violence sont mal régulés. Le temps d'écran pose aussi des questions de sommeil ou de sédentarité. Mais ce sont des questions de protection et de régulation des plateformes, pas la preuve que jouer rend violent.\n\nAccuser les jeux vidéo a un avantage politique : cela évite de parler des causes connues de la violence des jeunes, comme les violences subies dans l'enfance, la relégation sociale, l'échec scolaire ou les tensions avec la police. Pour prévenir la violence, mieux vaut investir dans la prévention, l'éducation, les services publics et l'accompagnement des familles que chercher un bouc émissaire.",
+    "empathie": "C'est inquiétant de voir un enfant passer des heures sur des jeux où l'on tire sur tout ce qui bouge, et il est normal de se demander l'effet que cela peut avoir. Les parents ont raison de vouloir encadrer le temps et les contenus ; la question est de savoir ce que disent vraiment les études."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Les tueurs de masse jouaient tous à des jeux violents.",
+      "reponse": "L'immense majorité des adolescents jouent à des jeux vidéo et ne deviennent jamais violents. Selon l'APA, ce sont surtout les antécédents de violence qui prédisent la violence future."
+    },
+    {
+      "objection": "Les études montrent un lien avec l'agressivité.",
+      "reponse": "Certaines, oui, avec un effet que leurs auteurs jugent eux-mêmes « modeste », et sur des comportements comme crier ou bousculer. D'autres, avec des protocoles plus rigoureux, ne trouvent rien. Aucune ne montre que les jeux rendent violent au sens criminel."
+    },
+    {
+      "objection": "Les émeutes de 2023, c'était bien des jeunes biberonnés aux écrans.",
+      "reponse": "Les chercheurs interrogés à l'époque ont rappelé qu'aucune preuve ne relie ces violences aux jeux vidéo. La colère a éclaté après la mort d'un adolescent, Nahel : c'est de cela, et de ses causes sociales, qu'il fallait parler."
+    }
+  ],
+  "questions": [
+    "Si les jeux vidéo violents rendaient violent, comment expliquer que l'immense majorité des joueurs ne le deviennent jamais ?",
+    "Qu'est-ce qui, selon toi, pèse le plus dans la violence d'un jeune : un jeu vidéo ou les violences qu'il a subies et l'environnement dans lequel il grandit ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "La plupart des études citées sont anglo-saxonnes et datent de 2018 à 2020 ; le rapport de la commission Enfants et Écrans (2024) n'a pas pu être ouvert directement et n'est connu qu'à travers l'entretien publié par Santé publique France.",
+    "Le débat scientifique sur l'agressivité n'est pas tranché : les méta-analyses divergent selon les études retenues et les mesures utilisées.",
+    "La citation du président de la République de 2023 est lue en traduction anglaise dans l'article de NPR, et retraduite ici.",
+    "Ces études portent sur l'agressivité ou la violence ; elles ne disent rien des autres effets possibles des écrans (sommeil, attention, santé mentale)."
+  ],
+  "sources": [
+    {
+      "titre": "APA Reaffirms Position on Violent Video Games and Violent Behavior (communiqué)",
+      "organisme": "American Psychological Association (APA)",
+      "date_publication": "3 mars 2020",
+      "url": "https://www.apa.org/news/press/releases/2020/03/violent-video-games-behavior",
+      "passage": "Résolution mise à jour par le conseil de l'APA le 1er mars 2020 : « There is insufficient scientific evidence to support a causal link between violent video games and violent behavior » (les preuves scientifiques sont insuffisantes pour établir un lien de causalité entre jeux vidéo violents et comportements violents). Le rapport réaffirme toutefois « a small, reliable association » (une association faible mais fiable) entre l'usage de jeux violents et des comportements agressifs comme crier ou bousculer, résultats « difficult to extend to more violent outcomes ». Selon la présidente de l'APA : « Attributing violence to video gaming is not scientifically sound ». La violence vient de multiples facteurs ; les antécédents de violence en sont un prédicteur majeur.",
+      "pertinence": "Communiqué officiel de la principale association de psychologues des États-Unis (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Violent video games found not to be associated with adolescent aggression",
+      "organisme": "Université d'Oxford (Oxford Internet Institute, A. Przybylski et N. Weinstein, étude publiée dans Royal Society Open Science)",
+      "date_publication": "13 février 2019",
+      "url": "https://www.ox.ac.uk/news/2019-02-13-violent-video-games-found-not-be-associated-adolescent-aggression",
+      "passage": "Échantillon représentatif d'adolescents britanniques de 14 et 15 ans et de leurs parents ou tuteurs (« totalling 2,008 subjects ») ; protocole enregistré à l'avance (Registered Report) ; les jeunes déclaraient leurs jeux, les parents évaluaient leur comportement agressif. Aucune relation n'a été trouvée entre le temps passé à jouer à des jeux violents et le comportement agressif. A. Przybylski : « The idea that violent video games drive real-world aggression is a popular one, but it hasn't tested very well over time ».",
+      "pertinence": "Communiqué de l'université présentant une étude à protocole préenregistré (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Metaanalysis of the relationship between violent video game play and physical aggression over time",
+      "organisme": "PNAS (A. T. Prescott, J. D. Sargent, J. G. Hull, Dartmouth College)",
+      "date_publication": "1er octobre 2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6176643",
+      "passage": "Méta-analyse de « 24 studies with over 17,000 participants » suivis dans le temps : la pratique de jeux violents est associée à une hausse ultérieure de l'agressivité physique, avec un coefficient standardisé d'environ 0,11 (0,08 une fois pris en compte d'autres facteurs), que les auteurs qualifient de « modest effect size ». Les études incluses mesurent l'exposition sans la manipuler expérimentalement.",
+      "pertinence": "Méta-analyse publiée dans une revue scientifique à comité de lecture (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Violent Video Games and Aggression: The Connection Is Dubious, at Best",
+      "organisme": "Association for Psychological Science (étude de C. J. Ferguson et al., Perspectives on Psychological Science)",
+      "date_publication": "29 septembre 2020",
+      "url": "https://www.psychologicalscience.org/news/releases/2020-sept-violent-video-games.html",
+      "passage": "Réanalyse des données à l'origine du rapport de l'APA de 2015 : les auteurs ne trouvent pas de lien clair entre violence des jeux vidéo et agressivité chez les enfants : « We found that violent video games do not appear to be linked to aggression ». Selon eux, l'analyse antérieure n'incluait pas la plupart des études existantes.",
+      "pertinence": "Communiqué d'une association scientifique présentant une méta-analyse publiée (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "After days of destruction, Macron blames a familiar bogeyman: video games",
+      "organisme": "NPR",
+      "date_publication": "7 juillet 2023",
+      "url": "https://www.npr.org/2023/07/07/1186316124/france-riots-macron-video-games",
+      "passage": "Lors des émeutes de l'été 2023, Emmanuel Macron a déclaré, le 1er juillet, que certains jeunes vivaient dans la rue « les jeux vidéo qui les ont intoxiqués » (traduction de la citation rapportée en anglais). Le chercheur Christopher Ferguson (Stetson University) : « The evidence is very clear » ; selon lui, des décennies de recherche montrent que les jeux violents ne provoquent même pas de petits comportements agressifs, encore moins des crimes violents. L'article cite aussi une étude d'Oxford de 2019 selon laquelle la pratique précoce de jeux violents ne prédit pas de délinquance grave ou violente plus tard.",
+      "pertinence": "Radio publique américaine (lue à travers un outil de lecture qui résume ; la citation du président est traduite de l'anglais).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Grandir avec les écrans (La Santé en action n° 474), entretien avec Amine Benyamina, coprésident de la commission Enfants et Écrans",
+      "organisme": "Santé publique France",
+      "date_publication": "juillet-septembre 2026",
+      "url": "https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006815.pdf",
+      "passage": "La commission Enfants et Écrans (rapport « À la recherche du temps perdu », avril 2024) a étudié notamment les consoles et les jeux vidéo. Les dangers liés à la pédocriminalité « peuplent tous les espaces numériques sur lesquels se retrouvent les jeunes : jeux vidéo, forums, réseaux sociaux et messageries privées ». L'« insuffisante régulation des contenus » auxquels les mineurs sont exposés, « en matière de pornographie et d'extrême violence notamment », peut menacer leur équilibre psychique. Le texte n'établit pas de lien entre jeux vidéo violents et comportements agressifs.",
+      "pertinence": "Revue de l'agence nationale de santé publique (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-09",
+  "a_actualiser_le": "2027-09-30",
+  "raison_actualisation": "Nouvelles méta-analyses ou rapports publics français sur les écrans et les jeux vidéo.",
+  "objections_legitimes": [
+    "Certaines études trouvent un petit effet des jeux violents sur l'agressivité mesurée (crier, bousculer).",
+    "Les jeux vidéo exposent aussi les enfants à des risques réels, comme la pédocriminalité en ligne ou des contenus inadaptés à leur âge.",
+    "Le temps passé devant les écrans peut empiéter sur le sommeil, l'activité physique ou les devoirs."
+  ],
+  "publics": {
+    "convaincus": "Je comprends l'inquiétude, et c'est vrai que certaines études trouvent un petit effet sur l'agressivité, comme s'énerver ou bousculer. Mais même l'Association américaine de psychologie, qui reconnaît ce petit effet, dit qu'on ne peut pas relier les jeux vidéo à la violence réelle. Des millions de jeunes y jouent sans jamais frapper personne : accuser les jeux, c'est surtout éviter de parler de ce qui produit vraiment la violence.",
+    "indecis": "C'est légitime de vouloir encadrer ce à quoi jouent les enfants, et les jeux en ligne posent de vrais problèmes de sécurité. Mais sur la violence, les études les plus solides ne trouvent pas de lien, et l'effet sur l'agressivité, quand il existe, est faible. Le plus utile est de connaître les classifications par âge, de parler avec les enfants de ce qu'ils voient, et de regarder aussi leur environnement."
+  },
+  "lecture": {
+    "valeurs": [
+      "vulnerables",
+      "services_publics",
+      "dignite"
+    ],
+    "mecanismes": "Accuser les jeux vidéo offre une explication simple et sans coût politique à la violence des jeunes, qui évite de parler des violences subies, de la relégation sociale et de l’abandon des services publics.",
+    "consequences": "Les politiques se concentrent sur un bouc émissaire au lieu de financer la prévention, l’éducation et l’accompagnement des familles, et les jeunes joueurs sont stigmatisés.",
+    "democratie": "Fonder les politiques publiques sur l’état de la recherche plutôt que sur des paniques morales protège à la fois les enfants et le débat démocratique.",
+    "propositions": [
+      "Investir dans la prévention de la violence, l’éducation spécialisée et la protection de l’enfance.",
+      "Imposer aux plateformes de jeux une régulation stricte contre la pédocriminalité et les contenus inadaptés aux mineurs.",
+      "Accompagner les parents dans l’usage des classifications par âge et dans le dialogue avec leurs enfants."
+    ],
+    "defavorables": [
+      {
+        "fait": "Certaines méta-analyses trouvent un petit effet des jeux violents sur l’agressivité mesurée chez les joueurs.",
+        "integration": "Le reconnaître montre qu’on ne nie pas les inquiétudes des parents ; mais un petit effet sur l’agressivité ne fait pas des jeunes violents, et les vraies causes de la violence demandent des réponses sociales."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "jeux_video_q0912",
+      "label": "Jeux vidéo et violence"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "call of duty",
+    "fortnite",
+    "mis en cause",
+    "insecurite",
+    "en surete",
+    "peur de sortir",
+    "pas en securite",
+    "criminalite",
+    "caillera",
+    "ensauvagement",
+    "pourcentage",
+    "insee"
+  ],
+  "concepts": [
+    "jeux_video",
+    "delinquance",
+    "statistiques"
+  ]
+}

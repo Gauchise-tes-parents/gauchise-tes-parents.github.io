@@ -1,0 +1,261 @@
+{
+  "id": "meubles-touristiques-centres-villes",
+  "type": "idee_recue",
+  "affirmation": "Les meublés touristiques comme Airbnb vident les centres-villes et font flamber les loyers.",
+  "volet": "economie",
+  "sous_theme": "Loyers",
+  "rubriques": [],
+  "mots_cles": [
+    "airbnb loyers",
+    "meubles de tourisme",
+    "airbnb vide les centres villes",
+    "location courte duree logement",
+    "loi le meur 2024",
+    "airbnb paris annonces",
+    "airbnb barcelone loyers",
+    "residences secondaires zones touristiques",
+    "location saisonniere penurie logement",
+    "regulation airbnb 90 jours"
+  ],
+  "verdict": "plutot_exact",
+  "fiabilite": "estimation",
+  "stabilite": "evolutive",
+  "resume": "Plutôt exact, mais là où ils sont nombreux. Les études universitaires montrent un effet réel des locations Airbnb sur les loyers à Paris, Lyon, Marseille ou Montpellier, et d'environ 7 % dans les quartiers les plus touristiques de Barcelone. Dans certaines villes comme Saint-Malo, plus de 30 % du parc est proposé à la location touristique. Mais l'effet moyen est modeste et concentré : la crise du logement a d'autres causes majeures.",
+  "contexte": "Les locations touristiques de courte durée se sont multipliées depuis les années 2010. Habitants et élus de villes touristiques dénoncent la disparition de logements à l'année. La loi du 19 novembre 2024, dite loi Le Meur, a donné aux maires de nouveaux outils de régulation et réduit l'avantage fiscal de ces locations.",
+  "explication": "On regarde l'ampleur du phénomène (nuitées, annonces, part du parc), les études universitaires qui mesurent l'effet sur les loyers à Barcelone et dans les villes françaises, puis le contenu de la loi de 2024.",
+  "faits": [
+    {
+      "fait": "Selon une étude publiée dans le Journal of Urban Economics, l'activité d'Airbnb a augmenté les loyers de 1,9 % en moyenne dans les quartiers de Barcelone, et d'environ 7 % dans les quartiers les plus touristiques, où les prix de vente auraient augmenté d'environ 17 %.",
+      "periode": "années 2010",
+      "perimetre": "Barcelone",
+      "explication": "L'effet existe et devient fort là où les locations touristiques se concentrent.",
+      "source": 0,
+      "fiabilite": "estimation",
+      "chiffre": "+7 % dans les quartiers touristiques"
+    },
+    {
+      "fait": "Selon une étude de chercheurs français sur huit villes, la densité de locations Airbnb fait monter les loyers à Lyon, Montpellier et Paris ; l'effet des loueurs professionnels est plus fort, à Paris et Marseille, et il est plus élevé encore pour les nouveaux baux.",
+      "periode": "années 2010",
+      "perimetre": "Huit villes françaises",
+      "explication": "En France aussi, l'effet est mesurable dans les grandes villes, surtout quand l'activité est professionnelle.",
+      "source": 1,
+      "fiabilite": "estimation"
+    },
+    {
+      "fait": "Selon la Ville de Paris, le nombre d'annonces Airbnb a atteint 98 046 en juillet 2024 ; en août 2024, 31 % des annonces venaient de multiloueurs et 90 % portaient sur des logements entiers.",
+      "periode": "2020-2024",
+      "perimetre": "Paris",
+      "explication": "Une part croissante de l'offre n'est pas un habitant qui loue sa chambre, mais des logements entiers gérés par des loueurs qui en ont plusieurs.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "98 046"
+    },
+    {
+      "fait": "Selon un rapport de l'Assemblée nationale citant Eurostat, 200 millions de nuitées ont été réservées en France en 2024 sur les quatre principales plateformes, contre 100 millions en 2019 ; à Saint-Malo, plus de 30 % du parc est proposé à la location touristique.",
+      "periode": "2019-2024",
+      "perimetre": "France",
+      "explication": "Le phénomène a doublé en cinq ans et transforme certaines villes touristiques en profondeur.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "200 millions de nuitées"
+    },
+    {
+      "fait": "Selon le même rapport, la part des annonces louées plus de 120 jours par an en France est passée de 6,3 % en 2015 à 18,2 % en 2019, et la location de courte durée pouvait rapporter jusqu'à trois fois plus qu'une location classique selon l'administration du logement.",
+      "periode": "2015-2019",
+      "perimetre": "France",
+      "explication": "L'écart de rentabilité pousse des propriétaires à retirer des logements de la location à l'année.",
+      "source": 3,
+      "fiabilite": "estimation",
+      "chiffre": "18,2 %"
+    },
+    {
+      "fait": "Selon le compte rendu du Sénat, la loi de novembre 2024 permet aux maires de réduire à 90 jours par an la location d'une résidence principale, de fixer des quotas, impose un enregistrement national et ramène l'abattement fiscal des meublés non classés à 30 %.",
+      "periode": "2024",
+      "perimetre": "France",
+      "explication": "Les pouvoirs publics ont reconnu le problème et donné aux communes des outils, dont les effets ne sont pas encore mesurés.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "90 jours"
+    },
+    {
+      "fait": "Fait défavorable : selon l'étude sur les villes françaises, l'effet d'Airbnb sur les loyers n'est pas significatif dans plusieurs des villes étudiées, et à Barcelone il est de 1,9 % en moyenne, loin d'une « flambée » générale.",
+      "periode": "années 2010",
+      "perimetre": "France et Barcelone",
+      "explication": "Les meublés touristiques aggravent la crise dans les zones touristiques et certains quartiers, mais n'expliquent pas à eux seuls la hausse générale des loyers.",
+      "source": 1,
+      "fiabilite": "estimation",
+      "chiffre": "1,9 %"
+    },
+    {
+      "fait": "Selon l'Insee, la vacance des logements est très faible dans les zones touristiques : dans certaines aires très touristiques, moins de 3 % des logements sont vacants.",
+      "periode": "2023",
+      "perimetre": "France",
+      "explication": "Dans ces territoires, chaque logement retiré du marché à l'année pèse lourd pour les habitants.",
+      "source": 6,
+      "fiabilite": "etabli",
+      "chiffre": "moins de 3 %"
+    }
+  ],
+  "argumentaires": {
+    "court": "Vrai dans les zones touristiques, exagéré ailleurs. Les études montrent un effet réel d'Airbnb sur les loyers à Paris, Lyon, Marseille ou Montpellier, et d'environ 7 % dans les quartiers les plus touristiques de Barcelone. Mais en moyenne l'effet est modeste : la crise du logement vient aussi du manque de construction et du prix du foncier.",
+    "moyen": "Les locations touristiques ont explosé : selon Eurostat, cité par l'Assemblée nationale, 200 millions de nuitées réservées en France en 2024 sur les grandes plateformes, deux fois plus qu'en 2019. À Paris, la Ville comptait près de 98 000 annonces Airbnb en juillet 2024, dont 90 % de logements entiers ; à Saint-Malo, plus de 30 % du parc est proposé aux touristes.\n\nLes chercheurs confirment un effet sur les loyers : à Barcelone, environ +7 % dans les quartiers les plus touristiques ; en France, un effet mesurable à Paris, Lyon, Marseille et Montpellier, plus fort quand les loueurs sont des professionnels. Mais en moyenne l'effet reste limité, et nul dans certaines villes étudiées. La loi de 2024 permet désormais aux maires de limiter ces locations. C'est utile, mais cela ne remplace pas la construction de logements abordables.",
+    "detaille": "Le phénomène est massif. Selon un rapport de la commission des affaires européennes de l'Assemblée nationale, qui s'appuie sur Eurostat, 200 millions de nuitées ont été réservées en France en 2024 sur les quatre grandes plateformes, contre 100 millions en 2019. À Paris, la Ville relève un pic de 98 046 annonces Airbnb en juillet 2024 ; 90 % portent sur des logements entiers et 31 % viennent de loueurs qui en proposent plusieurs. À Saint-Malo, plus de 30 % du parc est proposé à la location touristique.\n\nEst-ce que cela fait monter les loyers ? Les études sérieuses répondent oui, mais avec des nuances. À Barcelone, une étude publiée dans le Journal of Urban Economics estime que l'activité d'Airbnb a augmenté les loyers de 1,9 % en moyenne, mais d'environ 7 % dans les quartiers les plus touristiques, où les prix de vente auraient grimpé d'environ 17 %. En France, des chercheurs ont mesuré un effet à Lyon, Montpellier et Paris, plus fort pour les loueurs professionnels à Paris et Marseille, mais aucun effet significatif dans d'autres villes étudiées.\n\nLe mécanisme est simple : selon l'administration du logement, une location de courte durée pouvait rapporter jusqu'à trois fois plus qu'une location classique, d'autant que la fiscalité était plus avantageuse. Des propriétaires ont donc retiré des logements de la location à l'année, surtout dans les zones touristiques, où l'Insee constate déjà une vacance très faible, parfois sous 3 %.\n\nLa loi du 19 novembre 2024 a réagi : les maires peuvent limiter à 90 jours par an la location d'une résidence principale, fixer des quotas, réserver des zones aux résidences principales ; l'enregistrement devient obligatoire et l'avantage fiscal est réduit. Paris, Avignon et Marseille s'en sont saisis. Mais les meublés touristiques ne sont qu'une partie du problème : la crise du logement vient aussi de l'effondrement de la construction, du prix du foncier et du manque de logements sociaux.",
+    "empathie": "Quand on voit les boîtes à clés se multiplier dans sa rue et ses enfants obligés de partir faute de logement abordable, on a le sentiment que sa ville est vendue aux touristes. Ce sentiment est fondé dans beaucoup d'endroits."
+  },
+  "contre_arguments": [
+    {
+      "objection": "C'est un petit complément de revenu pour des gens modestes.",
+      "reponse": "À Paris, 90 % des annonces portent sur des logements entiers et près d'un tiers viennent de multiloueurs. La loi permet toujours de louer sa résidence principale quelques semaines par an."
+    },
+    {
+      "objection": "Réguler, c'est tuer le tourisme.",
+      "reponse": "La loi ne les interdit pas : elle permet aux maires de limiter la location des résidences principales et de fixer des quotas là où les habitants ne trouvent plus à se loger."
+    },
+    {
+      "objection": "Si les loyers montent, c'est à cause des normes et des impôts.",
+      "reponse": "Il y a plusieurs causes, et les meublés touristiques n'en sont qu'une. Mais les chercheurs mesurent un effet propre d'Airbnb, net des autres facteurs, dans plusieurs grandes villes."
+    }
+  ],
+  "questions": [
+    "Dans ta ville, combien de logements autour de toi sont devenus des locations touristiques ces dernières années ?",
+    "Trouves-tu normal qu'un logement rapporte plus à des touristes qu'à une famille qui vit et travaille sur place ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Les études universitaires portent sur des données des années 2010 ; l'étude française n'a été lue qu'à travers son résumé (sans les coefficients chiffrés).",
+    "Il n'existe pas de chiffre officiel consolidé du nombre de meublés de tourisme en France : les ordres de grandeur cités au Sénat (environ 800 000, plus d'un million) sont ceux d'orateurs.",
+    "Les effets de la loi du 19 novembre 2024 n'étaient pas encore mesurés dans les sources lues.",
+    "Le rapport de l'Assemblée nationale émane d'une députée socialiste ; la page de Vie publique sur la loi n'a pas pu être ouverte."
+  ],
+  "sources": [
+    {
+      "titre": "Do short-term rental platforms affect housing markets? Evidence from Airbnb in Barcelona",
+      "organisme": "Journal of Urban Economics, vol. 119 (M.-À. Garcia-López, J. Jofre-Monseny, R. Martínez-Mazza, M. Segú), dépôt UCL Discovery",
+      "date_publication": "2020",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10172148/",
+      "passage": "« Airbnb activity has increased rents by 1.9% » en moyenne dans les quartiers de Barcelone, les prix de transaction d'environ 4,6 % et les prix affichés d'environ 3,7 %. Dans les quartiers les plus touristiques (décile le plus élevé d'activité Airbnb), les loyers augmenteraient d'environ 7 %, les prix de transaction d'environ 17 % et les prix affichés d'environ 14 %.",
+      "pertinence": "Article universitaire publié dans une revue à comité de lecture (en anglais, résumé lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Does Airbnb Disrupt the Private Rental Market? An Empirical Analysis for French Cities",
+      "organisme": "International Regional Science Review, vol. 43 (K. Ayouba, M.-L. Breuillé, C. Grivault, J. Le Gallo), notice RePEc",
+      "date_publication": "2020",
+      "url": "https://ideas.repec.org/a/sae/inrsre/v43y2020i1-2p76-104.html",
+      "passage": "Dans huit villes françaises, la densité des locations Airbnb fait monter les loyers à Lyon, Montpellier et Paris, sans effet significatif dans les autres villes étudiées. Pour l'activité professionnelle (plusieurs logements entiers, ou un logement loué plus de 120 jours par an), l'effet est plus fort mais limité à Paris et Marseille ; pour les nouveaux baux, il est plus important encore, à Paris, Marseille et Montpellier.",
+      "pertinence": "Article universitaire de chercheurs français (INRAE, Université de Rennes), résumé lu à travers un outil de lecture qui résume ; coefficients non lus.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Location meublée touristique : 3 chiffres pour mieux cerner ce phénomène",
+      "organisme": "Ville de Paris",
+      "date_publication": "mis à jour le 26 mars 2025",
+      "url": "https://www.paris.fr/pages/location-de-meubles-touristiques-3-chiffres-pour-mieux-cerner-ce-phenomene-30572",
+      "passage": "« Un pic est atteint en juillet 2024 avec 98 046 annonces sur le site d'Airbnb » ; en août 2024, 31 % des annonces viennent de multiloueurs (21 % en 2020) et 90 % portent sur des logements entiers (86 % en août 2022). Selon une étude antérieure de l'Apur, les logements inoccupés représentaient en 2021 19,2 % des logements parisiens, soit 268 500 logements.",
+      "pertinence": "Page d'information d'une collectivité qui mène une politique de régulation (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Les conséquences du tourisme sur l'accès au logement dans l'Union européenne (communication de Mme Colette Capdevielle)",
+      "organisme": "Assemblée nationale, commission des affaires européennes",
+      "date_publication": "25 février 2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1104146/file/Communication_Logement_et_tourisme_ColetteCapedevielle.pdf",
+      "passage": "Selon Eurostat, plus de 800 millions de nuitées réservées en 2024 sur les quatre plus grandes plateformes dans l'UE (+66 % par rapport à 2019), dont 200 millions en France (100 millions en 2019). À Saint-Malo, plus de 30 % du parc est proposé à la location touristique ; au Pays basque, les annonces sont passées de 7 150 en 2016 à 16 440 en 2020. En France, la part des annonces louées plus de 120 jours par an est passée de 6,3 % (2015) à 18,2 % (2019). Les résidences secondaires représentaient 36 % du parc dans les zones touristiques tendues en 2022, contre 5 % ailleurs. Selon la DGALN, la location de courte durée pouvait rapporter jusqu'à trois fois plus qu'une location classique.",
+      "pertinence": "Rapport d'information parlementaire d'une députée socialiste, adopté en commission (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Renforcer les outils de régulation des meublés de tourisme (conclusions de la CMP), compte rendu de séance",
+      "organisme": "Sénat",
+      "date_publication": "5 novembre 2024",
+      "url": "https://www.senat.fr/cra/s20241105/s20241105_5.html",
+      "passage": "Mesures présentées par la ministre et les rapporteurs : enregistrement généralisé via un téléservice national ; possibilité pour les maires d'abaisser de 120 à 90 jours la location d'une résidence principale ; quotas et zones réservées aux résidences principales ; interdiction possible en copropriété à la majorité des deux tiers ; alignement sur les règles de performance énergétique (étiquette D au minimum en 2034) ; abattement fiscal ramené à 30 % (jusqu'à 15 000 euros) pour les meublés non classés et 50 % (jusqu'à 77 700 euros) pour les classés. Chiffres cités par des orateurs : environ 800 000 meublés de tourisme (ministre) ; « plus d'un million de locations saisonnières » (une sénatrice).",
+      "pertinence": "Compte rendu officiel des débats (lu à travers un outil de lecture qui résume) ; les chiffres sont ceux d'orateurs, non vérifiés.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Régulation des meublés de tourisme : une loi qui a fait son chemin",
+      "organisme": "Banque des Territoires (Localtis)",
+      "date_publication": "23 avril 2025",
+      "url": "https://www.banquedesterritoires.fr/regulation-des-meubles-de-tourisme-une-loi-qui-fait-son-chemin",
+      "passage": "Bilan de la loi du 19 novembre 2024 lors d'un colloque de France urbaine et de la Ville de Paris : Paris, Avignon et Marseille passent ou s'apprêtent à passer à 90 nuits ; l'autorisation de changement d'usage est étendue à toutes les communes ; Annecy peut appliquer ses quotas ; Marseille a identifié 12 600 meublés de tourisme. L'article ne rapporte encore aucun résultat chiffré sur le logement.",
+      "pertinence": "Presse spécialisée des collectivités (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "1,2 million de logements vacants supplémentaires en France depuis 1990, surtout dans les zones en déprise démographique (Insee Première n° 1979)",
+      "organisme": "Insee (Camille Hurard, Laurent Huault)",
+      "date_publication": "janvier 2024",
+      "url": "https://insee.fr/fr/statistiques/7727384",
+      "passage": "La vacance des logements est plus faible dans les grandes aires urbaines et dans les zones touristiques : « dans certaines aires très touristiques, moins de 3 % des logements sont vacants » ; elle est plus forte dans les zones rurales en déprise démographique.",
+      "pertinence": "Étude statistique officielle (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-09",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Premiers bilans de la loi du 19 novembre 2024 (enregistrement national, quotas, limitation à 90 jours) et nouvelles données d'Eurostat sur les nuitées.",
+  "objections_legitimes": [
+    "Dans les quartiers et villes très touristiques, les locations de courte durée retirent des logements aux habitants.",
+    "Une part croissante de l'offre est gérée par des loueurs professionnels, pas par des habitants qui louent ponctuellement.",
+    "L'avantage fiscal des meublés de tourisme a longtemps encouragé ce basculement."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison de dire que les loyers sont trop chers. Les chercheurs montrent qu'Airbnb y contribue dans les quartiers touristiques, jusqu'à environ 7 % à Barcelone, et qu'en France ce sont surtout des loueurs professionnels qui en profitent. Ce ne sont pas les familles qui vivent sur place qui vident les centres-villes, ce sont des logements transformés en hôtels sans en avoir les règles.",
+    "indecis": "Ton inquiétude est fondée si tu vis dans une ville touristique : là, les meublés retirent de vrais logements aux habitants. Ailleurs, l'effet est plus modeste, et la crise du logement vient aussi du manque de construction. La loi de 2024 permet aux maires d'agir : c'est une question à poser à tes élus locaux."
+  },
+  "lecture": {
+    "valeurs": [
+      "repartition",
+      "democratie",
+      "dignite"
+    ],
+    "mecanismes": "Quand louer à des touristes rapporte bien plus que louer à des habitants, des propriétaires et des investisseurs retirent des logements de la location à l’année, surtout dans les quartiers et villes touristiques.",
+    "consequences": "Les habitants, notamment les jeunes et les travailleurs saisonniers, ne trouvent plus à se loger près de leur travail, et des quartiers se vident de leur vie ordinaire.",
+    "democratie": "La loi a rendu aux maires le pouvoir de réguler : le logement des habitants redevient une décision collective plutôt qu’un simple choix de rentabilité.",
+    "propositions": [
+      "Utiliser pleinement les quotas, la limitation des nuitées et les zones réservées aux résidences principales.",
+      "Supprimer les avantages fiscaux restants des locations touristiques par rapport aux locations à l’année.",
+      "Contrôler l’enregistrement et sanctionner les plateformes et loueurs qui contournent les règles."
+    ],
+    "defavorables": [
+      {
+        "fait": "L’effet moyen des locations touristiques sur les loyers reste modeste et n’apparaît pas dans toutes les villes étudiées.",
+        "integration": "Il faut cibler la régulation là où le problème est concentré, sans oublier que la crise du logement exige surtout de construire des logements abordables."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "meubles_touristiques_q0912",
+      "label": "Meublés touristiques (Airbnb)"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "airbnb",
+    "loi le meur",
+    "plus d offres d emploi que",
+    "trouvent personne",
+    "trouve personne",
+    "trouvent pas de candidats",
+    "loger",
+    "se loger",
+    "hlm",
+    "logement social",
+    "appart",
+    "immobilier"
+  ],
+  "concepts": [
+    "meubles_touristiques",
+    "penurie",
+    "logement"
+  ]
+}

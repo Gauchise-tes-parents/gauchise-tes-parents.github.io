@@ -2271,3 +2271,64 @@ Variantes familières vérifiées (toutes mènent à la bonne fiche) : « La cla
 - **Applications mobiles #13 et #14 (même version du code, `db1c81c`) :** les échecs viennent de GitHub, pas du code. Au n° 13, la compilation Android a échoué parce que Maven Central a refusé les téléchargements (« 429 Too Many Requests ») ; l'iOS était passé. Au n° 14, aucune machine macOS n'a été attribuée au job iOS, annulé au bout de 15 minutes sans avoir exécuté une seule étape ; l'Android était passé. Le job iOS du n° 14 a été relancé.
 - **Site publié :** en ligne (« Publier sur GitHub Pages » réussi le 7 décembre sur `db1c81c`).
 - **Test « liens Tipeee » corrigé (il échouait depuis le 25 novembre) :** l'application affiche bien les trois liens (jauge, carte de l'accueil, pied de page). Le test les comptait trop tôt, avant que la carte de l'accueil soit affichée. Il attend désormais l'accueil, et ses vérifications sont inchangées (3 liens, bonne adresse, nouvel onglet, `noopener`). Tests de bout en bout : 46 sur 46.
+
+## Semaine du 9 décembre 2026 — passage hebdomadaire du mercredi
+
+**Moteur interne.** `data/moteur/file.json` est vide et `data/moteur/pistes.md` n'existe pas (dernier passage du moteur : 19 novembre, aucune question « à écrire à la main »). Aucune piste du moteur n'a donc pu servir ; les questions viennent de la recherche de la semaine. `file.json` et `questions.txt` sont inchangés.
+
+**Questions testées : 12** (toutes menaient à une « LACUNE » ou à une fiche hors sujet avant ce passage).
+1. Le terrorisme d'extrême droite n'existe pas en France : l'attentat de Trappes, c'est l'acte d'un déséquilibré.
+2. Les actes antimusulmans sont exagérés : on crie à l'islamophobie pour faire taire toute critique.
+3. Les jeux vidéo violents rendent les jeunes violents.
+4. Il y a plus de logements vides que de sans-abri : il suffirait de les réquisitionner.
+5. Les meublés touristiques comme Airbnb vident les centres-villes et font flamber les loyers.
+6. Le chômage est au plus bas grâce à la politique de Macron.
+7. Les PFAS, c'est une psychose montée par les écologistes.
+8. Les Outre-mer coûtent trop cher à la France : ils vivent sous perfusion.
+9. On ne peut plus dire joyeux Noël : les marchés de Noël sont rebaptisés marchés d'hiver pour ne pas froisser les musulmans.
+10. La France insoumise veut supprimer les prisons et vider les cellules.
+11. L'Espagne régularise et accueille des immigrés, et elle le paie : chômage, insécurité, vote Vox.
+12. Les syndicats ne représentent personne : à peine 10 % des salariés sont syndiqués.
+
+Avant ce passage : 6 « LACUNE » (logements vides, meublés touristiques, chômage, PFAS, Noël, terrorisme d'extrême droite dans une formulation courte) et 6 fiches hors sujet (`musulmans-amalgames` pour les actes antimusulmans et Noël, `delinquance-partout` pour les jeux vidéo, `pauvrete-france` pour l'outre-mer, `melenchon-crie` pour LFI et les prisons, `immigration-emploi` pour l'Espagne, `justice-laxiste-prison` pour les syndicats). Environ 160 phrases candidates ont été testées avec `scripts/verifier-couverture.mjs` ; les autres étaient déjà couvertes ou quasi-doublons d'une fiche existante (radars, sanctions contre la Russie, retraites versées en Algérie, Allemagne et lois Hartz, euro, numerus clausus, Hamas, GPA, 5G, ARENH…).
+
+Actualité de la semaine prise en compte : hommage national du 4 décembre 2026 aux victimes de l'attentat raciste de Trappes et La Verrière (et présence contestée du RN) ; déplacement de Jordan Bardella aux Antilles (vie chère, eau, insécurité) ; élections générales espagnoles du 29 novembre 2026 ; nouveau record de surpopulation carcérale (91 511 détenus au 1er novembre 2026) ; taux de chômage de l'Insee au 3e trimestre 2026 ; marchés de Noël.
+
+**Fiches créées : 12.**
+- Générateur : `scripts/fiches/quotidien_20261209_0700.py`.
+- Chaque fiche a le champ `publics` et une entrée dans `scripts/lectures-gauche.js` (sans chiffre dans le texte).
+- Les sources ont été ouvertes et lues le 9 décembre 2026 par quatre agents de recherche (trois fiches chacun), avec un outil de lecture qui résume : les citations entre « » sont courtes et à revérifier mot pour mot. Chaque lot a été contrôlé avant assemblage (exécution, sous-thème existant, champ `publics`, au moins deux sources, fait défavorable, identifiant nouveau, lectures sans chiffre).
+
+Trois premières sources de chacune :
+- `terrorisme-ultradroite-existe` (contredit, 6 sources) : Le Club des juristes (29 octobre 2026) ; AFP, publié par DH (dhnet.be) (29 octobre 2026) ; Euronews (4 décembre 2026).
+- `actes-antimusulmans-exageres` (trompeur, 7 sources) : Commission nationale consultative des droits de l'homme (CNCDH) (juin 2026) ; Euronews (29 mai 2026) ; Banque des Territoires (Localtis) (13 février 2026).
+- `jeux-video-violence` (contredit, 6 sources) : American Psychological Association (APA) (3 mars 2020) ; Université d'Oxford (Oxford Internet Institute, A. Przybylski et N. Weinstein, étude publiée dans Royal Society Open Science) (13 février 2019) ; PNAS (A. T. Prescott, J. D. Sargent, J. G. Hull, Dartmouth College) (1er octobre 2018).
+- `logements-vides-sans-abri` (plutot_exact, 10 sources) : Insee (Camille Freppel) (12 septembre 2024) ; Insee (Camille Hurard, Laurent Huault) (janvier 2024) ; Ministère chargé du Logement (ecologie.gouv.fr) (18 janvier 2021, mis à jour le 5 mai 2025).
+- `meubles-touristiques-centres-villes` (plutot_exact, 7 sources) : Journal of Urban Economics, vol. 119 (M.-À. Garcia-López, J. Jofre-Monseny, R. Martínez-Mazza, M. Segú), dépôt UCL Discovery (2020) ; International Regional Science Review, vol. 43 (K. Ayouba, M.-L. Breuillé, C. Grivault, J. Le Gallo), notice RePEc (2020) ; Ville de Paris (mis à jour le 26 mars 2025).
+- `chomage-bas-macron` (trompeur, 8 sources) : Économie Matin (chiffres Insee) (10 novembre 2026) ; Insee (7 août 2026) ; Insee (17 mai 2023).
+- `pfas-psychose` (contredit, 6 sources) : Banque des Territoires (Localtis), d'après l'Anses (3 décembre 2025) ; Centre international de recherche sur le cancer (CIRC, OMS) (1er décembre 2023) ; Santé publique France (3 septembre 2019 (mis à jour le 22 janvier 2020)).
+- `outre-mer-perfusion` (trompeur, 7 sources) : Sénat (T. Mohamed Soilihi, rapporteur pour avis) (novembre 2026) ; Cour des comptes / Sénat (24 mai 2022) ; Insee (K. Dufour, M. Monziols) (juillet 2023).
+- `noel-interdit-joyeux-noel` (contredit, 5 sources) : Libération CheckNews (E. de La Roche Saint-André), republié par La Libre Belgique (17 décembre 2024) ; AFP (publié par DH) (5 décembre 2026) ; Ipsos (19 décembre 2024).
+- `lfi-supprimer-prisons` (contredit, 9 sources) : La France insoumise (site melenchon2027.fr) (non datée (programme en ligne, lu le 9 décembre 2026)) ; Assemblée nationale (premier signataire Ugo Bernalicis, puis Mathilde Panot et d'autres députés) (15 octobre 2024) ; La France insoumise (communiqué) (30 octobre 2024).
+- `espagne-immigration-economie` (trompeur, 10 sources) : Ministère espagnol de l'Inclusion, de la Sécurité sociale et des Migrations (14 avril 2026) ; Ministère espagnol de l'Inclusion, de la Sécurité sociale et des Migrations (2 juillet 2026) ; INE (Instituto Nacional de Estadística) (12 novembre 2026).
+- `syndicats-representativite` (trompeur, 6 sources) : Acteurs publics (Marie Malaterre, d'après les données de la Dares, de la DGAFP, de la DGT et de l'OCDE compilées par l'historien Laurent Frajerman) (16 novembre 2026) ; Ministère du Travail (Haut Conseil du dialogue social) (12 juin 2025) ; Eurofound (agence de l'Union européenne), d'après l'OCDE et AIAS (1er novembre 2024).
+
+**Points fragiles signalés dans les limites des fiches :**
+- **Terrorisme d'extrême droite :** le suspect de Trappes n'est pas nommé et reste présumé innocent ; la thèse du « déséquilibré » est écartée d'après le parquet cité par l'AFP (« une interprétation de l'intéressé ») ; la page officielle de l'hommage (info.gouv.fr) ne s'est pas ouverte ; les « projets déjoués » d'ultradroite viennent d'une réponse ministérielle de 2024. Fait défavorable : le djihadisme reste la première menace (Europol).
+- **Lus à travers la presse ou un résumé :** bilan 2025 des actes antireligieux (page du ministère de l'Intérieur non ouverte) ; campagne PFAS de l'Anses et loi du 27 février 2025 (via Localtis) ; cadre juridique des crèches (Conseil d'État non ouvert, via l'AFP) ; taux de chômage du 3e trimestre 2026 (via Économie Matin ; le 2e trimestre vient de l'Insee) ; taux de syndicalisation de la Dares (via Acteurs publics) ; avis du CGLPL (via la presse) ; emploi espagnol du 3e trimestre 2026 (via la presse, l'INE refusant la lecture).
+- **Données anciennes :** enquête Sans-domicile de l'Insee (2012 ; les résultats de l'enquête 2025 sont attendus) ; bilans de réquisition (2001-2013) ; pauvreté outre-mer par territoire (2017) ; Esteban (2014-2016) ; études sur les jeux vidéo (2018-2020) ; TeO2 (2019-2020) ; couverture conventionnelle de 98 % (2018).
+- **Dates non vérifiées :** Insee Première n° 1911 (indiquée « 2022 ») ; rapport annuel abrégé de la Banque d'Espagne (indiqué « 2026 »).
+- **Discordances :** sièges du PP et de Vox (132 + 52 selon l'AFP, 186 au total selon Le Grand Continent, cité dans `extreme-droite-europe-sens-histoire`) ; « meilleur score » de Vox (l'AFP écrit « égalant son meilleur score de 2019 ») ; participation aux élections professionnelles (36,63 % selon le ministère, 27,6 % sur une autre base selon Acteurs publics).
+- **Programme de LFI :** laec.fr refuse la lecture automatique ; seul le chapitre « Libertés publiques et sûreté » (melenchon2027.fr) et la proposition de loi n° 431 ont été lus.
+
+**Reconnaissance des questions.** Après génération, 3 questions menaient déjà à leur fiche. `public/js/cartographie.js` reçoit 11 concepts (`terrorisme_ultradroite`, `actes_antimusulmans`, `jeux_video`, `logements_vides`, `meubles_touristiques`, `pfas`, `outre_mer`, `noel_interdit`, `lfi_prisons`, `espagne_immigration`, `syndicats_representativite`), leurs domaines et un argument placé en tête pour chacun. Comparaison avant/après sur 643 phrases de contrôle (affirmations de la bibliothèque et questions numérotées de ce journal) : seules changent les affirmations des 10 nouvelles fiches concernées, qui mènent désormais à leur fiche. Deux effets de bord repérés puis corrigés : « Les crèches de Noël sont interdites dans les mairies » (le concept `noel_interdit` exclut désormais les crèches : la phrase mène de nouveau à `creches-noel-mairies`) et « Mayotte est submergée par l'immigration comorienne » (Mayotte retirée du concept `outre_mer` : la phrase mène de nouveau à `mayotte-immigration-comores`).
+
+Variantes familières vérifiées (toutes mènent à la bonne fiche) : « Le terrorisme d'extrême droite, ça n'existe pas en France » ; « Les musulmans ne sont pas victimes de racisme en France » ; « Les jeux vidéo, c'est ce qui a provoqué les émeutes » ; « Il suffirait de réquisitionner les logements vides pour loger les SDF » ; « Airbnb fait flamber les loyers » ; « Grâce à Macron, on a le plein emploi » ; « Les polluants éternels, c'est du flan » ; « Les DOM-TOM, c'est un gouffre financier » ; « Bientôt Noël sera interdit en France » ; « Les mélenchonistes veulent libérer tous les détenus » ; « L'Espagne a une économie florissante grâce à l'immigration » ; « Les syndicats ne représentent personne ». Reste orientée ailleurs : « L'Espagne régularise les clandestins et elle le paie avec le chômage et Vox » (vers `immigration-emploi`, fiche voisine pertinente).
+
+**Fiches existantes adaptées aux deux publics : aucune.** Toutes les fiches ont déjà le champ `publics`, sauf les fiches « Science du dialogue » (`sci-…`), volontairement laissées sans.
+
+**Questions écartées pour sources invérifiables : aucune.**
+
+**Jauge Tipeee : non mise à jour.** L'API publique `https://api.tipeee.com/v2.0/projects/martyducanda` n'a pas pu être lue : la demande d'accès est restée sans réponse dans cette session automatique, comme aux passages précédents. Aucun chiffre relevé ; `public/js/soutien.js` est inchangé (571 € / mois et 77 tipeurs, relevé du 19 novembre).
+
+**Vérifications.** `npm test` : 520 tests, 520 réussis. Tests de bout en bout : 46 tests, 46 réussis.

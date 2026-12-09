@@ -1,0 +1,283 @@
+{
+  "id": "lfi-supprimer-prisons",
+  "type": "idee_recue",
+  "affirmation": "La France insoumise veut supprimer les prisons et vider les cellules.",
+  "volet": "politique",
+  "sous_theme": "France insoumise",
+  "rubriques": [],
+  "mots_cles": [
+    "lfi supprimer les prisons",
+    "insoumis vider les prisons",
+    "regulation carcerale lfi",
+    "tout carceral avenir en commun",
+    "surpopulation carcerale record",
+    "matelas au sol prison",
+    "liberer des detenus lfi",
+    "bernalicis prison proposition de loi",
+    "laxisme insoumis justice",
+    "cedh condamnation france prisons"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Contredit. Le programme de La France insoumise ne propose pas de supprimer les prisons : il veut « sortir de la logique du tout carcéral » et créer un « mécanisme contraignant de régulation carcérale » pour mettre fin à la surpopulation. Sa proposition de loi organise des sorties encadrées en fin de peine quand une prison dépasse un seuil, tout en réservant des places aux nouvelles incarcérations. C'est aussi ce que demande le Contrôleur général des lieux de privation de liberté, alors que les prisons comptent un record de 91 511 détenus pour 63 434 places.",
+  "contexte": "Les prisons françaises battent record sur record : 91 511 détenus au 1er novembre 2026 et plus de 9 000 matelas au sol. Les députés insoumis défendent depuis 2024 une « régulation carcérale », que leurs adversaires présentent comme un projet de « vider les prisons ».",
+  "explication": "On lit ce que dit réellement le programme et la proposition de loi des députés insoumis, puis on les compare à l'état des prisons (statistiques du ministère de la Justice), aux recommandations du Contrôleur général des lieux de privation de liberté et à la condamnation de la France par la Cour européenne des droits de l'homme.",
+  "faits": [
+    {
+      "fait": "Le programme de La France insoumise ne contient qu'une mesure sur la prison : « Sortir de la logique du tout carcéral », mettre fin à « la surpopulation carcérale par la mise en place d'un mécanisme contraignant de régulation carcérale » et donner aux détenus les moyens de se réinsérer ; il ne propose pas de fermer les prisons.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Le programme veut limiter le nombre de détenus au nombre de places, pas supprimer la prison.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "La proposition de loi n° 431 des députés insoumis (octobre 2024) fixe un « seuil de criticité » par établissement ; quand il est dépassé, le juge examine des aménagements de fin de peine (libération conditionnelle, semi-liberté, bracelet électronique…), et des places restent réservées aux incarcérations immédiates.",
+      "periode": "2024",
+      "perimetre": "France",
+      "explication": "Les tribunaux continueraient d'envoyer en prison : le mécanisme organise la sortie de détenus en fin de peine pour faire de la place, sous le contrôle d'un juge.",
+      "source": 1,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Fait défavorable : la même proposition de loi prévoit qu'à défaut de décision du juge sous 15 jours, une réduction de peine exceptionnelle est accordée aux condamnés à qui il reste six mois ou moins, et qu'un prévenu poursuivi pour un délit est remis en liberté si le juge n'a pas statué sous 20 jours ; l'exposé des motifs juge que « plus on construit, plus on remplit ».",
+      "periode": "2024",
+      "perimetre": "France",
+      "explication": "Le projet réduirait bien le recours à l'enfermement, surtout pour les fins de courtes peines et la détention provisoire, et il s'oppose à la construction massive de places : c'est un choix assumé, discutable, mais pas une suppression des prisons.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "6 mois"
+    },
+    {
+      "fait": "Au 1er novembre 2026, les prisons françaises comptent 91 511 détenus pour 63 434 places opérationnelles, soit une densité de 144,3 % (179,5 % dans les maisons d'arrêt), et 9 297 personnes dorment sur un matelas au sol.",
+      "periode": "2025-2026",
+      "perimetre": "France",
+      "explication": "La question n'est pas de « vider » des prisons à moitié vides : il y a près de 30 000 détenus de plus que de places.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "144,3 %"
+    },
+    {
+      "fait": "Selon l'AFP, le nombre de détenus a augmenté de 7,2 % en un an, contre 1,2 % pour les places ; selon des chiffres 2025 du Conseil de l'Europe, la France a la pire densité carcérale d'Europe, à égalité avec la Turquie.",
+      "periode": "2025-2026",
+      "perimetre": "France et Europe",
+      "explication": "La construction ne suit pas : la population détenue augmente six fois plus vite que les places.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "+7,2 %"
+    },
+    {
+      "fait": "Selon Santé mentale, dans un avis du 27 avril 2026, le Contrôleur général des lieux de privation de liberté réitère sa demande d'un mécanisme contraignant de régulation carcérale inscrit dans la loi, pour résorber la surpopulation, garantir l'encellulement individuel et mettre fin aux matelas au sol.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "La régulation carcérale n'est pas une idée isolée de LFI : c'est la recommandation de l'autorité indépendante chargée de contrôler les prisons, et d'autres députés ont déposé le même jour un texte voisin.",
+      "source": 5,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon ACA-Europe, Par l'arrêt J.M.B. et autres c. France du 30 janvier 2020, la Cour européenne des droits de l'homme a condamné la France pour traitements inhumains ou dégradants envers 32 détenus et lui a demandé des mesures générales pour résorber la surpopulation carcérale.",
+      "periode": "2020",
+      "perimetre": "France",
+      "explication": "La surpopulation est jugée contraire aux droits fondamentaux : y remédier est une obligation, pas une lubie.",
+      "source": 6,
+      "fiabilite": "etabli",
+      "chiffre": "32 requérants"
+    },
+    {
+      "fait": "Selon l'exposé des motifs de la proposition de loi, pendant la crise sanitaire, la population détenue est passée de 72 400 personnes le 1er mars 2020 à 61 100 le 23 avril 2020 ; le CGLPL relève que c'est la seule période où la réduction de la population carcérale a réussi.",
+      "periode": "2020",
+      "perimetre": "France",
+      "explication": "Une baisse rapide et encadrée a déjà eu lieu sans que la France sombre dans le chaos ; mais elle n'a pas duré.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "-11 300"
+    }
+  ],
+  "argumentaires": {
+    "court": "Faux. La France insoumise ne propose pas de supprimer les prisons, mais un « mécanisme contraignant de régulation carcérale » : quand une prison déborde, des détenus en fin de peine sortent sous contrôle d'un juge, et des places restent réservées aux nouveaux condamnés. C'est aussi ce que demande le Contrôleur des prisons, alors qu'on compte 91 511 détenus pour 63 434 places.",
+    "moyen": "Le programme insoumis veut « sortir de la logique du tout carcéral » et mettre fin à la surpopulation par une régulation carcérale. Concrètement, la proposition de loi déposée en 2024 fixe un seuil par prison : au-delà, le juge examine des aménagements de fin de peine (bracelet électronique, semi-liberté, libération conditionnelle), tandis que des places restent libres pour les nouvelles incarcérations. Rien ne parle de fermer les prisons.\n\nLe contexte : 91 511 détenus pour 63 434 places au 1er novembre 2026, plus de 9 000 matelas au sol, une condamnation par la Cour européenne des droits de l'homme en 2020, et un Contrôleur général des lieux de privation de liberté qui réclame lui aussi ce mécanisme. Il est vrai que le projet réduirait l'enfermement pour les fins de courtes peines et qu'il s'oppose à la construction massive de places : c'est un choix politique discutable, pas une suppression des prisons.",
+    "detaille": "L'accusation selon laquelle La France insoumise voudrait « vider les prisons » ne correspond pas à son programme. La seule mesure sur la prison, dans le chapitre « Libertés publiques et sûreté », vise à « sortir de la logique du tout carcéral » et à mettre fin à « la surpopulation carcérale par la mise en place d'un mécanisme contraignant de régulation carcérale », tout en donnant aux détenus les moyens de se réinsérer. Il n'y est question ni de fermer des prisons ni de renoncer à l'emprisonnement.\n\nLa proposition de loi déposée en octobre 2024 par Ugo Bernalicis et d'autres députés insoumis précise le mécanisme. Chaque établissement a un « seuil de criticité ». Quand il est dépassé, la commission de l'application des peines examine la situation de détenus en fin de peine : libération conditionnelle, semi-liberté, bracelet électronique, libération sous contrainte. Des places sont réservées pour les incarcérations immédiates : les tribunaux continuent d'envoyer en prison. Le texte interdit aussi les matelas au sol.\n\nPourquoi ce débat ? Parce que les prisons débordent. Au 1er novembre 2026, elles comptent 91 511 détenus pour 63 434 places, soit une densité de 144,3 %, et même 179,5 % dans les maisons d'arrêt ; 9 297 personnes dorment sur un matelas au sol. Le nombre de détenus augmente bien plus vite que les places construites. En 2020, la Cour européenne des droits de l'homme a condamné la France pour traitements inhumains ou dégradants et lui a demandé de résorber la surpopulation. Le Contrôleur général des lieux de privation de liberté réclame, lui aussi, un mécanisme contraignant de régulation, et d'autres députés ainsi que des universitaires défendent la même idée.\n\nIl faut être honnête sur ce que changerait la proposition. Si le juge ne statue pas à temps, une réduction de peine exceptionnelle serait accordée aux condamnés à qui il reste six mois ou moins, et un prévenu poursuivi pour un délit serait remis en liberté au bout de 20 jours. Le texte juge aussi que « plus on construit, plus on remplit » et voit la construction de places comme une exception. Il y aurait donc moins de personnes enfermées, surtout en fin de courte peine. On peut contester ce choix ; mais il s'agit d'aménager des fins de peine sous le contrôle de juges, comme le prévoit déjà la loi pour plus de 16 000 personnes sous bracelet électronique, pas de supprimer les prisons.",
+    "empathie": "On peut comprendre l'inquiétude : personne ne veut voir des personnes dangereuses relâchées sans contrôle. Quand on entend « régulation carcérale » sans explication, on peut imaginer des portes grandes ouvertes."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Ils veulent relâcher les criminels.",
+      "reponse": "Le mécanisme concerne les détenus en fin de peine, sous le contrôle d'un juge, et des places restent réservées aux nouvelles incarcérations. Le programme ne parle pas de supprimer la prison."
+    },
+    {
+      "objection": "Il suffit de construire plus de prisons.",
+      "reponse": "Les détenus augmentent de 7,2 % en un an et les places de 1,2 %. Selon un professeur de droit pénitentiaire, chaque nouvelle place est vite remplie par un recours plus fréquent à la détention."
+    },
+    {
+      "objection": "C'est une idée d'extrême gauche.",
+      "reponse": "C'est la recommandation du Contrôleur général des lieux de privation de liberté, autorité indépendante, et la Cour européenne des droits de l'homme a exigé de la France qu'elle résorbe la surpopulation."
+    }
+  ],
+  "questions": [
+    "Savais-tu que plus de 9 000 détenus dorment sur un matelas au sol, et que la France a été condamnée pour cela par la Cour européenne des droits de l'homme ?",
+    "Un détenu qui sort avec un bracelet et un suivi en fin de peine est-il plus dangereux qu'un détenu qui sort sans rien après des mois à trois par cellule ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Le site laec.fr refuse la lecture automatique et le livret thématique « justice » n'a pas pu être ouvert : seul le chapitre 2 du programme publié sur melenchon2027.fr a été lu ; d'autres mesures (peines alternatives, encellulement individuel) peuvent figurer dans des livrets non consultés.",
+    "L'avis du CGLPL du 27 avril 2026 a été lu à travers un article de presse spécialisée, pas au Journal officiel ; l'arrêt J.M.B. à travers un résumé d'ACA-Europe (la page Dalloz n'a pas pu être ouverte).",
+    "Les effets de la régulation carcérale sur la récidive et la sécurité n'ont pas été vérifiés dans une source ouverte ici : l'argument repose sur les droits fondamentaux et la surpopulation, pas sur une évaluation chiffrée.",
+    "Les chiffres de détention évoluent chaque mois ; ceux de la proposition de loi datent de septembre 2024."
+  ],
+  "sources": [
+    {
+      "titre": "Chapitre 2 : Libertés publiques et sûreté (programme L'Avenir en commun, section « Une politique de justice efficace »)",
+      "organisme": "La France insoumise (site melenchon2027.fr)",
+      "date_publication": "non datée (programme en ligne, lu le 9 décembre 2026)",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2/",
+      "passage": "Dans la section « Une politique de justice efficace », une seule mesure porte sur la prison : « Sortir de la logique du tout carcéral », en finir avec « la surpopulation carcérale par la mise en place d'un mécanisme contraignant de régulation carcérale », et donner aux détenus les moyens de se réinsérer. Le chapitre ne propose ni de fermer les prisons ni de les supprimer ; il ne traite pas de la construction de places.",
+      "pertinence": "Programme officiel du mouvement (page lue à travers un outil de lecture qui résume ; le site laec.fr refuse la lecture automatique).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Proposition de loi visant à l'instauration d'un mécanisme de régulation carcérale et de prévention de la surpopulation pénitentiaire (n° 431)",
+      "organisme": "Assemblée nationale (premier signataire Ugo Bernalicis, puis Mathilde Panot et d'autres députés)",
+      "date_publication": "15 octobre 2024",
+      "url": "https://questions.assemblee-nationale.fr/dyn/17/textes/l17b0431_proposition-loi.pdf",
+      "passage": "L'administration pénitentiaire fixe un « seuil de criticité » par établissement ; son dépassement saisit la commission de l'application des peines, qui peut décider une libération conditionnelle, une semi-liberté, un placement à l'extérieur, une détention à domicile sous surveillance électronique, une suspension ou un fractionnement de peine, ou une libération sous contrainte ; des places sont réservées pour les incarcérations immédiates. Faute de décision du juge sous 15 jours, une réduction de peine exceptionnelle est accordée si le reliquat est inférieur ou égal à six mois ; pour les prévenus, faute de décision sous 20 jours, une mise en liberté immédiate est ordonnée pour les faits correctionnels. Le texte interdit les matelas au sol. L'exposé des motifs cite 78 969 détenus au 1er septembre 2024, 3 609 matelas au sol, et rappelle que pendant le Covid la population détenue est passée de 72 400 (1er mars) à 61 100 (23 avril). Il juge que « plus on construit, plus on remplit » et que l'extension du parc « devrait être plutôt une mesure exceptionnelle ».",
+      "pertinence": "Texte de loi déposé par des députés insoumis (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Les prisons craquent : vite un mécanisme de régulation carcérale !",
+      "organisme": "La France insoumise (communiqué)",
+      "date_publication": "30 octobre 2024",
+      "url": "https://lafranceinsoumise.fr/2024/10/30/les-prisons-craquent-vite-un-mecanisme-de-regulation-carcerale/",
+      "passage": "Le communiqué soutient la proposition de loi d'Ugo Bernalicis pour « un mécanisme contraignant de régulation carcérale et de prévention de la surpopulation pénitentiaire » et demande de mettre « la déflation carcérale » à l'ordre du jour. Il cite 79 631 personnes détenues au 1er octobre 2024 et 3 810 matelas au sol, et qualifie d'« échec patent » les réformes reposant uniquement sur les pratiques des magistrats.",
+      "pertinence": "Communiqué du mouvement (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Statistiques mensuelles de la population détenue et écrouée au 1er novembre 2026",
+      "organisme": "Ministère de la Justice (Direction de l'administration pénitentiaire)",
+      "date_publication": "novembre 2026",
+      "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf",
+      "passage": "Au 1er novembre 2026 : 91 511 personnes détenues (85 373 un an plus tôt), dont 24 853 prévenus ; 63 434 places opérationnelles ; densité carcérale globale de 144,3 % (136,2 % en 2025) et de 179,5 % dans les maisons d'arrêt ; 9 297 matelas au sol (6 515 en 2025) ; 58 010 détenus dans des structures à plus de 150 %. Par ailleurs, 17 736 personnes sont écrouées sans être détenues, dont 16 778 en détention à domicile sous surveillance électronique.",
+      "pertinence": "Statistique officielle mensuelle (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Nouveau record de surpopulation carcérale en France avec 91 511 détenus",
+      "organisme": "AFP, publié par Les Nouvelles Calédoniennes",
+      "date_publication": "2 décembre 2026",
+      "url": "https://www.lnc.nc/article/nouveau-record-de-surpopulation-carcerale-en-france-avec-91-511-detenus",
+      "passage": "Le nombre de détenus augmente de 7,2 % en un an, les places opérationnelles de 1,2 %, les matelas au sol de 42,7 %. Le ministère prévoit 3 000 places supplémentaires en prisons modulaires. Selon des chiffres 2025 du Conseil de l'Europe, la France a la pire densité d'Europe, à égalité avec la Turquie, avec 131 détenus pour 100 places. La Contrôleure générale sortante a parlé de « la catastrophe pénitentiaire » dans son dernier rapport.",
+      "pertinence": "Dépêche AFP reprise par un quotidien (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Surpopulation carcérale : recommandations en urgence, nouvelles alertes du CGLPL",
+      "organisme": "Santé mentale (d'après les textes du Contrôleur général des lieux de privation de liberté publiés au Journal officiel)",
+      "date_publication": "juillet 2026",
+      "url": "https://www.santementale.fr/2026/07/surpopulation-carcerale-recommandations-en-urgence-nouvelles-alertes-du-cglpl/",
+      "passage": "Le 2 juillet 2026, le CGLPL publie un avis du 27 avril 2026 sur la surpopulation carcérale et deux recommandations en urgence (Fresnes, Grenoble-Varces). Taux d'occupation moyen des maisons d'arrêt : 168,4 % au 1er mars 2026 ; matelas au sol passés de 2 336 à 6 875. Grenoble : 209 % au quartier maison d'arrêt, violences quotidiennes entre détenus. Le CGLPL « réitère » sa demande d'inscrire dans la loi un mécanisme contraignant de régulation carcérale, géré localement sous l'autorité judiciaire, pour résorber la surpopulation, garantir l'encellulement individuel et mettre fin aux matelas au sol ; il note que les tentatives de réduction de la population carcérale ont échoué, sauf pendant la crise sanitaire.",
+      "pertinence": "Article de presse spécialisée résumant des textes officiels du CGLPL (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Flash News CEDH n° 2/2020 : J.M.B. et autres c. France (requête n° 9671/15 et 31 autres)",
+      "organisme": "ACA-Europe (association des Conseils d'État et juridictions administratives suprêmes de l'UE)",
+      "date_publication": "2020",
+      "url": "https://aca-europe.eu/flash/cedh/fr/Flash-News-CEDH-No-2_20.pdf",
+      "passage": "Par l'arrêt du 30 janvier 2020, la Cour européenne des droits de l'homme constate la violation de l'article 3 (interdiction des traitements inhumains ou dégradants) et de l'article 13 (droit à un recours effectif) envers trente-deux détenus de différentes prisons françaises. Au titre de l'article 46, l'État doit prendre des mesures générales pour résorber la surpopulation carcérale et mettre en place un recours préventif effectif.",
+      "pertinence": "Résumé de jurisprudence par une association de juridictions européennes (PDF lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "La surpopulation carcérale : une fatalité ?",
+      "organisme": "Jean-Paul Céré, professeur à l'université de Pau et des Pays de l'Adour (Le Club des juristes)",
+      "date_publication": "24 avril 2024",
+      "url": "https://www.leclubdesjuristes.com/?p=5787",
+      "passage": "L'auteur rappelle l'arrêt J.M.B. c. France (30 janvier 2020, 32 requêtes, violations des articles 3 et 13). Il juge la réponse par la construction insuffisante : l'extension du parc conduit à un recours plus fréquent à la détention, qui absorbe les nouvelles places. Il appelle à « un mécanisme national de régulation carcérale », suggéré par les États généraux de la justice, et cite l'avis du CGLPL du 14 septembre 2023.",
+      "pertinence": "Analyse d'un universitaire spécialiste du droit pénitentiaire (lue à travers un outil de lecture qui résume) ; données de 2024.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Proposition de loi visant à la création d'un mécanisme de régulation carcérale (n° 440)",
+      "organisme": "Assemblée nationale (14 députés, premiers signataires Elsa Faucillon, Édouard Bénard, André Chassaigne)",
+      "date_publication": "15 octobre 2024",
+      "url": "https://questions.assemblee-nationale.fr/dyn/17/textes/l17b0440_proposition-loi.pdf",
+      "passage": "Le texte fixe une densité d'au plus 100 % dans les maisons d'arrêt d'ici le 1er juillet 2028, avec une réduction d'un tiers puis de deux tiers des détenus en surnombre en 2026 et 2027, par des conventions locales entre juridictions, établissements et services d'insertion et de probation ; à défaut, le juge de l'application des peines peut prononcer une libération sous contrainte pour certaines peines de deux ans au plus avec un reliquat de six mois au plus, les crimes et le terrorisme étant exclus. L'exposé rappelle que le principe de l'encellulement individuel existe depuis 1875 sans avoir jamais été respecté, et cite l'arrêt J.M.B. c. France.",
+      "pertinence": "Autre proposition de loi déposée le même jour par des députés d'un autre groupe (PDF lu à travers un outil de lecture qui résume ; le groupe politique n'est pas indiqué sur la page lue).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-09",
+  "a_actualiser_le": "2027-02-28",
+  "raison_actualisation": "Statistiques mensuelles de la population détenue et éventuel examen d'un texte sur la régulation carcérale au Parlement.",
+  "objections_legitimes": [
+    "Les victimes attendent que les peines prononcées soient réellement exécutées.",
+    "La proposition insoumise réduirait effectivement le temps passé en prison pour certaines fins de courtes peines.",
+    "Les aménagements de peine ne valent que si les services de probation ont les moyens de suivre les personnes."
+  ],
+  "publics": {
+    "convaincus": "Je comprends qu'on veuille que les peines soient exécutées, et c'est vrai que le projet insoumis ferait sortir certains détenus un peu plus tôt en fin de courte peine. Mais il ne supprime pas la prison : les juges continueraient d'incarcérer, avec des places réservées pour ça. La vraie question, c'est 91 511 détenus pour 63 434 places, 9 000 matelas au sol, et une France condamnée par la Cour européenne : même le Contrôleur des prisons réclame cette régulation.",
+    "indecis": "C'est normal de s'inquiéter quand on entend parler de « libérer des détenus ». Ce que propose LFI, c'est un plafond par prison : au-delà, un juge examine des sorties encadrées pour des personnes déjà en fin de peine, avec bracelet ou semi-liberté. Des prisons à 180 % de leur capacité ne protègent personne, et l'autorité indépendante qui les contrôle demande exactement ce mécanisme."
+  },
+  "lecture": {
+    "valeurs": [
+      "dignite",
+      "libertes",
+      "democratie",
+      "services_publics"
+    ],
+    "mecanismes": "L’accusation transforme une proposition de régulation de la surpopulation, sous le contrôle de juges, en projet de libérer tous les détenus. Elle permet d’éviter le constat d’une surpopulation chronique que les constructions de places n’ont jamais résorbée.",
+    "consequences": "Des prisons surpeuplées produisent des conditions indignes, des violences entre détenus et des sorties sans préparation, qui nuisent à la réinsertion et donc à la sécurité de tous.",
+    "democratie": "La France a été condamnée par la Cour européenne des droits de l’homme, et l’autorité indépendante qui contrôle les prisons réclame elle-même un mécanisme de régulation : respecter ces avis fait partie de l’État de droit.",
+    "propositions": [
+      "Inscrire dans la loi un mécanisme contraignant de régulation carcérale, piloté par les juges.",
+      "Développer les aménagements de peine et donner aux services de probation les moyens de suivre les personnes.",
+      "Garantir l’encellulement individuel et mettre fin aux matelas au sol."
+    ],
+    "defavorables": [
+      {
+        "fait": "La proposition insoumise réduirait réellement le temps passé en prison pour certaines fins de courtes peines et pour des prévenus si le juge ne statue pas à temps.",
+        "integration": "C’est un choix assumé de limiter l’enfermement aux places disponibles ; il doit s’accompagner d’un suivi sérieux des personnes libérées pour répondre aux inquiétudes légitimes."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "lfi_prisons_q0912",
+      "label": "Programme de LFI sur les prisons"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "taule",
+    "zonzon",
+    "barreaux",
+    "justice",
+    "melenchon",
+    "meluche",
+    "lfi",
+    "insoumis",
+    "france insoumise",
+    "nupes",
+    "nfp",
+    "gauche"
+  ],
+  "concepts": [
+    "lfi_prisons",
+    "prison",
+    "justice",
+    "melenchon_lfi",
+    "gauche",
+    "cedh"
+  ]
+}

@@ -10,6 +10,18 @@
 // ─── Concepts ──────────────────────────────────────────────────────────────
 // central : concept qui porte le sujet (un concept non central ne suffit pas à choisir une fiche).
 export const CA_CONCEPTS = {
+  // fiches hebdomadaires (9 décembre 2026)
+  terrorisme_ultradroite: { label: 'Terrorisme d’extrême droite', central: true, motifs: ['(terroris\\w*|attentats?) .*(extreme droite|ultra ?droite|suprem\\w*|neo ?nazi\\w*|racist\\w*)', '(extreme droite|ultra ?droite|racist\\w*) .*(terroris\\w*|attentats?)', 'trappes', 'la verriere'] },
+  actes_antimusulmans: { label: 'Actes antimusulmans', central: true, motifs: ['(actes?|agressions?|violences?|haine) anti ?musulman\\w*', 'islamophob\\w*', 'racisme anti ?musulman\\w*', 'musulmans? .*(victimes?|discrimin\\w*|racisme)'] },
+  jeux_video: { label: 'Jeux vidéo et violence', central: true, motifs: ['jeux? video\\w*', 'gta\\b', 'call of duty', 'fortnite'] },
+  logements_vides: { label: 'Logements vides et sans-abri', central: true, motifs: ['(logements?|appartements?|maisons?) (vides?|vacants?)', 'requisition\\w* .*(logements?|appartements?|batiments?|bureaux)', '(logements?|appartements?) .*requisition\\w*', 'vacance des logements'] },
+  meubles_touristiques: { label: 'Meublés touristiques (Airbnb)', central: true, motifs: ['airbnb', 'meubles? (de tourisme|touristiques?)', 'locations? (touristiques?|saisonnieres?|de courte duree|courte duree)', 'loi le meur'] },
+  pfas: { label: 'PFAS (polluants éternels)', central: true, motifs: ['\\bpfas\\b', 'polluants? eternels?', '\\btfa\\b', 'perfluor\\w*', '\\bpfoa\\b', '\\bpfos\\b'] },
+  outre_mer: { label: 'Outre-mer', central: true, motifs: ['outre ?mers?', '\\bdom ?toms?\\b', '\\bdrom\\b', 'antilles', 'guadeloupe\\w*', 'martiniqu\\w*', 'guyan\\w*', 'la reunion', 'reunionnais\\w*', 'ultramarin\\w*'] },
+  noel_interdit: { label: 'Noël menacé', central: true, motifs: ['^(?!.*creches?).*(joyeux )?noel .*(interdi\\w*|plus (dire|le droit)|supprim\\w*|menace\\w*|renomm\\w*|rebaptis\\w*|efface\\w*|cach\\w*|disparai\\w*|froiss\\w*)', '^(?!.*creches?).*(interdi\\w*|plus (dire|le droit)|supprim\\w*|renomm\\w*|rebaptis\\w*) .*noel', 'marches? d hiver', 'fetes? de fin d annee .*(noel|remplac\\w*)'] },
+  lfi_prisons: { label: 'Programme de LFI sur les prisons', central: true, motifs: ['(\\blfi\\b|insoumis\\w*|melenchon\\w*|france insoumise|avenir en commun) .*(prisons?|cellules?|detenus?|incarcer\\w*|taulards?|enferm\\w*)', '(prisons?|cellules?|detenus?) .*(\\blfi\\b|insoumis\\w*|melenchon\\w*|france insoumise)'] },
+  espagne_immigration: { label: 'Espagne et immigration', central: true, motifs: ['(espagne|espagnol\\w*|sanchez) .*(immigr\\w*|migrants?|regularis\\w*|sans papiers|clandestins?|etrangers?|vox)', '(immigr\\w*|migrants?|regularis\\w*|sans papiers|clandestins?) .*(espagne|espagnol\\w*)'] },
+  syndicats_representativite: { label: 'Représentativité des syndicats', central: true, motifs: ['syndica\\w* .*(represent\\w*|legitim\\w*|personne|plus personne|minorit\\w*|10 ?%|dix pour ?cent)', '(syndiqu\\w*|syndicalisation|adherents?) .*(%|pour ?cent|peu|personne|faible\\w*|taux)', 'taux de syndicalisation'] },
   // retour d’un testeur (25 novembre 2026) : réponses « à côté »
   zones_non_droit: { label: 'Zones de non-droit', central: true, motifs: ['(zones?|quartiers?|cites|banlieues?|territoires?) (de |du )?non droit', 'non droit .*(zones?|quartiers?|cites|banlieues?|territoires?)', 'territoires perdus de la republique', '(police|policiers|flics|pompiers) (ne peu\\w* (plus|pas)|n os\\w* plus|n entre\\w* plus|ne va plus|ne vont plus) (y )?(entrer|aller|rentrer)'] },
   rn_petites_gens: { label: 'Le RN, défenseur des petites gens', central: true, motifs: ['(\\brn\\b|rassemblement national|le pen|bardella|front national|\\bfn\\b) .*(defend\\w*|proteg\\w*|pense\\w* a|se bat\\w* pour|est pour|est du cote) .*(petites gens|petits|travailleurs|ouvriers|classes? populaires?|pauvres|peuple|gens modestes|smicards|france d en bas|ceux qui bossent)'] },
@@ -426,6 +438,9 @@ export const CA_CONCEPTS = {
 // Classification multiple : chaque concept relève d'un ou plusieurs domaines (volets de la taxonomie) ;
 // une phrase peut donc toucher plusieurs domaines à la fois (ex. immigration + social + sécurité).
 export const CA_DOMAINES = {
+  // fiches hebdomadaires (9 décembre 2026)
+  terrorisme_ultradroite: ['securite', 'politique'], actes_antimusulmans: ['immigration', 'droits'], jeux_video: ['securite'], logements_vides: ['social', 'economie'], meubles_touristiques: ['economie'],
+  pfas: ['ecologie'], outre_mer: ['social', 'economie'], noel_interdit: ['droits'], lfi_prisons: ['politique', 'securite'], espagne_immigration: ['immigration', 'international'], syndicats_representativite: ['droits'],
   // retour d’un testeur (25 novembre 2026)
   zones_non_droit: ['securite'], rn_petites_gens: ['politique', 'social'], gauche_ruine: ['politique'],
   // fiches hebdomadaires (2 décembre 2026)
@@ -515,6 +530,29 @@ export const CA_DOMAINES = {
 // signaux : formulations typiques (bonus) ; fiches : fiches qui répondent réellement, par ordre de pertinence ;
 // choisir : départage entre fiches selon des mots (facultatif) ; exclues : fiches voisines à ne PAS donner comme réponse.
 export const CA_ARGUMENTS = [
+  // fiches hebdomadaires (9 décembre 2026) — placées en tête
+  { id: 'terrorisme_ultradroite_q0912', label: 'Terrorisme d’extrême droite', famille: 'Sécurité', tous: ['terrorisme_ultradroite'], fiches: ['terrorisme-ultradroite-existe'],
+    implicite: 'Le terrorisme d’extrême droite n’existerait pas en France ; les attaques racistes seraient le fait de déséquilibrés.', verifier: 'Les communications du parquet national antiterroriste et le rapport TE-SAT d’Europol.' },
+  { id: 'actes_antimusulmans_q0912', label: 'Actes antimusulmans', famille: 'Discriminations', tous: ['actes_antimusulmans'], fiches: ['actes-antimusulmans-exageres'],
+    implicite: 'Les actes antimusulmans seraient exagérés pour faire taire la critique de l’islam.', verifier: 'Le rapport de la CNCDH sur le racisme et le bilan des actes antireligieux du ministère de l’Intérieur.' },
+  { id: 'jeux_video_q0912', label: 'Jeux vidéo et violence', famille: 'Sécurité', tous: ['jeux_video'], fiches: ['jeux-video-violence'],
+    implicite: 'Les jeux vidéo violents rendraient les jeunes violents.', verifier: 'Les méta-analyses scientifiques et la position de l’Association américaine de psychologie.' },
+  { id: 'logements_vides_q0912', label: 'Logements vides et sans-abri', famille: 'Social', tous: ['logements_vides'], fiches: ['logements-vides-sans-abri'],
+    implicite: 'Il suffirait de réquisitionner les logements vides pour loger tous les sans-abri.', verifier: 'Les chiffres de l’Insee sur la vacance et le rapport annuel sur le mal-logement.' },
+  { id: 'meubles_touristiques_q0912', label: 'Meublés touristiques (Airbnb)', famille: 'Économie et fiscalité', tous: ['meubles_touristiques'], fiches: ['meubles-touristiques-centres-villes'],
+    implicite: 'Les meublés touristiques videraient les centres-villes et feraient flamber les loyers.', verifier: 'Les études universitaires sur Barcelone et les villes françaises, et la loi du 19 novembre 2024.' },
+  { id: 'pfas_q0912', label: 'PFAS (polluants éternels)', famille: 'Écologie', tous: ['pfas'], fiches: ['pfas-psychose'],
+    implicite: 'La pollution aux PFAS serait une psychose montée par les écologistes.', verifier: 'La campagne de mesures de l’Anses, le classement du Centre international de recherche sur le cancer et la loi de février 2025.' },
+  { id: 'outre_mer_q0912', label: 'Outre-mer', famille: 'Social', tous: ['outre_mer'], fiches: ['outre-mer-perfusion'],
+    implicite: 'Les Outre-mer coûteraient trop cher à la France et vivraient sous perfusion.', verifier: 'L’effort budgétaire de l’État (Sénat, Cour des comptes) et les données de l’Insee sur les prix et la pauvreté.' },
+  { id: 'noel_interdit_q0912', label: 'Noël menacé', famille: 'Laïcité', tous: ['noel_interdit'], fiches: ['noel-interdit-joyeux-noel'],
+    implicite: 'On ne pourrait plus fêter ni dire Noël en France à cause de l’islam.', verifier: 'Les vérifications de la presse sur les « marchés d’hiver » et la règle fixée par le Conseil d’État.' },
+  { id: 'lfi_prisons_q0912', label: 'Programme de LFI sur les prisons', famille: 'Politique', tous: ['lfi_prisons'], fiches: ['lfi-supprimer-prisons'],
+    implicite: 'La France insoumise voudrait supprimer les prisons et libérer les détenus.', verifier: 'Le programme et les propositions de loi sur la régulation carcérale, et les chiffres de la surpopulation.' },
+  { id: 'espagne_immigration_q0912', label: 'Espagne et immigration', famille: 'Immigration', tous: ['espagne_immigration'], fiches: ['espagne-immigration-economie'],
+    implicite: 'L’Espagne paierait sa politique d’accueil par le chômage et l’insécurité.', verifier: 'Les chiffres de l’INE, de la Banque d’Espagne et de la Commission européenne.' },
+  { id: 'syndicats_representativite_q0912', label: 'Représentativité des syndicats', famille: 'Droits', tous: ['syndicats_representativite'], fiches: ['syndicats-representativite'],
+    implicite: 'Les syndicats ne représenteraient personne puisque peu de salariés y adhèrent.', verifier: 'La mesure de l’audience syndicale du ministère du Travail et la couverture des conventions collectives.' },
   // retour d’un testeur (25 novembre 2026) — placées en tête
   { id: 'zones_non_droit_t2511', label: 'Zones de non-droit', famille: 'Sécurité', tous: ['zones_non_droit'], fiches: ['zones-de-non-droit'],
     implicite: 'Il existerait des quartiers où la loi ne s\'applique plus et où la police ne peut plus entrer.', verifier: 'Les données du ministère de l\'Intérieur et les rapports parlementaires sur la sécurité dans les quartiers.' },

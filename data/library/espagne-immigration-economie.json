@@ -1,0 +1,296 @@
+{
+  "id": "espagne-immigration-economie",
+  "type": "idee_recue",
+  "affirmation": "L'Espagne régularise et accueille des immigrés, et elle le paie : chômage, insécurité, vote Vox.",
+  "volet": "immigration",
+  "sous_theme": "Comparaisons européennes",
+  "rubriques": [],
+  "mots_cles": [
+    "espagne regularisation 2026",
+    "espagne immigration chomage",
+    "espagne paie son immigration",
+    "vox elections espagne 2026",
+    "espagne croissance immigration",
+    "regularisation massive sans papiers espagne",
+    "espagne insecurite immigres",
+    "banque d espagne immigration pib",
+    "modele espagnol immigration",
+    "sanchez regularisation un million"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "estimation",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. L'Espagne a bien lancé en 2026 une régularisation massive (1,17 million de demandes) et Vox a obtenu 16,1 % des voix le 29 novembre. Mais l'économie ne « paie » pas l'immigration : selon la Banque d'Espagne, elle explique environ la moitié de la croissance et plus des deux tiers des créations d'emplois de ces dernières années, et le chômage est passé sous 10 % fin 2025 pour la première fois depuis 2008. La délinquance conventionnelle reste au plus bas de la série historique. Les vrais points noirs sont un chômage encore élevé, plus fort chez les étrangers, et une grave crise du logement.",
+  "contexte": "Le 29 novembre 2026, la droite et l'extrême droite ont obtenu la majorité absolue aux élections espagnoles. En France, ce résultat est présenté comme la punition d'un gouvernement de gauche qui a régularisé des centaines de milliers de sans-papiers en 2026.",
+  "explication": "On regarde ce qu'a été la régularisation (conditions, nombre de demandes, effets sur l'emploi déclaré), puis la croissance, le chômage et la délinquance selon les sources officielles espagnoles et européennes, et enfin les résultats et thèmes de l'élection.",
+  "faits": [
+    {
+      "fait": "La régularisation extraordinaire décidée le 14 avril 2026 concernait les personnes présentes en Espagne avant le 1er janvier 2026, sans casier judiciaire ; elle a reçu 1 174 978 demandes entre le 16 avril et le 30 juin 2026.",
+      "periode": "2026",
+      "perimetre": "Espagne",
+      "explication": "Il s'agit de personnes qui vivaient et travaillaient déjà en Espagne, souvent au noir, pas de nouvelles arrivées.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "1 174 978 demandes"
+    },
+    {
+      "fait": "Au 30 juin 2026, 159 097 personnes s'étaient affiliées à la Sécurité sociale grâce à la régularisation, dont 77,3 % en contrat à durée indéterminée, surtout dans l'hôtellerie-restauration et le commerce.",
+      "periode": "2026",
+      "perimetre": "Espagne",
+      "explication": "Régulariser fait passer du travail non déclaré à des emplois qui cotisent.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "159 097"
+    },
+    {
+      "fait": "Selon la Banque d'Espagne, les entrées d'immigrés expliqueraient environ la moitié de la hausse du PIB et plus des deux tiers de la hausse de l'emploi ces dernières années ; le chômage est passé sous 10 % fin 2025 pour la première fois depuis 2008.",
+      "periode": "2022-2025",
+      "perimetre": "Espagne",
+      "explication": "L'immigration a accompagné la meilleure période économique de l'Espagne depuis la crise de 2008, pas une dégradation.",
+      "source": 5,
+      "fiabilite": "estimation",
+      "chiffre": "≈ 1/2 de la croissance"
+    },
+    {
+      "fait": "Selon la Commission européenne, la croissance espagnole atteindrait 2,6 % en 2026, contre 1,2 % dans la zone euro et 0,4 % en France ; la Commission estime que l'immigration et la régularisation « contribuirán a sostener la creación de empleo ».",
+      "periode": "2026",
+      "perimetre": "Espagne, zone euro, France",
+      "explication": "Le pays qui régularise le plus est aussi l'un de ceux qui croissent le plus vite en Europe.",
+      "source": 6,
+      "fiabilite": "estimation",
+      "chiffre": "2,6 %"
+    },
+    {
+      "fait": "Selon FashionUnited, au 3e trimestre 2026, l'emploi atteint un record de 22,85 millions de personnes ; sur le trimestre, l'emploi des étrangers progresse de 75 400 et celui des Espagnols recule de 1 800.",
+      "periode": "2026",
+      "perimetre": "Espagne",
+      "explication": "Les créations d'emplois récentes viennent des étrangers, en partie régularisés ; l'emploi des Espagnols, lui, augmente de 0,83 % sur un an.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "22,85 millions"
+    },
+    {
+      "fait": "Fait défavorable : le chômage espagnol reste parmi les plus élevés de l'UE (10,3 % en octobre 2026, deuxième taux après la Finlande selon Eurostat), et il est plus fort chez les étrangers (14,5 % fin 2025) que chez les Espagnols (8,9 %).",
+      "periode": "2025-2026",
+      "perimetre": "Espagne",
+      "explication": "L'intégration sur le marché du travail reste inégale ; mais le chômage a baissé en même temps que l'immigration augmentait, et les étrangers ont un taux d'emploi plus élevé que les Espagnols (58,8 % contre 51,3 %).",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "14,5 %"
+    },
+    {
+      "fait": "Au premier semestre 2026, la criminalité totale augmente de 0,5 %, mais le taux de criminalité conventionnelle (40,5 pour 1 000 habitants) reste « en la banda más baja de la serie histórica » ; les atteintes aux biens baissent de 3,6 %, tandis que les violences sexuelles (+4 %) et les rixes (+10 %) augmentent.",
+      "periode": "2026",
+      "perimetre": "Espagne",
+      "explication": "Il n'y a pas d'explosion de l'insécurité ; certaines violences augmentent, mais le bilan officiel ne les relie pas à la nationalité des auteurs.",
+      "source": 8,
+      "fiabilite": "etabli",
+      "chiffre": "40,5 ‰"
+    },
+    {
+      "fait": "Fait défavorable : le 29 novembre 2026, Vox a obtenu 16,1 % des voix et 52 sièges, égalant son record de 2019, et forme avec le PP une majorité absolue ; l'AFP cite la crise du logement et du coût de la vie, la corruption et l'immigration parmi les thèmes de campagne. Selon la Banque d'Espagne, les prix du logement ont augmenté plus vite que les revenus et la construction reste inférieure à la demande.",
+      "periode": "2026",
+      "perimetre": "Espagne",
+      "explication": "L'immigration pèse bien dans le vote, et la pression sur le logement est réelle ; mais la crise du logement tient d'abord au manque de construction, et la corruption a aussi coûté cher au gouvernement sortant.",
+      "source": 9,
+      "fiabilite": "etabli",
+      "chiffre": "16,1 %"
+    }
+  ],
+  "argumentaires": {
+    "court": "Trompeur. L'Espagne a régularisé massivement en 2026 et Vox a progressé, c'est vrai. Mais selon la Banque d'Espagne, l'immigration explique environ la moitié de sa croissance récente, le chômage est tombé sous 10 % pour la première fois depuis 2008, et la délinquance courante reste au plus bas. Le vrai problème espagnol, c'est le logement.",
+    "moyen": "L'Espagne a ouvert en 2026 une régularisation extraordinaire pour les personnes présentes avant le 1er janvier 2026 et sans casier : 1,17 million de demandes, et déjà 159 000 nouvelles affiliations à la Sécurité sociale fin juin, surtout en CDI. Selon la Banque d'Espagne, l'immigration explique environ la moitié de la croissance et plus des deux tiers des créations d'emplois de ces dernières années ; la Commission prévoit 2,6 % de croissance en 2026, contre 0,4 % pour la France.\n\nTout n'est pas rose : le chômage reste élevé (10,3 % en octobre 2026), plus fort chez les étrangers (14,5 %) que chez les Espagnols (8,9 %), et les prix du logement augmentent plus vite que les revenus. Vox a obtenu 16,1 % des voix le 29 novembre, dans une campagne marquée par le logement, la corruption et l'immigration. Mais la délinquance courante reste au plus bas de la série historique : l'Espagne ne « paie » pas son immigration, elle en vit en partie.",
+    "detaille": "L'Espagne est devenue un symbole dans le débat français. Le 14 avril 2026, son gouvernement a adopté une régularisation extraordinaire : peuvent en bénéficier les personnes présentes avant le 1er janvier 2026, sans casier judiciaire et sans menace pour l'ordre public. Elles reçoivent un titre d'un an qui permet de travailler. Entre avril et juin, 1 174 978 demandes ont été déposées, principalement par des Colombiens, des Marocains et des Vénézuéliens. Fin juin, 159 097 personnes s'étaient déjà affiliées à la Sécurité sociale grâce à ce processus, dont plus des trois quarts en CDI.\n\nL'économie ne s'est pas effondrée, au contraire. Selon la Banque d'Espagne, les entrées d'immigrés expliqueraient environ la moitié de la hausse du PIB et plus des deux tiers de celle de l'emploi ces dernières années, et le chômage est passé sous 10 % fin 2025 pour la première fois depuis 2008. La Commission européenne prévoit 2,6 % de croissance en 2026, contre 1,2 % dans la zone euro et 0,4 % en France, et estime que l'immigration et la régularisation soutiendront l'emploi. L'emploi atteint un record de 22,85 millions au troisième trimestre 2026. Aujourd'hui, environ 15 % des habitants sont étrangers, et 21 % sont nés à l'étranger.\n\nLes difficultés sont réelles. Le chômage espagnol reste parmi les plus élevés de l'Union (10,3 % en octobre 2026), et il touche davantage les étrangers (14,5 % fin 2025) que les Espagnols (8,9 %). Les prix du logement montent plus vite que les revenus, et la Banque d'Espagne note que la construction reste inférieure à la demande. Côté sécurité, la criminalité totale augmente légèrement (+0,5 % au premier semestre 2026), avec une hausse des violences sexuelles et des rixes, mais la délinquance conventionnelle reste au niveau le plus bas de la série historique et le bilan officiel ne relie pas ces évolutions à la nationalité.\n\nReste le vote. Le 29 novembre 2026, Vox a obtenu 16,1 % des voix et 52 sièges, égalant son record de 2019, et la droite et l'extrême droite ont la majorité absolue. Selon l'AFP, la campagne a porté sur la crise du logement et du coût de la vie, la corruption dans l'entourage du chef du gouvernement et l'immigration. L'extrême droite a su exploiter ces inquiétudes, mais les chiffres ne montrent pas une Espagne ruinée par l'immigration : ils montrent un pays dont la croissance dépend en partie des immigrés, et qui manque de logements.",
+    "empathie": "Il est normal de se demander si accueillir beaucoup d'immigrés a un coût, surtout quand on voit un pays voisin basculer à droite. La question du logement, en particulier, inquiète partout en Europe."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Ils ont régularisé un million de clandestins, c'est l'appel d'air.",
+      "reponse": "Seules les personnes présentes avant le 1er janvier 2026 et sans casier pouvaient en bénéficier. Elles vivaient déjà en Espagne ; la régularisation les fait cotiser."
+    },
+    {
+      "objection": "Le chômage explose à cause des immigrés.",
+      "reponse": "Le chômage est passé sous 10 % fin 2025 pour la première fois depuis 2008, en même temps que l'immigration augmentait ; selon la Banque d'Espagne, les immigrés expliquent plus des deux tiers des créations d'emplois."
+    },
+    {
+      "objection": "L'insécurité flambe en Espagne.",
+      "reponse": "Le ministère espagnol de l'Intérieur classe la délinquance conventionnelle au niveau le plus bas de sa série historique ; certaines violences augmentent, sans lien établi avec la nationalité."
+    }
+  ],
+  "questions": [
+    "Savais-tu que l'Espagne, où plus d'un habitant sur cinq est né à l'étranger, devrait connaître en 2026 une croissance plus de six fois supérieure à celle de la France ?",
+    "Si les immigrés régularisés cotisent et travaillent en CDI, qui y perd ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Les notes de presse de l'INE sur l'EPA n'ont pas pu être ouvertes : les chiffres d'emploi du 3e trimestre 2026 viennent d'un article de presse, et le taux de chômage par nationalité date du 4e trimestre 2025 (rapport du ministère du Travail).",
+    "L'estimation de la Banque d'Espagne (moitié de la croissance) est une décomposition comptable ; selon une analyste de la Banque elle-même, la relation entre immigration et croissance est « muy compleja » et la croissance par habitant est bien plus faible que la croissance totale.",
+    "Le nombre de demandes de régularisation finalement acceptées n'était pas publié dans les sources lues ; les effets à moyen terme (salaires, services publics) ne sont pas encore mesurés.",
+    "Le bilan de la délinquance ne donne pas de ventilation par nationalité dans la source lue : on ne peut ni affirmer ni exclure un lien avec l'immigration à partir de ces chiffres."
+  ],
+  "sources": [
+    {
+      "titre": "El Gobierno aprueba la regularización administrativa extraordinaria de personas migrantes que ya residen en España",
+      "organisme": "Ministère espagnol de l'Inclusion, de la Sécurité sociale et des Migrations",
+      "date_publication": "14 avril 2026",
+      "url": "https://www.inclusion.gob.es/fr/w/el-gobierno-aprueba-la-regularizacion-administrativa-extraordinaria-de-personas-migrantes-que-ya-residen-en-espana",
+      "passage": "Décret royal approuvé en Conseil des ministres le 14 avril 2026, en vigueur le 16 avril, demandes ouvertes jusqu'au 30 juin. Conditions : être présent en Espagne avant le 1er janvier 2026, sans interruption pendant au moins cinq mois avant la demande ; ne pas avoir de casier judiciaire ; ne pas constituer une menace pour l'ordre public. Autorisation initiale d'un an, puis passage aux titres ordinaires ; l'admission à la procédure donne le droit de résider et de travailler dans tous les secteurs. Pedro Sánchez évoque « près d'un demi-million de personnes ».",
+      "pertinence": "Communiqué officiel du gouvernement espagnol (version traduite automatiquement, lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "The application deadline for Extraordinary Regularization ends with 1,174,978 applications received",
+      "organisme": "Ministère espagnol de l'Inclusion, de la Sécurité sociale et des Migrations",
+      "date_publication": "2 juillet 2026",
+      "url": "https://www.inclusion.gob.es/en/w/el-plazo-de-presentacion-de-solicitud-para-la-regularizacion-extraordinaria-concluye-con-1.174.978-solicitudes-recibidas",
+      "passage": "1 174 978 demandes enregistrées entre le 16 avril et le 30 juin 2026, dont 609 737 traitées. Principales nationalités : Colombie (25,9 %), Maroc (13,3 %), Venezuela (11,8 %), Pérou (8,8 %), Honduras (4,9 %). « 159,097 members of the Social Security are registered as a result of the regularization process » au 30 juin ; 77,3 % des nouvelles affiliations sont des contrats à durée indéterminée ; premiers secteurs : hôtellerie-restauration (38 776) et commerce (20 195).",
+      "pertinence": "Communiqué officiel (en anglais, lu à travers un outil de lecture qui résume) ; le nombre de demandes acceptées n'est pas donné.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Estadística Continua de Población (ECP), 1er octobre 2026 – note de presse",
+      "organisme": "INE (Instituto Nacional de Estadística)",
+      "date_publication": "12 novembre 2026",
+      "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.pdf",
+      "passage": "Au 1er octobre 2026, l'Espagne compte 49 935 642 habitants, dont 7 518 237 de nationalité étrangère (environ 15 %) et 10 433 091 personnes nées à l'étranger (environ 21 %). La population a augmenté de 130 223 personnes au troisième trimestre ; les personnes nées à l'étranger représentent « el 98,8% del crecimiento total ».",
+      "pertinence": "Statistique officielle espagnole (PDF lu à travers un outil de lecture qui résume ; pourcentages calculés à partir des nombres publiés).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Informe trimestral de la población extranjera n° 8 (4e trimestre 2025)",
+      "organisme": "Ministère espagnol du Travail (Secretaría de Estado de Trabajo), d'après l'EPA de l'INE",
+      "date_publication": "janvier 2026 (données du 4e trimestre 2025)",
+      "url": "https://www.mites.gob.es/ficheros/ministerio/sec_trabajo/analisis_mercado_trabajo/poblacion-extranjera/2026/Informe-trimestral-extranjeros-8.pdf",
+      "passage": "Au 4e trimestre 2025, taux de chômage : 14,5 % pour les étrangers (« La tasa de paro para ambos sexos es del 14,5% »), 8,9 % pour les Espagnols ; taux d'activité : 68,7 % contre 56,4 % ; taux d'emploi : 58,8 % contre 51,3 %. 2 688 845 étrangers affiliés à la Sécurité sociale en décembre 2025 (+8,4 % sur un an). L'emploi étranger a progressé de 257 900 personnes (+7,8 %) sur un an.",
+      "pertinence": "Rapport statistique officiel (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "La población extranjera tira del empleo con 75.400 nuevos ocupados",
+      "organisme": "FashionUnited (d'après l'enquête EPA de l'INE, 3e trimestre 2026)",
+      "date_publication": "27 octobre 2026",
+      "url": "https://fashionunited.es/noticias/empresas/la-poblacion-extranjera-tira-del-empleo-con-75-400-nuevos-ocupados/2026102751045",
+      "passage": "Au 3e trimestre 2026, l'Espagne compte 22 852 600 actifs occupés (+73 600 sur le trimestre). Les étrangers occupés sont 3 832 400 (+75 400 sur le trimestre, +8,77 % sur un an) ; les Espagnols 19 020 200 (-1 800 sur le trimestre, +0,83 % sur un an). Taux de chômage des 16-64 ans : 10,25 %, en baisse de 0,30 point sur un an.",
+      "pertinence": "Article de presse économique reprenant l'EPA (lu à travers un outil de lecture qui résume) ; la note de l'INE n'a pas pu être ouverte.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Informe Anual 2025 (version abrégée)",
+      "organisme": "Banque d'Espagne",
+      "date_publication": "2026 (date exacte non vérifiée)",
+      "url": "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025_Breve.pdf",
+      "passage": "Les entrées d'immigrés expliqueraient « en torno a la mitad del avance observado en el PIB y más de dos tercios del aumento del empleo en los últimos años ». Le chômage est passé « por debajo del 10 % a finales de 2025 por primera vez desde 2008 ». Les prix du logement ont augmenté plus vite que le revenu des ménages, surtout dans les grandes villes, et la production de logements neufs reste « sistemáticamente por debajo de la demanda ».",
+      "pertinence": "Rapport annuel de la banque centrale espagnole (PDF en espagnol lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "La UE eleva al 2,6 % el crecimiento previsto para España en 2026",
+      "organisme": "Euronews (d'après les prévisions de la Commission européenne)",
+      "date_publication": "17 novembre 2026",
+      "url": "https://es.euronews.com/2026/11/17/ue-eleva-2-coma-6-por-ciento-crecimiento-previsto-para-espana-2026-dispara-inflacion-a",
+      "passage": "Selon la Commission européenne, croissance de l'Espagne : 2,6 % en 2026, 2,1 % en 2027 ; zone euro 1,2 %, Allemagne 1,3 %, Italie 1 %, France 0,4 % en 2026. Chômage espagnol prévu à 9,9 % en 2026. Inflation espagnole : 3,9 % en 2026. « La inmigración y el proceso extraordinario de regularización contribuirán a sostener la creación de empleo en 2026 ».",
+      "pertinence": "Article de presse reprenant les prévisions de la Commission (en espagnol, lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Eurozone unemployment edges up unexpectedly to 6.6% in October",
+      "organisme": "To Vima (d'après Eurostat)",
+      "date_publication": "2 décembre 2026",
+      "url": "https://tovima.com/world/eurozone-unemployment-edges-up-unexpectedly-to-6-6-in-october",
+      "passage": "En octobre 2026, le chômage atteint 6,6 % dans la zone euro et 6,2 % dans l'UE. Les taux les plus élevés sont ceux de la Finlande (10,5 %), de l'Espagne (10,3 %) et de la Suède (8,6 %).",
+      "pertinence": "Article de presse reprenant le communiqué d'Eurostat (en anglais, lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "La criminalidad aumenta un 0,5 % y las agresiones sexuales… (Balance de Criminalidad, premier semestre 2026)",
+      "organisme": "Europa Press, publié par Diario de León (d'après le ministère espagnol de l'Intérieur)",
+      "date_publication": "18 septembre 2026",
+      "url": "https://www.diariodeleon.es/nacional/260918/2097733/criminalidad-aumenta-0-5-agresiones-sexuales.html",
+      "passage": "De janvier à juin 2026, la criminalité totale augmente de 0,5 % (1 217 476 infractions). Le taux de criminalité conventionnelle est de 40,5 pour 1 000 habitants, « en la banda más baja de la serie histórica » ; les atteintes aux biens baissent de 3,6 %. Les délits contre la liberté sexuelle augmentent de 4 % (le ministère l'attribue « en parte » à une moindre sous-déclaration), les lésions et rixes de 10 %, le trafic de drogue de 8,3 %. La cybercriminalité représente 20,2 % du total.",
+      "pertinence": "Dépêche reprenant le bilan officiel de la délinquance (en espagnol, lue à travers un outil de lecture qui résume) ; aucune ventilation par nationalité.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Élections législatives en Espagne : la droite et l'extrême droite s'assurent une majorité absolue",
+      "organisme": "AFP, publié par Paris Match Belgique",
+      "date_publication": "30 novembre 2026",
+      "url": "https://www.parismatch.be/actualites/monde/2026/11/30/elections-legislatives-en-espagne-la-droite-et-lextreme-droite-sassurent-une-majorite-absolue-et-se-trouvent-maintenant-aux-portes-du-pouvoir-FRIOASQCRNFMFAUSTEAURKJK6Q/",
+      "passage": "Résultats quasi définitifs du 29 novembre 2026 : PP 132 sièges (32,5 %), Vox 52 sièges (16,1 %, « égalant son meilleur score obtenu en 2019 », +19 sièges), PSOE 116 sièges ; majorité absolue à 176. Participation de plus de 78 %. Thèmes de campagne : corruption, « crise du logement et du coût de la vie », accidents ferroviaires, et immigration (Ceuta, reprise des arrivées aux Canaries).",
+      "pertinence": "Dépêche AFP (lue à travers un outil de lecture qui résume). Le Grand Continent (30 novembre 2026) donne aussi 16,1 % et 52 sièges pour Vox.",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-09",
+  "a_actualiser_le": "2027-02-15",
+  "raison_actualisation": "Publication de l'EPA du 4e trimestre 2026 par l'INE et premiers bilans de la régularisation.",
+  "objections_legitimes": [
+    "Le chômage espagnol reste élevé, et plus fort chez les étrangers.",
+    "La crise du logement est réelle et pèse sur les classes populaires.",
+    "L'immigration a joué un rôle dans le vote Vox."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison sur un point : Vox progresse et l'Espagne a régularisé massivement. Mais regarde les chiffres officiels : chômage sous 10 % pour la première fois depuis 2008, croissance de 2,6 % contre 0,4 % chez nous, et selon la Banque d'Espagne les immigrés expliquent environ la moitié de cette croissance. Si l'immigration ruinait un pays, l'Espagne devrait être en récession ; son vrai problème, c'est le prix des logements.",
+    "indecis": "C'est vrai que l'Espagne a des difficultés : un chômage encore élevé, plus fort chez les étrangers, et des loyers qui flambent. Mais la régularisation concernait des gens déjà installés, sans casier, et elle les fait cotiser. Les chiffres de la Banque d'Espagne et de la Commission européenne montrent une économie qui va mieux que la nôtre, en partie grâce aux immigrés."
+  },
+  "lecture": {
+    "valeurs": [
+      "antiracisme",
+      "travailleurs",
+      "solidarite",
+      "dignite"
+    ],
+    "mecanismes": "L’argument attribue à l’immigration tous les maux d’un pays voisin, du chômage au vote d’extrême droite, en passant sous silence que l’économie espagnole a connu ses meilleures années récentes en même temps que l’immigration progressait.",
+    "consequences": "Régulariser fait sortir des travailleurs du travail au noir, leur permet de cotiser et de faire valoir leurs droits, ce qui limite la concurrence déloyale sur les salaires.",
+    "democratie": "La progression de l’extrême droite se nourrit aussi de la crise du logement, du coût de la vie et de la corruption : répondre à ces causes sociales est plus efficace que désigner les immigrés.",
+    "propositions": [
+      "Régulariser les travailleurs sans papiers déjà installés pour qu’ils cotisent et soient protégés.",
+      "Lancer un grand plan de construction de logements publics et encadrer les loyers.",
+      "Lutter contre les discriminations à l’embauche qui expliquent une partie du chômage des étrangers."
+    ],
+    "defavorables": [
+      {
+        "fait": "Le chômage espagnol reste parmi les plus élevés de l’Union, plus fort chez les étrangers, et l’extrême droite a fortement progressé aux élections.",
+        "integration": "L’intégration par l’emploi reste inachevée et le vote Vox est un signal sérieux : il appelle des politiques de logement et d’emploi, pas un recul sur les droits des immigrés."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "espagne_immigration_q0912",
+      "label": "Espagne et immigration"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "faire venir",
+    "on fait venir",
+    "ils arrivent",
+    "arrivent encore",
+    "qui debarquent",
+    "ils prennent nos",
+    "travail",
+    "travailler",
+    "taf",
+    "bosser",
+    "marche du travail",
+    "pole emploi"
+  ],
+  "concepts": [
+    "espagne_immigration",
+    "immigration",
+    "emploi",
+    "delinquance",
+    "europe",
+    "regularisation"
+  ]
+}

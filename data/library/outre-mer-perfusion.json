@@ -1,0 +1,256 @@
+{
+  "id": "outre-mer-perfusion",
+  "type": "idee_recue",
+  "affirmation": "Les Outre-mer coûtent trop cher à la France : ils vivent sous perfusion.",
+  "volet": "social",
+  "sous_theme": "Pauvreté",
+  "rubriques": [],
+  "mots_cles": [
+    "outre-mer sous perfusion",
+    "outre-mer coutent cher",
+    "drom assistes",
+    "vie chere antilles",
+    "octroi de mer",
+    "pauvrete dom insee",
+    "effort de l etat outre-mer",
+    "chlordecone responsabilite etat",
+    "zee outre-mer",
+    "eau guadeloupe coupures"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "estimation",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. L'État dépense bien environ 23 milliards d'euros par an en outre-mer (hors dépenses fiscales), soit autour de 4 % de son budget. Mais ces territoires vivent avec des prix alimentaires 30 à 42 % plus élevés et une pauvreté deux à cinq fois plus forte qu'en métropole, en partie héritées de choix de l'État lui-même (comme le chlordécone). Ils donnent aussi à la France 97 % de son espace maritime. Le problème n'est pas une « perfusion » mais des inégalités non réparées.",
+  "contexte": "Début décembre 2026, le président du RN s'est rendu en Martinique et en Guadeloupe pour faire campagne sur l'eau, la vie chère et l'insécurité. Dans le même temps circule, à droite et à l'extrême droite, l'idée que les Outre-mer seraient un fardeau financier vivant « sous perfusion » de la métropole.",
+  "explication": "On rapproche ce que l'État dépense en outre-mer (Sénat, Cour des comptes) de la situation sociale de ces territoires (Insee) et de ce qu'ils apportent ou ont subi (espace maritime, chlordécone).",
+  "faits": [
+    {
+      "fait": "Fait défavorable : selon le Sénat, l'effort de l'État en outre-mer atteint 23,01 milliards d'euros de crédits de paiement prévus en 2027 hors dépenses fiscales (environ 26 milliards avec elles, selon la ministre), en hausse de 5 %.",
+      "periode": "2027",
+      "perimetre": "Outre-mer",
+      "explication": "La dépense publique y est réelle et importante : il ne sert à rien de le nier, la question est de savoir à quoi elle sert et si elle est efficace.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "23 Md€"
+    },
+    {
+      "fait": "Selon la Cour des comptes, les dépenses pour l'outre-mer représentaient 4 % des dépenses du budget général de l'État en 2021 (21 milliards d'euros), et les dépenses fiscales, comme la défiscalisation, étaient trois fois plus élevées que les crédits de la mission Outre-mer, sans évaluation de leur efficacité.",
+      "periode": "2021",
+      "perimetre": "Outre-mer",
+      "explication": "Une grande partie de l'« argent pour l'outre-mer » prend la forme d'avantages fiscaux dont l'efficacité n'a jamais été démontrée.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "4 %"
+    },
+    {
+      "fait": "Selon l'Insee, en 2022, les prix alimentaires étaient de 30 % (Mayotte) à 42 % (Guadeloupe) plus élevés qu'en métropole, et l'ensemble des prix de 9 % à 16 % plus élevés.",
+      "periode": "2022",
+      "perimetre": "DOM",
+      "explication": "Les habitants paient beaucoup plus cher leur vie quotidienne : la « perfusion » sert d'abord à compenser des écarts subis.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "+42 % alimentaire"
+    },
+    {
+      "fait": "Selon l'Insee, en 2017, le taux de pauvreté au seuil national était de 33 % en Martinique, 34 % en Guadeloupe, 42 % à La Réunion, 53 % en Guyane et 77 % à Mayotte, contre 14 % en métropole.",
+      "periode": "2017",
+      "perimetre": "DOM",
+      "explication": "La pauvreté y est deux à cinq fois plus fréquente : les dépenses sociales y sont donc logiquement plus élevées.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "77 % à Mayotte"
+    },
+    {
+      "fait": "Selon le Sénat, près de 43 % de la population ultramarine vit sous le seuil de pauvreté contre 15,4 % en métropole, et le chômage atteint 29 % à Mayotte contre 8,3 % (2e trimestre 2026) ; la ministre évoque 15 % de Guyanais non raccordés à l'eau et des tours d'eau en Guadeloupe.",
+      "periode": "2026",
+      "perimetre": "Outre-mer",
+      "explication": "Les retards d'équipement de base (eau, emploi) montrent un sous-investissement durable, pas un excès de dépenses.",
+      "source": 0,
+      "fiabilite": "estimation",
+      "chiffre": "43 %"
+    },
+    {
+      "fait": "Selon Santé publique France (étude Kannari 2, 2026), 81 % des adultes en Guadeloupe et 86 % en Martinique ont du chlordécone dans le sang ; ce pesticide y a été utilisé par dérogation jusqu'en 1993 alors qu'il était interdit dans l'Hexagone dès 1990, et la loi reconnaît la responsabilité de l'État.",
+      "periode": "1972-2026",
+      "perimetre": "Guadeloupe et Martinique",
+      "explication": "Une partie des dépenses répare des dommages causés par des décisions de l'État lui-même.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "85,5 %"
+    },
+    {
+      "fait": "Selon le portail officiel des limites maritimes, les outre-mer apportent 97 % des quelque 10,7 millions de km² d'espaces maritimes français, au deuxième rang mondial.",
+      "periode": "2024",
+      "perimetre": "France",
+      "explication": "Les Outre-mer ne sont pas seulement une dépense : ils font de la France une puissance maritime, avec des ressources et une biodiversité considérables.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "97 %"
+    }
+  ],
+  "argumentaires": {
+    "court": "Faux dans l'esprit. L'État dépense environ 23 milliards d'euros par an en outre-mer, c'est vrai. Mais les prix alimentaires y sont 30 à 42 % plus élevés, la pauvreté deux à cinq fois plus forte, et l'État a lui-même autorisé le chlordécone qui empoisonne les Antilles. Ces territoires donnent aussi à la France 97 % de son espace maritime.",
+    "moyen": "Oui, l'État dépense beaucoup en outre-mer : selon le Sénat, environ 23 milliards d'euros de crédits en 2027, et la Cour des comptes estimait ces dépenses à 4 % du budget de l'État en 2021. Mais une bonne part prend la forme d'avantages fiscaux, que la Cour juge non évalués.\n\nSurtout, ces dépenses répondent à des écarts énormes : selon l'Insee, l'alimentation coûte 30 à 42 % plus cher qu'en métropole, et la pauvreté y est deux à cinq fois plus fréquente. L'eau manque encore pour une partie des Guyanais et des Guadeloupéens. Et l'État porte une responsabilité directe, comme pour le chlordécone, autorisé aux Antilles après son interdiction en métropole. Enfin, les outre-mer apportent 97 % de l'espace maritime français. Parler de « perfusion » renverse les rôles.",
+    "detaille": "Commençons par ce qui est vrai : l'État dépense beaucoup en outre-mer. Selon le rapport du Sénat sur le budget 2027, son effort atteint 23 milliards d'euros de crédits de paiement hors dépenses fiscales, environ 26 milliards en les incluant. La Cour des comptes estimait en 2021 que cela représentait 4 % des dépenses du budget général de l'État.\n\nMais il faut regarder ce que recouvre cette somme. La Cour des comptes relevait que les dépenses fiscales, comme la défiscalisation des investissements, étaient trois fois plus élevées que les crédits de la mission Outre-mer, sans évaluation de leur efficacité. Une partie de l'argent « pour l'outre-mer » prend donc la forme d'avantages fiscaux sans résultat prouvé pour les habitants.\n\nEnsuite, ces dépenses répondent à une situation sociale très dégradée. Selon l'Insee, en 2022, l'alimentation coûtait 30 % à 42 % plus cher qu'en métropole. En 2017, le taux de pauvreté atteignait 33 % en Martinique, 42 % à La Réunion, 53 % en Guyane et 77 % à Mayotte, contre 14 % en métropole. Selon le Sénat, le chômage atteint 29 % à Mayotte, et l'eau courante manque encore à une partie des Guyanais.\n\nL'État a aussi sa part de responsabilité. Le chlordécone, un pesticide, a été autorisé aux Antilles jusqu'en 1993, alors qu'il était interdit dans l'Hexagone dès 1990. Selon Santé publique France, plus de 80 % des adultes de Guadeloupe et de Martinique en ont encore dans le sang, et la loi reconnaît désormais la responsabilité de l'État.\n\nEnfin, les outre-mer apportent beaucoup : 97 % des 10,7 millions de km² d'espaces maritimes français, au deuxième rang mondial. Les présenter comme des territoires « sous perfusion », c'est oublier qu'ils sont des parties de la République avec les mêmes droits, et que les inégalités qu'ils subissent viennent en grande partie de l'histoire coloniale et de choix politiques.",
+    "empathie": "Il est normal de se demander où va l'argent public quand on a soi-même du mal à boucler ses fins de mois. Et les habitants d'outre-mer eux-mêmes sont souvent les premiers à dénoncer l'inefficacité de certaines dépenses."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Ces territoires reçoivent bien plus qu'ils ne rapportent.",
+      "reponse": "Ils ont des prix bien plus élevés et une pauvreté deux à cinq fois plus forte : la solidarité nationale joue comme pour n'importe quelle région pauvre. Et ils apportent 97 % de l'espace maritime français."
+    },
+    {
+      "objection": "Avec tout cet argent, ils devraient s'en sortir.",
+      "reponse": "Une grande part est faite d'avantages fiscaux que la Cour des comptes juge non évalués, et les crédits prévus sont souvent mal consommés. Le problème, c'est la façon dont l'argent est dépensé."
+    },
+    {
+      "objection": "Ils n'ont qu'à se débrouiller seuls.",
+      "reponse": "Ce sont des Français, avec les mêmes droits. Et l'État a lui-même causé des dommages, comme le chlordécone, autorisé aux Antilles après son interdiction en métropole."
+    }
+  ],
+  "questions": [
+    "Dirais-tu qu'un département pauvre de l'Hexagone vit « sous perfusion » parce qu'il reçoit plus qu'il ne verse ?",
+    "Savais-tu que l'alimentation coûte jusqu'à 42 % plus cher en Guadeloupe qu'en métropole ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Les taux de pauvreté de l'Insee par territoire datent de 2017 et les écarts de prix de 2022 : ce sont des données anciennes ; le chiffre global de 43 % vient d'un rapport du Sénat.",
+    "Aucune comparaison officielle de la dépense publique par habitant entre outre-mer et métropole n'a été lue ; la fiche ne donne donc pas de chiffre par habitant.",
+    "Les chiffres de la Cour des comptes viennent d'un support de présentation de 2022 ; la page Vie publique du rapport n'a pas pu être ouverte.",
+    "Les chiffres sur l'eau (15 % de Guyanais non raccordés) sont des propos de la ministre rapportés par le Sénat."
+  ],
+  "sources": [
+    {
+      "titre": "Projet de loi de finances pour 2027 : mission « Outre-mer » (avis de la commission des lois)",
+      "organisme": "Sénat (T. Mohamed Soilihi, rapporteur pour avis)",
+      "date_publication": "novembre 2026",
+      "url": "https://www.senat.fr/rap/a26-162-3/a26-162-31.pdf",
+      "passage": "L'effort financier de l'État en outre-mer (document de politique transversale, hors dépenses fiscales) « s'élèverait à 20,85 Mds€ en AE et 23,01 Mds€ en CP » en 2027 (+4 % et +5 %) ; la ministre évoque 26 milliards en incluant 5,1 milliards de dépenses fiscales. Les crédits de la seule mission Outre-mer sont de 3,74 Md€ en CP. « Près de 43 % de la population ultramarine vivant sous le seuil de pauvreté contre 15,4 % en métropole » ; chômage de 29 % à Mayotte contre 8,3 % (2e trimestre 2026) ; prix alimentaires « de 30 % à 42 % plus élevés ». La ministre cite « les 15 % de Guyanais qui ne sont toujours pas raccordés » à l'eau et des « tours d'eau en Guadeloupe ».",
+      "pertinence": "Rapport parlementaire officiel (lu à travers un outil de lecture qui résume ; certains chiffres sont des propos tenus en audition).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Les financements de l'État en outre-mer (présentation de la Cour des comptes devant la commission des finances du Sénat)",
+      "organisme": "Cour des comptes / Sénat",
+      "date_publication": "24 mai 2022",
+      "url": "https://www.senat.fr/fileadmin/Fichiers/Images/commission/finances/Auditions/58-2_budget_OM_-_support_presentation_audition_C._Demier_CF_Senat_20220524.pdf",
+      "passage": "Les dépenses pour l'outre-mer représentent « 4% des dépenses du budget général de l'Etat – 21 Md€ en 2021 », réparties sur 94 programmes de 31 missions. Les dépenses fiscales sont « trois fois plus élevées que les dépenses budgétaires de la mission outre-mer », et la Cour relève l'« absence d'évaluation confirmant l'efficacité et l'efficience des dépenses fiscales ». En 2020, « seulement 33% des AE et 16 % des CP » contractualisés par l'État dans les contrats de convergence avaient été consommés.",
+      "pertinence": "Support de présentation officiel de la Cour des comptes (lu à travers un outil de lecture qui résume) ; données de 2020-2021.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "En 2022, les prix restent plus élevés dans les DOM qu'en France métropolitaine, en particulier pour les produits alimentaires (Insee Première n° 1958)",
+      "organisme": "Insee (K. Dufour, M. Monziols)",
+      "date_publication": "juillet 2023",
+      "url": "https://www.insee.fr/fr/statistiques/7648939",
+      "passage": "Écarts de prix avec la France métropolitaine en 2022 (indice de Fisher) : Guadeloupe +15,8 %, Martinique +13,8 %, Guyane +13,7 %, La Réunion +8,9 %, Mayotte +10,3 % (hors loyers). Pour l'alimentaire : Guadeloupe +41,8 %, Martinique +40,2 %, Guyane +39,4 %, La Réunion +36,7 %, Mayotte +30,2 %. Avec le panier métropolitain, l'écart alimentaire atteint +50 % environ (Guadeloupe +51,3 %, Mayotte +54,4 %).",
+      "pertinence": "Étude statistique publique de référence, données 2022 (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Une pauvreté marquée dans les DOM, notamment en Guyane et à Mayotte (Insee Première n° 1804)",
+      "organisme": "Insee",
+      "date_publication": "1er juillet 2020",
+      "url": "https://www.insee.fr/fr/statistiques/4622377",
+      "passage": "Taux de pauvreté au seuil national en 2017 : Guadeloupe 34 %, Martinique 33 %, Guyane 53 %, La Réunion 42 %, Mayotte 77 %, contre 14 % en France métropolitaine. Il est « deux à quatre fois plus élevé » dans les DOM historiques et « cinq fois plus » à Mayotte (enquête Budget de famille 2017).",
+      "pertinence": "Étude statistique publique (lue à travers un outil de lecture qui résume) ; données de 2017.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Chlordécone : plus de 80 % de la population de Guadeloupe et Martinique contaminée, selon une nouvelle étude",
+      "organisme": "Banque des Territoires (Localtis), d'après Santé publique France (étude Kannari 2)",
+      "date_publication": "juin 2026",
+      "url": "https://www.banquedesterritoires.fr/chlordecone-plus-de-80-de-la-population-de-guadeloupe-et-martinique-contaminee-selon-une-nouvelle",
+      "passage": "Selon l'étude Kannari 2 de Santé publique France (24 juin 2026), 81,3 % des adultes en Guadeloupe et 85,5 % en Martinique ont du chlordécone détectable dans le sang ; 14,3 % et 18,7 % dépassent la valeur toxicologique de référence de l'Anses. Le chlordécone a été utilisé aux Antilles dès 1972 puis par dérogation jusqu'en 1993, alors qu'il était interdit dans l'Hexagone dès 1990 ; il peut rester dans les sols jusqu'à 600 ans. La loi Califer reconnaît la responsabilité de l'État.",
+      "pertinence": "Article de presse spécialisée résumant une étude de Santé publique France (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Context – French maritime spaces",
+      "organisme": "Portail national des limites maritimes (SHOM / gouvernement)",
+      "date_publication": "16 mai 2024",
+      "url": "https://maritimelimits.gouv.fr/context",
+      "passage": "Les espaces maritimes français couvrent environ 10,7 millions de km², au deuxième rang mondial derrière les États-Unis. « Overseas territories give rise to 97% of these spaces. »",
+      "pertinence": "Site officiel de l'État sur les limites maritimes (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Bardella en Guadeloupe : le RN fait campagne sur l'eau, la vie chère et l'insécurité",
+      "organisme": "AFP (publié par Bourse Direct)",
+      "date_publication": "3 décembre 2026",
+      "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/bardella-en-guadeloupe-le-rn-fait-campagne-sur-l-eau-la-vie-chere-et-l-insecurite-afp-d4293de62c055b4739a137f66c7ff4e9242b671a",
+      "passage": "Venu de Martinique, le président du RN a tenu une réunion devant quelque 200 militants à Baie-Mahault. Il a proposé de supprimer l'octroi de mer, qui « renchérit mécaniquement le coût de la vie », et une loi-programme pour les services publics et la rénovation du réseau d'eau. En 2022, Marine Le Pen avait recueilli près de 70 % des suffrages au second tour en Guadeloupe.",
+      "pertinence": "Dépêche AFP (lue à travers un outil de lecture qui résume) ; sert uniquement au contexte.",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-09",
+  "a_actualiser_le": "2027-07-31",
+  "raison_actualisation": "Nouvelle enquête de l'Insee sur les prix ou la pauvreté dans les DOM et exécution du budget 2027.",
+  "objections_legitimes": [
+    "L'État dépense réellement des sommes importantes en outre-mer.",
+    "Une partie de ces dépenses, notamment fiscales, n'a jamais été évaluée sérieusement.",
+    "Les habitants d'outre-mer réclament eux-mêmes plus d'efficacité, contre la vie chère et pour l'eau."
+  ],
+  "publics": {
+    "convaincus": "C'est vrai, l'État dépense plus de 20 milliards par an en outre-mer, et une partie de cet argent est mal utilisée, la Cour des comptes le dit. Mais regarde ce que vivent les gens : l'alimentation jusqu'à 42 % plus chère, la pauvreté deux à cinq fois plus forte, l'eau coupée, et un pesticide autorisé par l'État qui empoisonne encore les Antilles. Quand on parle de « perfusion », on oublie qui a causé la maladie.",
+    "indecis": "Ta question sur l'argent public est légitime : ces dépenses sont importantes et pas toujours efficaces. Mais elles répondent à des écarts réels, mesurés par l'Insee, sur les prix et la pauvreté, et à des dommages causés par l'État lui-même, comme le chlordécone. Les outre-mer apportent aussi à la France l'essentiel de son espace maritime : ce sont des territoires de la République, pas une charge."
+  },
+  "lecture": {
+    "valeurs": [
+      "egalite",
+      "solidarite",
+      "antiracisme"
+    ],
+    "mecanismes": "Présenter les outre-mer comme une charge efface la vie chère, la pauvreté et les dommages causés par l’État lui-même, comme le chlordécone, et transforme des citoyens en assistés.",
+    "consequences": "Les habitants d’outre-mer subissent des prix plus élevés, un chômage massif et des coupures d’eau, tandis qu’une partie des dépenses publiques passe par des avantages fiscaux jamais évalués.",
+    "democratie": "Les outre-mer sont des territoires de la République dont les habitants ont les mêmes droits ; les politiques qui les concernent doivent être décidées avec eux.",
+    "propositions": [
+      "Encadrer les prix et les marges de la grande distribution et des importateurs en outre-mer.",
+      "Réorienter les avantages fiscaux inefficaces vers l’eau, la santé et l’école.",
+      "Indemniser pleinement les victimes du chlordécone et dépolluer les sols."
+    ],
+    "defavorables": [
+      {
+        "fait": "L’État dépense effectivement des sommes très importantes en outre-mer, et une partie de ces crédits est mal consommée ou mal évaluée.",
+        "integration": "Reconnaître l’ampleur de la dépense permet d’exiger qu’elle serve vraiment aux habitants, au lieu de nourrir des niches fiscales."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "outre_mer_q0912",
+      "label": "Outre-mer"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "antilles",
+    "la reunion",
+    "droits sociaux",
+    "rsa",
+    "caf",
+    "apl",
+    "minima sociaux",
+    "assistanat",
+    "vivent des",
+    "vivre des",
+    "ame",
+    "aide medicale"
+  ],
+  "concepts": [
+    "outre_mer",
+    "prestations",
+    "pouvoir_achat",
+    "pauvrete",
+    "statistiques",
+    "cout"
+  ]
+}
