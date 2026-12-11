@@ -755,3 +755,66 @@ button.mode-card { cursor: pointer; }
 .direct-choix .chip[aria-pressed="true"] { background: var(--night); color: var(--cream); }
 .direct-chaines { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
 .tag--sujet { display: inline; white-space: normal; overflow-wrap: anywhere; background: var(--lemon); }
+
+/* ── Le dossier RN (décembre 2026) ─────────────────────────────────────────── */
+.drn-home { position: relative; display: grid; gap: 10px; padding: 22px 18px 18px; background: var(--night); color: #fff; border: var(--line); border-radius: var(--r-panel); box-shadow: var(--stamp); text-decoration: none; overflow: hidden; }
+.drn-home-tampon, .drn-tampon { justify-self: start; display: inline-block; padding: 2px 10px; border: 3px solid var(--raspberry); color: #ff6b80; font-weight: 700; font-size: var(--step--1); letter-spacing: .08em; transform: rotate(-3deg); border-radius: 6px; background: rgba(194, 31, 55, .12); }
+.drn-home-title { margin: 0; font-size: var(--step-3); color: var(--lemon); line-height: 1.1; text-transform: uppercase; }
+.drn-home-lede { color: #fff; }
+.drn-home .btn { justify-self: start; }
+.drn-home:hover .btn, .drn-home:focus-visible .btn { transform: translate(-1px, -1px); }
+
+.drn-hero { background: var(--night); color: #fff; border-bottom: var(--line); padding: 28px 0 24px; }
+.drn-title { margin: 8px 0; font-size: var(--step-4); color: var(--lemon); line-height: 1.05; text-transform: uppercase; }
+.drn-lede { max-width: 62ch; font-size: var(--step-1); }
+.drn-compteurs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+@media (min-width: 900px) { .drn-compteurs { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.drn-compteur { display: grid; margin: 0; padding: 12px; background: var(--paper); color: var(--ink); border: var(--line); border-radius: var(--r-card); box-shadow: var(--stamp-sm); }
+.drn-compteur strong { font-size: var(--step-4); line-height: 1; color: var(--raspberry); }
+.drn-compteur span { font-weight: 700; line-height: 1.25; }
+.drn-compteur small { color: var(--ink-2); }
+
+.drn-regles { background: var(--paper); border: var(--line); border-left-width: 10px; border-left-color: var(--teal); border-radius: var(--r-card); padding: 12px 14px; font-size: var(--step--1); }
+.drn-regles p { margin: 0; }
+
+.drn-filtres { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.drn-filtres .volet-chip { padding: 6px 12px; gap: 6px; }
+.drn-filtres .volet-chip.is-on { background: var(--lemon); box-shadow: var(--stamp-sm); }
+
+.drn-grille { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 760px) { .drn-grille { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .drn-grille { grid-template-columns: 1fr 1fr 1fr; } }
+.drn-card { display: flex; flex-direction: column; gap: 8px; background: var(--paper); border: var(--line); border-radius: var(--r-card); box-shadow: var(--stamp); padding: 14px; min-width: 0; border-top-width: 10px; }
+.drn-card--justice { border-top-color: var(--raspberry); }
+.drn-card--antisemitisme, .drn-card--nostalgie { border-top-color: var(--night); }
+.drn-card--racisme { border-top-color: var(--orange); }
+.drn-card--mairies { border-top-color: var(--lilac); }
+.drn-card > * { margin: 0; }
+.drn-card-top { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: space-between; font-size: var(--step--1); }
+.drn-cat { font-weight: 700; color: var(--ink-2); }
+.drn-badge { display: inline-block; padding: 1px 8px; border: 2px solid var(--ink); border-radius: 999px; font-weight: 700; font-size: .8rem; line-height: 1.5; }
+.drn-badge--rouge { background: var(--raspberry); color: #fff; }
+.drn-badge--orange { background: var(--orange); color: var(--ink); }
+.drn-badge--gris { background: #e9e6ef; color: var(--ink); }
+.drn-badge--vert { background: var(--teal); color: #fff; }
+.drn-badge--violet { background: var(--lilac); color: #fff; }
+.drn-badge--nuit { background: var(--night); color: #fff; }
+.drn-accroche { font-size: var(--step-2); line-height: 1.2; color: var(--night); overflow-wrap: anywhere; }
+.drn-meta { font-size: var(--step--1); color: var(--ink-2); }
+.drn-chiffre { justify-self: start; align-self: flex-start; background: var(--lemon); border: 2px solid var(--ink); border-radius: 8px; padding: 2px 8px; font-weight: 700; transform: rotate(-1deg); }
+.drn-faits { overflow-wrap: anywhere; }
+.drn-statut { font-size: var(--step--1); background: var(--cream); border-radius: 8px; padding: 6px 8px; }
+.drn-sources { font-size: var(--step--1); }
+.drn-sources summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+.drn-sources ul { margin: 0; padding-left: 18px; }
+.drn-sources li { overflow-wrap: anywhere; margin-bottom: 4px; }
+
+.drn-frise { list-style: none; margin: 18px 0 0; padding: 0 0 0 18px; border-left: 4px solid var(--ink); }
+.drn-jalon { position: relative; margin: 0 0 18px; padding-left: 14px; }
+.drn-jalon::before { content: ''; position: absolute; left: -29px; top: 6px; width: 18px; height: 18px; border-radius: 50%; background: var(--lemon); border: 3px solid var(--ink); }
+.drn-jalon-date { margin: 0; font-weight: 700; color: var(--raspberry); }
+.drn-jalon-corps { background: var(--paper); border: 2px solid var(--ink); border-radius: var(--r-card); padding: 10px 12px; }
+.drn-jalon-corps h3 { margin: 0 0 4px; font-size: var(--step-1); color: var(--night); }
+.drn-jalon-corps p { margin: 0 0 6px; overflow-wrap: anywhere; }
+.drn-liees { padding-left: 18px; }
+.drn-liees li { margin-bottom: 6px; }

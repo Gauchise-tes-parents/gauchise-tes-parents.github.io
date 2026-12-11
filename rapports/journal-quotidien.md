@@ -2332,3 +2332,41 @@ Variantes familières vérifiées (toutes mènent à la bonne fiche) : « Le ter
 **Jauge Tipeee : non mise à jour.** L'API publique `https://api.tipeee.com/v2.0/projects/martyducanda` n'a pas pu être lue : la demande d'accès est restée sans réponse dans cette session automatique, comme aux passages précédents. Aucun chiffre relevé ; `public/js/soutien.js` est inchangé (571 € / mois et 77 tipeurs, relevé du 19 novembre).
 
 **Vérifications.** `npm test` : 520 tests, 520 réussis. Tests de bout en bout : 46 tests, 46 réussis.
+
+## 11 décembre 2026 — « Le dossier RN » (demande du propriétaire)
+
+**Ce qui a été ajouté.** Une grande carte « Le dossier RN » sur l'accueil ouvre une page dédiée (`#/dossier-rn`). Elle contient quatre compteurs, calculés à partir des cartes et non saisis à la main, puis 50 pièces filtrables :
+- 16 pièces judiciaires (« le casier ») ;
+- 5 sur l'antisémitisme ;
+- 6 sur la nostalgie de Vichy, du nazisme et de l'OAS ;
+- 6 sur le racisme ;
+- 17 décisions de mairies FN/RN contre des associations, la culture et les syndicats.
+
+Elle se termine par une frise de 25 jalons (1972-2026) et des liens vers les fiches de la bibliothèque qui en parlent. Le ton est percutant, avec des touches de satire dans les accroches. Les faits eux-mêmes sont neutres et viennent des sources lues.
+
+**Fichiers.**
+- `data/dossier-rn/dossier.json` : le dossier complet, avec pour chaque source le passage lu. C'est la trace de vérification.
+- `scripts/dossier-rn/generer.mjs` génère `public/js/dossier-rn-data.js`, chargé seulement à l'ouverture de la page.
+- `public/js/dossier-rn.js` : la page et la carte de l'accueil. Les styles sont à la fin de `public/css/styles.css`.
+- `tests/unit/dossier-rn.test.js` : sources présentes, statuts cohérents, filtres, échappement.
+
+Pour modifier le dossier, on édite `dossier.json`, puis on lance `node scripts/dossier-rn/generer.mjs`.
+
+**Méthode.** Quatre agents de recherche ont travaillé en parallèle (justice ; antisémitisme et nostalgie ; mairies ; frise). Chaque source a été ouverte avec l'outil de lecture, qui résume : les citations sont à revérifier mot pour mot. Le statut judiciaire exact est affiché sur chaque carte.
+- **Affaire des assistants parlementaires :** arrêt de la cour d'appel de Paris du 7 juillet 2026, pourvois en cassation en cours. Elle n'est donc pas présentée comme définitive.
+- **Affaires de Jean-Marie Le Pen :** la relaxe pour « fournée » est signalée.
+- **Écrits attribués à Jordan Bardella :** ils sont présentés comme des accusations contestées. Il a porté plainte, et le parquet a ouvert le 2 décembre 2026 une enquête pour faux et usage de faux.
+
+Les simples candidats, colistiers, conseillers municipaux et militants ne sont pas nommés. C'est le cas notamment du conseiller municipal de Saint-Avold qui chantait « Maréchal, nous voilà » et de l'ancienne conseillère municipale d'Agen.
+
+**Écarté faute de source lisible ou par prudence :**
+- colistier retiré pour un tatouage nazi (Amboise, Perpignan : pages non ouvertes, ou faits différents de ce qui circulait) ;
+- votes d'élus RN contre le Planning familial en région ou département (aucun vote nominatif sourcé) ;
+- emprunt russe (pas de condamnation) ;
+- condamnation de Bruno Gollnisch (annulée en cassation selon les souvenirs de l'agent, non vérifié) ;
+- présence au mariage de Frédéric Chatillon (association de personnes) ;
+- possible salut nazi d'un anonyme au meeting d'Orléans ;
+- autocollants pro-RN chez le suspect de Trappes (suspect présumé innocent, lien hasardeux) ;
+- Béziers (Robert Ménard n'est pas membre du RN).
+
+**À harmoniser plus tard.** La fiche `le-pen-condamnation-juges` donne un préjudice de 1 943 696,31 €, d'après un blog d'avocat. Le communiqué officiel de la cour d'appel parle de « plus de 2,8 millions d'euros ».

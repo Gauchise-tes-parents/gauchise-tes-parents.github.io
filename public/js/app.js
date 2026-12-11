@@ -12,6 +12,7 @@ import { LE_PRINCIPES } from './ligne-editoriale.js';
 import { SOUTIEN, soutienPourcentage, euros } from './soutien.js';
 import { LOGO_SVG } from './logo-data.js';
 import { installerNatif } from './natif.js';
+import { viewDossierRn, drnCarteAccueil } from './dossier-rn.js';
 import {
   heroScene, mascotSvg, profileSvg, VOLET_ICONS, TAB_ICONS, modeArtGagner, modeArtConvaincre, duoArt,
 } from './art.js';
@@ -240,6 +241,8 @@ function viewHome() {
       <p class="hero-note">Gratuit. Sources consultables. Esprit critique obligatoire.</p>
     </div>
   </section>
+
+  ${drnCarteAccueil()}
 
   <section class="section section--tight" aria-labelledby="express-title">
     <div class="wrap">
@@ -1981,6 +1984,19 @@ async function render() {
         if (!state.compo && !saved) { await kb.load(); restaurerConv(kb.fiches); }
         if (!state.compo || state.compo.fiche.id !== f.id || saved) nouvelleCompo(f, { profil: saved?.profil, vue: saved?.vue });
         if (parseRoute().path === path) app.innerHTML = viewArgumentaire();
+      } catch (e) {
+        app.innerHTML = `<section class="section"><div class="wrap wrap--narrow">${errorBox(e.message)}</div></section>`;
+      }
+    };
+  } else if (path === '/dossier-rn') {
+    // données chargées à la demande (un seul fichier, versionné comme les autres scripts)
+    html = viewLoading('Ouverture du dossier');
+    if (params.get('cat')) scrollTo = 'dossier-cartes';
+    after = async () => {
+      try {
+        const build = window.GTP_CONFIG?.build;
+        const { DOSSIER_RN } = await import(`./dossier-rn-data.js${build ? `?v=${build}` : ''}`);
+        if (parseRoute().path === '/dossier-rn') app.innerHTML = viewDossierRn(DOSSIER_RN, params);
       } catch (e) {
         app.innerHTML = `<section class="section"><div class="wrap wrap--narrow">${errorBox(e.message)}</div></section>`;
       }
