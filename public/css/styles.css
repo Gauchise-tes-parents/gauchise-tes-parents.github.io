@@ -818,3 +818,83 @@ button.mode-card { cursor: pointer; }
 .drn-jalon-corps p { margin: 0 0 6px; overflow-wrap: anywhere; }
 .drn-liees { padding-left: 18px; }
 .drn-liees li { margin-bottom: 6px; }
+
+/* ── Le dossier RN : frise interactive (v2) ─────────────────────────────────── */
+.drn-temps { background: var(--night-2); color: #fff; border-bottom: var(--line); padding: 22px 0 26px; background-image: radial-gradient(rgba(255,255,255,.07) 1.5px, transparent 1.5px); background-size: 14px 14px; }
+.drn-temps-titre { margin: 0 0 4px; font-size: var(--step-3); color: var(--lemon); text-transform: uppercase; line-height: 1.1; }
+.drn-temps-aide { margin: 0 0 14px; max-width: 64ch; font-size: var(--step--1); color: #e9e4ff; }
+.drn-piste-boite { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 6px; }
+.drn-fleche { width: 44px; height: 44px; border-radius: 50%; border: var(--line); background: var(--lemon); color: var(--ink); font-size: 1.6rem; font-weight: 700; line-height: 1; box-shadow: var(--stamp-sm); cursor: pointer; }
+.drn-fleche:active { transform: translate(2px, 2px); box-shadow: none; }
+.drn-piste { position: relative; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: 8px 4px 4px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 18px, #000 calc(100% - 18px), transparent); mask-image: linear-gradient(90deg, transparent, #000 18px, #000 calc(100% - 18px), transparent); }
+.drn-piste::-webkit-scrollbar { display: none; }
+.drn-points { position: relative; display: flex; align-items: flex-end; gap: 4px; list-style: none; margin: 0; padding: 44px 24px 0; min-width: max-content; }
+.drn-points::before { content: ''; position: absolute; left: 0; right: 0; top: 63px; height: 6px; background: var(--paper); border: 2px solid var(--ink); border-radius: 6px; }
+.drn-point-li { position: relative; display: flex; }
+.drn-decennie { position: absolute; top: -42px; left: 50%; transform: translateX(-50%); font-weight: 700; font-size: .75rem; color: var(--lemon); letter-spacing: .05em; white-space: nowrap; }
+.drn-point { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 52px; padding: 0 0 4px; background: none; border: 0; color: #fff; font: inherit; cursor: pointer; }
+.drn-point-zone { display: flex; align-items: center; justify-content: center; width: 52px; height: 44px; }
+.drn-point-rond { display: block; width: 18px; height: 18px; border-radius: 50%; background: var(--paper); border: 3px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); transition: transform .25s cubic-bezier(.34,1.56,.64,1), background .2s; }
+.drn-taille-2 { width: 23px; height: 23px; } .drn-taille-3 { width: 28px; height: 28px; } .drn-taille-4 { width: 33px; height: 33px; } .drn-taille-5 { width: 38px; height: 38px; }
+.drn-point--justice .drn-point-rond { background: var(--raspberry); }
+.drn-point--antisemitisme .drn-point-rond, .drn-point--nostalgie .drn-point-rond { background: #8a7fd6; }
+.drn-point--racisme .drn-point-rond { background: var(--orange); }
+.drn-point--mairies .drn-point-rond { background: var(--lilac); }
+.drn-point--frise .drn-point-rond { background: var(--sky); }
+.drn-point-an { font-weight: 700; font-size: .8rem; color: #e9e4ff; transition: color .2s, transform .2s; }
+.drn-point-n { position: absolute; top: -20px; left: 50%; margin-left: -10px; min-width: 20px; padding: 0 5px; border-radius: 999px; background: var(--ink); color: #fff; font-size: .7rem; font-weight: 700; line-height: 18px; opacity: 0; transform: translateY(4px); transition: opacity .2s, transform .2s; }
+.drn-point:hover .drn-point-rond, .drn-point:focus-visible .drn-point-rond { transform: scale(1.15); }
+@media (hover: hover) { .drn-point:hover:not(.is-on) .drn-point-n { opacity: 1; transform: none; } }
+.drn-point.is-on .drn-point-rond { background: var(--lemon); transform: scale(1.3); animation: drn-pouls 1.6s ease-out infinite; }
+.drn-point.is-on .drn-point-an { color: var(--lemon); transform: scale(1.15); }
+.drn-point:focus-visible { outline: 3px solid var(--lemon); outline-offset: 2px; border-radius: 10px; }
+@keyframes drn-pouls { 0% { box-shadow: 2px 2px 0 var(--ink), 0 0 0 0 rgba(255,225,26,.7); } 70% { box-shadow: 2px 2px 0 var(--ink), 0 0 0 14px rgba(255,225,26,0); } 100% { box-shadow: 2px 2px 0 var(--ink), 0 0 0 0 rgba(255,225,26,0); } }
+.drn-curseur { position: absolute; left: 0; top: 30px; width: 0; height: 0; margin-left: -11px; border-left: 11px solid transparent; border-right: 11px solid transparent; border-top: 16px solid var(--lemon); filter: drop-shadow(2px 2px 0 var(--ink)); transition: transform .45s cubic-bezier(.34,1.56,.64,1); pointer-events: none; }
+.drn-glisse { display: block; width: 100%; margin: 12px 0 6px; accent-color: var(--lemon); height: 32px; cursor: pointer; }
+
+.drn-annee { margin-top: 10px; }
+.drn-annee-tete { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.drn-annee-num { margin: 0; font-size: clamp(3rem, 2rem + 6vw, 5.5rem); font-weight: 700; line-height: 1; color: var(--lemon); -webkit-text-stroke: 2px var(--ink); text-shadow: 5px 5px 0 var(--ink); }
+.drn-annee-compte { margin: 0; font-size: var(--step-1); }
+.drn-annee-liste { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 760px) { .drn-annee-liste { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .drn-annee-liste { grid-template-columns: 1fr 1fr 1fr; } }
+.drn-pop { background: var(--paper); color: var(--ink); border: var(--line); border-radius: var(--r-card); box-shadow: var(--stamp); padding: 12px; border-top-width: 8px; min-width: 0; }
+.drn-pop > * { margin: 0 0 6px; }
+.drn-pop h4 { font-size: var(--step-1); line-height: 1.25; color: var(--night); overflow-wrap: anywhere; }
+.drn-pop-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px; font-size: var(--step--1); font-weight: 700; color: var(--ink-2); }
+.drn-pop-qui { font-size: var(--step--1); color: var(--ink-2); }
+.drn-pop--jalon { border-top-color: var(--sky); background: #fffdf2; }
+.drn-pop--justice { border-top-color: var(--raspberry); }
+.drn-pop--antisemitisme, .drn-pop--nostalgie { border-top-color: var(--night); }
+.drn-pop--racisme { border-top-color: var(--orange); }
+.drn-pop--mairies { border-top-color: var(--lilac); }
+.drn-badge--jaune { background: var(--lemon); color: var(--ink); }
+.drn-lire summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; color: var(--orange-ink); }
+.drn-lire p { overflow-wrap: anywhere; }
+
+/* entrée des pièces : effet « tampon » posé sur la table, une après l'autre */
+.drn-annee.is-anime .drn-annee-num { animation: drn-tampon .5s cubic-bezier(.34,1.56,.64,1) both; }
+.drn-annee.is-anime .drn-pop { animation: drn-pose .45s cubic-bezier(.34,1.56,.64,1) both; }
+.drn-annee.is-anime .drn-pop:nth-child(1) { animation-delay: 120ms; }
+.drn-annee.is-anime .drn-pop:nth-child(2) { animation-delay: 175ms; }
+.drn-annee.is-anime .drn-pop:nth-child(3) { animation-delay: 230ms; }
+.drn-annee.is-anime .drn-pop:nth-child(4) { animation-delay: 285ms; }
+.drn-annee.is-anime .drn-pop:nth-child(5) { animation-delay: 340ms; }
+.drn-annee.is-anime .drn-pop:nth-child(6) { animation-delay: 395ms; }
+.drn-annee.is-anime .drn-pop:nth-child(7) { animation-delay: 450ms; }
+.drn-annee.is-anime .drn-pop:nth-child(8) { animation-delay: 505ms; }
+.drn-annee.is-anime .drn-pop:nth-child(9) { animation-delay: 560ms; }
+.drn-annee.is-anime .drn-pop:nth-child(10) { animation-delay: 615ms; }
+.drn-annee.is-anime .drn-pop:nth-child(11) { animation-delay: 670ms; }
+.drn-annee.is-anime .drn-pop:nth-child(12) { animation-delay: 725ms; }
+.drn-annee.is-anime .drn-pop:nth-child(n+13) { animation-delay: 780ms; }
+@keyframes drn-tampon { from { opacity: 0; transform: scale(1.6) rotate(-8deg); } to { opacity: 1; transform: none; } }
+@keyframes drn-pose { from { opacity: 0; transform: translateY(18px) rotate(-2.5deg) scale(1.04); box-shadow: 10px 12px 0 rgba(36,30,46,.35); } to { opacity: 1; transform: none; box-shadow: var(--stamp); } }
+
+.drn-frise-liste summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+
+@media (prefers-reduced-motion: reduce) {
+  .drn-annee.is-anime .drn-annee-num, .drn-annee.is-anime .drn-pop, .drn-point.is-on .drn-point-rond { animation: none; }
+  .drn-curseur, .drn-point-rond, .drn-point-an, .drn-point-n { transition: none; }
+}

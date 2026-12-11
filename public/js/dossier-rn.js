@@ -99,6 +99,154 @@ export function drnCarteAccueil() {
   </section>`;
 }
 
+// ─── Frise interactive (v2) : une piste d'années, un curseur, et toutes les pièces de l'année choisie ───────
+let anneeChoisie = null; // garde l'année choisie quand la page est redessinée (filtre du bas)
+
+/** Années qui ont au moins une pièce ou un jalon, avec leur contenu (jalons d'abord, puis pièces, par date). */
+export function drnAnnees(d) {
+  const parAn = new Map();
+  const ajoute = (x, type) => {
+    const an = String(x.date).slice(0, 4);
+    if (!parAn.has(an)) parAn.set(an, []);
+    parAn.get(an).push({ ...x, type });
+  };
+  d.frise.forEach((x) => ajoute(x, 'jalon'));
+  d.cartes.forEach((x) => ajoute(x, 'carte'));
+  return [...parAn.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([an, items]) => {
+    items.sort((a, b) => String(a.date).localeCompare(String(b.date)) || (a.type === 'jalon' ? -1 : 1));
+    const cats = {};
+    items.filter((x) => x.type === 'carte').forEach((x) => { cats[x.categorie] = (cats[x.categorie] || 0) + 1; });
+    const dominante = Object.entries(cats).sort((a, b) => b[1] - a[1])[0]?.[0] || 'frise';
+    return { an, items, dominante };
+  });
+}
+
+function sourcesHtml(x) {
+  return `<details class="drn-sources"><summary>Sources (${x.sources.length})</summary><ul>${x.sources.map((s) => `<li><a href="${h(s.url)}" target="_blank" rel="noopener noreferrer">${h(s.titre)}</a> — ${h(s.organisme)}${s.date ? `, ${h(s.date)}` : ''}</li>`).join('')}</ul></details>`;
+}
+
+function itemAnnee(x, i) {
+  const style = '';
+  if (x.type === 'jalon') {
+    return `<li class="drn-pop drn-pop--jalon" ${style}>
+      <p class="drn-pop-top"><span class="drn-badge drn-badge--jaune">Date clé</span><time>${drnDate(x.date)}</time></p>
+      <h4>${h(x.titre)}</h4>
+      <details class="drn-lire"><summary>Lire</summary><p>${h(x.faits)}</p>${sourcesHtml(x)}</details>
+    </li>`;
+  }
+  const [label, couleur] = DRN_STATUTS[x.type_statut] || ['', 'nuit'];
+  const cat = DRN_CATEGORIES.find(([id]) => id === x.categorie);
+  return `<li class="drn-pop drn-pop--${h(x.categorie)}" ${style}>
+    <p class="drn-pop-top"><span class="drn-badge drn-badge--${couleur}">${h(label)}</span><time>${drnDate(x.date)}</time></p>
+    <h4>${cat ? `<span aria-hidden="true">${cat[2]}</span> ` : ''}${h(x.accroche)}</h4>
+    <p class="drn-pop-qui">${h(x.qui)}</p>
+    <details class="drn-lire"><summary>Lire la pièce</summary><p>${h(x.faits)}</p><p class="drn-statut"><strong>Où en est l’affaire :</strong> ${h(x.statut)}</p>${sourcesHtml(x)}</details>
+  </li>`;
+}
+
+/** Contenu du panneau pour une année. */
+export function drnPanneauAnnee(d, an) {
+  const a = drnAnnees(d).find((x) => x.an === an);
+  if (!a) return '';
+  const n = a.items.length;
+  return `
+    <div class="drn-annee-tete">
+      <p class="drn-annee-num" aria-hidden="true">${h(an)}</p>
+      <p class="drn-annee-compte"><strong>${n} ${n > 1 ? 'pièces' : 'pièce'}</strong> en ${h(an)}</p>
+    </div>
+    <ol class="drn-annee-liste">${a.items.map(itemAnnee).join('')}</ol>`;
+}
+
+function frisePiste(d) {
+  const annees = drnAnnees(d);
+  if (!anneeChoisie || !annees.some((a) => a.an === anneeChoisie)) anneeChoisie = annees[annees.length - 1].an;
+  const idx = annees.findIndex((a) => a.an === anneeChoisie);
+  const max = Math.max(...annees.map((a) => a.items.length));
+  let decennie = '';
+  const points = annees.map((a, i) => {
+    const dec = a.an.slice(0, 3) + '0';
+    const repere = dec !== decennie ? `<span class="drn-decennie" aria-hidden="true">${dec}s</span>` : '';
+    decennie = dec;
+    const taille = 1 + Math.min(4, Math.round((a.items.length / max) * 4)); // 1 à 5 : classes CSS (pas de style en ligne, interdit par la CSP)
+    return `<li class="drn-point-li">${repere}<button type="button" class="drn-point drn-point--${a.dominante}${a.an === anneeChoisie ? ' is-on' : ''}" data-drn-an="${a.an}" data-drn-i="${i}" aria-pressed="${a.an === anneeChoisie}" aria-label="${a.an} : ${a.items.length} ${a.items.length > 1 ? 'pièces' : 'pièce'}"><span class="drn-point-zone" aria-hidden="true"><span class="drn-point-rond drn-taille-${taille}"></span></span><span class="drn-point-an">${a.an}</span><span class="drn-point-n" aria-hidden="true">${a.items.length}</span></button></li>`;
+  }).join('');
+  return `
+  <section class="drn-temps" aria-labelledby="drn-temps-titre" data-drn-temps>
+    <div class="wrap">
+      <h2 id="drn-temps-titre" class="drn-temps-titre">Remonte le temps</h2>
+      <p class="drn-temps-aide">Changer de nom et de cravate, ce n’est pas changer d’histoire. Touche une année ou fais glisser le curseur : toutes les pièces de l’année tombent sur la table. Les succès électoraux y figurent aussi : c’est une frise honnête.</p>
+      <div class="drn-piste-boite">
+        <button type="button" class="drn-fleche" data-drn-pas="-1" aria-label="Année précédente">‹</button>
+        <div class="drn-piste" data-drn-piste>
+          <ol class="drn-points">${points}</ol>
+          <span class="drn-curseur" data-drn-curseur aria-hidden="true"></span>
+        </div>
+        <button type="button" class="drn-fleche" data-drn-pas="1" aria-label="Année suivante">›</button>
+      </div>
+      <label class="visually-hidden" for="drn-glisse">Choisir l’année</label>
+      <input type="range" id="drn-glisse" class="drn-glisse" min="0" max="${annees.length - 1}" step="1" value="${idx}" data-drn-glisse aria-valuetext="${anneeChoisie}">
+      <div class="drn-annee" data-drn-panneau aria-live="polite">${drnPanneauAnnee(d, anneeChoisie)}</div>
+    </div>
+  </section>`;
+}
+
+/** Branche la frise interactive (à appeler après avoir inséré la page). */
+export function bindDossierRn(root, d) {
+  const zone = root.querySelector('[data-drn-temps]');
+  if (!zone) return;
+  const annees = drnAnnees(d);
+  const piste = zone.querySelector('[data-drn-piste]');
+  const curseur = zone.querySelector('[data-drn-curseur]');
+  const panneau = zone.querySelector('[data-drn-panneau]');
+  const glisse = zone.querySelector('[data-drn-glisse]');
+  const calme = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const placer = (animer) => {
+    const on = zone.querySelector('.drn-point.is-on');
+    if (!on) return;
+    const rond = on.querySelector('.drn-point-rond');
+    const r = rond.getBoundingClientRect();
+    const x = r.left - piste.getBoundingClientRect().left + piste.scrollLeft + r.width / 2;
+    curseur.style.transform = `translateX(${x}px)`;
+    const cible = x - piste.clientWidth / 2;
+    if (piste.scrollTo) piste.scrollTo({ left: Math.max(0, cible), behavior: animer && !calme() ? 'smooth' : 'auto' });
+  };
+  const choisir = (i, { focus = false } = {}) => {
+    i = Math.max(0, Math.min(annees.length - 1, i));
+    const an = annees[i].an;
+    if (an === anneeChoisie && panneau.innerHTML.trim()) { placer(true); return; }
+    anneeChoisie = an;
+    zone.querySelectorAll('.drn-point').forEach((b) => {
+      const ok = b.dataset.drnAn === an;
+      b.classList.toggle('is-on', ok);
+      b.setAttribute('aria-pressed', String(ok));
+      if (ok && focus) b.focus({ preventScroll: true });
+    });
+    glisse.value = String(i);
+    glisse.setAttribute('aria-valuetext', an);
+    panneau.classList.remove('is-anime');
+    panneau.innerHTML = drnPanneauAnnee(d, an);
+    void panneau.offsetWidth; // relance l'animation
+    panneau.classList.add('is-anime');
+    placer(true);
+  };
+  const courant = () => annees.findIndex((a) => a.an === anneeChoisie);
+  zone.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-drn-an]');
+    if (b) { choisir(Number(b.dataset.drnI)); return; }
+    const pas = e.target.closest('[data-drn-pas]');
+    if (pas) choisir(courant() + Number(pas.dataset.drnPas));
+  });
+  piste.addEventListener('keydown', (e) => {
+    const k = { ArrowRight: 1, ArrowLeft: -1, Home: -Infinity, End: Infinity }[e.key];
+    if (k === undefined) return;
+    e.preventDefault();
+    choisir(k === -Infinity ? 0 : k === Infinity ? annees.length - 1 : courant() + k, { focus: true });
+  });
+  glisse.addEventListener('input', () => choisir(Number(glisse.value)));
+  window.addEventListener('resize', () => placer(false), { passive: true });
+  requestAnimationFrame(() => { placer(false); panneau.classList.add('is-anime'); });
+}
+
 /** Page « Le dossier RN ». params : URLSearchParams (cat = filtre de catégorie). */
 export function viewDossierRn(d, params) {
   const cat = DRN_CATEGORIES.some(([id]) => id === params.get('cat')) ? params.get('cat') : '';
@@ -114,6 +262,8 @@ export function viewDossierRn(d, params) {
       <div class="drn-compteurs">${drnCompteurs(d).map(([n, l, s]) => `<p class="drn-compteur"><strong>${n}</strong><span>${h(l)}</span><small>${h(s)}</small></p>`).join('')}</div>
     </div>
   </section>
+
+  ${frisePiste(d)}
 
   <section class="section section--tight">
     <div class="wrap">
@@ -134,11 +284,9 @@ export function viewDossierRn(d, params) {
     </div>
   </section>
 
-  <section class="section section--tint" aria-labelledby="drn-frise-titre">
+  <section class="section section--tight" aria-label="La frise en liste">
     <div class="wrap">
-      <h2 id="drn-frise-titre" class="section-title">De 1972 à 2026 : la frise</h2>
-      <p class="hint">Changer de nom et de cravate, ce n’est pas changer d’histoire. Les succès électoraux y figurent aussi : c’est une frise honnête.</p>
-      <ol class="drn-frise">${d.frise.map(jalon).join('')}</ol>
+      <details class="drn-frise-liste"><summary>Toute la frise en liste (${d.frise.length} dates)</summary><ol class="drn-frise">${d.frise.map(jalon).join('')}</ol></details>
     </div>
   </section>
 

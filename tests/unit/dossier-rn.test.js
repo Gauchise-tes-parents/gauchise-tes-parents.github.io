@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { DOSSIER_RN } from '../../public/js/dossier-rn-data.js';
-import { DRN_CATEGORIES, DRN_STATUTS, viewDossierRn, drnCompteurs, drnCarteAccueil } from '../../public/js/dossier-rn.js';
+import { DRN_CATEGORIES, DRN_STATUTS, viewDossierRn, drnCompteurs, drnCarteAccueil, drnAnnees, drnPanneauAnnee } from '../../public/js/dossier-rn.js';
 
 const brut = JSON.parse(readFileSync(new URL('../../data/dossier-rn/dossier.json', import.meta.url), 'utf8'));
 const CATS = DRN_CATEGORIES.map(([id]) => id);
@@ -53,4 +53,19 @@ test('dossier RN : la page s’affiche, filtre par catégorie et calcule ses com
   assert.ok(drnCarteAccueil().includes('#/dossier-rn'));
   for (const c of DOSSIER_RN.cartes) assert.ok(tout.includes(`id="drn-${c.id}"`));
   assert.ok(!/<a [^>]*target="_blank"(?![^>]*noopener)/.test(tout), 'liens externes sans noopener');
+});
+
+test('dossier RN : frise interactive — chaque pièce et chaque jalon est rangé dans son année, sans style en ligne (CSP)', () => {
+  const annees = drnAnnees(DOSSIER_RN);
+  const total = annees.reduce((n, a) => n + a.items.length, 0);
+  assert.equal(total, DOSSIER_RN.cartes.length + DOSSIER_RN.frise.length);
+  assert.deepEqual(annees.map((a) => a.an), [...annees.map((a) => a.an)].sort());
+  for (const a of annees) {
+    for (const x of a.items) assert.equal(String(x.date).slice(0, 4), a.an);
+    const html = drnPanneauAnnee(DOSSIER_RN, a.an);
+    assert.equal((html.match(/class="drn-pop /g) || []).length, a.items.length);
+  }
+  const page = viewDossierRn(DOSSIER_RN, new URLSearchParams());
+  assert.ok(!/\sstyle="/.test(page), 'attribut style interdit par la CSP');
+  assert.equal((page.match(/data-drn-an="/g) || []).length, annees.length);
 });

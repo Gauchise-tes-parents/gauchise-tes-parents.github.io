@@ -12,7 +12,7 @@ import { LE_PRINCIPES } from './ligne-editoriale.js';
 import { SOUTIEN, soutienPourcentage, euros } from './soutien.js';
 import { LOGO_SVG } from './logo-data.js';
 import { installerNatif } from './natif.js';
-import { viewDossierRn, drnCarteAccueil } from './dossier-rn.js';
+import { viewDossierRn, drnCarteAccueil, bindDossierRn } from './dossier-rn.js';
 import {
   heroScene, mascotSvg, profileSvg, VOLET_ICONS, TAB_ICONS, modeArtGagner, modeArtConvaincre, duoArt,
 } from './art.js';
@@ -1996,7 +1996,7 @@ async function render() {
       try {
         const build = window.GTP_CONFIG?.build;
         const { DOSSIER_RN } = await import(`./dossier-rn-data.js${build ? `?v=${build}` : ''}`);
-        if (parseRoute().path === '/dossier-rn') app.innerHTML = viewDossierRn(DOSSIER_RN, params);
+        if (parseRoute().path === '/dossier-rn') { app.innerHTML = viewDossierRn(DOSSIER_RN, params); bindDossierRn(app, DOSSIER_RN); }
       } catch (e) {
         app.innerHTML = `<section class="section"><div class="wrap wrap--narrow">${errorBox(e.message)}</div></section>`;
       }
