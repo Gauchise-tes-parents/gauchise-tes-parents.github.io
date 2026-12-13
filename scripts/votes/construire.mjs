@@ -10,7 +10,8 @@
 //   d/<PAxxx>.json       tous les votes d'un député (une lettre par scrutin)
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { THEMES, themeDe } from './themes.mjs';
+import { THEMES, themeDe, normaliser } from './themes.mjs';
+import { vtDecrire } from '../../public/js/votes.js';
 
 export const DEBUT = '2022-06-22'; // ouverture de la 16e législature
 export const PAQUET = 250;
@@ -237,6 +238,38 @@ export function postureOpposition(conf, groupes, lignesParLeg, scores) {
   return sortie;
 }
 
+/** Regroupe les scrutins par texte (projet ou proposition de loi, résolution, motion de censure…).
+ *  Chaque texte : son sujet lisible, son thème (le plus fréquent parmi ses scrutins), ses votes « clés » (vote final,
+ *  motion de censure, de rejet, résolution, déclaration) et tous ses scrutins. `cle` = ligne du dernier vote clé,
+ *  ou du dernier vote s'il n'y a pas de vote clé en scrutin public. */
+export function regrouperTextes(lignes) {
+  const parCle = new Map();
+  for (const r of lignes) {
+    const d = vtDecrire(r[4], r[5], r[2]);
+    const cle = r[2] === 2 ? `censure-${r[0]}` : normaliser(d.sujet).slice(0, 160);
+    const final = r[2] === 2 || /^(Vote final|Motion|Résolution|Déclaration)/.test(d.nature);
+    if (!parCle.has(cle)) parCle.set(cle, { lignes: [], d });
+    const t = parCle.get(cle);
+    t.lignes.push([r, final]);
+    if (final || !t.d.genre) t.d = d;
+  }
+  const textes = [];
+  for (const { lignes: ls, d } of parCle.values()) {
+    ls.sort((a, b) => a[0][0] - b[0][0]);
+    const themes = {};
+    for (const [r] of ls) if (r[9] !== 'autre') themes[r[9]] = (themes[r[9]] || 0) + 1;
+    const theme = Object.entries(themes).sort((a, b) => b[1] - a[1])[0]?.[0] || 'autre';
+    const cles = ls.filter(([, f]) => f).map(([r]) => r);
+    const derniere = ls[ls.length - 1][0];
+    const cle = cles.length ? cles[cles.length - 1] : derniere;
+    textes.push({
+      id: ls[0][0][0], sujet: d.sujet, genre: d.genre, theme, debut: ls[0][0][1], fin: derniere[1], nb: ls.length,
+      cles: cles.map((r) => r[0]), tous: ls.map(([r]) => r[0]), cle: cle, cleEstFinale: cles.length > 0,
+    });
+  }
+  return textes.sort((a, b) => b.fin.localeCompare(a.fin) || b.cle[0] - a.cle[0]);
+}
+
 export function construire({ s16, s17, amo, sortie, maj = new Date().toISOString().slice(0, 10), coherenceSource = null }) {
   const { organes, acteurs } = lireAmo(amo);
   // ── groupes
@@ -303,6 +336,11 @@ export function construire({ s16, s17, amo, sortie, maj = new Date().toISOString
       ]);
     }
     for (const [an, lignes] of Object.entries(annees)) ecrire(`l${leg}/${an}.json`, lignes);
+    // textes (regroupement des scrutins par loi) et nombre de textes et de votes par thème
+    const textes = regrouperTextes(Object.values(annees).flat());
+    ecrire(`l${leg}/textes.json`, textes);
+    const parTheme = {};
+    for (const x of textes) { const c = (parTheme[x.theme] ||= { textes: 0, votes: 0 }); c.textes += 1; c.votes += x.nb; }
     // nominatif par paquets
     const paquets = {};
     for (const s of scr) {
@@ -356,7 +394,7 @@ export function construire({ s16, s17, amo, sortie, maj = new Date().toISOString
       parDepute[dIndex.get(d.id)] = [pendant, votes, compares ? Math.round((avecGroupe / compares) * 1000) / 10 : null, pendantS, votesS];
     }
     ecrire(`l${leg}/stats.json`, { accords, groupes: parGroupe, deputes: parDepute });
-    legislatures[leg] = { debut: scr[0].date, fin: scr[scr.length - 1].date, nb: scr.length, max, paquet: PAQUET,
+    legislatures[leg] = { debut: scr[0].date, fin: scr[scr.length - 1].date, nb: scr.length, max, paquet: PAQUET, themes: parTheme, nbTextes: textes.length,
       annees: Object.fromEntries(Object.entries(annees).sort().map(([an, l]) => [an, [l[0][0], l[l.length - 1][0], l.length]])) };
   }
   // fichiers des députés

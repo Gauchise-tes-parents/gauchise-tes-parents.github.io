@@ -173,3 +173,22 @@ test('titres lisibles : le texte d’abord, l’amendement en détail', async ()
   d = vtDecrire("le sous-amendement n° 1146 de M. Ruffin à l'amendement n°3 de M. Pradié après l'article 5 du projet de loi pour contrôler l'immigration (première lecture).", null, 0);
   assert.equal(d.nature, 'Sous-amendement n° 1146 de M. Ruffin · article 5');
 });
+
+test('textes : les scrutins sont regroupés par loi, vote final mis en avant', async () => {
+  const { regrouperTextes } = await import('../../scripts/votes/construire.mjs');
+  const L = (num, date, titre, type = 0, theme = 'budget') => [num, date, type, 1, titre, null, 10, 5, 0, theme, []];
+  const t = regrouperTextes([
+    L(1, '2025-01-01', "l'amendement n° 3 de M. X à l'article 2 du projet de loi de finances pour 2026 (première lecture)."),
+    L(2, '2025-01-02', "l'article 2 du projet de loi de finances pour 2026 (première lecture)."),
+    L(3, '2025-01-03', "l'ensemble du projet de loi de finances pour 2026 (première lecture).", 1),
+    L(4, '2025-02-01', "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Y et 50 membres.", 2, 'censure'),
+    L(5, '2025-02-02', "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Z et 60 membres.", 2, 'censure'),
+    L(6, '2025-03-01', "l'amendement n° 1 de Mme W à l'article premier de la proposition de loi visant à protéger les forêts (première lecture).", 0, 'ecologie'),
+  ]);
+  const plf = t.find((x) => x.sujet === 'Projet de loi de finances pour 2026');
+  assert.deepEqual([plf.nb, plf.cles, plf.cleEstFinale, plf.theme], [3, [3], true, 'budget']);
+  assert.equal(t.filter((x) => x.theme === 'censure').length, 2, 'chaque motion de censure est un « texte » distinct');
+  const foret = t.find((x) => /forêts/.test(x.sujet));
+  assert.equal(foret.cleEstFinale, false);
+  assert.equal(t[0].fin, '2025-03-01', 'les plus récents d’abord');
+});

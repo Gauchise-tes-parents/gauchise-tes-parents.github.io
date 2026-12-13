@@ -2004,6 +2004,7 @@ async function render() {
   } else if (path === '/votes' || path.startsWith('/votes/')) {
     html = viewLoading('Ouverture des votes');
     if (params.get('g')) scrollTo = 'vt-proches-titre';
+    if (/^vt-[a-z-]+$/.test(params.get('aller') || '')) scrollTo = params.get('aller');
     after = async () => {
       try {
         await rendreVotes(app, path, params, { estToujours: () => parseRoute().path === path });

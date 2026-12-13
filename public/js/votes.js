@@ -152,15 +152,15 @@ export function vtDecrire(titre, dossier, type) {
   return d;
 }
 
-function carteScrutin(r, meta, leg, themes) {
+function carteScrutin(r, meta, leg, themes, { dansTexte = false } = {}) {
   const [num, date, type, adopte, titre, dossier, pour, contre, abst, theme, groupes] = r;
   const th = themes[theme];
   const d = vtDecrire(titre, dossier, type);
   return `<li class="vt-scrutin">
     <a href="#/votes/s/${leg}-${num}">
       <p class="vt-scrutin-haut"><span class="vt-res ${adopte ? 'vt-res--ok' : 'vt-res--ko'}">${adopte ? 'Adopté' : 'Rejeté'}</span>${type ? `<span class="vt-type">${h(VT_TYPES[type])}</span>` : ''}<time>${vtDate(date)}</time></p>
-      <p class="vt-scrutin-titre">${h(d.sujet)}</p>
-      <p class="vt-scrutin-nature">${h(d.nature)}${d.lecture ? ` <span class="vt-lecture">${h(d.lecture)}</span>` : ''}</p>
+      <p class="vt-scrutin-titre">${h(dansTexte ? d.nature : d.sujet)}</p>
+      <p class="vt-scrutin-nature">${dansTexte ? '' : h(d.nature)}${d.lecture ? ` <span class="vt-lecture">${h(d.lecture)}</span>` : ''}</p>
       <p class="vt-scrutin-bas"><span class="vt-puces" aria-label="Position des groupes">${[...groupes].sort((a, b) => (meta.groupes[a[0]]?.ordre ?? 99) - (meta.groupes[b[0]]?.ordre ?? 99)).map((g) => barreGroupe(g, meta)).join('')}</span><span class="vt-compte">${nf(pour)} pour · ${nf(contre)} contre${abst ? ` · ${nf(abst)} abst.` : ''}</span>${th ? `<span class="vt-theme"><span aria-hidden="true">${th[1]}</span> ${h(th[0])}</span>` : ''}</p>
     </a>
   </li>`;
@@ -180,19 +180,54 @@ function composition(meta, leg) {
 
 function vueAccueil(meta, stats, leg, params) {
   const L = meta.legislatures[leg];
-  const themes = Object.fromEntries(meta.themes.map(([id, lib, ico]) => [id, [lib, ico]]));
   const compo = composition(meta, leg);
   const sieges = compo.flatMap(([g, n]) => Array.from({ length: n }, () => ({ couleur: meta.groupes[g].couleur, titre: meta.groupes[g].sigle, groupe: g })));
   const groupesLeg = compo.map(([g]) => g);
   const choix = groupesLeg.includes(Number(params.get('g'))) ? Number(params.get('g')) : groupesLeg.find((g) => meta.groupes[g].sigle === 'RN') ?? groupesLeg[0];
   const annees = anneesDe(meta, leg);
+  const themesLeg = meta.themes.filter(([id]) => L.themes?.[id]);
   return `
   <section class="vt-hero">
     <div class="wrap">
-      <p class="vt-tampon" aria-hidden="true">${nf(L.nb)} SCRUTINS</p>
+      <p class="vt-tampon" aria-hidden="true">${nf(L.nbTextes || 0)} TEXTES · ${nf(L.nb)} VOTES</p>
       <h1 class="vt-titre">Les votes</h1>
-      <p class="vt-lede">Ce que les députés votent vraiment, groupe par groupe et un par un, depuis juin 2022. Les discours passent, les votes restent.</p>
+      <p class="vt-lede">Ce que les députés votent vraiment, texte par texte, depuis juin 2022. Les discours passent, les votes restent.</p>
       <nav class="vt-legs" aria-label="Législature">${['17', '16'].filter((l) => meta.legislatures[l]).map((l) => `<a class="volet-chip${l === leg ? ' is-on' : ''}" href="#/votes?leg=${l}" ${l === leg ? 'aria-current="true"' : ''}>${h(LEG_LIB[l])}</a>`).join('')}</nav>
+      <nav class="vt-sommaire" aria-label="Dans cette page"><a href="#/votes?leg=${leg}&aller=vt-une">À la une</a><a href="#/votes?leg=${leg}&aller=vt-themes-titre">Par thème</a><a href="#/votes?leg=${leg}&aller=vt-dep-titre">Ton député</a><a href="#/votes?leg=${leg}&aller=vt-coh-titre">Cohérence</a><a href="#/votes?leg=${leg}&aller=vt-hemi-titre">Hémicycle</a></nav>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="vt-une">
+    <div class="wrap">
+      <h2 id="vt-une" class="section-title">À la une : les derniers textes votés</h2>
+      <p class="hint">Un texte = une carte, avec son vote final. Les amendements sont rangés à l’intérieur.</p>
+      ${legende}
+      <ol class="vt-textes" data-vt-une data-leg="${leg}"><li class="hint">Chargement…</li></ol>
+      <p><a class="btn btn-secondary" href="#/votes/theme/tous?leg=${leg}">Tous les textes de la législature</a></p>
+    </div>
+  </section>
+
+  <section class="section section--tint" aria-labelledby="vt-themes-titre">
+    <div class="wrap">
+      <h2 id="vt-themes-titre" class="section-title">Par thème</h2>
+      <ul class="vt-themes">${themesLeg.map(([id, lib, ico]) => `<li><a class="vt-theme-tuile vt-theme-tuile--${id}" href="#/votes/theme/${id}?leg=${leg}"><span class="vt-theme-ico" aria-hidden="true">${ico}</span><strong>${h(lib)}</strong><small>${nf(L.themes[id].textes)} texte${L.themes[id].textes > 1 ? 's' : ''} · ${nf(L.themes[id].votes)} votes</small></a></li>`).join('')}</ul>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="vt-dep-titre">
+    <div class="wrap">
+      <h2 id="vt-dep-titre" class="section-title">Ton député a voté quoi ?</h2>
+      <label class="visually-hidden" for="vt-dep-q">Nom d’un député</label>
+      <input id="vt-dep-q" type="search" class="vt-dep-q" placeholder="Nom d’un député (ex. : Panot, Bardella…)" autocomplete="off">
+      <ul class="vt-dep-res" data-vt-dep-res></ul>
+    </div>
+  </section>
+
+  <section class="section section--tint" aria-labelledby="vt-coh-titre">
+    <div class="wrap" id="vt-coherence">
+      <h2 id="vt-coh-titre" class="section-title">Cohérence : ils votent ce qu’ils disent ?</h2>
+      <p class="hint">Deux notes par groupe. <strong>Programme</strong> : ses engagements phares (législatives 2022 et 2024) face aux scrutins qui les ont mis à l’épreuve. <strong>Posture</strong> : se dire d’opposition et voter les textes de la Macronie, s’abstenir pour les laisser passer ou refuser la censure, ça se paie ; même règle, à l’envers, pour le camp du gouvernement. Chaque vote est vérifiable.</p>
+      <div data-vt-coh><p class="hint">Chargement du classement…</p></div>
     </div>
   </section>
 
@@ -217,37 +252,22 @@ function vueAccueil(meta, stats, leg, params) {
 
   <section class="section section--tight" aria-labelledby="vt-liste-titre">
     <div class="wrap" id="vt-liste">
-      <h2 id="vt-liste-titre" class="section-title">Tous les scrutins</h2>
-      <div class="vt-filtres" data-vt-filtres>
-        <label class="visually-hidden" for="vt-q">Chercher un scrutin</label>
-        <input id="vt-q" type="search" placeholder="Chercher : retraites, Smic, immigration, censure…" autocomplete="off">
-        <div class="vt-filtres-ligne">
-          <label>Année <select id="vt-annee">${annees.slice().reverse().map((a) => `<option value="${a}">${a}</option>`).join('')}<option value="tout">Toute la législature</option></select></label>
-          <label>Type <select id="vt-type"><option value="">Tous</option><option value="important">Solennels et censures</option><option value="1">Solennels</option><option value="2">Motions de censure</option></select></label>
-          <label>Thème <select id="vt-theme"><option value="">Tous</option>${meta.themes.map(([id, lib]) => `<option value="${id}">${h(lib)}</option>`).join('')}</select></label>
+      <details class="vt-recherche" data-vt-recherche>
+        <summary><h2 id="vt-liste-titre">Recherche avancée : tous les scrutins, un par un</h2></summary>
+        <div class="vt-filtres" data-vt-filtres>
+          <label class="visually-hidden" for="vt-q">Chercher un scrutin</label>
+          <input id="vt-q" type="search" placeholder="Chercher : retraites, Smic, immigration, censure…" autocomplete="off">
+          <div class="vt-filtres-ligne">
+            <label>Année <select id="vt-annee">${annees.slice().reverse().map((a) => `<option value="${a}">${a}</option>`).join('')}<option value="tout">Toute la législature</option></select></label>
+            <label>Type <select id="vt-type"><option value="">Tous</option><option value="important">Solennels et censures</option><option value="1">Solennels</option><option value="2">Motions de censure</option></select></label>
+            <label>Thème <select id="vt-theme"><option value="">Tous</option>${meta.themes.map(([id, lib]) => `<option value="${id}">${h(lib)}</option>`).join('')}</select></label>
+          </div>
         </div>
-      </div>
-      ${legende}
-      <p class="hint" data-vt-nb></p>
-      <ol class="vt-scrutins" data-vt-scrutins></ol>
-      <p><button type="button" class="btn btn-secondary" data-vt-plus hidden>Voir plus</button></p>
-    </div>
-  </section>
-
-  <section class="section section--tint" aria-labelledby="vt-dep-titre">
-    <div class="wrap">
-      <h2 id="vt-dep-titre" class="section-title">Ton député a voté quoi ?</h2>
-      <label class="visually-hidden" for="vt-dep-q">Nom d’un député</label>
-      <input id="vt-dep-q" type="search" class="vt-dep-q" placeholder="Nom d’un député (ex. : Panot, Bardella…)" autocomplete="off">
-      <ul class="vt-dep-res" data-vt-dep-res></ul>
-    </div>
-  </section>
-
-  <section class="section section--tight" aria-labelledby="vt-coh-titre">
-    <div class="wrap" id="vt-coherence">
-      <h2 id="vt-coh-titre" class="section-title">Cohérence : ils votent ce qu’ils disent ?</h2>
-      <p class="hint">Deux notes par groupe. <strong>Programme</strong> : ses engagements phares (législatives 2022 et 2024) face aux scrutins qui les ont mis à l’épreuve. <strong>Posture</strong> : se dire d’opposition et voter les textes de la Macronie, s’abstenir pour les laisser passer ou refuser la censure, ça se paie ; même règle, à l’envers, pour le camp du gouvernement. Chaque vote est vérifiable.</p>
-      <div data-vt-coh><p class="hint">Chargement du classement…</p></div>
+        ${legende}
+        <p class="hint" data-vt-nb></p>
+        <ol class="vt-scrutins" data-vt-scrutins></ol>
+        <p><button type="button" class="btn btn-secondary" data-vt-plus hidden>Voir plus</button></p>
+      </details>
       ${methode(meta)}
     </div>
   </section>`;
@@ -424,6 +444,130 @@ async function vueScrutin(meta, leg, num) {
   </section>`;
 }
 
+// ─── textes de loi : carte, page d'un thème, page d'un texte ─────────────────
+const themesDe = (meta) => Object.fromEntries(meta.themes.map(([id, lib, ico]) => [id, [lib, ico]]));
+const lignesDe = async (meta, leg, nums) => {
+  const voulus = new Set(nums);
+  const annees = Object.entries(meta.legislatures[leg]?.annees || {}).filter(([, [min, max]]) => nums.some((n) => n >= min && n <= max)).map(([an]) => an);
+  const l = (await Promise.all(annees.map((an) => charger(`l${leg}/${an}.json`)))).flat();
+  return l.filter((r) => voulus.has(r[0]));
+};
+
+function carteTexte(t, meta, leg, themes) {
+  const r = t.cle;
+  const d = vtDecrire(r[4], r[5], r[2]);
+  const th = themes[t.theme];
+  const groupes = [...r[10]].sort((a, b) => (meta.groupes[a[0]]?.ordre ?? 99) - (meta.groupes[b[0]]?.ordre ?? 99));
+  return `<li class="vt-texte vt-texte--${h(t.theme)}">
+    <a href="#/votes/texte/${leg}-${t.id}">
+      <p class="vt-scrutin-haut">${t.cleEstFinale ? `<span class="vt-res ${r[3] ? 'vt-res--ok' : 'vt-res--ko'}">${r[3] ? 'Adopté' : 'Rejeté'}</span>` : '<span class="vt-res vt-res--encours">En cours</span>'}<time>${vtDate(t.fin)}</time>${th ? `<span class="vt-theme"><span aria-hidden="true">${th[1]}</span> ${h(th[0])}</span>` : ''}</p>
+      <p class="vt-texte-titre">${h(t.sujet)}</p>
+      <p class="vt-scrutin-nature">${t.cleEstFinale ? h(d.nature) : 'Pas encore de vote final en scrutin public'}${d.lecture && t.cleEstFinale ? ` <span class="vt-lecture">${h(d.lecture)}</span>` : ''}</p>
+      ${t.cleEstFinale ? `<p class="vt-scrutin-bas"><span class="vt-puces" aria-label="Position des groupes sur ce vote">${groupes.map((g) => barreGroupe(g, meta)).join('')}</span><span class="vt-compte">${nf(r[6])} pour · ${nf(r[7])} contre${r[8] ? ` · ${nf(r[8])} abst.` : ''}</span></p>` : ''}
+      <p class="vt-texte-pied">${t.nb > 1 ? `${nf(t.nb)} votes sur ce texte (amendements compris)` : '1 vote'} <span aria-hidden="true">→</span></p>
+    </a>
+  </li>`;
+}
+
+async function vueTheme(meta, leg, theme, params) {
+  const textes = await charger(`l${leg}/textes.json`);
+  const themes = themesDe(meta);
+  const th = themes[theme];
+  const liste = textes.filter((t) => theme === 'tous' || t.theme === theme);
+  const nbVotes = liste.reduce((n, t) => n + t.nb, 0);
+  return `
+  <section class="vt-hero vt-hero--court">
+    <div class="wrap">
+      <p><a class="vt-retour" href="#/votes?leg=${leg}">← Les votes</a></p>
+      <h1 class="vt-titre vt-titre--moyen">${th ? `<span aria-hidden="true">${th[1]}</span> ${h(th[0])}` : 'Tous les textes'}</h1>
+      <p class="vt-lede">${nf(liste.length)} textes, ${nf(nbVotes)} votes · ${h(LEG_LIB[leg])}</p>
+      <nav class="vt-themes vt-themes--mini" aria-label="Autres thèmes">${meta.themes.filter(([id]) => meta.legislatures[leg].themes?.[id]).map(([id, lib, ico]) => `<a class="volet-chip${id === theme ? ' is-on' : ''}" href="#/votes/theme/${id}?leg=${leg}"><span aria-hidden="true">${ico}</span>${h(lib)}</a>`).join('')}</nav>
+    </div>
+  </section>
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="vt-filtres">
+        <label class="visually-hidden" for="vt-tq">Chercher un texte</label>
+        <input id="vt-tq" type="search" placeholder="Chercher un texte dans ce thème…" autocomplete="off">
+        <div class="vt-filtres-ligne" role="group" aria-label="Afficher">
+          <button type="button" class="volet-chip is-on" data-vt-tf="final" aria-pressed="true">Textes votés jusqu’au bout</button>
+          <button type="button" class="volet-chip" data-vt-tf="tous" aria-pressed="false">Tous, y compris en cours</button>
+        </div>
+      </div>
+      ${legende}
+      <ol class="vt-textes" data-vt-textes data-leg="${leg}" data-theme="${h(theme)}"></ol>
+      <p><button type="button" class="btn btn-secondary" data-vt-textes-plus hidden>Voir plus de textes</button></p>
+    </div>
+  </section>`;
+}
+
+function brancherTheme(app, meta) {
+  colorer(app);
+  const ol = app.querySelector('[data-vt-textes]');
+  if (!ol) return;
+  const leg = ol.dataset.leg; const theme = ol.dataset.theme; const themes = themesDe(meta);
+  const plus = app.querySelector('[data-vt-textes-plus]'); const q = app.querySelector('#vt-tq');
+  let filtre = 'final'; let choix = []; let affiches = 0;
+  const afficher = () => {
+    ol.insertAdjacentHTML('beforeend', choix.slice(affiches, affiches + 20).map((t) => carteTexte(t, meta, leg, themes)).join(''));
+    affiches = Math.min(choix.length, affiches + 20); plus.hidden = affiches >= choix.length; colorer(ol);
+  };
+  const filtrer = async () => {
+    const textes = await charger(`l${leg}/textes.json`);
+    const mots = normaliser(q.value).split(' ').filter(Boolean);
+    choix = textes.filter((t) => (theme === 'tous' || t.theme === theme) && (filtre === 'tous' || t.cleEstFinale) && mots.every((m) => normaliser(t.sujet).includes(m)));
+    ol.innerHTML = choix.length ? '' : '<li class="hint">Aucun texte ne correspond.</li>'; affiches = 0; afficher();
+  };
+  app.querySelectorAll('[data-vt-tf]').forEach((b) => b.addEventListener('click', () => {
+    filtre = b.dataset.vtTf;
+    app.querySelectorAll('[data-vt-tf]').forEach((x) => { const on = x === b; x.classList.toggle('is-on', on); x.setAttribute('aria-pressed', String(on)); });
+    filtrer();
+  }));
+  let m = null; q.addEventListener('input', () => { clearTimeout(m); m = setTimeout(filtrer, 200); });
+  plus.addEventListener('click', afficher);
+  filtrer();
+}
+
+async function vueTexte(meta, leg, id) {
+  const textes = await charger(`l${leg}/textes.json`);
+  const t = textes.find((x) => x.id === id);
+  if (!t) throw new Error('Texte introuvable.');
+  const themes = themesDe(meta); const th = themes[t.theme];
+  const lignes = (await lignesDe(meta, leg, t.tous)).sort((a, b) => b[0] - a[0]);
+  const cles = lignes.filter((r) => t.cles.includes(r[0]));
+  const autres = lignes.filter((r) => !t.cles.includes(r[0]));
+  // amendements et articles rangés par article
+  const parArticle = new Map();
+  for (const r of autres) {
+    const d = vtDecrire(r[4], r[5], r[2]);
+    const k = d.article ? `Article ${d.article}` : /^Budget de la mission/.test(d.nature) ? 'Budget, mission par mission' : 'Autres votes';
+    if (!parArticle.has(k)) parArticle.set(k, []);
+    parArticle.get(k).push(r);
+  }
+  const ordreArticle = (k) => { const m = k.match(/^Article (premier|liminaire|unique|\d+)/); return !m ? 1e6 : m[1] === 'liminaire' ? 0 : m[1] === 'premier' || m[1] === 'unique' ? 1 : Number(m[1]); };
+  const groupesArt = [...parArticle.entries()].sort((a, b) => ordreArticle(a[0]) - ordreArticle(b[0]) || a[0].localeCompare(b[0], 'fr', { numeric: true }));
+  const d0 = vtDecrire((cles[0] || lignes[0])[4], (cles[0] || lignes[0])[5], (cles[0] || lignes[0])[2]);
+  return `
+  <section class="vt-hero vt-hero--court">
+    <div class="wrap">
+      <p><a class="vt-retour" href="#/votes/theme/${h(t.theme)}?leg=${leg}">← ${th ? h(th[0]) : 'Les votes'}</a></p>
+      <p class="vt-texte-genre">${th ? `<span aria-hidden="true">${th[1]}</span> ${h(th[0])}` : ''}${t.genre ? ` · ${h(t.genre)}` : ''}</p>
+      <h1 class="vt-titre vt-titre--moyen">${h(t.sujet)}</h1>
+      <p class="vt-lede">${t.debut === t.fin ? `Voté le ${vtDate(t.fin)}` : `Votes du ${vtDate(t.debut)} au ${vtDate(t.fin)}`} · ${nf(t.nb)} vote${t.nb > 1 ? 's' : ''} en scrutin public</p>
+    </div>
+  </section>
+  <section class="section section--tight">
+    <div class="wrap">
+      <h2 class="section-title">${cles.length ? 'Le vote qui compte' : 'Pas encore de vote final'}</h2>
+      ${cles.length ? `<div class="vt-explique"><p>${h(vtDecrire(cles[0][4], cles[0][5], cles[0][2]).explication)}</p></div>${legende}<ol class="vt-scrutins vt-scrutins--un">${cles.map((r) => carteScrutin(r, meta, leg, themes, { dansTexte: true })).join('')}</ol>`
+    : `<p class="hint">Le texte n’a pas (encore) fait l’objet d’un vote final en scrutin public : il a pu être adopté à main levée, être toujours en discussion ou s’être arrêté. ${h(d0.genre || '')}</p>`}
+      ${autres.length ? `<h2 class="section-title">Les amendements et articles (${nf(autres.length)})</h2>
+      <p class="hint">Rangés par article. Chaque vote ouvre sa page détaillée : qui a voté quoi, député par député.</p>
+      ${groupesArt.map(([k, rs]) => `<details class="vt-art"><summary><span>${h(k)}</span><small>${rs.length} vote${rs.length > 1 ? 's' : ''}</small></summary><ol class="vt-scrutins">${rs.map((r) => carteScrutin(r, meta, leg, themes, { dansTexte: true })).join('')}</ol></details>`).join('')}` : ''}
+    </div>
+  </section>`;
+}
+
 // ─── vue « député » ──────────────────────────────────────────────────────────
 async function vueDepute(meta, id, legDemande) {
   const i = meta.deputes.findIndex((d) => d[0] === id);
@@ -449,7 +593,12 @@ async function vueDepute(meta, id, legDemande) {
       </div>
       ${l.president ? `<p class="vt-note">Présidence de l’Assemblée (${vtDate(l.president[0])}${l.president[1] ? ` – ${vtDate(l.president[1])}` : ''}) : par tradition, le président ou la présidente ne prend pas part aux votes. Une participation faible n’a donc rien d’un absentéisme.</p>` : ''}
       <h2 class="section-title">Ses votes</h2>
-      <div class="vt-filtres-ligne" role="group" aria-label="Filtrer ses votes">${['tous', 'P', 'C', 'A', 'divergent'].map((f, k) => `<button type="button" class="volet-chip${k ? '' : ' is-on'}" data-vt-dep-filtre="${f}" aria-pressed="${!k}">${{ tous: 'Tous', P: 'Pour', C: 'Contre', A: 'Abstention', divergent: 'Contre son groupe' }[f]}</button>`).join('')}</div>
+      <div class="vt-dep-filtres">
+        <div class="vt-filtres-ligne" role="group" aria-label="Quels votes">${[['cles', 'Votes finaux et censures'], ['tout', 'Tout, amendements compris']].map(([f, lib], k) => `<button type="button" class="volet-chip${k ? '' : ' is-on'}" data-vt-dep-portee="${f}" aria-pressed="${!k}">${lib}</button>`).join('')}</div>
+        <div class="vt-filtres-ligne" role="group" aria-label="Thème" data-vt-dep-themes></div>
+        <div class="vt-filtres-ligne" role="group" aria-label="Sa position">${['tous', 'P', 'C', 'A', 'divergent'].map((f, k) => `<button type="button" class="volet-chip volet-chip--petit${k ? '' : ' is-on'}" data-vt-dep-filtre="${f}" aria-pressed="${!k}">${{ tous: 'Toutes positions', P: 'Pour', C: 'Contre', A: 'Abstention', divergent: 'Contre son groupe' }[f]}</button>`).join('')}</div>
+      </div>
+      <p class="hint" data-vt-dep-nb></p>
       <ol class="vt-scrutins" data-vt-dep-votes data-leg="${leg}" data-i="${i}"></ol>
       <p><button type="button" class="btn btn-secondary" data-vt-dep-plus hidden>Voir plus</button></p>
       <p class="hint">Positions telles que publiées par l’Assemblée (« participation » : scrutins où le député a voté pour, contre ou s’est abstenu, pendant son mandat).</p>
@@ -534,7 +683,18 @@ function brancherAccueil(app, meta, stats, leg) {
   champs.q.addEventListener('input', () => { clearTimeout(minuterie); minuterie = setTimeout(filtrer, 250); });
   for (const k of ['annee', 'type', 'theme']) champs[k].addEventListener('change', filtrer);
   plus.addEventListener('click', afficher);
-  filtrer().catch((e) => { nb.textContent = e.message; });
+  const boite = app.querySelector('[data-vt-recherche]');
+  let lancee = false;
+  boite?.addEventListener('toggle', () => { if (boite.open && !lancee) { lancee = true; filtrer().catch((e) => { nb.textContent = e.message; }); } });
+  // à la une : les derniers textes votés
+  const une = app.querySelector('[data-vt-une]');
+  if (une) {
+    charger(`l${leg}/textes.json`).then((textes) => {
+      const recents = textes.filter((x) => x.cleEstFinale).slice(0, 8);
+      une.innerHTML = recents.map((x) => carteTexte(x, meta, leg, themes)).join('') || '<li class="hint">Aucun texte pour l’instant.</li>';
+      colorer(une);
+    }).catch((e) => { une.innerHTML = `<li class="hint">${h(e.message)}</li>`; });
+  }
   // cohérence (fichier séparé, léger)
   const zc = app.querySelector('[data-vt-coh]');
   if (zc) {
@@ -567,39 +727,48 @@ function brancherDepute(app, meta) {
   const liste = app.querySelector('[data-vt-dep-votes]');
   if (!liste) return;
   const leg = liste.dataset.leg; const i = Number(liste.dataset.i); const d = meta.deputes[i];
-  const themes = Object.fromEntries(meta.themes.map(([id, lib, ico]) => [id, [lib, ico]]));
-  const plus = app.querySelector('[data-vt-dep-plus]');
-  let filtre = 'tous'; let affiches = 0; let jeton = 0;
+  const themes = themesDe(meta);
+  const plus = app.querySelector('[data-vt-dep-plus]'); const nb = app.querySelector('[data-vt-dep-nb]');
+  const zoneThemes = app.querySelector('[data-vt-dep-themes]');
+  let filtre = 'tous'; let portee = 'cles'; let theme = ''; let affiches = 0; let jeton = 0; let tout = null;
   const lignes = async () => {
-    const f = await charger(`d/${d[0]}.json`);
+    const [f, textes, tous] = await Promise.all([charger(`d/${d[0]}.json`), charger(`l${leg}/textes.json`), tousLesScrutins(meta, leg)]);
     const pos = f.positions[leg] || '';
-    const tous = await tousLesScrutins(meta, leg);
-    return tous.filter((r) => ['P', 'C', 'A'].includes(pos[r[0] - 1]))
-      .map((r) => {
-        const p = LETTRE_POS[pos[r[0] - 1]];
-        const g = groupeA(d, leg, r[1]);
-        const pg = r[10].find((x) => x[0] === g)?.[1];
-        return { r, p, divergent: pg !== undefined && pg >= 0 && pg <= 2 && pg !== p };
-      }).sort((a, b) => b.r[0] - a.r[0]);
+    const cles = new Set(textes.flatMap((t) => t.cles));
+    const themeDuVote = new Map(); for (const t of textes) for (const n of t.tous) themeDuVote.set(n, t.theme);
+    return tous.filter((r) => ['P', 'C', 'A'].includes(pos[r[0] - 1])).map((r) => {
+      const p = LETTRE_POS[pos[r[0] - 1]];
+      const g = groupeA(d, leg, r[1]);
+      const pg = r[10].find((x) => x[0] === g)?.[1];
+      return { r, p, cle: cles.has(r[0]), theme: themeDuVote.get(r[0]) || r[9], divergent: pg !== undefined && pg >= 0 && pg <= 2 && pg !== p };
+    }).sort((a, b) => b.r[0] - a.r[0]);
   };
-  let tout = null;
+  const dessinerThemes = () => {
+    const base = tout.filter((x) => portee === 'tout' || x.cle);
+    const comptes = {}; for (const x of base) comptes[x.theme] = (comptes[x.theme] || 0) + 1;
+    zoneThemes.innerHTML = `<button type="button" class="volet-chip volet-chip--petit${theme ? '' : ' is-on'}" data-vt-dep-theme="" aria-pressed="${!theme}">Tous les thèmes (${base.length})</button>${meta.themes.filter(([id]) => comptes[id]).map(([id, lib, ico]) => `<button type="button" class="volet-chip volet-chip--petit${theme === id ? ' is-on' : ''}" data-vt-dep-theme="${id}" aria-pressed="${theme === id}"><span aria-hidden="true">${ico}</span>${h(lib)} (${comptes[id]})</button>`).join('')}`;
+  };
   const rendre = async (ajouter) => {
     const mon = ++jeton;
     if (!tout) { liste.innerHTML = '<li class="hint">Chargement des votes…</li>'; tout = await lignes(); }
     if (mon !== jeton) return;
-    const choix = tout.filter((x) => filtre === 'tous' || (filtre === 'divergent' ? x.divergent : x.p === LETTRE_POS[filtre]));
+    if (!ajouter) dessinerThemes();
+    const choix = tout.filter((x) => (portee === 'tout' || x.cle) && (!theme || x.theme === theme) && (filtre === 'tous' || (filtre === 'divergent' ? x.divergent : x.p === LETTRE_POS[filtre])));
     if (!ajouter) { liste.innerHTML = ''; affiches = 0; }
+    nb.textContent = `${nf(choix.length)} vote${choix.length > 1 ? 's' : ''}`;
     if (!choix.length) { liste.innerHTML = '<li class="hint">Aucun vote dans cette catégorie.</li>'; plus.hidden = true; return; }
     liste.insertAdjacentHTML('beforeend', choix.slice(affiches, affiches + PAR_PAGE).map((x) => carteScrutin(x.r, meta, leg, themes)
       .replace('<p class="vt-scrutin-haut">', `<p class="vt-scrutin-haut"><span class="vt-sa-pos ${CLASSE_POS[x.p]}">A voté ${VT_POSITIONS[x.p]}</span>${x.divergent ? '<span class="vt-divergent">contre son groupe</span>' : ''}`)).join(''));
     affiches = Math.min(choix.length, affiches + PAR_PAGE);
     plus.hidden = affiches >= choix.length;
   };
-  app.querySelectorAll('[data-vt-dep-filtre]').forEach((b) => b.addEventListener('click', () => {
-    filtre = b.dataset.vtDepFiltre;
-    app.querySelectorAll('[data-vt-dep-filtre]').forEach((x) => { const on = x === b; x.classList.toggle('is-on', on); x.setAttribute('aria-pressed', String(on)); });
-    rendre(false);
-  }));
+  const basculer = (sel, attr, valeur) => app.querySelectorAll(sel).forEach((x) => { const on = x.dataset[attr] === valeur; x.classList.toggle('is-on', on); x.setAttribute('aria-pressed', String(on)); });
+  app.addEventListener('click', (e) => {
+    const f = e.target.closest('[data-vt-dep-filtre]'); const po = e.target.closest('[data-vt-dep-portee]'); const th = e.target.closest('[data-vt-dep-theme]');
+    if (f) { filtre = f.dataset.vtDepFiltre; basculer('[data-vt-dep-filtre]', 'vtDepFiltre', filtre); rendre(false); }
+    else if (po) { portee = po.dataset.vtDepPortee; theme = ''; basculer('[data-vt-dep-portee]', 'vtDepPortee', portee); rendre(false); }
+    else if (th) { theme = th.dataset.vtDepTheme; rendre(false); }
+  });
   plus.addEventListener('click', () => rendre(true));
   rendre(false).catch((e) => { liste.innerHTML = `<li class="hint">${h(e.message)}</li>`; });
 }
@@ -610,7 +779,18 @@ export async function rendreVotes(app, path, params, { estToujours = () => true 
   const legs = Object.keys(meta.legislatures).sort();
   const s = path.match(/^\/votes\/s\/(\d+)-(\d+)$/);
   const d = path.match(/^\/votes\/d\/(PA\d+)$/);
-  if (s) {
+  const th = path.match(/^\/votes\/theme\/([a-z]+)$/);
+  const tx = path.match(/^\/votes\/texte\/(\d+)-(\d+)$/);
+  const legDe = () => (legs.includes(params.get('leg')) ? params.get('leg') : legs[legs.length - 1]);
+  if (th) {
+    const html = await vueTheme(meta, legDe(), th[1], params);
+    if (!estToujours()) return;
+    app.innerHTML = html; brancherTheme(app, meta);
+  } else if (tx) {
+    const html = await vueTexte(meta, tx[1], Number(tx[2]));
+    if (!estToujours()) return;
+    app.innerHTML = html; colorer(app);
+  } else if (s) {
     const html = await vueScrutin(meta, s[1], Number(s[2]));
     if (!estToujours()) return;
     app.innerHTML = html; colorer(app);

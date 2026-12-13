@@ -87,3 +87,24 @@ Le score de cohérence est la moyenne de deux notes : **programme** (ci-dessus) 
 **Ce qui n'entre pas dans le calcul.** La procédure de destitution d'Emmanuel Macron, en octobre 2024, n'a jamais été votée en séance. Elle a été rejetée en commission, puis la Conférence des présidents a refusé de l'inscrire à l'ordre du jour. Elle est citée, sourcée par LCP, mais hors calcul.
 
 **Les groupes hors classement.** Les groupes sans programme électoral commun (LIOT) ou sans engagement testé dans la législature (SOC-A) sont affichés hors classement, avec leur seule note de posture.
+
+## Organisation par textes et par thèmes (ajout du 13 décembre 2026)
+
+**Les textes.** Les scrutins sont regroupés par texte de loi (`l16/textes.json`, `l17/textes.json`, fabriqués par `regrouperTextes`) :
+- 289 textes en 16e législature, 358 en 17e ;
+- chaque motion de censure compte comme un texte à part ;
+- le thème d'un texte est le thème le plus fréquent parmi ses scrutins ;
+- son « vote clé » est le dernier de ces votes : vote final, motion de censure, motion de rejet, résolution ou déclaration.
+
+**L'accueil de l'onglet**, dans l'ordre :
+1. « À la une » : les 8 derniers textes votés jusqu'au bout, une carte par texte avec son vote final ;
+2. « Par thème » : 15 tuiles, dont « Économie et entreprises » ;
+3. « Ton député » ;
+4. « Cohérence » ;
+5. l'hémicycle ;
+6. « Qui vote avec qui » ;
+7. la recherche avancée scrutin par scrutin, repliée.
+
+**Les pages d'un thème** (`#/votes/theme/<id>`) et **d'un texte** (`#/votes/texte/<leg>-<id>`). La page d'un texte met le vote qui compte en avant, puis range les amendements et les articles par article, dans des volets dépliables.
+
+**La page d'un député.** Elle affiche par défaut ses votes finaux et ses votes sur les censures. Trois filtres : la portée (tout, amendements compris), le thème, avec le nombre de votes, et sa position (pour, contre, abstention, contre son groupe).
