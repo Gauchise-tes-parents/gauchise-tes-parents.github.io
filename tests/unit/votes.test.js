@@ -151,3 +151,25 @@ test('posture : opposition déclarée contre votes réels (même règle pour tou
   const L2 = new Map([[1, [1, '2025-01-01', 1, 1, T, null, 250, 200, 60, 'budget', [[0, 0, 200, 0, 0, 0, 200], [1, 2, 0, 0, 60, 0, 120]], 0]]]);
   assert.deepEqual(postureOpposition(conf, groupes, { 17: L2 }, {})['17'][0].verdicts[1], ['abstention-decisive', 0]);
 });
+
+test('titres lisibles : le texte d’abord, l’amendement en détail', async () => {
+  const { vtDecrire } = await import('../../public/js/votes.js');
+  let d = vtDecrire("l'amendement n° 3539 du Gouvernement à l'article 27 duodecies (examen prioritaire) du projet de loi de finances pour 2026 (nouvelle lecture).", null, 0);
+  assert.equal(d.sujet, 'Projet de loi de finances pour 2026');
+  assert.equal(d.nature, 'Amendement n° 3539 du Gouvernement · article 27 duodecies');
+  assert.equal(d.lecture, 'nouvelle lecture');
+  assert.match(d.officiel, /^L'amendement n° 3539/);
+  d = vtDecrire("l'ensemble du projet de loi visant la relance et la décentralisation du logement (première lecture).", 'La relance et la décentralisation du logement', 1);
+  assert.equal(d.sujet, 'La relance et la décentralisation du logement');
+  assert.equal(d.nature, 'Vote final sur le texte');
+  d = vtDecrire("la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Bertrand Pancher et 90 membres de l'Assemblée.", null, 2);
+  assert.equal(d.sujet, 'Motion de censure après un 49.3');
+  assert.match(d.nature, /^Déposée par Bertrand Pancher/);
+  assert.match(d.explication, /renversé/);
+  d = vtDecrire("l'article 3 du projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat (première lecture).", null, 0);
+  assert.equal(d.nature, 'Article 3');
+  d = vtDecrire("les crédits de la mission Justice à l'article 27 et État B de la seconde partie du projet de loi de finances pour 2023 (première lecture).", null, 0);
+  assert.equal(d.nature, 'Budget de la mission « Justice »');
+  d = vtDecrire("le sous-amendement n° 1146 de M. Ruffin à l'amendement n°3 de M. Pradié après l'article 5 du projet de loi pour contrôler l'immigration (première lecture).", null, 0);
+  assert.equal(d.nature, 'Sous-amendement n° 1146 de M. Ruffin · article 5');
+});

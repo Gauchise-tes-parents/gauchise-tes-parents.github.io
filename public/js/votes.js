@@ -88,13 +88,79 @@ function barreGroupe(ligne, meta) {
   return meta.groupes[ligne[0]] ? `<span class="vt-puce ${CLASSE_POS[ligne[1]] || 'vt-n'}" title="${h(meta.groupes[ligne[0]].sigle)} : ${h(VT_POSITIONS[ligne[1]] || 'pas de position')}"><span class="visually-hidden">${h(meta.groupes[ligne[0]].sigle)} ${h(VT_POSITIONS[ligne[1]] || '')}, </span></span>` : '';
 }
 
+// ─── un intitulé officiel → un titre lisible ─────────────────────────────────
+// « l'amendement n° 3539 du Gouvernement à l'article 27 duodecies du projet de loi de finances pour 2026 (nouvelle
+// lecture) » → sujet « Projet de loi de finances pour 2026 », nature « Amendement n° 3539 du Gouvernement », article
+// « 27 duodecies », lecture « nouvelle lecture », et une phrase qui dit ce que le vote signifie.
+const EXPLICATIONS = {
+  ensemble: 'Le vote final sur tout le texte. Adopté, il continue son chemin au Parlement (Sénat, commission mixte paritaire) ou devient loi à la dernière étape ; rejeté, il s’arrête à l’Assemblée pour cette lecture.',
+  amendement: 'Un amendement propose de modifier le texte. « Pour » = changer le texte comme le propose l’amendement ; « contre » = le garder tel quel.',
+  suppression: 'Un amendement de suppression propose de retirer une partie du texte. « Pour » = supprimer ; « contre » = garder.',
+  sousAmendement: 'Un sous-amendement modifie un amendement avant qu’il soit lui-même voté.',
+  article: 'Le vote sur un article du texte. Rejeté, l’article est supprimé du texte.',
+  rejet: 'Adoptée, une motion de rejet préalable fait rejeter le texte d’emblée, sans débat sur ses articles.',
+  censure49_3: 'Le gouvernement a engagé sa responsabilité sur un texte (article 49.3). Si la motion obtient la majorité absolue des députés, le gouvernement est renversé et le texte rejeté ; sinon, le texte est considéré comme adopté.',
+  censure: 'Si la motion obtient la majorité absolue des députés, le gouvernement est renversé. Seules les voix « pour » sont comptées.',
+  referendaire: 'Une motion référendaire propose de soumettre le texte au référendum ; adoptée, elle doit aussi être votée par le Sénat.',
+  resolution: 'Une résolution exprime la position de l’Assemblée, sans valeur de loi.',
+  declaration: 'Le vote qui suit une déclaration du gouvernement.',
+  autre: 'Un vote de l’Assemblée nationale.',
+};
+const capitale = (t) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : t);
+
+export function vtDecrire(titre, dossier, type) {
+  const t = String(titre || '').replace(/[’]/g, '\'').replace(/\s+/g, ' ').trim().replace(/\.$/, '');
+  const d = { sujet: '', nature: '', auteur: null, article: null, lecture: null, genre: null, explication: EXPLICATIONS.autre, officiel: capitale(String(titre || '').trim()) };
+  if (type === 2 || /^la motion de censure/i.test(t)) {
+    const art3 = /alinéa 3/.test(t);
+    const par = t.match(/ par (?:M\.|Mme|MM\.|Mmes) (.+?)(?:,| et (?:\d+|plusieurs)| et \w+ (?:de ses|membres)|$)/);
+    d.sujet = art3 ? 'Motion de censure après un 49.3' : 'Motion de censure contre le gouvernement';
+    d.nature = par ? `Déposée par ${par[1].trim()}${/ et /.test(t.slice(t.indexOf(par[1]) + par[1].length)) ? ' et d’autres députés' : ''}` : 'Motion de censure';
+    d.explication = art3 ? EXPLICATIONS.censure49_3 : EXPLICATIONS.censure;
+    return d;
+  }
+  // le texte concerné
+  const m = t.match(/(projet de loi|proposition de loi|proposition de résolution|projet de résolution|proposition européenne)\b(.*)$/i);
+  let texte = m ? `${m[1]}${m[2]}` : '';
+  const lectures = [];
+  texte = texte.replace(/\s*\(([^()]*)\)\s*$/g, (x, p) => { lectures.unshift(p); return ''; });
+  while (/\s*\(([^()]*)\)\s*$/.test(texte)) texte = texte.replace(/\s*\(([^()]*)\)\s*$/, (x, p) => { lectures.unshift(p); return ''; });
+  d.lecture = lectures.filter((x) => /lecture|commission mixte|définitive|art\.|congrès/i.test(x)).join(', ') || null;
+  d.genre = m ? capitale(m[1].toLowerCase()) : null;
+  d.sujet = dossier ? capitale(dossier) : capitale(texte) || capitale(t);
+  // la nature du vote
+  const auteur = t.match(/^(?:l'amendement|le sous-amendement|l'amendement de suppression|l'amendement de rédaction globale)[^]*? (?:de|du) (Gouvernement|la commission|(?:M\.|Mme|MM\.|Mmes) .+?)(?= et | à l'| à l | après l| avant l| au | aux | portant|,|$)/i);
+  d.auteur = auteur ? auteur[1].replace(/^Gouvernement$/, 'Gouvernement') : null;
+  const SUFFIXE = '(?: (?:bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|undecies|duodecies|terdecies|quaterdecies))?';
+  const NUMERO = `(premier|unique|liminaire|\\d+(?:er)?)((?: [A-Z]{1,4}\\b)?${SUFFIXE}(?: [A-Z]{1,3}\\b)?)`;
+  const art = t.match(new RegExp(`(?:à|après|avant) l'article ${NUMERO}`)) || t.match(new RegExp(`^l'article ${NUMERO}`));
+  d.article = art ? `${art[1]}${art[2] || ''}` : null;
+  const num = t.match(/n° ?(\d+)/);
+  if (/^l'ensemble/i.test(t)) { d.nature = 'Vote final sur le texte'; d.explication = EXPLICATIONS.ensemble; }
+  else if (/^l'amendement de suppression/i.test(t) || /amendements? (?:identiques suivants )?de suppression/i.test(t.slice(0, 80))) { d.nature = `Amendement de suppression${num ? ` n° ${num[1]}` : ''}`; d.explication = EXPLICATIONS.suppression; }
+  else if (/^l'amendement/i.test(t)) { d.nature = `Amendement${num ? ` n° ${num[1]}` : ''}`; d.explication = EXPLICATIONS.amendement; }
+  else if (/^le sous-amendement/i.test(t)) { d.nature = `Sous-amendement${num ? ` n° ${num[1]}` : ''}`; d.explication = EXPLICATIONS.sousAmendement; }
+  else if (/^les crédits de la mission/i.test(t)) { const mi = t.match(/^les crédits de la mission (.+?)(?: à l'article| \(|$)/i); d.nature = `Budget de la mission « ${mi ? mi[1] : '?'} »`; d.article = null; d.explication = 'Le vote du budget d’une mission de l’État (ses crédits pour l’année). Rejetés, ces crédits sont supprimés du projet de budget à ce stade.'; }
+  else if (/^l'article/i.test(t)) { d.nature = `Article ${d.article || ''}`.trim(); d.explication = EXPLICATIONS.article; }
+  else if (/^la motion de rejet/i.test(t)) { d.nature = 'Motion de rejet préalable'; d.explication = EXPLICATIONS.rejet; }
+  else if (/^la motion référendaire/i.test(t)) { d.nature = 'Motion référendaire'; d.explication = EXPLICATIONS.referendaire; }
+  else if (/^la proposition de résolution|^le projet de résolution/i.test(t)) { d.nature = 'Résolution'; d.explication = EXPLICATIONS.resolution; }
+  else if (/déclaration du gouvernement|^la déclaration/i.test(t) || type === 3) { d.nature = 'Déclaration du gouvernement'; d.explication = EXPLICATIONS.declaration; if (!m) d.sujet = capitale(t); }
+  else { d.nature = capitale(t.split(/ (?:du|de la|de l') (?:projet|proposition)/)[0]).slice(0, 80); }
+  if (d.auteur && !d.nature.includes(d.auteur)) d.nature += d.auteur === 'Gouvernement' ? ' du Gouvernement' : d.auteur === 'la commission' ? ' de la commission' : ` de ${d.auteur}`;
+  if (d.article && !/^Article/.test(d.nature)) d.nature += ` · article ${d.article}`;
+  return d;
+}
+
 function carteScrutin(r, meta, leg, themes) {
-  const [num, date, type, adopte, titre, , pour, contre, abst, theme, groupes] = r;
+  const [num, date, type, adopte, titre, dossier, pour, contre, abst, theme, groupes] = r;
   const th = themes[theme];
+  const d = vtDecrire(titre, dossier, type);
   return `<li class="vt-scrutin">
     <a href="#/votes/s/${leg}-${num}">
       <p class="vt-scrutin-haut"><span class="vt-res ${adopte ? 'vt-res--ok' : 'vt-res--ko'}">${adopte ? 'Adopté' : 'Rejeté'}</span>${type ? `<span class="vt-type">${h(VT_TYPES[type])}</span>` : ''}<time>${vtDate(date)}</time></p>
-      <p class="vt-scrutin-titre">${h(titre.charAt(0).toUpperCase() + titre.slice(1))}</p>
+      <p class="vt-scrutin-titre">${h(d.sujet)}</p>
+      <p class="vt-scrutin-nature">${h(d.nature)}${d.lecture ? ` <span class="vt-lecture">${h(d.lecture)}</span>` : ''}</p>
       <p class="vt-scrutin-bas"><span class="vt-puces" aria-label="Position des groupes">${[...groupes].sort((a, b) => (meta.groupes[a[0]]?.ordre ?? 99) - (meta.groupes[b[0]]?.ordre ?? 99)).map((g) => barreGroupe(g, meta)).join('')}</span><span class="vt-compte">${nf(pour)} pour · ${nf(contre)} contre${abst ? ` · ${nf(abst)} abst.` : ''}</span>${th ? `<span class="vt-theme"><span aria-hidden="true">${th[1]}</span> ${h(th[0])}</span>` : ''}</p>
     </a>
   </li>`;
@@ -219,6 +285,10 @@ export function vtVerdict(pos, attendu, nuance) {
   return p === 'abstention' ? 'abstention' : 'incoherent';
 }
 
+function lienSujet(href, date, d) {
+  return `<a class="vt-sujet-lien" href="${href}"><strong>${h(d.sujet)}</strong><span class="vt-sujet-nature">${vtDate(date)} · ${h(d.nature)}</span></a>`;
+}
+
 const POSTURE = {
   censure: ['A voté la censure', 'vt-v-ok'],
   'pas-censure': ['N’a pas voté la censure', 'vt-v-ko'],
@@ -242,7 +312,7 @@ function detailPosture(coh, x, membres) {
   const decisifs = items.filter((y) => /decisi|sauve/.test(y.v[0]));
   const ligne = ({ it, v }) => `<li>
       <span class="vt-verdict ${POSTURE[v[0]][1]}">${h(POSTURE[v[0]][0])}</span>
-      <a href="#/votes/s/${x.g.leg}-${it.num}">${vtDate(it.date)} : ${h(it.titre.length > 150 ? `${it.titre.slice(0, 150)}…` : it.titre)}</a>
+      ${lienSujet(`#/votes/s/${x.g.leg}-${it.num}`, it.date, vtDecrire(it.titre, it.dossier, it.type))}
       <span class="hint">${it.kind === 'censure' ? `Motion ${it.adopte ? 'adoptée' : 'rejetée'} : ${nf(it.pour)} voix pour, ${nf(it.requis || 289)} nécessaires.` : `Texte ${it.adopte ? 'adopté' : 'rejeté'} : ${nf(it.pour)} pour, ${nf(it.contre)} contre.`}${v[0] === 'sauve' ? ' Avec les voix de ce groupe, la motion était adoptée et le gouvernement renversé.' : ''}${/decisi/.test(v[0]) ? ' Si ce groupe avait voté contre, le texte était rejeté.' : ''}</span>
     </li>`;
   return `<h3 class="vt-coh-sous">${role === 'opposition' ? 'Opposition affichée, opposition votée ?' : 'Dans le camp du gouvernement : le soutient-il vraiment ?'} <span class="vt-badge-score">${pct(x.s.posture.score)}</span></h3>
@@ -299,7 +369,7 @@ function detailCoherence(meta, coh, x) {
       <blockquote>« ${h(e.citation)} » <cite>${h(prog(e.programme)?.titre || '')}${e.page ? `, ${h(e.page)}` : ''}</cite></blockquote>
       ${sc.length ? `<ul class="vt-coh-scrutins">${sc.map((s) => { const v = vtVerdict(voteDe(s), s.attendu, s.nuance); return `<li>
         <span class="vt-verdict ${VERDICTS[v][1]}">${VERDICTS[v][0]}</span>
-        <a href="#/votes/s/${s.leg}-${s.num}">${vtDate(s.date)} : ${h(s.titre.length > 150 ? `${s.titre.slice(0, 150)}…` : s.titre)}</a>
+        ${lienSujet(`#/votes/s/${s.leg}-${s.num}`, s.date, vtDecrire(s.titre, s.dossier, s.type))}
         <span class="hint">Vote attendu : ${h(s.attendu)} · vote du groupe : ${h(['pour', 'contre', 'abstention'][voteDe(s)] || 'aucun')}. ${h(s.lien)}</span>
         ${s.nuance ? `<span class="hint"><strong>Nuance :</strong> ${h(s.nuance)}</span>` : ''}
       </li>`; }).join('')}</ul>` : '<p class="hint">Jamais soumis au vote : hors calcul.</p>'}
@@ -329,8 +399,11 @@ async function vueScrutin(meta, leg, num) {
     <div class="wrap">
       <p><a class="link-strong" href="#/votes?leg=${leg}">← Tous les votes</a></p>
       <p class="vt-scrutin-haut"><span class="vt-res ${adopte ? 'vt-res--ok' : 'vt-res--ko'}">${adopte ? 'Adopté' : 'Rejeté'}</span><span class="vt-type">${h(VT_TYPES[type])}</span><time>${vtDate(date)}</time>${th ? `<span class="vt-theme"><span aria-hidden="true">${th[2]}</span> ${h(th[1])}</span>` : ''}</p>
-      <h1 class="vt-scrutin-h1">${h(titre.charAt(0).toUpperCase() + titre.slice(1))}</h1>
-      ${dossier ? `<p class="hint">Dossier : ${h(dossier)}</p>` : ''}
+      ${(() => { const d = vtDecrire(titre, dossier, type); return `
+      <h1 class="vt-scrutin-h1">${h(d.sujet)}</h1>
+      <p class="vt-scrutin-nature vt-scrutin-nature--grand">${h(d.nature)}${d.lecture ? ` <span class="vt-lecture">${h(d.lecture)}</span>` : ''}</p>
+      <div class="vt-explique"><p><strong>Ce que veut dire ce vote</strong></p><p>${h(d.explication)}</p>${adopte !== undefined ? `<p>Résultat : <strong>${adopte ? 'adopté' : 'rejeté'}</strong>.</p>` : ''}</div>
+      <details class="vt-officiel"><summary>Intitulé officiel du scrutin</summary><p>${h(d.officiel)}</p>${dossier ? `<p class="hint">Dossier législatif : ${h(dossier)}</p>` : ''}</details>`; })()}
       <div class="vt-totaux"><p class="vt-total vt-total--p"><strong>${nf(pour)}</strong> pour</p><p class="vt-total vt-total--c"><strong>${nf(contre)}</strong> contre</p><p class="vt-total vt-total--a"><strong>${nf(abst)}</strong> abstentions</p></div>
       <div class="vt-hemi-boite">${hemicycleSvg(sieges, { titre: `Votes des députés : ${pour} pour, ${contre} contre, ${abst} abstentions` })}</div>
       ${legendeSieges}

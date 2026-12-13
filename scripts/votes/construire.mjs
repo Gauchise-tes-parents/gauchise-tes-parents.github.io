@@ -131,7 +131,7 @@ export function coherence(source, groupes, lignesParLeg) {
           else if (POS[p] === 'abstention') sc.abstention += 1;
           else sc.incoherent += 1;
         }
-        return { leg, num: Number(s.num), date: r[1], type: r[2], adopte: r[3], titre: r[4], attendu: s.attendu, lien: s.lien, nuance: s.nuance || null, votes };
+        return { leg, num: Number(s.num), date: r[1], type: r[2], adopte: r[3], titre: r[4], dossier: r[5] || null, attendu: s.attendu, lien: s.lien, nuance: s.nuance || null, votes };
       }).filter(Boolean),
     })),
   }));
@@ -230,7 +230,7 @@ export function postureOpposition(conf, groupes, lignesParLeg, scores) {
         const ps = (sc.posture ||= { points: 0, items: 0, decisifs: 0 });
         ps.points += points; ps.items += 1; if (/decisi|sauve/.test(code)) ps.decisifs += 1;
       }
-      if (Object.keys(verdicts).length) items.push({ num: r[0], date: r[1], type: r[2], adopte: r[3], titre: r[4], pour: r[6], contre: r[7], requis: r[11] || null, kind: censure ? 'censure' : 'texte', macroniePour, verdicts });
+      if (Object.keys(verdicts).length) items.push({ num: r[0], date: r[1], type: r[2], adopte: r[3], titre: r[4], dossier: r[5] || null, pour: r[6], contre: r[7], requis: r[11] || null, kind: censure ? 'censure' : 'texte', macroniePour, verdicts });
     }
     sortie[leg] = items;
   }

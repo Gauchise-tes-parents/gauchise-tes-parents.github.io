@@ -1077,3 +1077,14 @@ button.mode-card { cursor: pointer; }
 .vt-v-fort { box-shadow: 2px 2px 0 var(--ink); }
 .vt-decisifs { color: var(--raspberry); font-weight: 700; }
 .vt-coh-tous summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; color: var(--orange-ink); }
+.vt-scrutin-titre { font-weight: 700; color: var(--night); -webkit-line-clamp: 2; }
+.vt-scrutin-nature { margin: 0; font-size: var(--step--1); color: var(--ink-2); overflow-wrap: anywhere; }
+.vt-scrutin-nature--grand { font-size: var(--step-0); font-weight: 700; }
+.vt-lecture { display: inline-block; padding: 0 6px; border-radius: 6px; background: var(--sand); color: var(--ink); font-size: .78rem; font-weight: 500; }
+.vt-explique { margin: 10px 0; padding: 10px 12px; background: var(--lemon); border: 2px solid var(--ink); border-radius: var(--r-card); box-shadow: var(--stamp-sm); }
+.vt-explique p { margin: 0 0 4px; }
+.vt-officiel summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; font-size: var(--step--1); }
+.vt-officiel p { font-size: var(--step--1); overflow-wrap: anywhere; }
+.vt-sujet-lien { display: grid; gap: 2px; color: var(--ink); text-decoration: none; }
+.vt-sujet-lien strong { color: var(--night); text-decoration: underline; text-decoration-thickness: 2px; overflow-wrap: anywhere; }
+.vt-sujet-nature { font-size: .8rem; color: var(--ink-2); overflow-wrap: anywhere; }
