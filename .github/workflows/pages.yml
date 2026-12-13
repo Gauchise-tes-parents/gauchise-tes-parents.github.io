@@ -47,6 +47,18 @@ jobs:
           # URL https du détecteur de direct (onglet « Direct », worker-direct/) : variable de dépôt GTP_DIRECT_BASE
           GTP_DIRECT_BASE: ${{ vars.GTP_DIRECT_BASE }}
           WATCH_EXTERNAL_SCHEDULE: ${{ vars.WATCH_EXTERNAL_SCHEDULE }}
+      # onglet « Votes » : données ouvertes de l'Assemblée nationale (une fois par jour, gardées en cache entre deux
+      # publications) ; une panne du site de l'Assemblée n'empêche pas la publication
+      - name: Date du jour (cache des votes)
+        id: jour
+        run: echo "jour=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/an
+          key: votes-an-${{ steps.jour.outputs.jour }}
+      - name: Onglet Votes (Assemblée nationale)
+        continue-on-error: true
+        run: bash scripts/votes/telecharger.sh "$RUNNER_TEMP/an" dist/site/votes
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/site

@@ -1,0 +1,1492 @@
+{
+ "maj": "2026-12-13",
+ "familles": [
+  {
+   "famille": "gauche",
+   "groupes": [
+    "LFI-NUPES",
+    "GDR-NUPES",
+    "ECOLO",
+    "SOC",
+    "SOC-A",
+    "LFI-NFP",
+    "GDR",
+    "ECOS"
+   ],
+   "programmes": [
+    {
+     "id": "p1",
+     "titre": "Programme partagé de gouvernement de la Nouvelle Union populaire écologique et sociale",
+     "organisme": "NUPES (La France insoumise, EELV, PS, PCF, Génération.s)",
+     "date": "mai 2022",
+     "url": "https://www.politique-animaux.fr/sites/www.politique-animaux.fr/fichiers/prises-de-positions/pieces-jointes/l2022-nupes-france-l2022-programme_0.pdf",
+     "note": "Programme commun des législatives de juin 2022. Copie intégrale du PDF hébergée par un site tiers (l'exemplaire publié par EELV, https://cf.eelv.fr/wp-content/uploads/sites/6/2022/05/Programme-partagé-de-gouvernement-Version-définitive-Nouvelle-Union-populaire-écologique-et-sociale.pdf, n'a pas pu être ouvert). Le document signale lui-même les points de désaccord entre partenaires, laissés « à la sagesse de l'Assemblée »."
+    },
+    {
+     "id": "p2",
+     "titre": "Contrat de législature du Nouveau Front populaire",
+     "organisme": "Nouveau Front populaire (La France insoumise, PS, Les Écologistes, PCF, Place publique, Génération.s…)",
+     "date": "juin 2024",
+     "url": "https://lafranceinsoumise.fr/wp-content/uploads/2024/06/PROGRAMME-FRONT-POPULAIRE.pdf",
+     "note": "Programme commun des législatives anticipées des 30 juin et 7 juillet 2024 (PDF publié sur le site de La France insoumise)."
+    }
+   ],
+   "engagements": [
+    {
+     "id": "retraite-60-ans-abrogation-reforme",
+     "theme": "retraites",
+     "engagement": "Abroger la réforme des retraites de 2023 (64 ans) et revenir à l'objectif de la retraite à 60 ans",
+     "programme": "p2",
+     "citation": "Abroger immédiatement les décrets d'application de la réforme d'Emmanuel Macron passant l'âge de départ à la retraite à 64 ans",
+     "page": "p. 4 (et p. 16 : « Réaffirmer l'objectif commun du droit à la retraite à 60 ans »)",
+     "programme_2": "p1",
+     "citation_2": "Restaurer le droit à la retraite à 60 ans à taux plein pour toutes et tous après quarante annuités de cotisation",
+     "page_2": "p. 6",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 1240,
+       "attendu": "pour",
+       "lien": "Motion de censure transpartisane déposée après le recours au 49.3 sur la réforme des retraites ; son adoption aurait fait tomber la réforme (engagement de 2022 : retraite à 60 ans)."
+      },
+      {
+       "leg": "17",
+       "num": 468,
+       "attendu": "contre",
+       "lien": "Amendement de suppression de l'article 1er de la proposition de loi d'abrogation de la retraite à 64 ans : le voter revenait à vider le texte d'abrogation."
+      },
+      {
+       "leg": "17",
+       "num": 2257,
+       "attendu": "pour",
+       "lien": "Résolution demandant l'abrogation de la loi de 2023 portant la réforme des retraites."
+      },
+      {
+       "leg": "17",
+       "num": 3684,
+       "attendu": "pour",
+       "lien": "Article du PLFSS 2026 suspendant le relèvement de l'âge légal jusqu'au 1er janvier 2028, sans abroger la réforme.",
+       "nuance": "La mesure suspend la réforme sans l'abroger. LFI et le PCF ont voté contre en la qualifiant de simple « décalage » financé par les assurés ; le PS et les écologistes ont voté pour en la présentant comme une avancée, tout en demandant l'abrogation (LCP, 12 novembre 2025)."
+      }
+     ]
+    },
+    {
+     "id": "smic-1500-1600",
+     "theme": "travail",
+     "engagement": "Porter le Smic à 1 500 € net (programme 2022), puis à 1 600 € net (programme 2024)",
+     "programme": "p1",
+     "citation": "Porter immédiatement le SMIC mensuel à 1 500 euros net et accompagner les TPE/PME",
+     "page": "p. 5",
+     "programme_2": "p2",
+     "citation_2": "passage du SMIC à 1600€ net",
+     "page_2": "p. 4",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 44,
+       "attendu": "pour",
+       "lien": "Amendement (et amendements identiques) au projet de loi « pouvoir d'achat » portant le Smic à 1 500 € net mensuels."
+      },
+      {
+       "leg": "16",
+       "num": 43,
+       "attendu": "pour",
+       "lien": "Amendement au projet de loi « pouvoir d'achat » relevant le Smic à 1 500 € net, avec une caisse de péréquation pour les PME."
+      }
+     ]
+    },
+    {
+     "id": "blocage-des-prix",
+     "theme": "budget",
+     "engagement": "Bloquer les prix des produits de première nécessité (alimentation, énergie, carburants)",
+     "programme": "p2",
+     "citation": "Bloquer les prix des biens de première nécessité dans l'alimentation, l'énergie et les carburants par décret",
+     "page": "p. 4",
+     "programme_2": "p1",
+     "citation_2": "Bloquer immédiatement les prix des produits de première nécessité (essence, alimentation, énergie)",
+     "page_2": "p. 14",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 148,
+       "attendu": "pour",
+       "lien": "Amendement d'appel au projet de loi de finances rectificative 2022 créant un programme « extension des possibilités de blocage des prix » (énergie, carburant, produits de première nécessité)."
+      },
+      {
+       "leg": "17",
+       "num": 4062,
+       "attendu": "pour",
+       "lien": "Amendement au PLF 2026 instaurant une TVA à 0 % sur les produits de première nécessité assortie d'un blocage de leurs prix."
+      }
+     ]
+    },
+    {
+     "id": "retablir-isf",
+     "theme": "budget",
+     "engagement": "Rétablir un impôt de solidarité sur la fortune renforcé, avec un volet climatique",
+     "programme": "p2",
+     "citation": "Rétablir un impôt de solidarité sur la fortune (ISF) renforcé avec un volet climatique",
+     "page": "p. 13",
+     "programme_2": "p1",
+     "citation_2": "Rétablir et renforcer l'impôt de solidarité sur la fortune (ISF), incluant un volet climatique",
+     "page_2": "p. 13",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 325,
+       "attendu": "pour",
+       "lien": "Amendement au PLF 2023 visant à rétablir l'impôt de solidarité sur la fortune."
+      },
+      {
+       "leg": "17",
+       "num": 3305,
+       "attendu": "pour",
+       "lien": "Amendement au PLF 2026 rétablissant un ISF renforcé avec une composante climatique."
+      }
+     ]
+    },
+    {
+     "id": "taxer-superprofits",
+     "theme": "budget",
+     "engagement": "Taxer les profits exceptionnels des entreprises ayant profité des crises",
+     "programme": "p1",
+     "citation": "Taxer les entreprises ayant profité de la crise sanitaire et des conséquences de la crise ukrainienne",
+     "page": "p. 13",
+     "programme_2": "p2",
+     "citation_2": "en taxant les superprofits des agro-industriels et de la grande distribution",
+     "page_2": "p. 4",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 103,
+       "attendu": "pour",
+       "lien": "Amendement au projet de loi de finances rectificative 2022 créant une taxe sur les « profiteurs de crise » (producteurs de gaz et de pétrole, transport maritime)."
+      }
+     ]
+    },
+    {
+     "id": "assurance-chomage",
+     "theme": "travail",
+     "engagement": "Refuser et abroger les réformes de l'assurance chômage, rétablir une assurance chômage protectrice",
+     "programme": "p1",
+     "citation": "Refuser la réforme Macron et indemniser les chômeurs en fonction de leurs derniers salaires",
+     "page": "p. 5 (précédé de « Rétablir une assurance-chômage protectrice »)",
+     "programme_2": "p2",
+     "citation_2": "ainsi que les réformes de l'assurance-chômage",
+     "page_2": "p. 4 (suite de la phrase « Abroger immédiatement les décrets d'application… »)",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 236,
+       "attendu": "contre",
+       "lien": "Projet de loi « marché du travail » de 2022 permettant au gouvernement de moduler la durée d'indemnisation selon la conjoncture."
+      },
+      {
+       "leg": "17",
+       "num": 7260,
+       "attendu": "contre",
+       "lien": "Projet de loi transposant l'avenant de 2026 qui réduit la durée maximale d'indemnisation après une rupture conventionnelle (économies estimées à 600-800 M€ par an selon le rapport de la commission)."
+      }
+     ]
+    },
+    {
+     "id": "immigration-politique-humaniste",
+     "theme": "immigration",
+     "engagement": "Mener une politique migratoire d'accueil et de régularisation ; abroger les lois asile et immigration",
+     "programme": "p1",
+     "citation": "Faciliter l'accès aux visas, régulariser les travailleurs, étudiants, parents d'enfants scolarisés",
+     "page": "p. 28",
+     "programme_2": "p2",
+     "citation_2": "Abroger les lois asile et immigration de Macron",
+     "page_2": "p. 24",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 3203,
+       "attendu": "pour",
+       "lien": "Motion de rejet préalable du projet de loi immigration de 2023 en première lecture."
+      },
+      {
+       "leg": "16",
+       "num": 3213,
+       "attendu": "contre",
+       "lien": "Vote sur l'ensemble de la loi immigration de 2023 (texte de la CMP), qui durcit les conditions de séjour et d'accès aux prestations."
+      }
+     ]
+    },
+    {
+     "id": "expulsions-loi-kasbarian",
+     "theme": "logement",
+     "engagement": "Interdire les expulsions locatives sans relogement ; abroger la loi Kasbarian",
+     "programme": "p1",
+     "citation": "Interdire les expulsions locatives sans proposition de relogement public",
+     "page": "p. 14",
+     "programme_2": "p2",
+     "citation_2": "L'abrogation de la loi Kasbarian qui criminalise les locataires",
+     "page_2": "p. 16",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 1316,
+       "attendu": "pour",
+       "lien": "Motion de rejet préalable de la proposition de loi « occupation illicite » (loi Kasbarian), qui accélère les procédures d'expulsion pour impayés."
+      },
+      {
+       "leg": "16",
+       "num": 1361,
+       "attendu": "contre",
+       "lien": "Vote solennel sur l'ensemble de la loi Kasbarian (deuxième lecture)."
+      }
+     ]
+    },
+    {
+     "id": "encadrement-des-loyers",
+     "theme": "logement",
+     "engagement": "Encadrer les loyers de manière obligatoire dans les zones tendues",
+     "programme": "p2",
+     "citation": "L'encadrement des loyers de manière obligatoire dans les zones tendues ainsi que des prix du foncier",
+     "page": "p. 16",
+     "programme_2": "p1",
+     "citation_2": "Encadrer les loyers partout sur le territoire et à la baisse dans les grandes villes",
+     "page_2": "p. 14",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 2262,
+       "attendu": "pour",
+       "lien": "Proposition de loi expérimentant l'encadrement des loyers dans les outre-mer."
+      }
+     ]
+    },
+    {
+     "id": "glyphosate-neonicotinoides",
+     "theme": "ecologie",
+     "engagement": "Interdire le glyphosate et les néonicotinoïdes",
+     "programme": "p2",
+     "citation": "Rétablir le plan Ecophyto, interdire le glyphosate et les néonicotinoïdes",
+     "page": "p. 21",
+     "programme_2": "p1",
+     "citation_2": "interdire immédiatement les plus dangereux (glyphosate, néonicotinoïdes)",
+     "page_2": "p. 9",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 2956,
+       "attendu": "pour",
+       "lien": "Motion de rejet préalable de la loi « Duplomb » (texte de la CMP), qui réautorisait par dérogation un néonicotinoïde (acétamipride)."
+      },
+      {
+       "leg": "17",
+       "num": 2957,
+       "attendu": "contre",
+       "lien": "Vote solennel sur l'ensemble de la loi « Duplomb » (texte de la CMP) réintroduisant par dérogation l'acétamipride."
+      }
+     ]
+    },
+    {
+     "id": "sortie-nucleaire-100-renouvelables",
+     "theme": "ecologie",
+     "engagement": "Planifier le passage à 100 % d'énergies renouvelables et la sortie du nucléaire (hors PCF)",
+     "programme": "p1",
+     "citation": "Planifier le passage à 100 % d'énergies renouvelables et la sortie du nucléaire",
+     "page": "p. 8 (le PCF « ne s'associe pas » à cet objectif, p. 12 ; le PS y demande l'optimisation de la durée de vie des centrales)",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 1243,
+       "attendu": "contre",
+       "lien": "Projet de loi accélérant la construction de nouveaux réacteurs nucléaires (première lecture).",
+       "groupes": [
+        "LFI-NUPES",
+        "ECOLO",
+        "SOC",
+        "SOC-A"
+       ]
+      },
+      {
+       "leg": "16",
+       "num": 1533,
+       "attendu": "contre",
+       "lien": "Même projet de loi sur les nouveaux réacteurs, texte de la CMP (vote définitif à l'Assemblée).",
+       "groupes": [
+        "LFI-NUPES",
+        "ECOLO",
+        "SOC",
+        "SOC-A"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ukraine-livraisons-armes",
+     "theme": "international",
+     "engagement": "Défendre la souveraineté de l'Ukraine, y compris par la livraison des armes nécessaires",
+     "programme": "p2",
+     "citation": "défendre indéfectiblement la souveraineté et la liberté du peuple ukrainien ainsi que l'intégrité de ses frontières",
+     "page": "p. 6 (la phrase poursuit : « par la livraison d'armes nécessaires »)",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 988,
+       "attendu": "pour",
+       "lien": "Résolution européenne appelant au renforcement du soutien, notamment militaire, à l'Ukraine.",
+       "nuance": "Le texte appelait aussi à saisir les avoirs russes gelés, dont la légalité était contestée par plusieurs groupes dont LFI et GDR, et LFI s'opposait à l'adhésion de l'Ukraine à l'UE évoquée dans le débat (LCP, 12 mars 2025)."
+      }
+     ]
+    },
+    {
+     "id": "mercosur-libre-echange",
+     "theme": "international",
+     "engagement": "Renoncer à l'accord UE-Mercosur et mettre fin aux traités de libre-échange",
+     "programme": "p2",
+     "citation": "renoncer à l'accord du Mercosur et protéger nos agriculteurs de la concurrence déloyale",
+     "page": "p. 20 (et p. 26 : « Mettre fin aux traités de libre-échange »)",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 4244,
+       "attendu": "pour",
+       "lien": "Résolution invitant le gouvernement à s'opposer à l'adoption de l'accord UE-Mercosur."
+      },
+      {
+       "leg": "17",
+       "num": 456,
+       "attendu": "pour",
+       "lien": "Vote sur la déclaration du gouvernement s'opposant à l'accord UE-Mercosur.",
+       "nuance": "La déclaration s'opposait à l'accord « en l'état » et défendait le principe des accords de libre-échange ; LFI a voté contre en indiquant refuser l'accord dans son principe (LCP, 26 novembre 2024)."
+      }
+     ]
+    },
+    {
+     "id": "proportionnelle-6e-republique",
+     "theme": "institutions",
+     "engagement": "Instaurer la proportionnelle, abroger le 49.3 et passer à une 6e République",
+     "programme": "p2",
+     "citation": "Instaurer la proportionnelle",
+     "page": "p. 17 (avec « Abroger le 49.3 » et « Passer à une 6e République par la convocation d'une assemblée constituante citoyenne élue »)",
+     "programme_2": "p1",
+     "citation_2": "Élire l'Assemblée nationale au scrutin proportionnel et revoir le calendrier électoral",
+     "page_2": "p. 21",
+     "scrutins": []
+    }
+   ],
+   "nom": "Gauche (NUPES puis Nouveau Front populaire)"
+  },
+  {
+   "famille": "ensemble",
+   "groupes": [
+    "RE",
+    "DEM",
+    "HOR",
+    "EPR"
+   ],
+   "programmes": [
+    {
+     "id": "p1",
+     "titre": "Avec vous (programme présidentiel 2022)",
+     "organisme": "Emmanuel Macron – candidat à l'élection présidentielle (La République en marche)",
+     "date": "2022-03-17",
+     "url": "https://www.centre-inffo.fr/content/uploads/2022/03/emmanuel-macron-avec-vous-24-pages.pdf",
+     "note": "Programme présidentiel de 24 pages dont la coalition Ensemble ! (Renaissance, MoDem, Horizons) s'est réclamée aux législatives de 2022 ; copie hébergée par Centre Inffo."
+    },
+    {
+     "id": "p2",
+     "titre": "Programme Ensemble – élections législatives 2024",
+     "organisme": "Ensemble pour la République (Renaissance, MoDem, Horizons)",
+     "date": "2024-06-20",
+     "url": "https://doc.ensemble-2024.fr/programme-legislatives-24.pdf",
+     "note": "Programme de la coalition présidentielle aux législatives anticipées de 2024, présenté par Gabriel Attal."
+    }
+   ],
+   "engagements": [
+    {
+     "id": "retraite-65-ans",
+     "theme": "retraites",
+     "engagement": "Relever progressivement l'âge légal de départ à la retraite à 65 ans",
+     "programme": "p1",
+     "citation": "Le relèvement progressif de l’âge légal de départ à la retraite à 65 ans.",
+     "page": "p. 13",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 217,
+       "attendu": "contre",
+       "lien": "Proposition de loi annulant les dernières réformes portant sur l'âge de départ (retour à 62 ans) : vote sur l'ensemble du texte."
+      },
+      {
+       "leg": "17",
+       "num": 468,
+       "attendu": "pour",
+       "lien": "Amendements de suppression de l'article 1er de la proposition de loi d'abrogation de la retraite à 64 ans : les adopter maintenait le report de l'âge légal."
+      },
+      {
+       "leg": "17",
+       "num": 3684,
+       "attendu": "contre",
+       "lien": "Article 45 bis du PLFSS 2026 suspendant la réforme des retraites de 2023 (report de l'âge légal à 64 ans)."
+      },
+      {
+       "leg": "17",
+       "num": 4758,
+       "attendu": "contre",
+       "lien": "Vote définitif sur le PLFSS 2026, qui contient la suspension de la réforme des retraites de 2023.",
+       "nuance": "Le texte final est la loi de financement de la sécurité sociale pour 2026 dans son ensemble, soutenue par le gouvernement ; la suspension n'en est qu'une disposition parmi d'autres."
+      }
+     ]
+    },
+    {
+     "id": "rsa-activite",
+     "theme": "travail",
+     "engagement": "Conditionner le RSA à une activité effective permettant l'insertion",
+     "programme": "p1",
+     "citation": "Le RSA conditionné à une activité effective qui permet l’insertion.",
+     "page": "p. 13",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 2717,
+       "attendu": "pour",
+       "lien": "Projet de loi pour le plein emploi : création de France Travail et contrat d'engagement conditionnant le RSA à des heures d'activité."
+      }
+     ]
+    },
+    {
+     "id": "assurance-chomage-contracyclique",
+     "theme": "travail",
+     "engagement": "Rendre l'assurance chômage plus stricte quand des emplois restent non pourvus",
+     "programme": "p1",
+     "citation": "L’assurance chômage plus stricte quand trop d’emplois sont non pourvus, plus généreuse quand le chômage est élevé.",
+     "page": "p. 13",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 236,
+       "attendu": "pour",
+       "lien": "Projet de loi « marché du travail » permettant de moduler les règles d'indemnisation chômage selon la conjoncture."
+      }
+     ]
+    },
+    {
+     "id": "nouvelles-centrales-nucleaires",
+     "theme": "ecologie",
+     "engagement": "Construire de nouvelles centrales nucléaires (6 réacteurs nouvelle génération)",
+     "programme": "p1",
+     "citation": "Poursuivre la construction de 6 premières centrales nucléaires nouvelle génération",
+     "page": "p. 15",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 1243,
+       "attendu": "pour",
+       "lien": "Projet de loi d'accélération des procédures de construction de nouvelles installations nucléaires (première lecture)."
+      },
+      {
+       "leg": "16",
+       "num": 1533,
+       "attendu": "pour",
+       "lien": "Même projet de loi d'accélération du nucléaire, texte de la commission mixte paritaire."
+      }
+     ]
+    },
+    {
+     "id": "forces-ordre-voie-publique",
+     "theme": "securite",
+     "engagement": "Doubler la présence des forces de l'ordre sur la voie publique",
+     "programme": "p1",
+     "citation": "Achever le doublement de la présence des forces de l’ordre sur la voie publique",
+     "page": "p. 21",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 623,
+       "attendu": "pour",
+       "lien": "Loi d'orientation et de programmation du ministère de l'Intérieur (LOPMI), qui programme les moyens visant le doublement de la présence des forces de l'ordre sur le terrain (première lecture)."
+      },
+      {
+       "leg": "16",
+       "num": 671,
+       "attendu": "pour",
+       "lien": "LOPMI, texte de la commission mixte paritaire."
+      }
+     ]
+    },
+    {
+     "id": "asile-expulsions",
+     "theme": "immigration",
+     "engagement": "Refondre l'asile et le droit au séjour, expulser les étrangers qui troublent l'ordre public",
+     "programme": "p1",
+     "citation": "Poursuivre la refonte de l’organisation de l’asile et du droit au séjour",
+     "page": "p. 18",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 3203,
+       "attendu": "contre",
+       "lien": "Motion de rejet préalable du projet de loi immigration, qui réorganisait l'asile et facilitait l'expulsion des étrangers menaçant l'ordre public."
+      },
+      {
+       "leg": "16",
+       "num": 3213,
+       "attendu": "pour",
+       "lien": "Vote sur le texte de la commission mixte paritaire du projet de loi « pour contrôler l'immigration, améliorer l'intégration »."
+      }
+     ]
+    },
+    {
+     "id": "pas-de-hausse-impot",
+     "theme": "budget",
+     "engagement": "Règle d'or : pas de hausse d'impôt pour les Français",
+     "programme": "p2",
+     "citation": "Nous respecterons une règle d’or anti-hausse d’impôt pour les Français",
+     "page": "p. 6",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 881,
+       "attendu": "contre",
+       "lien": "Proposition de loi créant un impôt plancher de 2 % sur le patrimoine des contribuables les plus fortunés (« taxe Zucman »), vote sur l'ensemble."
+      },
+      {
+       "leg": "17",
+       "num": 3300,
+       "attendu": "contre",
+       "lien": "Amendements au PLF 2026 instaurant un impôt minimal sur les très hauts patrimoines (« taxe Zucman »)."
+      },
+      {
+       "leg": "17",
+       "num": 3072,
+       "attendu": "contre",
+       "lien": "Amendement au PLF 2026 prolongeant la contribution différentielle sur les hauts revenus (CDHR) jusqu'au retour du déficit sous 3 % du PIB."
+      },
+      {
+       "leg": "17",
+       "num": 3074,
+       "attendu": "contre",
+       "lien": "Article 2 du PLF 2026 prorogeant la contribution différentielle sur les hauts revenus, prévue à l'origine comme temporaire."
+      }
+     ]
+    },
+    {
+     "id": "indexation-retraites",
+     "theme": "retraites",
+     "engagement": "Revaloriser les retraites pour suivre l'inflation",
+     "programme": "p2",
+     "citation": "Nous revaloriserons les retraites pour suivre l’inflation et protéger le pouvoir d’achat",
+     "page": "p. 3",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 3685,
+       "attendu": "pour",
+       "lien": "Amendements supprimant l'article 44 du PLFSS 2026, qui gelait en 2026 les pensions de retraite et prestations sociales (« année blanche »)."
+      }
+     ]
+    },
+    {
+     "id": "justice-mineurs",
+     "theme": "securite",
+     "engagement": "Revoir l'excuse de minorité et instaurer la comparution immédiate des mineurs",
+     "programme": "p2",
+     "citation": "Nous reverrons l’excuse de minorité pour les jeunes délinquants afin de casser la récidive et le sentiment d’impunité.",
+     "page": "p. 7",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 805,
+       "attendu": "pour",
+       "lien": "Proposition de loi « restaurer l'autorité de la justice à l'égard des mineurs délinquants » (atténuation de l'excuse de minorité, comparution immédiate), première lecture."
+      },
+      {
+       "leg": "17",
+       "num": 1624,
+       "attendu": "pour",
+       "lien": "Même proposition de loi, texte de la commission mixte paritaire."
+      }
+     ]
+    },
+    {
+     "id": "expulsion-etrangers-delinquants",
+     "theme": "immigration",
+     "engagement": "Expulser tout étranger délinquant ou radicalisé",
+     "programme": "p2",
+     "citation": "Nous continuerons à expulser du territoire national tout étranger délinquant ou radicalisé",
+     "page": "p. 7",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 2958,
+       "attendu": "pour",
+       "lien": "Proposition de loi allongeant le maintien en rétention administrative des étrangers condamnés pour des faits graves, en vue de leur éloignement."
+      },
+      {
+       "leg": "17",
+       "num": 7405,
+       "attendu": "pour",
+       "lien": "Proposition de loi renforçant la rétention administrative et la prévention des risques d'attentat, texte de la commission mixte paritaire."
+      }
+     ]
+    },
+    {
+     "id": "14-reacteurs",
+     "theme": "ecologie",
+     "engagement": "Mettre en chantier 14 nouveaux réacteurs nucléaires",
+     "programme": "p2",
+     "citation": "Nous mettrons en chantier 14 nouveaux réacteurs nucléaires",
+     "page": "p. 10",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 2653,
+       "attendu": "pour",
+       "lien": "Proposition de loi de programmation énergétique 2025-2035, qui prévoyait la relance du nucléaire.",
+       "nuance": "Les groupes EPR, Les Démocrates et Horizons avaient annoncé voter contre en raison du moratoire sur l'éolien et le solaire ajouté en séance (Banque des territoires, 24 juin 2025)."
+      }
+     ]
+    },
+    {
+     "id": "budget-militaire",
+     "theme": "international",
+     "engagement": "Doubler le budget militaire d'ici 2030 conformément à la loi de programmation militaire",
+     "programme": "p2",
+     "citation": "Nous doublerons d’ici 2030 le budget militaire de la nation, conformément à la loi de programmation militaire",
+     "page": "p. 11",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 6736,
+       "attendu": "pour",
+       "lien": "Projet de loi actualisant la programmation militaire 2024-2030 (première lecture)."
+      },
+      {
+       "leg": "17",
+       "num": 7905,
+       "attendu": "pour",
+       "lien": "Même projet de loi d'actualisation de la programmation militaire, texte de la commission mixte paritaire."
+      }
+     ]
+    },
+    {
+     "id": "reseaux-sociaux-15-ans",
+     "theme": "education",
+     "engagement": "Interdire l'accès aux réseaux sociaux avant 15 ans",
+     "programme": "p2",
+     "citation": "Nous interdirons l’accès aux réseaux sociaux avant 15 ans",
+     "page": "p. 8",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 5192,
+       "attendu": "pour",
+       "lien": "Proposition de loi protégeant les mineurs des risques des réseaux sociaux, qui interdit leur accès aux moins de 15 ans (première lecture)."
+      },
+      {
+       "leg": "17",
+       "num": 8431,
+       "attendu": "pour",
+       "lien": "Même proposition de loi, texte de la commission mixte paritaire."
+      }
+     ]
+    },
+    {
+     "id": "fin-de-vie",
+     "theme": "sante",
+     "engagement": "Examiner un projet de loi sur la fin de vie",
+     "programme": "p2",
+     "citation": "Examen du projet de loi fin de vie",
+     "page": "calendrier (non paginé)",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 2107,
+       "attendu": "pour",
+       "lien": "Proposition de loi relative au droit à l'aide à mourir (première lecture), issue du projet de loi fin de vie interrompu par la dissolution.",
+       "nuance": "Le programme ne fixe que l'examen d'un texte, sans en préciser le contenu ; les groupes du bloc central ont laissé la liberté de vote sur ce sujet."
+      },
+      {
+       "leg": "17",
+       "num": 8280,
+       "attendu": "pour",
+       "lien": "Même proposition de loi, lecture définitive.",
+       "nuance": "Le programme ne fixe que l'examen d'un texte, sans en préciser le contenu ; les groupes du bloc central ont laissé la liberté de vote sur ce sujet."
+      }
+     ]
+    }
+   ],
+   "nom": "Bloc central (Ensemble)"
+  },
+  {
+   "famille": "rn",
+   "groupes": [
+    "RN",
+    "UDR"
+   ],
+   "programmes": [
+    {
+     "id": "p1",
+     "titre": "22 mesures pour 2022 (Marine Le Pen candidate à la présidence de la République)",
+     "organisme": "Marine Le Pen / Rassemblement national",
+     "date": "2022-03",
+     "url": "https://www.politique-animaux.fr/sites/www.politique-animaux.fr/fichiers/prises-de-positions/pieces-jointes/programme-22-mesures-pour-2022.pdf",
+     "note": "Synthèse en 22 mesures du programme présidentiel 2022 « M la France », dont le RN s'est réclamé aux législatives 2022. Copie hébergée par politique-animaux.fr : le site officiel mlafrance.fr refuse la lecture automatique (robots) et l'archive web est bloquée."
+    },
+    {
+     "id": "p2",
+     "titre": "Déclaration de la candidate Marine Le Pen (profession de foi, élection présidentielle des 10 et 24 avril 2022)",
+     "organisme": "Marine Le Pen / Rassemblement national",
+     "date": "2022-04",
+     "url": "https://www.macommune.info/wp-content/uploads/2022/04/candidat-06-marine-le-pen-declaration-accessible.pdf",
+     "note": "Profession de foi officielle (version accessible) envoyée aux électeurs ; copie hébergée par macommune.info."
+    },
+    {
+     "id": "p3",
+     "titre": "Un projet, une méthode — Élections législatives anticipées des 30 juin et 7 juillet 2024",
+     "organisme": "Rassemblement national (programme présenté par Jordan Bardella)",
+     "date": "2024-06",
+     "url": "https://www.lagazettedescommunes.com/wp-content/uploads/2024/07/programme-rn-legislatives2024.pdf",
+     "note": "Programme du RN et de ses alliés aux législatives 2024 ; copie PDF hébergée par La Gazette des communes. Numéros de page approximatifs."
+    }
+   ],
+   "engagements": [
+    {
+     "id": "abroger-reforme-retraites",
+     "theme": "retraites",
+     "engagement": "Abroger la réforme des retraites de 2023 (report de l'âge légal à 64 ans)",
+     "programme": "p3",
+     "citation": "Abroger la réforme des retraites de Macron et mettre en place un système de retraites progressif",
+     "page": "p. 15",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 217,
+       "attendu": "pour",
+       "lien": "Vote sur l'ensemble de la proposition de loi du RN annulant les dernières réformes de l'âge de départ et du nombre d'annuités."
+      },
+      {
+       "leg": "17",
+       "num": 468,
+       "attendu": "contre",
+       "lien": "Amendements de suppression de l'article 1er de la proposition de loi d'abrogation de la retraite à 64 ans : les adopter maintenait la réforme."
+      },
+      {
+       "leg": "17",
+       "num": 3684,
+       "attendu": "pour",
+       "lien": "Article 45 bis du PLFSS 2026 suspendant la réforme des retraites de 2023 (gel de l'âge légal) : un pas dans le sens de l'abrogation promise."
+      }
+     ]
+    },
+    {
+     "id": "retraite-60-ans",
+     "theme": "retraites",
+     "engagement": "Retraite à 60 ans pour ceux qui ont commencé à travailler avant 20 ans (40 annuités)",
+     "programme": "p1",
+     "citation": "Permettre à ceux qui ont commencé à travailler avant 20 ans pendant 40 annuités de prendre leur retraite à 60 ans.",
+     "page": "mesure 9",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 909,
+       "attendu": "pour",
+       "lien": "Motion référendaire du RN visant à soumettre au référendum le PLFRSS 2023, qui reportait l'âge légal à 64 ans, à l'opposé de l'engagement.",
+       "groupes": [
+        "RN"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tva-energie-5-5",
+     "theme": "budget",
+     "engagement": "Baisser la TVA de 20 % à 5,5 % sur l'électricité, le gaz, le fioul et les carburants",
+     "programme": "p1",
+     "citation": "Baisser la TVA de 20% à 5.5% sur les produits énergétiques",
+     "page": "mesure 4",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 109,
+       "attendu": "pour",
+       "lien": "Amendement n° 520 du groupe RN au PLFR 2022 appliquant le taux réduit de TVA au gaz, à l'électricité, au fioul et aux carburants.",
+       "groupes": [
+        "RN"
+       ]
+      },
+      {
+       "leg": "17",
+       "num": 4038,
+       "attendu": "pour",
+       "lien": "Amendement n° 792 du groupe RN au PLF 2026 : TVA à 5,5 % sur le gaz, l'électricité, le fioul et les carburants."
+      },
+      {
+       "leg": "17",
+       "num": 9488,
+       "attendu": "pour",
+       "lien": "Amendement n° 635 du groupe RN au PLF 2027 : TVA à 5,5 % sur le gaz, l'électricité, le fioul et les carburants."
+      }
+     ]
+    },
+    {
+     "id": "salaires-plus-10",
+     "theme": "travail",
+     "engagement": "Permettre aux entreprises d'augmenter les salaires de 10 % en exonérant la hausse de cotisations patronales",
+     "programme": "p1",
+     "citation": "Permettre aux entreprises d'augmenter les salaires de 10%",
+     "page": "mesure 5",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 824,
+       "attendu": "contre",
+       "lien": "Amendements de suppression de l'article 1er de la proposition de loi RN exonérant de cotisations patronales une hausse de salaire d'au moins 10 % (jusqu'à 3 SMIC).",
+       "groupes": [
+        "RN"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ir-moins-30-ans",
+     "theme": "budget",
+     "engagement": "Supprimer l'impôt sur le revenu des jeunes actifs de moins de 30 ans",
+     "programme": "p3",
+     "citation": "Supprimer l'impôt sur le revenu des jeunes de moins de 30 ans",
+     "page": "p. 19",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 263,
+       "attendu": "pour",
+       "lien": "Amendement n° 393 (RN) au PLF 2023 exonérant d'impôt sur le revenu les moins de 30 ans.",
+       "groupes": [
+        "RN"
+       ]
+      },
+      {
+       "leg": "17",
+       "num": 8747,
+       "attendu": "pour",
+       "lien": "Amendement n° 640 (RN) au PLF 2027 exonérant d'impôt sur le revenu les revenus d'activité des moins de 30 ans (plafond de 4 SMIC)."
+      }
+     ]
+    },
+    {
+     "id": "sortie-regles-europeennes-electricite",
+     "theme": "international",
+     "engagement": "Sortir des règles européennes de fixation des prix de l'électricité",
+     "programme": "p3",
+     "citation": "Sortir des règles européennes de fixation des prix de l'énergie qui affaiblissent notre compétitivité",
+     "page": "p. 15 (et mesures d'urgence p. 6-7)",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 2756,
+       "attendu": "contre",
+       "lien": "Suppression de l'article 1er de la proposition de loi RN « baisser la facture énergétique », qui faisait fixer le prix de l'électricité par les ministres et abrogeait l'ARENH.",
+       "groupes": [
+        "RN"
+       ]
+      },
+      {
+       "leg": "17",
+       "num": 2653,
+       "attendu": "pour",
+       "lien": "Ensemble de la proposition de loi de programmation énergétique telle que modifiée par l'Assemblée, qui contenait la sortie des règles européennes de fixation des prix de l'électricité."
+      }
+     ]
+    },
+    {
+     "id": "relance-nucleaire",
+     "theme": "ecologie",
+     "engagement": "Relancer la filière nucléaire (nouveaux réacteurs)",
+     "programme": "p1",
+     "citation": "Relancer la filière nucléaire, hydroélectrique et investir dans la filière hydrogène.",
+     "page": "mesure 12",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 1243,
+       "attendu": "pour",
+       "lien": "Ensemble du projet de loi d'accélération des procédures de construction de nouvelles installations nucléaires (première lecture).",
+       "groupes": [
+        "RN"
+       ]
+      },
+      {
+       "leg": "16",
+       "num": 1533,
+       "attendu": "pour",
+       "lien": "Ensemble du même projet de loi d'accélération du nucléaire, texte de la commission mixte paritaire.",
+       "groupes": [
+        "RN"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "arret-eolien",
+     "theme": "ecologie",
+     "engagement": "Arrêter les projets éoliens et démanteler progressivement les parcs existants",
+     "programme": "p1",
+     "citation": "Arrêter les projets éoliens et démanteler progressivement les parcs existants.",
+     "page": "mesure 12",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 823,
+       "attendu": "contre",
+       "lien": "Ensemble du projet de loi d'accélération de la production d'énergies renouvelables, dont l'éolien terrestre et en mer (première lecture).",
+       "groupes": [
+        "RN"
+       ]
+      },
+      {
+       "leg": "16",
+       "num": 897,
+       "attendu": "contre",
+       "lien": "Même projet de loi d'accélération des énergies renouvelables, texte de la commission mixte paritaire.",
+       "groupes": [
+        "RN"
+       ]
+      },
+      {
+       "leg": "17",
+       "num": 2653,
+       "attendu": "pour",
+       "lien": "Ensemble de la proposition de loi de programmation énergétique telle que modifiée par l'Assemblée, qui comportait un moratoire sur les nouveaux projets éoliens et solaires."
+      }
+     ]
+    },
+    {
+     "id": "supprimer-zfe",
+     "theme": "ecologie",
+     "engagement": "Supprimer les zones à faibles émissions (ZFE)",
+     "programme": "p3",
+     "citation": "Supprimer les Zones à Faibles Emissions",
+     "page": "p. 13",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 827,
+       "attendu": "contre",
+       "lien": "Suppression de l'article 1er de la proposition de loi RN visant à supprimer les ZFE.",
+       "groupes": [
+        "RN"
+       ]
+      },
+      {
+       "leg": "17",
+       "num": 8613,
+       "attendu": "contre",
+       "lien": "Amendement de suppression de l'article unique de la proposition de loi visant à abroger les ZFE."
+      }
+     ]
+    },
+    {
+     "id": "supprimer-droit-du-sol",
+     "theme": "immigration",
+     "engagement": "Supprimer le droit du sol et limiter l'accès à la nationalité à la naturalisation",
+     "programme": "p1",
+     "citation": "Supprimer le droit du sol et limiter l'accès à la nationalité à la seule naturalisation",
+     "page": "mesure 1 (p3 : « Suppression du droit du sol », p. 6-7)",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 695,
+       "attendu": "contre",
+       "lien": "Suppression de l'article unique de la proposition de loi restreignant l'accès à la nationalité par le droit du sol à Mayotte."
+      },
+      {
+       "leg": "17",
+       "num": 1308,
+       "attendu": "pour",
+       "lien": "Ensemble (texte de CMP) de la proposition de loi restreignant le droit du sol à Mayotte : restriction partielle allant dans le sens de l'engagement."
+      }
+     ]
+    },
+    {
+     "id": "priorite-nationale",
+     "theme": "immigration",
+     "engagement": "Appliquer la priorité nationale pour l'emploi, le logement et les aides sociales",
+     "programme": "p2",
+     "citation": "appliquerai la priorité nationale pour l'accès à l'emploi, au logement et aux aides sociales",
+     "page": null,
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 3213,
+       "attendu": "pour",
+       "lien": "Loi immigration 2023 (texte de CMP) : elle conditionnait plusieurs prestations sociales non contributives des étrangers non européens à une durée minimale de résidence ou d'activité, disposition ensuite censurée par le Conseil constitutionnel.",
+       "groupes": [
+        "RN"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "expulsion-etrangers-delinquants",
+     "theme": "immigration",
+     "engagement": "Expulser systématiquement les étrangers en situation irrégulière, délinquants et criminels",
+     "programme": "p1",
+     "citation": "Expulser systématiquement clandestins, délinquants et criminels étrangers.",
+     "page": "mesure 3",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 218,
+       "attendu": "contre",
+       "lien": "Suppression de l'article 1er de la proposition de loi visant à assouplir les conditions d'expulsion des étrangers constituant une menace grave pour l'ordre public."
+      },
+      {
+       "leg": "17",
+       "num": 2958,
+       "attendu": "pour",
+       "lien": "Ensemble de la proposition de loi allongeant le maintien en rétention des étrangers condamnés pour des faits graves en vue de leur éloignement."
+      }
+     ]
+    },
+    {
+     "id": "presomption-legitime-defense",
+     "theme": "securite",
+     "engagement": "Instituer une présomption de légitime défense pour les forces de l'ordre",
+     "programme": "p3",
+     "citation": "Instituer une présomption de légitime défense pour les forces de l'ordre",
+     "page": "p. 11",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 7987,
+       "attendu": "pour",
+       "lien": "Vote solennel sur l'ensemble de la proposition de loi reconnaissant une présomption de légitime défense aux forces de l'ordre."
+      },
+      {
+       "leg": "17",
+       "num": 5127,
+       "attendu": "contre",
+       "lien": "Amendements de suppression de l'article unique de cette même proposition de loi."
+      }
+     ]
+    },
+    {
+     "id": "proportionnelle-ric",
+     "theme": "institutions",
+     "engagement": "Instaurer le référendum d'initiative citoyenne et la proportionnelle aux législatives",
+     "programme": "p1",
+     "citation": "Instaurer le Referendum d'Initiative Citoyenne et mettre en place la proportionnelle.",
+     "page": "mesure 11",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 831,
+       "attendu": "contre",
+       "lien": "Suppression de l'article 1er de la proposition de loi RN instaurant la proportionnelle départementale aux élections législatives.",
+       "groupes": [
+        "RN"
+       ]
+      }
+     ]
+    }
+   ],
+   "nom": "Rassemblement national et alliés"
+  },
+  {
+   "famille": "lr",
+   "groupes": [
+    "LR",
+    "DR"
+   ],
+   "programmes": [
+    {
+     "id": "p1",
+     "titre": "Programme de Valérie Pécresse – élection présidentielle 2022 (brochure 16 pages)",
+     "organisme": "Les Républicains (campagne de Valérie Pécresse)",
+     "date": "2022-03",
+     "url": "https://valeriepecresse.fr/wp-content/uploads/2022/03/16P-VP2022-ok.pdf",
+     "note": "Programme présidentiel de la candidate investie par LR, repris comme socle par LR-UDI aux législatives de juin 2022 (l'Institut Montaigne recense les propositions « LR-UDI-Les Centristes » des législatives 2022 à partir de ces mesures). Aucun programme législatif LR distinct n'a été trouvé pour 2022. Pages = numéros imprimés de la brochure ; la dernière page liste « 12 mesures phares »."
+    },
+    {
+     "id": "p2",
+     "titre": "Pacte législatif d'urgence – « 13 textes législatifs » (La Droite Républicaine, Députés & apparentés)",
+     "organisme": "Groupe Droite Républicaine (Assemblée nationale) / Les Républicains",
+     "date": "2024-07-22",
+     "url": "https://www.micheletabarot.fr/images/Legislatives2024/240724PLU_VPresse_V2_13Textes.pdf",
+     "note": "Dossier de presse du pacte législatif présenté le 22 juillet 2024 par Laurent Wauquiez et Bruno Retailleau (73 mesures, 13 propositions de loi), soit après le second tour des législatives 2024 ; hébergé sur le site d'une députée du groupe. Seules les pages 7 à 9 (liste des 13 textes) ont pu être lues. Présentation : https://lcp.fr/actualites/laurent-wauquiez-et-bruno-retailleau-presentent-le-pacte-legislatif-de-la-droite-pour"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "retraite-65-ans",
+     "theme": "retraites",
+     "engagement": "Relever progressivement l'âge légal de départ à la retraite à 65 ans d'ici 2030",
+     "programme": "p1",
+     "citation": "Relèvement progressif de l'âge légal de départ à la retraite à 65 ans à horizon 2030",
+     "page": "p. 6",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 217,
+       "attendu": "contre",
+       "lien": "Proposition de loi annulant le relèvement de l'âge de départ et de la durée de cotisation de la réforme de 2023, qui allait dans le sens du programme."
+      },
+      {
+       "leg": "17",
+       "num": 468,
+       "attendu": "pour",
+       "lien": "Amendements de suppression de l'article premier de la proposition de loi d'abrogation de la retraite à 64 ans : les voter revient à maintenir le relèvement de l'âge."
+      },
+      {
+       "leg": "17",
+       "num": 2257,
+       "attendu": "contre",
+       "lien": "Résolution demandant l'abrogation de la réforme des retraites de 2023 (âge porté à 64 ans)."
+      },
+      {
+       "leg": "17",
+       "num": 3684,
+       "attendu": "contre",
+       "lien": "Article 45 bis du PLFSS 2026 suspendant le relèvement de l'âge légal prévu par la réforme de 2023."
+      }
+     ]
+    },
+    {
+     "id": "heures-sup-defiscalisees",
+     "theme": "travail",
+     "engagement": "Défiscaliser et désocialiser les heures supplémentaires et les rachats de RTT, sans plafond",
+     "programme": "p1",
+     "citation": "Ni charge ni impôt pour les heures travaillées au-delà de 35 heures, sans plafond",
+     "page": "p. 7 (repris en p2, p. 8 : « Élargir la défiscalisation et la désocialisation des heures supplémentaires et des rachats de RTT »)",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 84,
+       "attendu": "pour",
+       "lien": "Amendement au PLFR 2022 relevant de 5 000 à 7 500 euros le plafond d'exonération d'impôt sur le revenu des heures supplémentaires pour 2022."
+      },
+      {
+       "leg": "16",
+       "num": 85,
+       "attendu": "pour",
+       "lien": "Amendement LR au PLFR 2022 permettant le rachat de jours de RTT, majoré et exonéré de cotisations et d'impôt."
+      }
+     ]
+    },
+    {
+     "id": "suppression-redevance",
+     "theme": "budget",
+     "engagement": "Baisser les impôts en supprimant la redevance audiovisuelle",
+     "programme": "p1",
+     "citation": "Je diminuerai les impôts des Français en supprimant la redevance audiovisuelle",
+     "page": "p. 8",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 92,
+       "attendu": "contre",
+       "lien": "Amendements de suppression de l'article 1er du PLFR 2022, qui supprimait la contribution à l'audiovisuel public."
+      },
+      {
+       "leg": "16",
+       "num": 101,
+       "attendu": "pour",
+       "lien": "Article 1er du PLFR 2022 supprimant la contribution à l'audiovisuel public (redevance)."
+      }
+     ]
+    },
+    {
+     "id": "rsa-15-heures",
+     "theme": "travail",
+     "engagement": "Obliger les bénéficiaires du RSA à 15 heures d'activité par semaine",
+     "programme": "p1",
+     "citation": "une obligation de 15 heures d'activité par semaine pour tout bénéficiaire du RSA",
+     "page": "p. 6",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 2717,
+       "attendu": "pour",
+       "lien": "Loi pour le plein emploi (première lecture), qui instaure une durée minimale de 15 heures d'activité hebdomadaire dans le contrat d'engagement des allocataires du RSA."
+      },
+      {
+       "leg": "16",
+       "num": 2965,
+       "attendu": "pour",
+       "lien": "Même loi, texte de la commission mixte paritaire (vote final)."
+      }
+     ]
+    },
+    {
+     "id": "peines-planchers",
+     "theme": "securite",
+     "engagement": "Rétablir des peines planchers",
+     "programme": "p1",
+     "citation": "Des peines planchers pour les délinquants multirécidivistes violents et les trafiquants de stupéfiants",
+     "page": "p. 4 (repris en p2, p. 7 : « Mise en place de peines planchers »)",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 8073,
+       "attendu": "pour",
+       "lien": "Amendement fixant une peine minimale (un tiers du maximum) pour certains délits routiers commis en récidive légale, sauf décision motivée."
+      },
+      {
+       "leg": "17",
+       "num": 8309,
+       "attendu": "pour",
+       "lien": "Amendement de députés DR instaurant des peines minimales pour les viols et agressions sexuelles sur mineurs."
+      }
+     ]
+    },
+    {
+     "id": "presomption-legitime-defense",
+     "theme": "securite",
+     "engagement": "Instaurer une présomption de légitime défense pour les forces de l'ordre",
+     "programme": "p2",
+     "citation": "Présomption de légitime défense pour les forces de l'ordre",
+     "page": "p. 7",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 7987,
+       "attendu": "pour",
+       "lien": "Proposition de loi reconnaissant une présomption de légitime défense pour les forces de l'ordre (vote solennel sur l'ensemble)."
+      }
+     ]
+    },
+    {
+     "id": "narcotrafic-repentis",
+     "theme": "securite",
+     "engagement": "Loi contre le narcotrafic avec un statut renforcé des repentis",
+     "programme": "p2",
+     "citation": "Mettre en place un statut renforcé du repentis",
+     "page": "p. 7 (loi narcotrafic)",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 1194,
+       "attendu": "pour",
+       "lien": "Proposition de loi « sortir la France du piège du narcotrafic », qui renforce notamment le régime des repentis (première lecture)."
+      },
+      {
+       "leg": "17",
+       "num": 1473,
+       "attendu": "pour",
+       "lien": "Même texte, version de la commission mixte paritaire."
+      }
+     ]
+    },
+    {
+     "id": "quotas-immigration",
+     "theme": "immigration",
+     "engagement": "Fixer des quotas d'immigration par pays et par catégorie",
+     "programme": "p1",
+     "citation": "Des quotas d'accueil d'étrangers par pays et par catégorie (étudiants, familles, métiers)",
+     "page": "p. 5",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 3189,
+       "attendu": "contre",
+       "lien": "Amendements de suppression de l'article 6 (quotas migratoires) de la proposition de loi constitutionnelle LR sur l'immigration."
+      },
+      {
+       "leg": "16",
+       "num": 3213,
+       "attendu": "pour",
+       "lien": "Loi immigration (texte de CMP) dont l'article 1er prévoyait que le Parlement fixe le nombre d'étrangers admis (disposition ensuite censurée)."
+      }
+     ]
+    },
+    {
+     "id": "prestations-duree-residence",
+     "theme": "immigration",
+     "engagement": "Conditionner les allocations familiales et logement à une durée de résidence (5 ans)",
+     "programme": "p1",
+     "citation": "Pas d'allocations logement et familiales avant 5 ans de résidence légale",
+     "page": "p. 5 (repris en p2, p. 7 : « Conditionnement de certaines aides sociales à une durée de présence en France »)",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 3213,
+       "attendu": "pour",
+       "lien": "Loi immigration (texte de CMP) conditionnant les allocations familiales et l'aide au logement à une durée de résidence (dispositions ensuite censurées)."
+      }
+     ]
+    },
+    {
+     "id": "fin-droit-du-sol-automatique",
+     "theme": "immigration",
+     "engagement": "Mettre fin au droit du sol automatique",
+     "programme": "p1",
+     "citation": "Fin du droit du sol automatique : demande de nationalité française à 18 ans",
+     "page": "p. 5",
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 738,
+       "attendu": "pour",
+       "lien": "Proposition de loi restreignant l'accès à la nationalité par le droit du sol à Mayotte (première lecture) ; application partielle, limitée à un territoire."
+      },
+      {
+       "leg": "17",
+       "num": 1308,
+       "attendu": "pour",
+       "lien": "Même texte, version de la commission mixte paritaire."
+      }
+     ]
+    },
+    {
+     "id": "nucleaire-epr",
+     "theme": "ecologie",
+     "engagement": "Relancer le nucléaire : au moins 6 nouveaux EPR, puis 60 % de nucléaire dans le mix",
+     "programme": "p1",
+     "citation": "construction d'au moins 6 nouveaux réacteurs EPR",
+     "page": "p. 12 (p2, p. 9 : « Au moins 60% de nucléaire (14 EPR + SMR) »)",
+     "scrutins": [
+      {
+       "leg": "16",
+       "num": 1243,
+       "attendu": "pour",
+       "lien": "Loi d'accélération des procédures de construction de nouveaux réacteurs nucléaires (première lecture)."
+      },
+      {
+       "leg": "16",
+       "num": 1533,
+       "attendu": "pour",
+       "lien": "Même loi, texte de la commission mixte paritaire."
+      },
+      {
+       "leg": "17",
+       "num": 2653,
+       "attendu": "pour",
+       "lien": "Proposition de loi de programmation énergie-climat 2025-2035 (issue du Sénat) fixant une relance du nucléaire ; le texte avait été modifié à l'Assemblée (moratoire sur l'éolien et le solaire, réouverture de Fessenheim)."
+      }
+     ]
+    },
+    {
+     "id": "aide-sociale-unique",
+     "theme": "travail",
+     "engagement": "Fusionner les aides en une aide sociale unique plafonnée à 70 % du SMIC",
+     "programme": "p2",
+     "citation": "Instaurer une aide sociale unique plafonnée à 70% du SMIC",
+     "page": "p. 8",
+     "scrutins": []
+    }
+   ],
+   "nom": "Droite républicaine (LR puis DR)"
+  },
+  {
+   "famille": "liot",
+   "groupes": [
+    "LIOT"
+   ],
+   "note": "Le groupe LIOT n'a pas de programme électoral national commun : ses membres ont été élus sous des étiquettes diverses (régionalistes, ultramarins, divers centre, divers droite, divers gauche). Le seul texte d'engagements commun trouvé est la déclaration politique publiée au Journal officiel lors de la constitution du groupe (JO du 19 juillet 2024), obligatoire pour tout groupe. Elle énonce surtout des orientations générales ; seules les mesures précises qui s'y trouvent sont retenues ci-dessous, d'où un nombre d'engagements inférieur à 8 et l'absence d'engagements pour la 16e législature (déclaration de 2022 non lue). Classement à prendre avec réserve : ce document n'est pas un programme soumis aux électeurs, à la différence des sources des autres groupes. LIOT est donc présenté hors classement.",
+   "programmes": [
+    {
+     "id": "p1",
+     "titre": "Déclaration politique du groupe Libertés, Indépendants, Outre-mer et Territoires",
+     "organisme": "Groupe LIOT (Assemblée nationale)",
+     "date": "2024-07-19",
+     "url": "https://www.unsa.org/IMG/pdf/jo190724declarations_politiques_partis_assemblee_nationale.pdf",
+     "note": "Déclarations politiques des groupes publiées au Journal officiel du 19 juillet 2024 (texte 61), copie hébergée par l'UNSA ; texte de constitution du groupe, pas un programme électoral."
+    }
+   ],
+   "engagements": [
+    {
+     "id": "loi-programmatique-mayotte",
+     "theme": "institutions",
+     "engagement": "Adopter une loi programmatique pour Mayotte",
+     "programme": "p1",
+     "citation": "une loi programmatique pour Mayotte répondant aux attentes de la population et des élus de l'archipel",
+     "page": null,
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 2874,
+       "attendu": "pour",
+       "lien": "Projet de loi de programmation pour la refondation de Mayotte (première lecture)."
+      },
+      {
+       "leg": "17",
+       "num": 2975,
+       "attendu": "pour",
+       "lien": "Même texte, version de la commission mixte paritaire."
+      }
+     ]
+    },
+    {
+     "id": "autonomie-corse",
+     "theme": "institutions",
+     "engagement": "Autonomie politique et législative, notamment pour la Corse",
+     "programme": "p1",
+     "citation": "autonomie politique et législative pleine et entière, notamment en Corse",
+     "page": null,
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 7454,
+       "attendu": "pour",
+       "lien": "Projet de loi constitutionnelle pour une Corse autonome au sein de la République (première lecture)."
+      }
+     ]
+    },
+    {
+     "id": "deserts-medicaux",
+     "theme": "sante",
+     "engagement": "Résorber les déserts médicaux",
+     "programme": "p1",
+     "citation": "la résorption des déserts médicaux qu'il devient urgent de traiter avec volontarisme",
+     "page": null,
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 1607,
+       "attendu": "pour",
+       "lien": "Proposition de loi transpartisane visant à lutter contre les déserts médicaux (régulation de l'installation des médecins)."
+      }
+     ]
+    },
+    {
+     "id": "vie-chere",
+     "theme": "logement",
+     "engagement": "Apporter des solutions concrètes contre la vie chère",
+     "programme": "p1",
+     "citation": "apporter des solutions concrètes contre la vie chère et pour des conditions de vie dignes",
+     "page": null,
+     "scrutins": [
+      {
+       "leg": "17",
+       "num": 596,
+       "attendu": "pour",
+       "lien": "Proposition de loi de mesures d'urgence contre la vie chère et la concentration économique dans les outre-mer."
+      },
+      {
+       "leg": "17",
+       "num": 10080,
+       "attendu": "pour",
+       "lien": "Proposition de loi contre la vie chère par le droit de la concurrence et la régulation économique outre-mer."
+      }
+     ]
+    },
+    {
+     "id": "referendum-decisions-majeures",
+     "theme": "institutions",
+     "engagement": "Consulter les Français par référendum sur les décisions majeures",
+     "programme": "p1",
+     "citation": "consultant directement les Françaises et les Français par référendum sur les décisions majeures",
+     "page": null,
+     "scrutins": []
+    },
+    {
+     "id": "autonomie-financiere-collectivites",
+     "theme": "institutions",
+     "engagement": "Donner une plus grande autonomie financière et fiscale aux territoires",
+     "programme": "p1",
+     "citation": "Il doit en découler une plus grande autonomie financière et fiscale des territoires",
+     "page": null,
+     "scrutins": []
+    }
+   ],
+   "nom": "LIOT",
+   "horsClassement": true
+  }
+ ]
+}

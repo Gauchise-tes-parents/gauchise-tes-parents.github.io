@@ -59,7 +59,9 @@ describe('interface — mode démonstration', { skip }, () => {
     // barre d'onglets accessible au pouce : collée en bas de l'écran
     const box = await page.locator('[data-tabbar]').boundingBox();
     assert.ok(box.y + box.height >= PHONE.height - 2 && box.y > PHONE.height - 100, `barre à y=${box.y}`);
-    assert.equal(await page.locator('[data-tabbar] a').count(), 4);
+    // décembre 2026 : cinquième onglet « Votes », en dernier (site seulement)
+    assert.equal(await page.locator('[data-tabbar] a').count(), 5);
+    assert.equal(await page.locator('[data-tabbar] a').last().textContent(), 'Votes');
     assert.ok((await overflow(page)) <= 1);
     // v15 : Thématiques et Bibliothèque fusionnées ; l'onglet « Direct » prend la place libérée
     assert.equal(await tab(page, 'Thématiques').count(), 0);

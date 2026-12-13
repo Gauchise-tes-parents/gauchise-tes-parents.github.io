@@ -2400,3 +2400,28 @@ Les simples candidats, colistiers, conseillers municipaux et militants ne sont p
 - **Sur l'appareil :** seule la semaine du dernier affichage est notée (`gtp-soutien-semaine`), et rien n'est envoyé.
 
 **Fichiers.** `public/js/soutien-popup.js` et `tests/unit/soutien-popup.test.js`.
+
+## 13 décembre 2026 — onglet « Votes » et classement de cohérence (demande du propriétaire)
+
+**Ce qui a été ajouté.**
+- **Un cinquième onglet « Votes »,** placé en dernier et présent sur le site seulement.
+- **Les données :** 14 526 scrutins de l'Assemblée nationale depuis juin 2022 (4 106 en 16e législature, 10 420 en 17e), 842 députés et 26 groupes, tirés des données ouvertes officielles.
+- **Les vues :**
+  - un hémicycle animé ;
+  - « qui vote avec qui » ;
+  - la recherche et les filtres ;
+  - la page d'un scrutin, député par député ;
+  - la page d'un député ;
+  - le classement « Cohérence : ils votent ce qu'ils ont promis ? ».
+
+Détail et méthode : `docs/VOTES.md`.
+
+**Cohérence.** Quatre agents de recherche ont travaillé avec les mêmes consignes (gauche, Ensemble, RN et UDR, LR et LIOT) : 68 engagements et 108 scrutins. Résultat en 17e législature :
+- LFI, GDR, les écologistes et le RN sont à 100 % ;
+- DR est à 95,8 % et le PS à 94,4 % ;
+- l'UDR est à 83,3 %, en désaccord avec le programme commun sur les retraites ;
+- au bloc central, EPR est à 84,4 %, HOR à 81,3 % et le MoDem à 78,1 %.
+
+L'appli dit clairement qu'un score élevé mesure la fidélité à un programme, pas sa valeur. Une règle commune exclut les motions de censure, qui n'enregistrent que les voix « pour ».
+
+**Tests.** `tests/unit/votes.test.js` couvre le constructeur, les positions recalculées, les thèmes, l'hémicycle et le calcul de cohérence. Le test de bout en bout de la barre d'onglets passe à 5 onglets.

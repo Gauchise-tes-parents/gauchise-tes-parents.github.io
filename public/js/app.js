@@ -14,6 +14,7 @@ import { LOGO_SVG } from './logo-data.js';
 import { installerNatif } from './natif.js';
 import { viewDossierRn, drnCarteAccueil, bindDossierRn } from './dossier-rn.js';
 import { spDemarrer } from './soutien-popup.js';
+import { rendreVotes } from './votes.js';
 import { CPT_MARQUE, CPT_SESSION, cptPlateforme, cptLigneHtml, cptNettoyer, cptActif } from './compteur.js';
 import {
   heroScene, mascotSvg, profileSvg, VOLET_ICONS, TAB_ICONS, modeArtGagner, modeArtConvaincre, duoArt,
@@ -1929,6 +1930,8 @@ const TABS = [
   // v15 : Thématiques et Bibliothèque fusionnées en un seul onglet ; l'onglet « Direct » prend sa place
   ['/bibliotheque', 'Bibliothèque', 'bibliotheque', (p) => p.startsWith('/bibliotheque') || p.startsWith('/thematiques') || p.startsWith('/rubriques')],
   ['/direct', 'Direct', 'direct', (p) => p === '/direct'],
+  // décembre 2026 : onglet « Votes » (site seulement : les applis ne font pas de requête supplémentaire)
+  ...((typeof window !== 'undefined' && window.GTP_CONFIG?.app) ? [] : [['/votes', 'Votes', 'votes', (p) => p.startsWith('/votes')]]),
 ];
 
 function renderTabs(path) {
@@ -1996,6 +1999,16 @@ async function render() {
         if (parseRoute().path === path) app.innerHTML = viewArgumentaire();
       } catch (e) {
         app.innerHTML = `<section class="section"><div class="wrap wrap--narrow">${errorBox(e.message)}</div></section>`;
+      }
+    };
+  } else if (path === '/votes' || path.startsWith('/votes/')) {
+    html = viewLoading('Ouverture des votes');
+    if (params.get('g')) scrollTo = 'vt-proches-titre';
+    after = async () => {
+      try {
+        await rendreVotes(app, path, params, { estToujours: () => parseRoute().path === path });
+      } catch (e) {
+        if (parseRoute().path === path) app.innerHTML = `<section class="section"><div class="wrap wrap--narrow">${errorBox(e.message)}</div></section>`;
       }
     };
   } else if (path === '/dossier-rn') {

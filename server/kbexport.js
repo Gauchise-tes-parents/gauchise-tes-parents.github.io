@@ -37,7 +37,7 @@ export function assetManifest(publicDir) {
   const walk = (d) => {
     for (const name of readdirSync(d)) {
       const p = join(d, name);
-      if (statSync(p).isDirectory()) { if (name !== 'kb') walk(p); continue; }
+      if (statSync(p).isDirectory()) { if (name !== 'kb' && name !== 'votes') walk(p); continue; } // votes : chargés à la demande, jamais préchargés
       if (/\.(html|css|js|woff|svg|png|webmanifest|txt)$/.test(name) && name !== 'sw.js') files.push(relative(publicDir, p).split(sep).join('/'));
     }
   };
