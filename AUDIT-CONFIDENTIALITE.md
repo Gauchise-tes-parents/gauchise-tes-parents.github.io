@@ -59,13 +59,13 @@ dans le code**, et les vérifications sont rejouées automatiquement par `tests/
 
 ## Décembre 2026 : compteur d'utilisation anonyme (demande du propriétaire)
 
-Le propriétaire a demandé de mesurer l'utilisation de l'application (site, Android, iPhone). La vérification n° 5 (« aucune mesure d'audience ») est donc **assouplie**. Il n'y a toujours pas d'outil du marché, pas de traceur et pas d'empreinte du navigateur.
+Le propriétaire a demandé de mesurer l'utilisation du site. **Le compteur ne fonctionne que sur le site web** : les applis Android et iPhone ne comptent rien, et leurs déclarations « aucune donnée collectée » restent exactes (vérifié par `cptActif()` et par `tests/unit/compteur.test.js`). La vérification n° 5 (« aucune mesure d'audience ») est donc **assouplie**. Il n'y a toujours pas d'outil du marché, pas de traceur et pas d'empreinte du navigateur.
 
-- **Ce qui part de l'appareil**, une fois par visite : la plateforme (`web`, `android` ou `ios`) et « premier passage : oui ou non ». C'est tout. Il n'y a ni identifiant, ni page consultée, ni question.
+- **Ce qui part de l'appareil**, une fois par visite : la plateforme (toujours `web`) et « premier passage : oui ou non ». C'est tout. Il n'y a ni identifiant, ni page consultée, ni question.
 - **Ce que garde le serveur** (le Worker du direct, déjà en service) : des totaux. Il n'enregistre ni adresse IP, ni date de visite. Le test `tests/unit/compteur.test.js` vérifie que le stockage ne contient qu'un seul enregistrement de totaux.
 - **Sur l'appareil** : une marque `gtp-compte` (« déjà compté » ou « ne pas compter »).
 - **Refus** : un bouton dans « Mes données ». Une fois le comptage refusé, l'appareil ne fait plus que lire les totaux.
-- **Information** : la page « Confidentialité » de l'application, `public/confidentialite.html` (utilisée par les boutiques) et la ligne affichée sur l'accueil en parlent.
+- **Information** : la page « Confidentialité » du site, la section « Site web » de `public/confidentialite.html` et la ligne affichée sur l'accueil du site en parlent.
 - **Les déclarations des boutiques sont à mettre à jour** avant de publier la version qui contient le compteur (`mobile/store/FICHES-BOUTIQUES.md`) :
   - Google Play : « Interactions avec l'appli », finalité analyse ;
   - App Store : « Interactions avec le produit », non liées à l'identité, pas de suivi.

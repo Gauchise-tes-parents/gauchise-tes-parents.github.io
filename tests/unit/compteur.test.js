@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHandler } from '../../worker-direct/src/handler.js';
 import { Compteur, lireComptage, totauxPublics, totauxVides, PLAFOND_PAR_MINUTE } from '../../worker-direct/src/compteur.js';
-import { cptPlateforme, cptLigneHtml, cptNettoyer } from '../../public/js/compteur.js';
+import { cptPlateforme, cptLigneHtml, cptNettoyer, cptActif } from '../../public/js/compteur.js';
 
 const ORIGINE = 'https://gauchise-tes-parents.github.io';
 
@@ -64,13 +64,22 @@ test('compteur : affichage sur l’accueil (plateformes, pluriels, valeurs sûre
   assert.equal(cptPlateforme({ Capacitor: { isNativePlatform: () => false, getPlatform: () => 'web' } }), 'web');
   assert.equal(cptLigneHtml(null), '');
   assert.equal(cptLigneHtml(totauxPublics(totauxVides())), '');
-  const html = cptLigneHtml({ personnes: { web: 12000, android: 479, ios: 1, total: 12480 }, ouvertures: { web: 30000, android: 1200, ios: 1, total: 31201 }, depuis: '2026-12-13' });
+  const html = cptLigneHtml({ personnes: { web: 12480, total: 12480 }, ouvertures: { web: 31201, total: 31201 }, depuis: '2026-12-13' });
   assert.match(html, /12 480<\/span> <span class="cpt-texte">personnes ont déjà gauchisé leur repas/);
-  assert.match(html, /31 201 ouvertures/);
-  assert.match(html, /1 personne<\/strong>/);
-  assert.match(cptLigneHtml({ personnes: { web: 2, total: 2 }, ouvertures: { web: 3, total: 3 } }), /<strong>Bientôt<\/strong>/);
-  assert.match(cptLigneHtml({ personnes: { ios: 1, total: 1 }, ouvertures: { ios: 1, total: 1 } }), /personne a déjà gauchisé son repas/);
+  assert.match(html, /31 201 visites sur le site/);
   assert.match(html, /depuis le 13\/12\/2026/);
+  assert.match(cptLigneHtml({ personnes: { web: 1, total: 1 }, ouvertures: { web: 1, total: 1 } }), /personne a déjà gauchisé son repas/);
   assert.equal(cptNettoyer({ personnes: { total: '<script>' }, ouvertures: { total: 5 }, depuis: '<b>' }).depuis, null);
   assert.ok(!/<script>/.test(cptLigneHtml({ personnes: { total: '<script>' }, ouvertures: { total: 5 } })));
+});
+
+test('compteur : site web seulement — jamais dans l’appli Android ou iPhone', () => {
+  assert.equal(cptActif({}), true);
+  assert.equal(cptActif({ GTP_CONFIG: { app: true } }), false);
+  assert.equal(cptActif({ Capacitor: { isNativePlatform: () => true, getPlatform: () => 'android' } }), false);
+  assert.equal(cptActif({ Capacitor: { isNativePlatform: () => true, getPlatform: () => 'ios' } }), false);
+  const app = readFileSync(new URL('../../public/js/app.js', import.meta.url), 'utf8');
+  assert.match(app, /if \(!base \|\| compteur\.fait \|\| !cptActif\(\)\) return;/);
+  const boutiques = readFileSync(new URL('../../mobile/store/FICHES-BOUTIQUES.md', import.meta.url), 'utf8');
+  assert.match(boutiques, /données utilisateur \? \*\*Non\.\*\*/);
 });

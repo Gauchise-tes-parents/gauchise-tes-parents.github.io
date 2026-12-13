@@ -48,9 +48,9 @@ Le direct, lui, n'est vérifié qu'au rythme utile :
 
 ## Compteur d'utilisation anonyme (décembre 2026)
 
-Le même Worker compte les utilisations de l'application. Les totaux sont affichés sur l'accueil : personnes (appareils) et ouvertures, par plateforme (site, Android, iPhone).
+Le même Worker compte les visites du **site web** (pas des applis Android et iPhone, qui ne comptent rien). Les totaux sont affichés sur l'accueil du site : personnes (appareils) et visites.
 
-- **Ce que le site envoie**, une fois par visite : `POST /compteur` avec `{ "plateforme": "web" | "android" | "ios", "nouveau": true | false }`. C'est tout : pas d'identifiant, pas de page consultée. « nouveau » vient d'une marque gardée sur l'appareil (`gtp-compte` dans le stockage local) ; on peut refuser le comptage dans « Mes données ».
+- **Ce que le site envoie**, une fois par visite : `POST /compteur` avec `{ "plateforme": "web", "nouveau": true | false }` (le serveur accepte aussi `android` et `ios`, au cas où on activerait un jour le compteur dans les applis). C'est tout : pas d'identifiant, pas de page consultée. « nouveau » vient d'une marque gardée sur l'appareil (`gtp-compte` dans le stockage local) ; on peut refuser le comptage dans « Mes données ».
 - **Ce que le serveur garde** : un seul enregistrement de totaux, dans un objet durable Cloudflare (`Compteur`, stockage SQLite, inclus dans l'offre gratuite). Pas d'adresse IP, pas d'heure de visite. Un garde-fou plafonne les comptages à 600 par minute contre un gonflement artificiel.
 - **Lecture** : `GET /compteur` (mis en cache 60 secondes). Vérification après déploiement : ouvrir `https://gauchise-direct.<compte>.workers.dev/compteur`. Avant le premier comptage, la page affiche des zéros ; le site masque la ligne tant qu'aucune ouverture n'est comptée.
 - **Mise en service** : rien à faire dans le tableau de bord. L'objet durable est créé par la migration `compteur-v1` de `worker-direct/wrangler.toml` au prochain déploiement automatique du Worker. Si le déploiement échouait (par exemple parce que les objets durables ne sont pas disponibles sur le compte), l'ancienne version du Worker reste en ligne, le Direct continue de fonctionner, et le site masque simplement le compteur.

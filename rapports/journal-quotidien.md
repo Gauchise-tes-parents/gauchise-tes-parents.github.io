@@ -2388,3 +2388,5 @@ Les simples candidats, colistiers, conseillers municipaux et militants ne sont p
 - l'affichage.
 
 `npm test` : 529 sur 529. Tests de bout en bout : 46 sur 46.
+
+**Mise à jour du même jour (demande du propriétaire).** Le compteur ne fonctionne plus que sur le site web. Les applis Android et iPhone ne comptent rien (`cptActif()`). Leurs déclarations « aucune donnée collectée » dans les boutiques restent donc exactes, et `FICHES-BOUTIQUES.md` et `docs/MOBILE.md` ont retrouvé leur version précédente. L'accueil du site affiche le nombre de personnes et le nombre de visites, sans détail par plateforme.

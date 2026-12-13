@@ -55,7 +55,7 @@ Le pas à pas des démarches est dans `docs/MOBILE.md`.
 > • Aucun compte, aucune publicité, aucun traceur.
 > • Tes recherches sont analysées sur ton téléphone et ne sont envoyées à personne.
 > • La bibliothèque est intégrée à l'appli et fonctionne sans connexion.
-> • En ligne, l'appli demande seulement « Marty est-il en live ? » et ajoute 1 à un compteur d'utilisation anonyme (refusable), sans aucune donnée sur toi.
+> • Seule information demandée en ligne : « Marty est-il en live ? », sans aucune donnée sur toi.
 >
 > Version bêta : signale-nous ce qui cloche !
 
@@ -84,13 +84,10 @@ Le pas à pas des démarches est dans `docs/MOBILE.md`.
 **Application d'actualité** : non (application éducative).
 
 **Sécurité des données** :
-- **Changement de décembre 2026 (compteur d'utilisation anonyme) : à mettre à jour dans la Play Console AVANT de publier la version qui le contient.** Par prudence, on le déclare, même s'il ne garde que des totaux.
-- L'appli collecte-t-elle ou partage-t-elle des données utilisateur ? **Oui, elle en collecte** (aucun partage).
-- Type de données : **Activité dans les applications → Interactions avec l'appli** (une ouverture, avec la plateforme et « premier passage : oui/non »). Rien d'autre.
-- Ces données sont-elles partagées avec des tiers ? **Non.** Traitées de façon éphémère ? **Non** (elles s'ajoutent à des totaux). Collecte obligatoire ou facultative ? **Facultative** (on peut refuser le comptage dans « Mes données »).
-- Finalité : **Analyse** (seulement). Pas de publicité, pas de personnalisation, pas de partage.
-- Données chiffrées en transit : **Oui** (HTTPS). Possibilité de demander la suppression : **Non** (justification : seuls des totaux anonymes sont conservés, impossibles à relier à un utilisateur ; le refus du comptage est proposé dans l'appli).
-- (Justification générale, si demandée : l'appli n'a pas de compte ; les recherches sont analysées sur l'appareil ; les préférences restent dans le stockage local du téléphone. Requêtes réseau : la vérification « live en cours ou non » et le compteur anonyme, auprès du serveur du projet, qui ne garde ni adresse IP ni identifiant. Le live et le chat s'ouvrent, sur demande, dans l'appli ou le site de Twitch ou YouTube, hors de l'appli.)
+- L'appli collecte-t-elle ou partage-t-elle des données utilisateur ? **Non.**
+- (Le compteur d'utilisation anonyme de décembre 2026 ne fonctionne que sur le site web : il est désactivé dans l'appli, la réponse « Non » reste exacte.)
+- (Justification, si demandée : l'appli n'a pas de compte, pas d'outil de mesure d'audience ; les recherches sont analysées sur l'appareil ; les préférences restent dans le stockage local du téléphone. Seule requête réseau : la vérification « live en cours ou non » auprès du serveur du projet, qui ne reçoit ni n'enregistre aucune donnée sur l'utilisateur. Le live et le chat s'ouvrent, sur demande, dans l'appli ou le site de Twitch ou YouTube, hors de l'appli.)
+- Chiffrement en transit / suppression des données : sans objet (aucune donnée collectée).
 
 **Applications gouvernementales, fonctionnalités financières, santé** : non.
 
@@ -100,7 +97,7 @@ Le pas à pas des démarches est dans `docs/MOBILE.md`.
 
 ## App Store Connect — réponses aux formulaires
 
-**Confidentialité de l'app (étiquettes)** — **à mettre à jour (compteur d'utilisation anonyme, décembre 2026)** : déclarer **Données d'utilisation → Interactions avec le produit**, finalité **Analyses**, **non liées à l'identité de l'utilisateur**, **non utilisées pour le suivi** (« tracking »). Aucune autre catégorie. Pas de bannière de suivi (App Tracking Transparency) à afficher : il n'y a ni identifiant ni suivi entre applications.
+**Confidentialité de l'app (étiquettes)** : « Données non collectées ».
 
 **Conformité à l'exportation (chiffrement)** : l'appli n'utilise que le chiffrement du système (HTTPS) ; la réponse « non » est déjà inscrite dans l'appli (`ITSAppUsesNonExemptEncryption = NO`), la question ne sera donc pas posée à chaque version.
 
@@ -118,12 +115,12 @@ Le pas à pas des démarches est dans `docs/MOBILE.md`.
 - Notes pour l'examinateur (à copier) :
 
 > Gauchise tes parents is a French-language civic education app. It helps users answer common political misconceptions during family discussions with verified, sourced facts (official statistics, parliamentary reports, public institutions, recognized fact-checkers), in a respectful tone toward people who hold different opinions.
-> The app works fully offline: its library of 500+ sourced fact sheets is embedded in the app and searched on the device. No account, no ads, no tracking, no personal data collection, no in-app purchases, no external payment or donation links. It makes only two network requests to the project's own server: one checks whether the app's author (French YouTuber/streamer Marty Ducanda) is currently live, the other is an anonymous usage counter (platform and "first visit: yes/no" only; no identifier, no IP address stored; only totals are kept and shown on the home screen; users can opt out in "Mes données"). The "Direct" tab then offers buttons that open the live stream and chat in the Twitch or YouTube app; no third-party player or content is embedded in the app.
+> The app works fully offline: its library of 500+ sourced fact sheets is embedded in the app and searched on the device. No account, no ads, no tracking, no data collection, no in-app purchases, no external payment or donation links. Its only network request checks whether the app's author (French YouTuber/streamer Marty Ducanda) is currently live; no user data is sent or stored. The "Direct" tab then offers buttons that open the live stream and chat in the Twitch or YouTube app; no third-party player or content is embedded in the app.
 > Native features: offline library and on-device search, native share sheet to share a sourced answer, Android back-button navigation.
 > To try it: tap "Débat", choose who you are talking to, then type or pick a statement (for example "Les fonctionnaires européens ne paient pas d'impôts"), or browse "Bibliothèque".
 
 ## Ce qui reste volontairement hors de l'appli
 
 - **Le lien Tipeee et la jauge de soutien** : masqués dans l'appli. Les règles d'Apple (version du 16 octobre 2026) réservent les collectes de fonds dans l'appli aux organismes à but non lucratif agréés et imposent l'achat intégré pour tout « pourboire » lié à un contenu ; un lien vers Tipeee risquerait un refus. Le bandeau de l'accueil devient « Version bêta » sans mention de Tipeee. Les soutiens restent possibles depuis le site.
-- **Les fonctions connectées (IA, demande de fiche)** : absentes de l'appli, qui fonctionne sans réseau. Exceptions : la vérification « live en cours ou non » de l'onglet Direct et le compteur d'utilisation anonyme (serveur du projet, aucune donnée personnelle).
-- **Le lecteur Twitch ou YouTube intégré** : réservé au site. Dans l'appli, le live et le chat s'ouvrent dans l'appli Twitch ou YouTube (pas de contenu ni de traceur tiers dans l'appli, déclaration « pas de contenu tiers » exacte).
+- **Les fonctions connectées (IA, demande de fiche)** : absentes de l'appli, qui fonctionne sans réseau. Seule exception : la vérification « live en cours ou non » de l'onglet Direct (serveur du projet, aucune donnée personnelle).
+- **Le lecteur Twitch ou YouTube intégré** : réservé au site. Dans l'appli, le live et le chat s'ouvrent dans l'appli Twitch ou YouTube (pas de contenu ni de traceur tiers dans l'appli, déclarations « données non collectées » et « pas de contenu tiers » exactes).

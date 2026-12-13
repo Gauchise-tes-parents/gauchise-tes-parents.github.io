@@ -1,4 +1,5 @@
-// Compteur d'utilisation ANONYME (décembre 2026). Voir worker-direct/src/compteur.js pour le côté serveur.
+// Compteur d'utilisation ANONYME (décembre 2026), SITE WEB SEULEMENT : les applis Android et iPhone ne comptent rien
+// (leurs déclarations « aucune donnée collectée » restent exactes). Voir worker-direct/src/compteur.js pour le serveur.
 // Une fois par visite, l'application envoie au serveur du projet (le même que le détecteur de direct) :
 //   { plateforme: 'web' | 'android' | 'ios', nouveau: true | false }
 // et rien d'autre : ni identifiant, ni page consultée, ni question. Le serveur ne garde que des totaux.
@@ -6,6 +7,11 @@
 
 export const CPT_MARQUE = 'gtp-compte';            // localStorage : '1' = appareil déjà compté, 'refus' = ne pas compter
 export const CPT_SESSION = 'gtp-compte-session';   // sessionStorage : totaux reçus pendant cette visite
+
+/** Le compteur ne fonctionne que sur le site web (jamais dans l'appli Android ou iPhone). */
+export function cptActif(win = (typeof window !== 'undefined' ? window : undefined)) {
+  return Boolean(win) && !win.GTP_CONFIG?.app && cptPlateforme(win) === 'web';
+}
 
 /** Plateforme de l'appareil : 'android' ou 'ios' dans l'appli (Capacitor), 'web' sinon. */
 export function cptPlateforme(win = (typeof window !== 'undefined' ? window : undefined)) {
@@ -40,13 +46,7 @@ export function cptLigneHtml(t) {
   const p = c.personnes;
   const o = c.ouvertures;
   const s = (n, un, plusieurs) => `${nf(n)} ${n > 1 ? plusieurs : un}`;
-  const ligne = (nom, cle) => (cle === 'ios' && !o.ios
-    ? `<li><span>${nom}</span><strong>Bientôt</strong><small>appli en préparation</small></li>`
-    : `<li><span>${nom}</span><strong>${s(p[cle], 'personne', 'personnes')}</strong><small>${s(o[cle], 'ouverture', 'ouvertures')}</small></li>`);
   return `
-    <p class="cpt-tete"><span class="cpt-nombre"><span aria-hidden="true">🔥 </span>${nf(p.total)}</span> <span class="cpt-texte">${p.total > 1 ? 'personnes ont déjà gauchisé leur repas' : 'personne a déjà gauchisé son repas'}</span> <span class="cpt-ouv">${s(o.total, 'ouverture', 'ouvertures')} de l’appli</span></p>
-    <details class="cpt-detail"><summary>Par plateforme</summary>
-      <ul class="cpt-liste">${ligne('Site', 'web')}${ligne('Android', 'android')}${ligne('iPhone', 'ios')}</ul>
-      <p class="hint">Comptage anonyme${c.depuis ? ` depuis le ${c.depuis.split('-').reverse().join('/')}` : ''} : aucun identifiant, aucune adresse IP enregistrée. « Personnes » = appareils, comptés une seule fois. <a href="#/mes-donnees">Ne pas compter cet appareil</a>.</p>
-    </details>`;
+    <p class="cpt-tete"><span class="cpt-nombre"><span aria-hidden="true">🔥 </span>${nf(p.total)}</span> <span class="cpt-texte">${p.total > 1 ? 'personnes ont déjà gauchisé leur repas' : 'personne a déjà gauchisé son repas'}</span> <span class="cpt-ouv">${s(o.total, 'visite', 'visites')} sur le site</span></p>
+    <p class="hint cpt-note">Comptage anonyme${c.depuis ? ` depuis le ${c.depuis.split('-').reverse().join('/')}` : ''} : aucun identifiant, aucune adresse IP enregistrée ; « personnes » = appareils, comptés une seule fois. <a href="#/mes-donnees">Ne pas compter cet appareil</a>.</p>`;
 }

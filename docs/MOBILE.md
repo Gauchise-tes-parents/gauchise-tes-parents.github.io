@@ -19,9 +19,8 @@ Il ne reste que les démarches à faire avec tes propres comptes.
 | Bandeau « Version bêta » sans Tipeee, lien et jauge Tipeee masqués | version appli seulement (`scripts/mobile/build-mobile.js`) |
 | Clé d'envoi Android | remise au propriétaire le 19 novembre (fichier `cle-android-gauchise.zip`, **jamais dans le dépôt**) |
 
-L'appli embarque la bibliothèque du jour de sa construction et fonctionne sans réseau. Ses requêtes : l'onglet Direct
-demande au détecteur du projet si un live est en cours, et chaque ouverture ajoute 1 au compteur d'utilisation
-anonyme du même serveur (plateforme et « premier passage : oui/non » ; aucune donnée personnelle, refus possible). Dans l'appli, le live et le chat
+L'appli embarque la bibliothèque du jour de sa construction et fonctionne sans réseau. Sa seule requête : l'onglet Direct
+demande au détecteur du projet si un live est en cours (aucune donnée personnelle). Dans l'appli, le live et le chat
 s'ouvrent dans l'appli Twitch ou YouTube : aucun lecteur tiers n'est intégré (le site, lui, intègre le lecteur).
 Pour publier les nouvelles fiches, on relance le flux et on envoie une nouvelle version (une fois par semaine ou par
 mois suffit). Étape ultérieure possible : télécharger la base depuis le site (mécanisme `kbstore.js` déjà prêt).
