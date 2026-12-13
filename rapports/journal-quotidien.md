@@ -2390,3 +2390,13 @@ Les simples candidats, colistiers, conseillers municipaux et militants ne sont p
 `npm test` : 529 sur 529. Tests de bout en bout : 46 sur 46.
 
 **Mise à jour du même jour (demande du propriétaire).** Le compteur ne fonctionne plus que sur le site web. Les applis Android et iPhone ne comptent rien (`cptActif()`). Leurs déclarations « aucune donnée collectée » dans les boutiques restent donc exactes, et `FICHES-BOUTIQUES.md` et `docs/MOBILE.md` ont retrouvé leur version précédente. L'accueil du site affiche le nombre de personnes et le nombre de visites, sans détail par plateforme.
+
+## 13 décembre 2026 — fenêtre « Soutenir le projet » (demande du propriétaire)
+
+**Ce qui a été ajouté.** Une fenêtre s'ouvre par-dessus l'application, au plus une fois par semaine calendaire (du lundi au dimanche). Elle apparaît aussi chez les personnes qui avaient déjà utilisé l'application.
+- **Contenu :** « L'appli est gratuite. Elle le restera. » ; un don à prix libre sur Tipeee ; la mention « Que tu donnes ou non, tu gardes l'accès complet à toute l'application, gratuitement » ; la jauge des soutiens.
+- **Boutons :** « Je soutiens à prix libre » ouvre Tipeee dans un nouvel onglet ; « Continuer gratuitement », la croix, la touche Échap ou un clic à côté la ferment.
+- **Où elle n'apparaît pas :** dans les applis des boutiques, où le soutien est masqué (`soutienActif()`), et dans les navigateurs automatisés des tests (`navigator.webdriver`).
+- **Sur l'appareil :** seule la semaine du dernier affichage est notée (`gtp-soutien-semaine`), et rien n'est envoyé.
+
+**Fichiers.** `public/js/soutien-popup.js` et `tests/unit/soutien-popup.test.js`.

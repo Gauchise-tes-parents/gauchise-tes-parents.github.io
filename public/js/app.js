@@ -13,6 +13,7 @@ import { SOUTIEN, soutienPourcentage, euros } from './soutien.js';
 import { LOGO_SVG } from './logo-data.js';
 import { installerNatif } from './natif.js';
 import { viewDossierRn, drnCarteAccueil, bindDossierRn } from './dossier-rn.js';
+import { spDemarrer } from './soutien-popup.js';
 import { CPT_MARQUE, CPT_SESSION, cptPlateforme, cptLigneHtml, cptNettoyer, cptActif } from './compteur.js';
 import {
   heroScene, mascotSvg, profileSvg, VOLET_ICONS, TAB_ICONS, modeArtGagner, modeArtConvaincre, duoArt,
@@ -1887,6 +1888,7 @@ function viewPrivacy() {
       <ul>
         <li>Les argumentaires que tu enregistres et les profils d’interlocuteur que tu crées (stockage local du navigateur). Rien n’est envoyé ; tout est supprimable dans <a href="#/mes-donnees">Mes données</a>.</li>
         <li>Des réglages techniques (mode choisi, version de la bibliothèque) et la bibliothèque elle-même, pour fonctionner hors ligne.</li>
+        ${soutienActif() ? '<li>La semaine où la fenêtre « Soutenir le projet » t’a été proposée, pour ne pas la remontrer plus d’une fois par semaine. Rien n’est envoyé.</li>' : ''}
         ${cptActif() ? '<li>Une marque « déjà compté » (ou « ne pas compter », si tu refuses), pour que le compteur anonyme du site compte chaque appareil une seule fois.</li>' : ''}
         <li>Pendant une visite, l’étape du questionnaire et les thèmes choisis (stockage de session, effacé à la fermeture de l’onglet). Le texte que tu tapes n’y est jamais écrit.</li>
         <li>Aucun cookie.</li>
@@ -2820,6 +2822,7 @@ async function init() {
   surveillerDirect();
   compterVisite();
   await render();
+  spDemarrer({ soutienActif: soutienActif() }); // fenêtre « Soutenir », au plus une fois par semaine
   if (store.reglages().majAuto && navigator.onLine !== false) {
     kb.checkUpdate().then((r) => { if (r.statut === 'mise_a_jour') toast(`Bibliothèque mise à jour : ${r.nb} fiches.`); }).catch(() => {});
   }
