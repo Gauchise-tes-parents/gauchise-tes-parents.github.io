@@ -2370,3 +2370,21 @@ Les simples candidats, colistiers, conseillers municipaux et militants ne sont p
 - Béziers (Robert Ménard n'est pas membre du RN).
 
 **À harmoniser plus tard.** La fiche `le-pen-condamnation-juges` donne un préjudice de 1 943 696,31 €, d'après un blog d'avocat. Le communiqué officiel de la cour d'appel parle de « plus de 2,8 millions d'euros ».
+
+## 13 décembre 2026 — compteur d'utilisation anonyme (demande du propriétaire)
+
+**Ce qui a été ajouté.** L'accueil affiche une ligne publique sous les cartes de choix du public : le nombre de personnes (appareils) et le nombre d'ouvertures, avec un détail par plateforme (site, Android, iPhone). Le compteur est hébergé par le Worker du direct (`worker-direct/`), qui était déjà en service.
+
+**Fonctionnement.** À chaque visite, l'application envoie seulement `{ plateforme, nouveau }`. Le serveur additionne et ne garde que des totaux : ni adresse IP, ni identifiant, ni heure de visite. Les totaux sont stockés dans un objet durable Cloudflare (stockage SQLite, offre gratuite), créé automatiquement au déploiement.
+
+**Confidentialité.** On peut refuser le comptage dans « Mes données ». La page « Confidentialité » de l'application, `public/confidentialite.html`, `AUDIT-CONFIDENTIALITE.md` et `docs/DIRECT.md` sont mis à jour.
+
+**Boutiques.** Les déclarations de Google Play et de l'App Store sont à modifier avant la prochaine version de l'appli. La marche à suivre est dans `mobile/store/FICHES-BOUTIQUES.md`.
+
+**Tests.** `tests/unit/compteur.test.js` couvre :
+- les totaux par plateforme ;
+- le stockage limité aux totaux ;
+- les origines refusées et le plafond de 600 comptages par minute ;
+- l'affichage.
+
+`npm test` : 529 sur 529. Tests de bout en bout : 46 sur 46.

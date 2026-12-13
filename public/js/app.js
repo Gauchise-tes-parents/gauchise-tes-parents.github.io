@@ -13,6 +13,7 @@ import { SOUTIEN, soutienPourcentage, euros } from './soutien.js';
 import { LOGO_SVG } from './logo-data.js';
 import { installerNatif } from './natif.js';
 import { viewDossierRn, drnCarteAccueil, bindDossierRn } from './dossier-rn.js';
+import { CPT_MARQUE, CPT_SESSION, cptPlateforme, cptLigneHtml, cptNettoyer } from './compteur.js';
 import {
   heroScene, mascotSvg, profileSvg, VOLET_ICONS, TAB_ICONS, modeArtGagner, modeArtConvaincre, duoArt,
 } from './art.js';
@@ -239,6 +240,7 @@ function viewHome() {
       <h2 id="modes-title" class="visually-hidden">Choisis ton objectif</h2>
       <div class="mode-grid">${modeCard('gagner')}${modeCard('convaincre')}</div>
       <p class="hero-note">Gratuit. Sources consultables. Esprit critique obligatoire.</p>
+      <div class="cpt" data-compteur aria-live="polite">${cptLigneHtml(compteur.totaux)}</div>
     </div>
   </section>
 
@@ -1715,6 +1717,9 @@ function viewMesDonnees() {
       <h2>Profils d’interlocuteur (${profs.length})</h2>
       <p class="hint">Facultatifs, modifiables et supprimables. Évite d’y mettre de vrais noms.</p>
       ${profs.length ? `<ul class="data-list">${profs.map((x) => `<li><strong>${h(x.nom)}</strong><span class="hint"> ${h(resumeProfil(x.profil))}</span> <button type="button" class="link-btn" data-del-profile="${h(x.id)}">Supprimer</button></li>`).join('')}</ul>` : '<p>Aucun profil enregistré.</p>'}
+      <h2>Compteur d’utilisation</h2>
+      <p>Pour savoir combien de personnes utilisent l’application, chaque visite ajoute 1 à un compteur anonyme sur le serveur du projet. Il reçoit seulement la plateforme (site, Android ou iPhone) et « premier passage : oui ou non » ; il ne garde que des totaux, sans adresse IP ni identifiant. Pour le « premier passage », cet appareil garde une simple marque « déjà compté ».</p>
+      <p>${cptRefuse() ? '<strong>Cet appareil n’est pas compté.</strong> <button type="button" class="btn btn-secondary btn-small" data-compteur-choix="accepter">Accepter d’être compté</button>' : '<strong>Cet appareil est compté anonymement.</strong> <button type="button" class="btn btn-secondary btn-small" data-compteur-choix="refuser">Ne pas compter cet appareil</button>'}</p>
       <p><button type="button" class="btn btn-ghost" data-clear="tout">Tout effacer sur cet appareil</button></p>
     </div>
   </section>`;
@@ -1851,7 +1856,8 @@ function viewPrivacy() {
       <ul>
         <li><strong>Aucune géolocalisation.</strong> L’application ne demande jamais ta position, n’utilise pas le GPS et ne déduit pas ta ville de ton adresse IP.</li>
         <li><strong>Aucun compte, aucune identité.</strong> Ni nom, ni e-mail, ni téléphone : toutes les fonctions marchent sans t’identifier.</li>
-        <li><strong>Aucun suivi publicitaire.</strong> Pas de Google Analytics, pas de pixel Meta ou TikTok, pas de publicité, pas de mesure d’audience, pas d’empreinte du navigateur.</li>
+        <li><strong>Aucun suivi publicitaire.</strong> Pas de Google Analytics, pas de pixel Meta ou TikTok, pas de publicité, pas d’empreinte du navigateur.</li>
+        <li><strong>Un seul compteur, anonyme.</strong> Pour savoir combien de personnes utilisent l’application, chaque visite ajoute 1 à un compteur du projet : il reçoit la plateforme (site, Android, iPhone) et « premier passage : oui ou non », rien d’autre, et ne garde que des totaux. Refus possible dans <a href="#/mes-donnees">Mes données</a>.</li>
         <li><strong>Aucune permission demandée.</strong> Ni caméra, ni micro, ni photos, ni contacts, ni notifications.</li>
         <li><strong>Pas d’historique automatique.</strong> Les questions posées, les conversations et les fiches consultées ne sont pas conservées par l’application.</li>
       </ul>
@@ -1864,6 +1870,7 @@ function viewPrivacy() {
           <tr><td><strong>Phase bêta : fiches créées par l’IA</strong></td><td>Une question sans fiche sert à créer, avec Google (Gemini et sa recherche), une fiche publique de la bibliothèque. La fiche ne contient pas ta phrase exacte : l’IA reformule l’idée de façon générale et a pour consigne d’en retirer tout nom ou information personnelle. Elle est enregistrée sur GitHub, dans le dépôt public du site.</td><td>Notre backend (Cloudflare), Google, puis GitHub (la fiche reformulée seulement, sans identité ni adresse IP).</td></tr>
           <tr><td><strong>Demander une fiche</strong> (bouton « Envoyer anonymement ma question », ${QUESTIONS_BASE ? 'activé sur ce site' : 'pas activé sur ce site aujourd’hui'})</td><td>Seulement si tu cliques : le texte de ta question, et rien d’autre (ni profil, ni interlocuteur, ni identifiant). Adresses e-mail, numéros de téléphone et liens sont retirés ; l’adresse IP n’est pas enregistrée. Conservée au plus 90 jours.</td><td>Le collecteur du projet, puis le moteur interne qui prépare les fiches (sans IA). La question peut devenir l’intitulé d’une fiche publique.</td></tr>
           <tr><td><strong>Direct</strong> (onglet « Direct »${DIRECT_BASE ? '' : ', pas encore activé sur ce site'})</td><td>Rien de ce que tu écris. Le site demande chaque minute au détecteur du projet si un live est en cours, sans cookie ni identifiant. ${window.GTP_CONFIG?.app ? 'Dans l’appli, le live s’ouvre seulement si tu touches le bouton, dans l’appli ou le site de Twitch ou de YouTube.' : 'Pendant un live, l’onglet « Direct » charge automatiquement le lecteur de Twitch ou de YouTube (version « sans cookie » de YouTube).'}</td><td>Le détecteur du projet (Cloudflare) ; pendant un live${window.GTP_CONFIG?.app ? ', si tu choisis de l’ouvrir' : ' et seulement dans l’onglet « Direct »'}, Twitch (Amazon) ou YouTube (Google), selon leurs propres règles.</td></tr>
+          <tr><td><strong>Compteur d’utilisation</strong> (une fois par visite${DIRECT_BASE ? '' : ', pas activé sur ce site'})</td><td>Rien de ce que tu écris : seulement la plateforme (site, Android ou iPhone) et « premier passage sur cet appareil : oui ou non ». Ni identifiant, ni page consultée. Le serveur additionne et ne garde que les totaux affichés sur l’accueil ; l’adresse IP n’est pas enregistrée. Refus possible dans <a href="#/mes-donnees">Mes données</a>.</td><td>Le serveur du projet (le même que le détecteur de direct, hébergé par Cloudflare, qui voit techniquement l’adresse IP de connexion).</td></tr>
           <tr><td><strong>Connecté</strong> (seulement si un serveur est configuré ; ce n’est pas le cas sur le site public aujourd’hui)</td><td>Envoyée au serveur du site, qui la transmet au fournisseur d’IA pour rechercher des sources et rédiger la réponse. Le serveur garde le dossier en mémoire vive une heure au plus (pour changer de stratégie sans relancer), sans rien écrire sur disque.</td><td>Le serveur du site, puis <strong>Anthropic</strong> (IA et recherche web). Aucun identifiant, aucune adresse IP, aucune localisation n’est ajouté à la requête.</td></tr>
         </tbody>
       </table></div>
@@ -1880,6 +1887,7 @@ function viewPrivacy() {
       <ul>
         <li>Les argumentaires que tu enregistres et les profils d’interlocuteur que tu crées (stockage local du navigateur). Rien n’est envoyé ; tout est supprimable dans <a href="#/mes-donnees">Mes données</a>.</li>
         <li>Des réglages techniques (mode choisi, version de la bibliothèque) et la bibliothèque elle-même, pour fonctionner hors ligne.</li>
+        <li>Une marque « déjà compté » (ou « ne pas compter », si tu refuses), pour que le compteur anonyme compte chaque appareil une seule fois.</li>
         <li>Pendant une visite, l’étape du questionnaire et les thèmes choisis (stockage de session, effacé à la fermeture de l’onglet). Le texte que tu tapes n’y est jamais écrit.</li>
         <li>Aucun cookie.</li>
       </ul>
@@ -2622,6 +2630,45 @@ function surveillerVersion() {
   });
 }
 
+// ---------------------------------------------------------------- compteur d'utilisation anonyme
+// Une fois par visite : { plateforme, nouveau } vers le serveur du projet (le même que le détecteur de direct,
+// GTP_CONFIG.directBase). Aucun identifiant ; le serveur ne garde que des totaux. Refus possible dans « Mes données ».
+const compteur = { totaux: null, fait: false };
+function cptLire(stockage, cle) { try { return stockage.getItem(cle); } catch { return null; } }
+function cptEcrire(stockage, cle, v) { try { stockage.setItem(cle, v); } catch { /* sans stockage */ } }
+function cptRefuse() { return cptLire(localStorage, CPT_MARQUE) === 'refus'; }
+function afficherCompteur() { const el = $('[data-compteur]'); if (el) el.innerHTML = cptLigneHtml(compteur.totaux); }
+
+async function compterVisite() {
+  const base = (typeof window !== 'undefined' && window.GTP_CONFIG?.directBase) ? String(window.GTP_CONFIG.directBase).replace(/\/+$/, '') : '';
+  if (!base || compteur.fait) return;
+  compteur.fait = true;
+  try {
+    const memo = cptNettoyer(JSON.parse(cptLire(sessionStorage, CPT_SESSION) || 'null'));
+    if (memo) { compteur.totaux = memo; afficherCompteur(); return; }
+  } catch { /* mémo illisible : on recompte */ }
+  const marque = cptLire(localStorage, CPT_MARQUE);
+  try {
+    const r = marque === 'refus'
+      ? await fetch(`${base}/compteur`, { credentials: 'omit', referrerPolicy: 'no-referrer' })
+      : await fetch(`${base}/compteur`, { method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', headers: { 'content-type': 'text/plain' }, body: JSON.stringify({ plateforme: cptPlateforme(), nouveau: marque !== '1' }) });
+    if (!r.ok && r.status !== 429) return;
+    const t = cptNettoyer(await r.json());
+    if (r.ok) {
+      if (marque !== 'refus' && marque !== '1') cptEcrire(localStorage, CPT_MARQUE, '1');
+      if (t) cptEcrire(sessionStorage, CPT_SESSION, JSON.stringify(t));
+    }
+    if (t) { compteur.totaux = t; afficherCompteur(); }
+  } catch { /* hors ligne ou serveur indisponible : la ligne reste masquée */ }
+}
+
+document.addEventListener('click', (ev) => {
+  const b = ev.target.closest?.('[data-compteur-choix]');
+  if (!b) return;
+  cptEcrire(localStorage, CPT_MARQUE, b.dataset.compteurChoix === 'refuser' ? 'refus' : '1');
+  if (parseRoute().path === '/mes-donnees') $('#app').innerHTML = viewMesDonnees();
+});
+
 // ---------------------------------------------------------------- direct (Twitch / YouTube)
 // Le site demande seulement au détecteur du projet (worker-direct/, GTP_CONFIG.directBase) si un live est en cours,
 // au plus une fois par minute et seulement quand la page est visible. Le lecteur Twitch ou YouTube n'est chargé
@@ -2771,6 +2818,7 @@ async function init() {
   window.addEventListener('hashchange', render);
   surveillerVersion();
   surveillerDirect();
+  compterVisite();
   await render();
   if (store.reglages().majAuto && navigator.onLine !== false) {
     kb.checkUpdate().then((r) => { if (r.statut === 'mise_a_jour') toast(`Bibliothèque mise à jour : ${r.nb} fiches.`); }).catch(() => {});

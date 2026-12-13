@@ -56,3 +56,18 @@ dans le code**, et les vérifications sont rejouées automatiquement par `tests/
 - La mention sous le champ de saisie et la page « Confidentialité et sécurité » l'annoncent explicitement pendant la phase bêta.
 - Le jeton GitHub du Worker est un secret Cloudflare, limité à ce dépôt et au seul droit d'écriture des fichiers.
 - Limite : la consigne de reformulation est suivie par l'IA, pas garantie mécaniquement ; une relecture humaine des fiches reste nécessaire.
+
+## Décembre 2026 : compteur d'utilisation anonyme (demande du propriétaire)
+
+Le propriétaire a demandé de mesurer l'utilisation de l'application (site, Android, iPhone). La vérification n° 5 (« aucune mesure d'audience ») est donc **assouplie**. Il n'y a toujours pas d'outil du marché, pas de traceur et pas d'empreinte du navigateur.
+
+- **Ce qui part de l'appareil**, une fois par visite : la plateforme (`web`, `android` ou `ios`) et « premier passage : oui ou non ». C'est tout. Il n'y a ni identifiant, ni page consultée, ni question.
+- **Ce que garde le serveur** (le Worker du direct, déjà en service) : des totaux. Il n'enregistre ni adresse IP, ni date de visite. Le test `tests/unit/compteur.test.js` vérifie que le stockage ne contient qu'un seul enregistrement de totaux.
+- **Sur l'appareil** : une marque `gtp-compte` (« déjà compté » ou « ne pas compter »).
+- **Refus** : un bouton dans « Mes données ». Une fois le comptage refusé, l'appareil ne fait plus que lire les totaux.
+- **Information** : la page « Confidentialité » de l'application, `public/confidentialite.html` (utilisée par les boutiques) et la ligne affichée sur l'accueil en parlent.
+- **Les déclarations des boutiques sont à mettre à jour** avant de publier la version qui contient le compteur (`mobile/store/FICHES-BOUTIQUES.md`) :
+  - Google Play : « Interactions avec l'appli », finalité analyse ;
+  - App Store : « Interactions avec le produit », non liées à l'identité, pas de suivi.
+
+Pour la CNIL, cette mesure se range dans les mesures d'audience dispensées de consentement : finalité limitée au comptage, statistiques anonymes uniquement, aucun recoupement, information des personnes et possibilité de refuser. C'est une lecture du projet, pas un avis juridique.

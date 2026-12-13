@@ -45,3 +45,13 @@ Le direct, lui, n'est vérifié qu'au rythme utile :
 - toutes les 3 minutes pendant un live ;
 - toutes les 10 minutes ailleurs ;
 - de moins en moins souvent, jusqu'à 30 minutes, si le détecteur ne répond pas (quota gratuit de 100 000 demandes par jour atteint, par exemple).
+
+## Compteur d'utilisation anonyme (décembre 2026)
+
+Le même Worker compte les utilisations de l'application. Les totaux sont affichés sur l'accueil : personnes (appareils) et ouvertures, par plateforme (site, Android, iPhone).
+
+- **Ce que le site envoie**, une fois par visite : `POST /compteur` avec `{ "plateforme": "web" | "android" | "ios", "nouveau": true | false }`. C'est tout : pas d'identifiant, pas de page consultée. « nouveau » vient d'une marque gardée sur l'appareil (`gtp-compte` dans le stockage local) ; on peut refuser le comptage dans « Mes données ».
+- **Ce que le serveur garde** : un seul enregistrement de totaux, dans un objet durable Cloudflare (`Compteur`, stockage SQLite, inclus dans l'offre gratuite). Pas d'adresse IP, pas d'heure de visite. Un garde-fou plafonne les comptages à 600 par minute contre un gonflement artificiel.
+- **Lecture** : `GET /compteur` (mis en cache 60 secondes). Vérification après déploiement : ouvrir `https://gauchise-direct.<compte>.workers.dev/compteur`. Avant le premier comptage, la page affiche des zéros ; le site masque la ligne tant qu'aucune ouverture n'est comptée.
+- **Mise en service** : rien à faire dans le tableau de bord. L'objet durable est créé par la migration `compteur-v1` de `worker-direct/wrangler.toml` au prochain déploiement automatique du Worker. Si le déploiement échouait (par exemple parce que les objets durables ne sont pas disponibles sur le compte), l'ancienne version du Worker reste en ligne, le Direct continue de fonctionner, et le site masque simplement le compteur.
+- **Remise à zéro** : supprimer puis recréer l'objet durable (nouvelle migration), ou demander à Claude.

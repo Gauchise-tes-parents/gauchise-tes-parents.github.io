@@ -85,7 +85,30 @@ export function createHandler({ fetchImpl = (...a) => fetch(...a) } = {}) {
     const json = (status, obj) => new Response(JSON.stringify(obj), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': `public, max-age=${Math.min(cache, 30)}`, ...cors } });
 
     if (request.method === 'OPTIONS') {
-      return new Response(null, { status: cors['access-control-allow-origin'] ? 204 : 403, headers: { ...cors, 'access-control-allow-methods': 'GET', 'access-control-max-age': '86400' } });
+      return new Response(null, { status: cors['access-control-allow-origin'] ? 204 : 403, headers: { ...cors, 'access-control-allow-methods': 'GET, POST', 'access-control-max-age': '86400' } });
+    }
+    // Compteur d'utilisation anonyme (voir compteur.js) : le site envoie { plateforme, nouveau } en texte brut
+    // (requête « simple », sans prévérification), une fois par visite. Rien n'est journalisé.
+    if (url.pathname === '/compteur') {
+      if (!env.COMPTEUR) return json(503, { erreur: 'compteur non configuré' });
+      const objet = env.COMPTEUR.get(env.COMPTEUR.idFromName('global'));
+      const sans = (status, obj, maxAge) => new Response(JSON.stringify(obj), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': maxAge ? `public, max-age=${maxAge}` : 'no-store', ...cors } });
+      try {
+        if (request.method === 'POST') {
+          if (!cors['access-control-allow-origin']) return sans(403, { erreur: 'origine non autorisée' });
+          const corps = await request.text();
+          if (corps.length > 200) return sans(400, { erreur: 'comptage invalide' });
+          const r = await objet.fetch('https://compteur/ajouter', { method: 'POST', body: corps });
+          return sans(r.status, await r.json());
+        }
+        if (request.method === 'GET') {
+          const r = await objet.fetch('https://compteur/lire');
+          return sans(r.status, await r.json(), 60);
+        }
+      } catch {
+        return sans(503, { erreur: 'compteur indisponible' });
+      }
+      return sans(405, { erreur: 'méthode non autorisée' });
     }
     if (url.pathname === '/statut' && request.method === 'GET') {
       const cle = `${env.TWITCH_LOGIN}|${env.YOUTUBE_HANDLE}`;

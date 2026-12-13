@@ -31,3 +31,15 @@ TWITCH_LOGIN = "martyducanda"
 YOUTUBE_HANDLE = "Martyducanda"
 # Durée pendant laquelle un statut est réutilisé (secondes) : limite les appels à Twitch et YouTube
 CACHE_SECONDES = "60"
+
+# Compteur d'utilisation ANONYME (décembre 2026) : un « objet durable » (stockage SQLite, inclus dans l'offre gratuite
+# de Cloudflare) garde seulement des totaux par plateforme (ouvertures, nouveaux appareils). Aucune adresse IP, aucun
+# identifiant. Il est créé automatiquement au déploiement (rien à faire dans le tableau de bord).
+# Vérification : https://gauchise-direct.<compte>.workers.dev/compteur
+[[durable_objects.bindings]]
+name = "COMPTEUR"
+class_name = "Compteur"
+
+[[migrations]]
+tag = "compteur-v1"
+new_sqlite_classes = ["Compteur"]
