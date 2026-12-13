@@ -2425,3 +2425,23 @@ Détail et méthode : `docs/VOTES.md`.
 L'appli dit clairement qu'un score élevé mesure la fidélité à un programme, pas sa valeur. Une règle commune exclut les motions de censure, qui n'enregistrent que les voix « pour ».
 
 **Tests.** `tests/unit/votes.test.js` couvre le constructeur, les positions recalculées, les thèmes, l'hémicycle et le calcul de cohérence. Le test de bout en bout de la barre d'onglets passe à 5 onglets.
+
+**Mise à jour du même jour : la note de « posture » (demande du propriétaire).** Le score de cohérence est désormais la moyenne de deux notes : le programme, et la posture face au gouvernement. Un groupe déclaré d'opposition perd des points quand il vote les textes importants de la Macronie, s'abstient pour les laisser passer ou refuse la censure. Il est signalé quand ses voix ont été décisives (« a sauvé le gouvernement »). La règle inverse s'applique au camp gouvernemental.
+
+Classement en 17e législature :
+
+| Groupe | Score final | Note de posture |
+|---|---|---|
+| DR (au gouvernement depuis septembre 2024) | 95,9 % | — |
+| EPR | 90,7 % | — |
+| LFI | 90,3 % | 80,6 % |
+| Horizons | 89,5 % | — |
+| MoDem | 89,1 % | — |
+| Écologistes | 85,5 % | 71 % |
+| GDR | 85,1 % | 70,2 % |
+| PS | 64,6 % | 34,7 %, 9 votes décisifs |
+| RN | 64,5 % | 29 %, 18 votes décisifs |
+| UDR | 56,2 % | 29 % |
+| LIOT, hors classement | 51,6 % | 3,2 % |
+
+La procédure de destitution n'a jamais été votée en séance : elle est citée hors calcul. Méthode : `docs/VOTES.md`.

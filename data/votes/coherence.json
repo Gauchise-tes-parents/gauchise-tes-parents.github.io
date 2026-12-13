@@ -1488,5 +1488,97 @@
    "nom": "LIOT",
    "horsClassement": true
   }
- ]
+ ],
+ "postures": {
+  "macronie": {
+   "16": [
+    "RE",
+    "DEM",
+    "HOR"
+   ],
+   "17": [
+    "EPR",
+    "DEM",
+    "HOR"
+   ]
+  },
+  "opposition": {
+   "16": {
+    "groupes": [
+     "RN",
+     "LR",
+     "SOC",
+     "SOC-A",
+     "ECOLO",
+     "LFI-NUPES",
+     "GDR-NUPES",
+     "LIOT"
+    ],
+    "source": {
+     "titre": "Données ouvertes de l'Assemblée nationale : position politique déclarée de chaque groupe (champ « positionPolitique » : Opposition / Minoritaire / Majoritaire)",
+     "organisme": "Assemblée nationale",
+     "date": "2022-2024",
+     "url": "https://data.assemblee-nationale.fr/acteurs/historique-des-deputes"
+    }
+   },
+   "17": {
+    "groupes": [
+     "RN",
+     "LFI-NFP",
+     "SOC",
+     "ECOS",
+     "GDR",
+     "LIOT",
+     "DR",
+     "AD",
+     "UDR"
+    ],
+    "source": {
+     "titre": "Déclarations politiques des groupes, Journal officiel du 19 juillet 2024 (copie publiée par l'UNSA)",
+     "organisme": "Assemblée nationale, Journal officiel",
+     "date": "19 juillet 2024",
+     "url": "https://www.unsa.org/IMG/pdf/jo190724declarations_politiques_partis_assemblee_nationale.pdf",
+     "passages": {
+      "RN": "groupe politique d'opposition à Emmanuel Macron",
+      "LFI-NFP": "notre groupe se constituera en tant que groupe d'opposition",
+      "SOC": "notre groupe se constituera en tant que groupe d'opposition",
+      "ECOS": "notre groupe se constituera en tant que groupe d'opposition",
+      "GDR": "notre groupe se constituera en tant que groupe d'opposition",
+      "LIOT": "se déclarent en tant que groupe d'opposition",
+      "DR": "un groupe d'opposition responsable",
+      "AD": "formeront un groupe d'opposition à la coalition des contraires"
+     }
+    },
+    "note": "UDR : nouveau nom (septembre 2024) du groupe « À droite » (AD), qui s'était déclaré d'opposition."
+   }
+  },
+  "exceptions": [
+   {
+    "sigle": "DR",
+    "leg": "17",
+    "depuis": "2024-09-21",
+    "note": "Déclaré « groupe d'opposition responsable » en juillet 2024, la Droite républicaine est entrée au gouvernement le 21 septembre 2024 (gouvernement Barnier : 10 membres issus des Républicains, selon LCP). Sa posture d'opposition n'est donc pas évaluée après cette date.",
+    "source": {
+     "titre": "Le gouvernement Barnier a été nommé : découvrez sa composition",
+     "organisme": "LCP",
+     "date": "21 septembre 2024",
+     "url": "https://lcp.fr/actualites/le-gouvernement-barnier-a-ete-nomme-decouvrez-sa-composition-313472"
+    }
+   }
+  ],
+  "horsScrutin": [
+   {
+    "leg": "17",
+    "date": "2024-10-08",
+    "titre": "Procédure de destitution d'Emmanuel Macron (article 68 de la Constitution) initiée par LFI",
+    "texte": "Rejetée par la commission des lois le 2 octobre 2024 (15 pour, 54 contre), puis la Conférence des présidents a refusé le 8 octobre 2024 de l'inscrire à l'ordre du jour : la procédure s'est arrêtée là, sans vote en séance. Selon LCP, les groupes du Nouveau Front populaire ont voté pour l'inscription, le RN s'est abstenu et les autres groupes ont voté contre ; Mathilde Panot a jugé cette abstention décisive. Faute de scrutin public en séance, cet épisode n'entre pas dans le calcul.",
+    "source": {
+     "titre": "La procédure de destitution d'Emmanuel Macron, initiée par LFI, ne sera pas examinée dans l'hémicycle de l'Assemblée",
+     "organisme": "LCP",
+     "date": "8 octobre 2024",
+     "url": "https://lcp.fr/actualites/la-procedure-de-destitution-d-emmanuel-macron-initiee-par-lfi-ne-sera-pas-examinee-dans"
+    }
+   }
+  ]
+ }
 }

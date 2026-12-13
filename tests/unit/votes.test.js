@@ -122,3 +122,32 @@ test('cohérence : même règle pour tous (attendu, abstention, nuance, censure 
   assert.equal(vtVerdict(0, 'pour'), 'coherent'); assert.equal(vtVerdict(1, 'pour'), 'incoherent');
   assert.equal(vtVerdict(2, 'contre'), 'abstention'); assert.equal(vtVerdict(-1, 'pour'), 'absent'); assert.equal(vtVerdict(0, 'pour', 'x'), 'nuance');
 });
+
+test('posture : opposition déclarée contre votes réels (même règle pour tous, dans les deux sens)', async () => {
+  const { postureOpposition, estTexteGouvernement } = await import('../../scripts/votes/construire.mjs');
+  const groupes = [{ leg: '17', sigle: 'EPR' }, { leg: '17', sigle: 'RN' }, { leg: '17', sigle: 'LFI-NFP' }, { leg: '17', sigle: 'DR' }];
+  const conf = { macronie: { 17: ['EPR'] }, opposition: { 17: { groupes: ['RN', 'LFI-NFP', 'DR'] } }, exceptions: [{ sigle: 'DR', leg: '17', depuis: '2024-09-21', note: 'au gouvernement' }] };
+  // [num, date, type, adopte, titre, dossier, pour, contre, abst, theme, groupes[[gi,pos,pour,contre,abst,nv,membres]], requis]
+  const T = "l'ensemble du projet de loi de finances pour 2025";
+  const L = new Map([
+    [1, [1, '2024-10-01', 1, 1, T, null, 300, 200, 60, 'budget', [[0, 0, 160, 0, 0, 0, 160], [1, 2, 0, 0, 60, 0, 120], [2, 1, 0, 70, 0, 0, 70], [3, 0, 40, 0, 0, 0, 45]], 0]],
+    [2, [2, '2024-12-01', 2, 0, 'la motion de censure', null, 250, 0, 0, 'censure', [[0, 3, 0, 0, 0, 0, 160], [1, 3, 0, 0, 0, 0, 120], [2, 0, 70, 0, 0, 0, 70], [3, 3, 0, 0, 0, 0, 45]], 289]],
+    [3, [3, '2024-12-02', 0, 1, "l'amendement n° 4", null, 1, 0, 0, 'autre', [[1, 0, 1, 0, 0, 0, 120]], 0]],
+  ]);
+  const scores = {};
+  const r = postureOpposition(conf, groupes, { 17: L }, scores);
+  assert.equal(r['17'].length, 2, 'seuls les textes importants et les censures comptent');
+  assert.ok(estTexteGouvernement(L.get(1)) && !estTexteGouvernement(L.get(3)));
+  assert.deepEqual(r['17'][0].verdicts[1], ['abstention', 0.5], 'abstention non décisive : 300-0 contre 200+60');
+  assert.deepEqual(r['17'][0].verdicts[2], ['oppose', 1]);
+  assert.deepEqual(r['17'][1].verdicts[1], ['sauve', 0], 'avec ses 120 voix la censure passait (250 + 120 ≥ 289)');
+  assert.deepEqual(r['17'][1].verdicts[2], ['censure', 1]);
+  assert.deepEqual(r['17'][0].verdicts[0], ['soutien-camp', 1]);
+  assert.deepEqual(r['17'][1].verdicts[0], ['pas-censure-camp', 1]);
+  assert.deepEqual(r['17'][1].verdicts[3], ['pas-censure-camp', 1], 'DR entrée au gouvernement : jugée comme le camp gouvernemental');
+  assert.equal(scores[3].exception, 'au gouvernement');
+  assert.deepEqual([scores[1].posture.points, scores[1].posture.items, scores[1].posture.decisifs], [0.5, 2, 1]);
+  // abstention décisive : sans elle (votée contre), le texte tombait
+  const L2 = new Map([[1, [1, '2025-01-01', 1, 1, T, null, 250, 200, 60, 'budget', [[0, 0, 200, 0, 0, 0, 200], [1, 2, 0, 0, 60, 0, 120]], 0]]]);
+  assert.deepEqual(postureOpposition(conf, groupes, { 17: L2 }, {})['17'][0].verdicts[1], ['abstention-decisive', 0]);
+});

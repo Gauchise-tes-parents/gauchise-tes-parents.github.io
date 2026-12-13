@@ -64,6 +64,7 @@ export function lireScrutin(brut) {
     titre: String(s.titre || s.objet?.libelle || '').replace(/\s+/g, ' ').trim(),
     dossier: s.objet?.dossierLegislatif?.libelle || null,
     pour: Number(dec.pour) || 0, contre: Number(dec.contre) || 0, abstentions: Number(dec.abstentions) || 0,
+    requis: Number(s.syntheseVote?.nbrSuffragesRequis) || 0,
     groupes,
   };
 }
@@ -134,6 +135,7 @@ export function coherence(source, groupes, lignesParLeg) {
       }).filter(Boolean),
     })),
   }));
+  const posture = postureOpposition(source.postures, groupes, lignesParLeg, scores);
   // un même groupe peut avoir deux identifiants dans une législature (ex. UDR, recréé en 2025) : on les fusionne
   for (const gi of Object.keys(scores)) {
     const g = groupes[gi];
@@ -141,18 +143,98 @@ export function coherence(source, groupes, lignesParLeg) {
     for (const x of jumeaux) {
       const [garde, part] = String(groupes[gi].debut) >= String(groupes[x].debut) ? [gi, x] : [x, gi];
       if (!scores[garde] || !scores[part]) continue;
-      for (const k of ['coherent', 'incoherent', 'abstention', 'horsCalcul']) scores[garde][k] += scores[part][k];
+      for (const k of ['coherent', 'incoherent', 'abstention', 'horsCalcul']) scores[garde][k] = (scores[garde][k] || 0) + (scores[part][k] || 0);
+      if (scores[part].posture) {
+        const pg = (scores[garde].posture ||= { points: 0, items: 0, decisifs: 0 });
+        for (const k of ['points', 'items', 'decisifs']) pg[k] += scores[part].posture[k];
+      }
+      scores[garde].famille ||= scores[part].famille;
+      scores[garde].role ||= scores[part].role;
+      scores[garde].exception ||= scores[part].exception;
       scores[garde].membres = [...new Set([...(scores[garde].membres || [Number(garde)]), ...(scores[part].membres || [Number(part)])])];
       delete scores[part];
     }
   }
   for (const [gi, sc] of Object.entries(scores)) {
     sc.membres ||= [Number(gi)];
+    for (const k of ['coherent', 'incoherent', 'abstention', 'horsCalcul']) sc[k] ||= 0;
     const n = sc.coherent + sc.incoherent + sc.abstention;
-    sc.score = n ? Math.round(((sc.coherent + sc.abstention / 2) / n) * 1000) / 10 : null;
+    sc.programme = n ? Math.round(((sc.coherent + sc.abstention / 2) / n) * 1000) / 10 : null;
     sc.comptes = n;
+    if (sc.posture) sc.posture.score = sc.posture.items ? Math.round((sc.posture.points / sc.posture.items) * 1000) / 10 : null;
+    // score final : moyenne du programme et de la posture (ce que le groupe dit être face au gouvernement)
+    const ps = sc.posture?.score;
+    sc.score = sc.programme !== null && ps !== null && ps !== undefined ? Math.round(((sc.programme + ps) / 2) * 10) / 10 : (sc.programme ?? ps ?? null);
   }
-  return { familles, scores };
+  return { familles, scores, posture };
+}
+
+/** Textes du gouvernement qui comptent : vote sur l'ensemble d'un projet de loi, en scrutin solennel ou budgétaire. */
+export function estTexteGouvernement(r) {
+  const t = String(r[4] || '').toLowerCase();
+  return /^l.ensemble du projet de loi/.test(t) && (r[2] === 1 || /de finances|financement de la s[ée]curit[ée] sociale/.test(t));
+}
+
+/** Posture : chaque groupe est jugé sur ce qu'il dit être.
+ *  - Groupe déclaré d'opposition, sur chaque texte important soutenu par la Macronie et chaque motion de censure :
+ *    s'oppose (contre / vote la censure) = 1 ; abstention = 0,5, ou 0 si elle a permis l'adoption ; soutien = 0 ;
+ *    ne vote pas la censure = 0 (« sauve » le gouvernement si ses voix suffisaient à le renverser).
+ *  - Groupe du camp gouvernemental (Macronie, et la Droite républicaine depuis son entrée au gouvernement), sur chaque
+ *    texte important du gouvernement et chaque motion de censure : soutien = 1 ; abstention = 0,5 ; contre = 0 ;
+ *    ne vote pas la censure = 1 ; vote la censure = 0. Même règle, dans les deux sens. */
+export function postureOpposition(conf, groupes, lignesParLeg, scores) {
+  if (!conf) return {};
+  const sortie = {};
+  for (const leg of Object.keys(lignesParLeg)) {
+    const opp = conf.opposition?.[leg]?.groupes || [];
+    const macronie = conf.macronie?.[leg] || [];
+    const exceptions = (conf.exceptions || []).filter((x) => String(x.leg) === leg);
+    const role = (G, date) => {
+      const exc = exceptions.find((x) => x.sigle === G.sigle && date >= x.depuis);
+      if (exc || macronie.includes(G.sigle)) return ['soutien', exc?.note || null];
+      if (opp.includes(G.sigle)) return ['opposition', null];
+      return [null, null];
+    };
+    const items = [];
+    for (const r of [...lignesParLeg[leg].values()].sort((a, b) => a[0] - b[0])) {
+      const censure = r[2] === 2;
+      if (!censure && !estTexteGouvernement(r)) continue;
+      const m = r[10].filter(([gi]) => macronie.includes(groupes[gi]?.sigle)).sort((a, b) => (b[6] || 0) - (a[6] || 0))[0];
+      const macroniePour = Boolean(m) && m[1] === 0;
+      const verdicts = {};
+      for (const g of r[10]) {
+        const [gi, pos, pour, , abst, , membres] = g;
+        const G = groupes[gi];
+        if (!G || G.leg !== leg) continue;
+        const [rl, note] = role(G, r[1]);
+        if (!rl) continue;
+        if (note) (scores[gi] ||= {}).exception = note;
+        let code; let points;
+        if (censure) {
+          const censurant = Boolean(membres) && pour / membres >= 0.5;
+          if (rl === 'opposition') {
+            const sauve = !r[3] && r[6] + Math.max(0, (membres || 0) - pour) >= (r[11] || 289);
+            if (censurant) { code = 'censure'; points = 1; } else { code = sauve ? 'sauve' : 'pas-censure'; points = 0; }
+          } else if (censurant) { code = 'censure-camp'; points = 0; } else { code = 'pas-censure-camp'; points = 1; }
+        } else {
+          if (pos < 0 || pos > 2) continue;
+          if (rl === 'opposition') {
+            if (!macroniePour) continue;
+            const decisif = Boolean(r[3]) && r[6] - pour <= r[7] + pour + abst;
+            if (pos === 1) { code = 'oppose'; points = 1; } else if (pos === 2) { code = decisif ? 'abstention-decisive' : 'abstention'; points = decisif ? 0 : 0.5; } else { code = decisif ? 'soutien-decisif' : 'soutien'; points = 0; }
+          } else if (pos === 0) { code = 'soutien-camp'; points = 1; } else if (pos === 2) { code = 'abstention-camp'; points = 0.5; } else { code = 'contre-camp'; points = 0; }
+        }
+        verdicts[gi] = [code, points];
+        const sc = (scores[gi] ||= {});
+        sc.role = rl;
+        const ps = (sc.posture ||= { points: 0, items: 0, decisifs: 0 });
+        ps.points += points; ps.items += 1; if (/decisi|sauve/.test(code)) ps.decisifs += 1;
+      }
+      if (Object.keys(verdicts).length) items.push({ num: r[0], date: r[1], type: r[2], adopte: r[3], titre: r[4], pour: r[6], contre: r[7], requis: r[11] || null, kind: censure ? 'censure' : 'texte', macroniePour, verdicts });
+    }
+    sortie[leg] = items;
+  }
+  return sortie;
 }
 
 export function construire({ s16, s17, amo, sortie, maj = new Date().toISOString().slice(0, 10), coherenceSource = null }) {
@@ -216,7 +298,8 @@ export function construire({ s16, s17, amo, sortie, maj = new Date().toISOString
       const an = s.date.slice(0, 4);
       (annees[an] ||= []).push([
         s.numero, s.date, s.type, s.adopte ? 1 : 0, s.titre, s.dossier, s.pour, s.contre, s.abstentions, themeDe(s.titre, s.dossier),
-        s.groupes.map((g) => [gIndex.get(g.id) ?? -1, ['pour', 'contre', 'abstention', 'nonVotant'].indexOf(g.position), g.pour, g.contre, g.abstentions, g.nonVotants]).filter((x) => x[0] >= 0),
+        s.groupes.map((g) => [gIndex.get(g.id) ?? -1, ['pour', 'contre', 'abstention', 'nonVotant'].indexOf(g.position), g.pour, g.contre, g.abstentions, g.nonVotants, g.membres]).filter((x) => x[0] >= 0),
+        s.type === 2 ? s.requis : 0,
       ]);
     }
     for (const [an, lignes] of Object.entries(annees)) ecrire(`l${leg}/${an}.json`, lignes);
@@ -296,7 +379,8 @@ export function construire({ s16, s17, amo, sortie, maj = new Date().toISOString
       for (const an of Object.keys(legislatures[leg].annees)) for (const r of JSON.parse(readFileSync(join(sortie, `l${leg}`, `${an}.json`), 'utf8'))) lignesParLeg[leg].set(r[0], r);
     }
     const src = lireJson(coherenceSource);
-    ecrire('coherence.json', { maj: src.maj, ...coherence(src, groupes, lignesParLeg) });
+    const sourcesOpp = Object.fromEntries(Object.entries(src.postures?.opposition || {}).map(([leg, v]) => [leg, v.source]));
+    ecrire('coherence.json', { maj: src.maj, ...coherence(src, groupes, lignesParLeg), horsScrutin: src.postures?.horsScrutin || [], sources: sourcesOpp });
   }
   ecrire('meta.json', {
     maj, source: 'Assemblée nationale, données ouvertes (data.assemblee-nationale.fr), licence ouverte', debut: DEBUT, legislatures, themes: THEMES,

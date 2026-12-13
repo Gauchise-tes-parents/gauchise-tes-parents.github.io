@@ -1072,3 +1072,8 @@ button.mode-card { cursor: pointer; }
 .vt-coh-scrutins a { color: var(--ink); font-weight: 500; overflow-wrap: anywhere; }
 .vt-verdict { justify-self: start; padding: 0 8px; border: 2px solid var(--ink); border-radius: 999px; font-weight: 700; font-size: .78rem; }
 .vt-v-ok { background: var(--teal); color: #fff; } .vt-v-ko { background: var(--raspberry); color: #fff; } .vt-v-mi { background: var(--lemon); } .vt-v-nu { background: #e9e6ef; }
+.vt-coh-sous { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0 6px; font-size: var(--step-1); color: var(--night); }
+.vt-badge-score { padding: 0 10px; border: 2px solid var(--ink); border-radius: 999px; background: var(--lemon); font-size: var(--step--1); }
+.vt-v-fort { box-shadow: 2px 2px 0 var(--ink); }
+.vt-decisifs { color: var(--raspberry); font-weight: 700; }
+.vt-coh-tous summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; color: var(--orange-ink); }

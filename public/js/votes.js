@@ -179,8 +179,8 @@ function vueAccueil(meta, stats, leg, params) {
 
   <section class="section section--tight" aria-labelledby="vt-coh-titre">
     <div class="wrap" id="vt-coherence">
-      <h2 id="vt-coh-titre" class="section-title">Cohérence : ils votent ce qu’ils ont promis ?</h2>
-      <p class="hint">Pour chaque groupe, ses engagements phares (programmes des législatives 2022 et 2024) confrontés aux scrutins qui les ont mis à l’épreuve. Même règle pour tous, chaque engagement cité, chaque vote vérifiable.</p>
+      <h2 id="vt-coh-titre" class="section-title">Cohérence : ils votent ce qu’ils disent ?</h2>
+      <p class="hint">Deux notes par groupe. <strong>Programme</strong> : ses engagements phares (législatives 2022 et 2024) face aux scrutins qui les ont mis à l’épreuve. <strong>Posture</strong> : se dire d’opposition et voter les textes de la Macronie, s’abstenir pour les laisser passer ou refuser la censure, ça se paie ; même règle, à l’envers, pour le camp du gouvernement. Chaque vote est vérifiable.</p>
       <div data-vt-coh><p class="hint">Chargement du classement…</p></div>
       ${methode(meta)}
     </div>
@@ -219,31 +219,71 @@ export function vtVerdict(pos, attendu, nuance) {
   return p === 'abstention' ? 'abstention' : 'incoherent';
 }
 
+const POSTURE = {
+  censure: ['A voté la censure', 'vt-v-ok'],
+  'pas-censure': ['N’a pas voté la censure', 'vt-v-ko'],
+  sauve: ['A sauvé le gouvernement', 'vt-v-ko vt-v-fort'],
+  oppose: ['A voté contre', 'vt-v-ok'],
+  abstention: ['S’est abstenu', 'vt-v-mi'],
+  'abstention-decisive': ['Abstention qui a fait passer le texte', 'vt-v-ko vt-v-fort'],
+  soutien: ['A voté pour le texte du gouvernement', 'vt-v-ko'],
+  'soutien-decisif': ['Voix décisives pour le gouvernement', 'vt-v-ko vt-v-fort'],
+  'soutien-camp': ['A soutenu le texte', 'vt-v-ok'],
+  'abstention-camp': ['S’est abstenu', 'vt-v-mi'],
+  'contre-camp': ['A voté contre le gouvernement', 'vt-v-ko'],
+  'pas-censure-camp': ['N’a pas voté la censure', 'vt-v-ok'],
+  'censure-camp': ['A voté la censure', 'vt-v-ko'],
+};
+
+function detailPosture(coh, x, membres) {
+  const items = (coh.posture?.[x.g.leg] || []).map((it) => ({ it, v: membres.map((m) => it.verdicts[m]).find(Boolean) })).filter((y) => y.v);
+  if (!items.length) return '';
+  const role = x.s.role;
+  const decisifs = items.filter((y) => /decisi|sauve/.test(y.v[0]));
+  const ligne = ({ it, v }) => `<li>
+      <span class="vt-verdict ${POSTURE[v[0]][1]}">${h(POSTURE[v[0]][0])}</span>
+      <a href="#/votes/s/${x.g.leg}-${it.num}">${vtDate(it.date)} : ${h(it.titre.length > 150 ? `${it.titre.slice(0, 150)}…` : it.titre)}</a>
+      <span class="hint">${it.kind === 'censure' ? `Motion ${it.adopte ? 'adoptée' : 'rejetée'} : ${nf(it.pour)} voix pour, ${nf(it.requis || 289)} nécessaires.` : `Texte ${it.adopte ? 'adopté' : 'rejeté'} : ${nf(it.pour)} pour, ${nf(it.contre)} contre.`}${v[0] === 'sauve' ? ' Avec les voix de ce groupe, la motion était adoptée et le gouvernement renversé.' : ''}${/decisi/.test(v[0]) ? ' Si ce groupe avait voté contre, le texte était rejeté.' : ''}</span>
+    </li>`;
+  return `<h3 class="vt-coh-sous">${role === 'opposition' ? 'Opposition affichée, opposition votée ?' : 'Dans le camp du gouvernement : le soutient-il vraiment ?'} <span class="vt-badge-score">${pct(x.s.posture.score)}</span></h3>
+    <p class="hint">${role === 'opposition'
+    ? `Sur ${items.length} votes clés (textes importants soutenus par la Macronie et motions de censure), ce groupe déclaré d’opposition s’est opposé, s’est abstenu ou a soutenu le gouvernement. ${decisifs.length ? `<strong>${decisifs.length} fois, son vote a été décisif</strong> : sans lui, le texte tombait ou le gouvernement était renversé.` : ''}`
+    : `Sur ${items.length} votes clés (textes importants du gouvernement et motions de censure), ce groupe qui soutient le gouvernement l’a-t-il effectivement soutenu ?`}</p>
+    ${x.s.exception ? `<p class="vt-note">${h(x.s.exception)}</p>` : ''}
+    ${decisifs.length ? `<ul class="vt-coh-scrutins">${decisifs.map(ligne).join('')}</ul>` : ''}
+    <details class="vt-coh-tous"><summary>Les ${items.length} votes clés</summary><ul class="vt-coh-scrutins">${items.map(ligne).join('')}</ul></details>`;
+}
+
 function vueCoherence(meta, coh, leg, choisi) {
   const lignes = Object.entries(coh.scores).map(([gi, s]) => ({ gi: Number(gi), s, g: meta.groupes[gi], f: coh.familles.find((x) => x.id === s.famille) }))
-    .filter((x) => x.g?.leg === leg && x.s.score !== null)
-    .sort((a, b) => Number(Boolean(a.f?.horsClassement)) - Number(Boolean(b.f?.horsClassement)) || b.s.score - a.s.score || b.s.comptes - a.s.comptes);
+    .filter((x) => x.g?.leg === leg && x.s.score !== null && x.s.score !== undefined)
+    .map((x) => ({ ...x, hors: Boolean(x.f?.horsClassement) || x.s.programme === null || x.s.programme === undefined }))
+    .sort((a, b) => Number(a.hors) - Number(b.hors) || b.s.score - a.s.score || (b.s.comptes || 0) - (a.s.comptes || 0));
   if (!lignes.length) return '<p>Pas encore de données pour cette législature.</p>';
   const actif = lignes.find((x) => x.gi === choisi) || null;
-  return `<ol class="vt-coh-classement">${lignes.map((x, k) => `<li class="${x.f?.horsClassement ? 'vt-coh-hors' : ''}">
+  return `<ol class="vt-coh-classement">${lignes.map((x, k) => `<li class="${x.hors ? 'vt-coh-hors' : ''}">
       <button type="button" class="vt-coh-ligne${actif?.gi === x.gi ? ' is-on' : ''}" data-vt-coh-g="${x.gi}" aria-expanded="${actif?.gi === x.gi}">
-        <span class="vt-coh-rang">${x.f?.horsClassement ? '—' : k + 1}</span>
+        <span class="vt-coh-rang">${x.hors ? '—' : k + 1}</span>
         <span class="vt-barre-nom"><span class="vt-pastille" data-couleur="${h(x.g.couleur)}"></span> ${h(x.g.sigle)}</span>
         <span class="vt-barre"><span class="vt-barre-plein" data-largeur="${x.s.score}" data-couleur="${h(x.g.couleur)}"></span></span>
         <span class="vt-barre-val">${pct(x.s.score)}</span>
       </button>
-      <p class="vt-coh-detail-ligne">${x.s.coherent} cohérent${x.s.coherent > 1 ? 's' : ''} · ${x.s.incoherent} incohérent${x.s.incoherent > 1 ? 's' : ''}${x.s.abstention ? ` · ${x.s.abstention} abstention${x.s.abstention > 1 ? 's' : ''}` : ''}${x.s.horsCalcul ? ` · ${x.s.horsCalcul} hors calcul` : ''}${x.f?.horsClassement ? ' · hors classement' : ''}</p>
+      <p class="vt-coh-detail-ligne">Programme : <strong>${pct(x.s.programme)}</strong> · ${x.s.role === 'opposition' ? 'Opposition réelle' : x.s.role === 'soutien' ? 'Soutien réel au gouvernement' : 'Posture'} : <strong>${pct(x.s.posture?.score)}</strong>${x.s.posture?.decisifs ? ` · <span class="vt-decisifs">${x.s.posture.decisifs} vote${x.s.posture.decisifs > 1 ? 's' : ''} décisif${x.s.posture.decisifs > 1 ? 's' : ''} pour le gouvernement</span>` : ''}${x.hors ? ' · hors classement (pas de programme électoral commun)' : ''}</p>
     </li>`).join('')}</ol>
     <div data-vt-coh-detail>${actif ? detailCoherence(meta, coh, actif) : '<p class="hint">Touche un groupe pour voir ses engagements, vote par vote.</p>'}</div>
     <details class="vt-methode" open><summary>Comment lire ce classement</summary>
       <p><strong>Un score élevé veut dire qu’un groupe vote comme il l’a promis, pas que ses promesses sont bonnes.</strong> Un parti peut être parfaitement cohérent avec un programme que l’on combat : la cohérence se discute avec les faits, le fond avec les fiches de la bibliothèque.</p>
-      <p>Engagements : les mesures phares mises en avant par les programmes eux-mêmes (8 à 14 par famille politique), chacune citée et reliée aux scrutins qui portent directement dessus. Cohérent = le groupe a voté comme l’engagement l’impliquait ; incohérent = le contraire ; abstention = un demi-point ; vote « nuancé » (texte qui mélange la mesure et autre chose que le groupe combat) ou sans vote du groupe = hors calcul. Les motions de censure ne comptent pas (elles n’enregistrent que les voix « pour »). Position d’un groupe = position majoritaire de ses députés qui ont voté.</p>
+      <p><strong>Le score final est la moyenne de deux notes.</strong> 1) <strong>Programme</strong> : le groupe vote-t-il ses engagements ? 2) <strong>Posture</strong> : le groupe vote-t-il comme ce qu’il dit être face au gouvernement ? Un groupe déclaré d’opposition (déclarations officielles à l’Assemblée) perd des points quand il vote un texte important soutenu par la Macronie (budgets, projets de loi en scrutin solennel), quand il s’abstient (demi-point, zéro si son abstention a fait passer le texte) et quand il ne vote pas une motion de censure (zéro ; « a sauvé le gouvernement » si ses voix suffisaient à le renverser). Un groupe du camp gouvernemental perd des points, à l’inverse, quand il vote contre ces textes ou vote la censure.</p>
+      <p>Engagements : les mesures phares mises en avant par les programmes eux-mêmes (8 à 14 par famille politique), chacune citée et reliée aux scrutins qui portent directement dessus. Cohérent = le groupe a voté comme l’engagement l’impliquait ; incohérent = le contraire ; abstention = un demi-point ; vote « nuancé » (texte qui mélange la mesure et autre chose que le groupe combat) ou sans vote du groupe = hors calcul. Pour la note « programme », les motions de censure ne comptent pas (elles n’enregistrent que les voix « pour ») ; elles comptent pour la note « posture ». Position d’un groupe = position majoritaire de ses députés qui ont voté ; pour une motion de censure, le groupe « vote la censure » si au moins la moitié de ses membres l’ont votée. Toutes les motions comptent, quel que soit le groupe qui l’a déposée.</p>
+      ${(coh.horsScrutin || []).filter((x) => x.leg === leg).map((x) => `<p><strong>Hors calcul : ${h(x.titre)}.</strong> ${h(x.texte)} <a href="${h(x.source.url)}" target="_blank" rel="noopener noreferrer">${h(x.source.organisme)}, ${h(x.source.date)}</a>.</p>`).join('')}
+      ${coh.sources?.[leg] ? `<p>Groupes déclarés d’opposition : <a href="${h(coh.sources[leg].url)}" target="_blank" rel="noopener noreferrer">${h(coh.sources[leg].titre)}</a>.</p>` : ''}
       <p>Limites : le choix des engagements et des scrutins reste un travail éditorial, publié pour pouvoir être contesté ; certaines promesses n’ont jamais été soumises au vote ; le petit nombre de scrutins par groupe rend un écart de quelques points peu significatif. Mise à jour : ${vtDate(coh.maj)}.</p>
     </details>`;
 }
 
 function detailCoherence(meta, coh, x) {
-  const f = x.f; const membres = x.s.membres || [x.gi];
+  const membres = x.s.membres || [x.gi];
+  const f = x.f || { nom: '—', programmes: [], engagements: [], note: 'Pas de programme électoral commun pour ce groupe dans cette législature : seule sa posture face au gouvernement est évaluée.' };
   const voteDe = (s) => { const k = membres.find((m) => s.votes[m] !== undefined); return k === undefined ? undefined : s.votes[k]; };
   const prog = (id) => f.programmes.find((p) => p.id === id);
   const engagements = f.engagements.map((e) => ({ e, sc: e.scrutins.filter((s) => voteDe(s) !== undefined) }))
@@ -252,6 +292,8 @@ function detailCoherence(meta, coh, x) {
     <p class="vt-proches-tete"><span class="vt-pastille" data-couleur="${h(x.g.couleur)}"></span><strong>${h(x.g.nom)}</strong></p>
     <p class="hint">Famille : ${h(f.nom)}. Programmes : ${f.programmes.map((p) => `<a href="${h(p.url)}" target="_blank" rel="noopener noreferrer">${h(p.titre)}</a> (${h(p.organisme)}, ${h(p.date)})`).join(' ; ')}.</p>
     ${f.note ? `<p class="vt-note">${h(f.note)}</p>` : ''}
+    ${detailPosture(coh, x, membres)}
+    <h3 class="vt-coh-sous">Ses engagements de programme <span class="vt-badge-score">${pct(x.s.programme)}</span></h3>
     <ol class="vt-coh-engagements">${engagements.map(({ e, sc }) => `<li>
       <h3>${h(e.engagement)}</h3>
       <blockquote>« ${h(e.citation)} » <cite>${h(prog(e.programme)?.titre || '')}${e.page ? `, ${h(e.page)}` : ''}</cite></blockquote>
