@@ -2445,3 +2445,9 @@ Classement en 17e législature :
 | LIOT, hors classement | 51,6 % | 3,2 % |
 
 La procédure de destitution n'a jamais été votée en séance : elle est citée hors calcul. Méthode : `docs/VOTES.md`.
+
+## 15/12/2026 — Hall of Fame des fondatrices et fondateurs
+
+- Le bouton « Autonome » de l’en-tête devient « 🏆 Hall of Fame » (la pastille de mode reste visible seulement en mode connecté).
+- Nouvelle page `#/hall-of-fame` : 49 soutiens « Fondateur » Tipeee (deux listes fusionnées, 4 doublons retirés : Eileene, Lahoud.aime, Rodolphe Chauvel, Zac abaddon), cartes-médailles animées, mouvement réduit respecté, bouton Tipeee masqué dans les applis.
+- Test unitaire `tests/unit/hall-of-fame.test.js`. E2E : 45/46 ; l’échec vient de la fiche `ukraine-negocier-poutine` arrivée à sa date d’actualisation (15/12/2026), à revérifier au prochain passage hebdomadaire.

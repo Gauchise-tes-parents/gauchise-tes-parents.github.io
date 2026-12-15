@@ -15,6 +15,7 @@ import { installerNatif } from './natif.js';
 import { viewDossierRn, drnCarteAccueil, bindDossierRn } from './dossier-rn.js';
 import { spDemarrer } from './soutien-popup.js';
 import { rendreVotes } from './votes.js';
+import { viewHallOfFame, bindHallOfFame } from './hall-of-fame.js';
 import { CPT_MARQUE, CPT_SESSION, cptPlateforme, cptLigneHtml, cptNettoyer, cptActif } from './compteur.js';
 import {
   heroScene, mascotSvg, profileSvg, VOLET_ICONS, TAB_ICONS, modeArtGagner, modeArtConvaincre, duoArt,
@@ -1915,6 +1916,8 @@ function updateModePill() {
   pill.textContent = appMode() === 'autonome' ? 'Autonome' : isLive() ? 'Connecté' : 'Connecté · non configuré';
   pill.title = serverLabel();
   pill.dataset.mode = appMode();
+  // décembre 2026 : en mode autonome (le cas normal), la pastille laisse sa place au « Hall of Fame »
+  pill.hidden = appMode() === 'autonome';
 }
 
 // ---------------------------------------------------------------- routeur
@@ -2053,6 +2056,9 @@ async function render() {
         app.innerHTML = `<section class="section"><div class="wrap wrap--narrow">${errorBox(e.message)}</div></section>`;
       }
     };
+  } else if (path === '/hall-of-fame') {
+    html = viewHallOfFame({ soutienActif: soutienActif(), tipeeeUrl: TIPEEE_URL });
+    after = () => bindHallOfFame(app);
   } else if (path === '/a-propos') {
     html = viewAbout();
   } else if (path === '/confidentialite') {
@@ -2064,6 +2070,7 @@ async function render() {
   app.innerHTML = html;
   renderTabs(path);
   $('[data-about]')?.toggleAttribute('aria-current', path === '/a-propos');
+  $('[data-hof-lien]')?.toggleAttribute('aria-current', path === '/hall-of-fame');
   if (after) await after();
   if (scrollTo) {
     $(`#${scrollTo}`)?.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth' });
