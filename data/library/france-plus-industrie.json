@@ -1,0 +1,254 @@
+{
+  "id": "france-plus-industrie",
+  "type": "idee_recue",
+  "affirmation": "La France n'a plus d'industrie : tout a été délocalisé.",
+  "volet": "ecologie",
+  "sous_theme": "Industrie",
+  "rubriques": [],
+  "mots_cles": [
+    "la france n a plus d industrie",
+    "desindustrialisation france",
+    "tout a ete delocalise",
+    "delocalisations usines",
+    "emploi industriel france",
+    "part industrie manufacturiere pib",
+    "fermetures d usines 2025",
+    "barometre industriel de l etat",
+    "reindustrialisation",
+    "industrie france allemagne comparaison",
+    "causes desindustrialisation"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. La France a encore une industrie importante : environ 3,4 millions de salariés en équivalent temps plein en 2023 et près de 10 % du PIB pour l'industrie manufacturière. Mais la désindustrialisation est réelle et plus forte que chez la plupart des voisins : la part de l'industrie dans la valeur ajoutée est tombée de 16,2 % en 1995 à 11,2 % en 2015, quand elle restait stable en Allemagne. Et les délocalisations n'expliquent qu'une partie du recul : l'externalisation vers les services et les gains de productivité pèsent autant ou davantage.",
+  "contexte": "Chaque fermeture d'usine ravive l'idée que la France aurait tout perdu au profit de la Chine ou de l'Europe de l'Est. Le sentiment est nourri par des décennies de fermetures, et il est souvent utilisé pour opposer « mondialistes » et « patriotes » sans interroger les choix de politique industrielle.",
+  "explication": "On s'appuie sur l'Insee pour l'emploi et le poids de l'industrie, sur Eurostat (via l'Insee) et la DGE pour la comparaison européenne, sur une étude de l'Insee pour les causes du recul, et sur le baromètre industriel de l'État pour les ouvertures et fermetures récentes.",
+  "faits": [
+    {
+      "fait": "En 2023, les entreprises industrielles employaient environ 3,4 millions de salariés en équivalent temps plein, soit environ 22 % de l'emploi marchand non agricole et non financier, dont 2,9 millions dans l'industrie manufacturière.",
+      "periode": "2023",
+      "perimetre": "France",
+      "explication": "Des millions de personnes travaillent encore dans l'industrie : dire qu'il n'y en a « plus » est faux.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "3,4 millions"
+    },
+    {
+      "fait": "L'industrie manufacturière a produit 276,1 milliards d'euros de valeur ajoutée en 2023, environ 9,8 % du PIB, et la production manufacturière a atteint 981 milliards d'euros en 2025.",
+      "periode": "2023-2025",
+      "perimetre": "France",
+      "explication": "L'industrie reste un pilier de l'économie et des exportations françaises.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "9,8 % du PIB"
+    },
+    {
+      "fait": "Fait défavorable : la part de l'industrie manufacturière dans le PIB est passée d'environ 23 % dans les années 1950 à moins de 10 % depuis 2018.",
+      "periode": "1950-2023",
+      "perimetre": "France",
+      "explication": "Le déclin est massif et ancien : le sentiment de désindustrialisation repose sur une réalité.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "moins de 10 %"
+    },
+    {
+      "fait": "Fait défavorable : de 1995 à 2015, la part de l'industrie manufacturière dans la valeur ajoutée est passée de 16,2 % à 11,2 % en France, contre 22,8 % stable en Allemagne, de 20,9 % à 15,8 % en Italie et de 19,6 % à 15,9 % dans l'Union européenne.",
+      "periode": "1995-2015",
+      "perimetre": "Union européenne",
+      "explication": "La France s'est désindustrialisée plus vite que la plupart de ses voisins : ce n'était pas une fatalité, comme le montre l'Allemagne.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "11,2 %"
+    },
+    {
+      "fait": "De 1995 à 2017, la France a perdu environ 900 000 emplois manufacturiers (-27 %), contre -13 % dans l'Union européenne et -6 % en Allemagne ; environ 130 000 emplois industriels en équivalent temps plein ont ensuite été créés depuis 2017.",
+      "periode": "1995-2023",
+      "perimetre": "France et Union européenne",
+      "explication": "Les pertes ont été lourdes, mais la tendance s'est en partie inversée ces dernières années.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "900 000 emplois"
+    },
+    {
+      "fait": "Selon une étude publiée par l'Insee, de 1980 à 2007, l'externalisation de tâches vers les services explique environ 25 % des pertes d'emplois industriels, les gains de productivité et la déformation de la demande environ 30 %, et la concurrence étrangère entre 13 % et 40 % selon la méthode.",
+      "periode": "1980-2007",
+      "perimetre": "France",
+      "explication": "Une partie des emplois « perdus » existe toujours, mais comptée dans les services (nettoyage, logistique, intérim) ; les délocalisations ne sont qu'une des causes.",
+      "source": 4,
+      "fiabilite": "estimation",
+      "chiffre": "13 % à 40 %"
+    },
+    {
+      "fait": "Fait défavorable : en 2025, le baromètre industriel de l'État a recensé 160 fermetures d'usines pour 103 ouvertures ; grâce à 158 extensions et malgré 82 réductions, le solde net reste positif (+19), mais nettement plus faible qu'en 2024 (+88).",
+      "periode": "2024-2025",
+      "perimetre": "France",
+      "explication": "La réindustrialisation est fragile : en 2025, il a fermé plus d'usines qu'il n'en a ouvert, et le solde ne tient que grâce aux agrandissements de sites existants.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "+19"
+    }
+  ],
+  "argumentaires": {
+    "court": "La France a encore une industrie : 3,4 millions de salariés et près de 10 % du PIB. Mais la désindustrialisation est réelle et plus forte que chez nos voisins, et elle ne s'explique pas seulement par les délocalisations : l'externalisation vers les services et les gains de productivité y ont autant pesé.",
+    "moyen": "Selon l'Insee, les entreprises industrielles employaient environ 3,4 millions de salariés en équivalent temps plein en 2023, et l'industrie manufacturière pesait 9,8 % du PIB. La France n'a donc pas « plus d'industrie ». Mais le déclin est réel : cette part atteignait environ 23 % dans les années 1950, et de 1995 à 2015 elle est passée de 16,2 % à 11,2 %, quand elle restait stable en Allemagne. La France a perdu environ 900 000 emplois manufacturiers entre 1995 et 2017.\n\nLes délocalisations n'expliquent pas tout : selon une étude de l'Insee, la concurrence étrangère explique entre 13 % et 40 % des pertes d'emplois de 1980 à 2007, l'externalisation vers les services environ un quart et les gains de productivité environ 30 %. Depuis 2017, l'emploi industriel remonte, mais la reprise est fragile : en 2025, il a fermé plus d'usines (160) qu'il n'en a ouvert (103).",
+    "detaille": "Dire que la France n'a « plus d'industrie » est faux. Selon l'Insee, les entreprises industrielles employaient environ 3,4 millions de salariés en équivalent temps plein en 2023, soit près d'un emploi marchand sur cinq, dont 2,9 millions dans l'industrie manufacturière. Celle-ci produisait 276 milliards d'euros de valeur ajoutée, environ 9,8 % du PIB, et les grandes entreprises industrielles réalisent la majorité des exportations françaises.\n\nMais il ne faut pas nier la désindustrialisation : elle est massive. La part de l'industrie manufacturière dans le PIB est passée d'environ 23 % dans les années 1950 à moins de 10 % depuis 2018. Entre 1995 et 2015, selon Eurostat repris par l'Insee, elle est tombée de 16,2 % à 11,2 % de la valeur ajoutée en France, contre 15,9 % en moyenne dans l'Union européenne en fin de période, et elle est restée stable à 22,8 % en Allemagne. La France a perdu environ 900 000 emplois manufacturiers entre 1995 et 2017, soit 27 %, deux fois plus que la moyenne européenne. Le recul français est donc plus fort que celui de ses voisins, ce qui montre qu'il n'avait rien d'inévitable.\n\nLes délocalisations ne sont pourtant qu'une partie de l'explication. Une étude de Lilas Demmou publiée par l'Insee attribue environ un quart des pertes d'emplois industriels de 1980 à 2007 à l'externalisation : les entreprises ont confié à des prestataires le nettoyage, la logistique ou la restauration, et ces emplois sont désormais comptés dans les services. Environ 30 % viennent des gains de productivité et de l'évolution de la consommation. La concurrence étrangère en explique entre 13 % et 40 % selon la méthode.\n\nDepuis 2017, la tendance s'est en partie inversée, avec environ 130 000 emplois industriels créés selon la DGE. Mais la reprise reste fragile : en 2025, le baromètre industriel de l'État a compté 160 fermetures d'usines pour 103 ouvertures, le solde ne restant positif (+19) que grâce aux agrandissements de sites existants. Reconstruire l'industrie demande une politique industrielle et écologique planifiée, des investissements publics et une protection des salariés face aux fermetures décidées pour la rentabilité financière, plutôt que la nostalgie ou le repli.",
+    "empathie": "Beaucoup de familles ont vu fermer l'usine qui faisait vivre leur ville, et certains territoires ne s'en sont jamais remis. Il est normal d'avoir le sentiment que tout est parti."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Il n'y a plus d'usines en France.",
+      "reponse": "Les entreprises industrielles emploient encore environ 3,4 millions de salariés en équivalent temps plein selon l'Insee, et l'industrie manufacturière pèse près de 10 % du PIB."
+    },
+    {
+      "objection": "Tout est parti en Chine.",
+      "reponse": "Selon une étude de l'Insee, la concurrence étrangère explique entre 13 % et 40 % des pertes d'emplois industriels de 1980 à 2007 ; l'externalisation vers les services et les gains de productivité en expliquent plus de la moitié."
+    },
+    {
+      "objection": "C'est la mondialisation, on n'y peut rien.",
+      "reponse": "L'Allemagne, soumise à la même mondialisation, a gardé une part d'industrie stable : la désindustrialisation française tient aussi à des choix politiques et d'investissement."
+    }
+  ],
+  "questions": [
+    "Sais-tu combien de personnes travaillent encore dans l'industrie autour de chez toi, y compris chez les sous-traitants ?",
+    "Pourquoi l'Allemagne a-t-elle gardé son industrie alors qu'elle est autant ouverte au commerce mondial que la France ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "La comparaison européenne de la part de l'industrie s'arrête à 2015 (Insee Première de 2017) ; des données plus récentes n'ont pas été lues ici.",
+    "L'étude sur les causes de la désindustrialisation porte sur 1980-2007 et donne une fourchette large pour la concurrence étrangère.",
+    "L'emploi industriel de l'Insee est mesuré en équivalent temps plein dans les entreprises industrielles, ce qui diffère d'autres décomptes (emploi salarié, intérim inclus ou non).",
+    "Le baromètre industriel ne recense que les ouvertures, fermetures et variations significatives de sites, pas l'ensemble de l'emploi industriel."
+  ],
+  "sources": [
+    {
+      "titre": "Insee Première n° 2084 : les entreprises industrielles en 2023",
+      "organisme": "Insee",
+      "date_publication": "décembre 2025",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8673351/IP2084.pdf",
+      "passage": "En 2023, les entreprises industrielles emploient environ 3,4 millions de salariés en équivalent temps plein, soit environ 22 % de l'emploi des secteurs marchands non agricoles et non financiers, dont 2,9 millions dans l'industrie manufacturière. La valeur ajoutée de l'industrie manufacturière atteint 276,1 milliards d'euros, environ 9,8 % du PIB. Sa part dans le PIB est passée d'environ 23 % dans les années 1950 à moins de 10 % depuis 2018. Les grandes entreprises industrielles et les ETI réalisent 59 % des exportations des entreprises françaises ; la valeur ajoutée par salarié y est supérieure de 19 % à la moyenne.",
+      "pertinence": "Publication de la statistique publique (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Indicateurs macroéconomiques de l'industrie manufacturière – données annuelles",
+      "organisme": "Insee",
+      "date_publication": "21 juillet 2026 (données provisoires)",
+      "url": "https://www.insee.fr/fr/statistiques/2123180",
+      "passage": "En 2025, la production manufacturière atteint 981 milliards d'euros ; en volume, la production progresse de 1,2 % et la valeur ajoutée de 0,6 % par rapport à 2024 ; exportations +1,7 %, importations +2,3 %.",
+      "pertinence": "Statistique publique (page lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "L'industrie manufacturière en Europe de 1995 à 2015 : sa part dans l'économie recule, sauf en Allemagne (Insee Première n° 1637)",
+      "organisme": "Insee (d'après Eurostat)",
+      "date_publication": "9 mars 2017",
+      "url": "https://www.insee.fr/fr/statistiques/2654972",
+      "passage": "Part de l'industrie manufacturière dans la valeur ajoutée (prix courants), de 1995 à 2015 : France 16,2 % puis 11,2 % ; Allemagne 22,8 % puis 22,8 % ; Italie 20,9 % puis 15,8 % ; Espagne 17,6 % puis 14,2 % ; Royaume-Uni 17,5 % puis 9,8 % ; Union européenne à 28 : 19,6 % puis 15,9 %.",
+      "pertinence": "Publication de la statistique publique (lue à travers un outil de lecture qui résume) ; données anciennes (1995-2015).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Où en est la réindustrialisation de la France ? (Les Thémas de la DGE n° 20)",
+      "organisme": "Direction générale des entreprises (ministère de l'Économie)",
+      "date_publication": "mai 2024",
+      "url": "https://www.entreprises.gouv.fr/files/files/etudes-et-statistiques/2024-themas-dge-n20.pdf",
+      "passage": "La valeur ajoutée manufacturière est passée de 17 % du PIB en 1995 à 11 % en 2017 ; la France a perdu environ 900 000 emplois manufacturiers sur la période (-27 %), contre -13 % dans l'Union européenne et -6 % en Allemagne, seule exception au recul de la part de l'industrie. Environ 130 000 emplois salariés industriels en équivalent temps plein ont été créés depuis 2017, dont 28 000 en 2023.",
+      "pertinence": "Étude d'une administration économique (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Le recul de l'emploi industriel en France entre 1980 et 2007 : ampleur et principaux déterminants",
+      "organisme": "Insee, Économie et Statistique n° 438-440 (Lilas Demmou)",
+      "date_publication": "30 juin 2011",
+      "url": "https://www.insee.fr/fr/statistiques/1377172",
+      "passage": "Décomposition des pertes d'emplois industriels de 1980 à 2007 : l'externalisation de tâches vers les services en explique environ 25 % ; la déformation de la demande combinée aux gains de productivité environ 30 % ; la concurrence étrangère entre 13 % et 40 % selon la méthode (comptable ou économétrique).",
+      "pertinence": "Article de recherche publié par l'Insee (lu à travers un outil de lecture qui résume) ; données anciennes.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Réindustrialisation : les ouvertures d'usines ralentissent en 2025",
+      "organisme": "Vie publique (d'après le baromètre industriel de l'État, DGE, 29 mars 2026)",
+      "date_publication": "2 avril 2026",
+      "url": "https://www.vie-publique.fr/en-bref/302660-reindustrialisation-les-ouvertures-dusines-ralentissent-en-2025",
+      "passage": "En 2025 : 103 ouvertures d'usines, 158 extensions significatives, 160 fermetures et 82 réductions significatives, soit un solde net de +19 (contre +88 en 2024). Selon la DGE, « la dégradation du contexte international pèse fortement sur la dynamique des fermetures d'usines ».",
+      "pertinence": "Site public d'information reprenant le baromètre officiel (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Baromètre industriel de l'État : en 2025, les extensions d'usines portent la réindustrialisation",
+      "organisme": "Direction générale des entreprises (ministère de l'Économie)",
+      "date_publication": "29 mars 2026",
+      "url": "https://www.entreprises.gouv.fr/espace-presse/barometre-industriel-de-letat-en-2025-les-extensions-dusines-portent-la",
+      "passage": "« Un solde positif de +19 en 2025 », contre +88 en 2024 ; 158 extensions significatives. Une extension est comptée si elle augmente de plus de 40 % la capacité de production, la valeur ajoutée ou les effectifs (ou crée durablement 50 emplois) ; le décompte se fait à la première ou dernière production effective.",
+      "pertinence": "Communiqué officiel (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-16",
+  "a_actualiser_le": "2027-04-30",
+  "raison_actualisation": "Prochain baromètre industriel de l'État et nouvelles données de l'Insee sur l'industrie.",
+  "objections_legitimes": [
+    "La désindustrialisation de la France est réelle, ancienne et plus forte que dans la plupart des pays voisins.",
+    "Des délocalisations ont bien eu lieu et ont détruit des centaines de milliers d'emplois.",
+    "En 2025, les fermetures d'usines ont été plus nombreuses que les ouvertures."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison sur un point : la France s'est plus désindustrialisée que ses voisins, et des régions entières en ont payé le prix. Mais il reste environ 3,4 millions de salariés dans l'industrie, et les délocalisations n'expliquent qu'une partie des pertes : l'externalisation et la productivité ont autant pesé. L'Allemagne a gardé son industrie sans fermer ses frontières : c'est une question de choix politiques et d'investissement, pas de repli.",
+    "indecis": "C'est vrai que beaucoup d'usines ont fermé et que la France a perdu plus d'industrie que ses voisins. Mais l'industrie représente encore près de 10 % du PIB et des millions d'emplois, et l'emploi industriel est reparti depuis 2017, même si 2025 a été une année difficile. La question est de savoir quelle politique industrielle mener, pas de croire que tout est perdu."
+  },
+  "lecture": {
+    "valeurs": [
+      "travailleurs",
+      "services_publics",
+      "solidarite",
+      "repartition"
+    ],
+    "mecanismes": "L’idée d’un pays sans industrie exagère une désindustrialisation bien réelle et l’attribue aux seules délocalisations, en oubliant l’externalisation vers les services, les gains de productivité et les choix d’investissement des entreprises et de l’État.",
+    "consequences": "Le fatalisme désarme les salariés face aux fermetures et ouvre la voie à des discours de repli qui désignent l’étranger plutôt que les décisions financières et politiques.",
+    "democratie": "Une politique industrielle relève de choix collectifs : planification écologique, investissement public, droit de regard des salariés sur les fermetures et les aides publiques.",
+    "propositions": [
+      "Conditionner les aides publiques aux entreprises au maintien de l’emploi et de la production sur le territoire.",
+      "Planifier une réindustrialisation écologique avec des investissements publics dans les filières d’avenir.",
+      "Donner aux salariés et aux territoires un droit de reprise et de regard sur les fermetures de sites rentables."
+    ],
+    "defavorables": [
+      {
+        "fait": "La France s’est désindustrialisée plus fortement que la plupart de ses voisins, et les fermetures d’usines ont récemment dépassé les ouvertures.",
+        "integration": "Ce recul n’était pas une fatalité : il appelle une vraie politique industrielle et non le repli, comme le montre l’exemple de voisins exposés à la même mondialisation."
+      }
+    ]
+  },
+  "concepts": [
+    "industrie_france",
+    "emploi",
+    "riches_entreprises"
+  ],
+  "repond_a": [
+    {
+      "id": "industrie_france_q1612",
+      "label": "Désindustrialisation de la France"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "travail",
+    "travailler",
+    "taf",
+    "bosser",
+    "marche du travail",
+    "pole emploi",
+    "france travail",
+    "patronat",
+    "grands groupes",
+    "creent les emplois",
+    "creent l emploi"
+  ]
+}

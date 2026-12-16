@@ -2451,3 +2451,61 @@ La procédure de destitution n'a jamais été votée en séance : elle est cité
 - Le bouton « Autonome » de l’en-tête devient « 🏆 Hall of Fame » (la pastille de mode reste visible seulement en mode connecté).
 - Nouvelle page `#/hall-of-fame` : 49 soutiens « Fondateur » Tipeee (deux listes fusionnées, 4 doublons retirés : Eileene, Lahoud.aime, Rodolphe Chauvel, Zac abaddon), cartes-médailles animées, mouvement réduit respecté, bouton Tipeee masqué dans les applis.
 - Test unitaire `tests/unit/hall-of-fame.test.js`. E2E : 45/46 ; l’échec vient de la fiche `ukraine-negocier-poutine` arrivée à sa date d’actualisation (15/12/2026), à revérifier au prochain passage hebdomadaire.
+
+## Semaine du 16 décembre 2026 — passage hebdomadaire du mercredi
+
+**Moteur interne.** `data/moteur/file.json` est vide et `data/moteur/pistes.md` n'existe pas (dernier passage du moteur : 19 novembre, aucune question « à écrire à la main »). Aucune piste du moteur n'a donc pu servir ; les questions viennent de la recherche de la semaine. `file.json` et `questions.txt` sont inchangés.
+
+**Questions testées : 12** (toutes menaient à une « LACUNE » ou à une fiche hors sujet avant ce passage).
+1. Le Code du travail français est trop épais : en Suisse il tient en quelques dizaines de pages, c'est pour ça qu'on n'embauche pas.
+2. Supprimer un jour férié rapporterait des milliards et redresserait les comptes publics.
+3. La France n'a plus d'industrie : tout a été délocalisé.
+4. Shein et Temu permettent aux gens modestes de s'habiller et de consommer : les taxer, c'est punir les pauvres.
+5. Si les courses ont flambé, c'est à cause des normes et des taxes, pas des marges des industriels.
+6. La carte d'invalidité va disparaître au 31 décembre 2026 et les personnes handicapées vont perdre leurs droits.
+7. 500 000 étrangers entrent en France chaque année.
+8. Les naturalisations explosent : on distribue la nationalité française à tour de bras.
+9. Pour arrêter la drogue, il suffit de fermer les frontières.
+10. Brigitte Macron serait en réalité un homme : on nous cache la vérité.
+11. La France insoumise bloque l'Assemblée avec des milliers d'amendements.
+12. Les députés sont payés à ne rien faire, ils ne sont jamais dans l'hémicycle.
+
+Avant ce passage : 9 « LACUNE » sous une forme courte (jour férié, industrie, Shein et Temu, prix alimentaires, carte d'invalidité, 500 000 étrangers, naturalisations, drogue et frontières, Brigitte Macron, députés) et des fiches hors sujet pour les formulations longues (`morts-au-travail` pour le Code du travail, `dividendes-salaires` pour l'industrie, `impots-assistanat` pour Shein et pour les prix alimentaires, `aah-suffisante` pour la carte d'invalidité, `nationalite-trop-facile` pour les naturalisations, `medias-concentration` pour Brigitte Macron, `melenchon-crie` pour l'obstruction de LFI). Environ 250 phrases candidates ont été testées avec `scripts/verifier-couverture.mjs` ; la bibliothèque (591 fiches) couvrait déjà la grande majorité (fraude sociale, AME, OQTF, droit du sol, remigration, Front populaire et 1940, Vendée, Milei, Bukele, Danemark, loups, dermatose nodulaire, 49.3, retraite à 60 ans, exil fiscal, Syndicat de la magistrature, Restos du cœur, école privée, redoublement…). Les deux fiches d'immigration de la semaine (500 000 entrées, naturalisations) ont été écrites avec un angle distinct de `immigration-ocde-hausse-2026` et `nationalite-trop-facile` (doubles comptes et sorties ; tendance chiffrée et durcissement de 2025-2026).
+
+Actualité de la semaine prise en compte : chiffre de « 500 000 étrangers par an » avancé par Jordan Bardella le 10 novembre 2026 et démonté par AFP Factuel ; débats sur la complexité du Code du travail (comparaisons avec la Suisse) ; fin de validité des anciennes cartes d'invalidité au 31 décembre 2026 ; nouvelles motions de censure sur le budget 2027 ; taxe européenne sur les petits colis et loi anti-fast-fashion ; procédure américaine des époux Macron (octobre 2026) ; statistiques 2025 de la nationalité (juin 2026) et saisies record de cocaïne en 2025.
+
+**Fiches créées : 12.**
+- Générateur : `scripts/fiches/quotidien_20261216_0847.py`.
+- Chaque fiche a le champ `publics` et une entrée dans `scripts/lectures-gauche.js` (sans chiffre dans le texte).
+- Les sources ont été ouvertes et lues le 16 décembre 2026 par quatre agents de recherche (deux à trois fiches chacun), avec un outil de lecture qui résume : les citations entre « » sont courtes et à revérifier mot pour mot. Chaque lot a été contrôlé avant assemblage (exécution, sous-thème existant, champ `publics`, au moins deux sources, fait défavorable, identifiant nouveau, lectures sans chiffre).
+
+Sources principales :
+- `code-travail-trop-long` (trompeur, 7 sources) : Les Surligneurs (17 septembre 2026) ; SECO et Office fédéral de la statistique (Suisse) ; OCDE, Perspectives de l'emploi (7 juillet 2026) ; France Stratégie, évaluation des ordonnances de 2017 (décembre 2021).
+- `jour-ferie-suppression-milliards` (trompeur, 8 sources) : info.gouv.fr (15 juillet 2025) ; AFP via Ouest-France (10 août 2025) ; Public Sénat (3 septembre 2025) ; CNSA (18 mai 2026) ; Vie publique d'après l'Insee (1er avril 2026).
+- `france-plus-industrie` (trompeur, 7 sources) : Insee Première n° 2084 (décembre 2025) ; Insee (juillet 2026) ; DGE, Thémas n° 20 (mai 2024) ; baromètre industriel de l'État (mars-avril 2026).
+- `shein-temu-taxer-pauvres` (trompeur, 9 sources) : Crédoc (novembre 2025) ; douane (19 février 2026) ; info.gouv.fr (1er juillet 2026) ; Public Sénat (29 juin 2026) ; UFC-Que Choisir (octobre 2025).
+- `prix-alimentation-marges` (contredit, 7 sources) : Observatoire de la formation des prix et des marges (9 juillet 2026) ; Insee Analyses n° 123 (juillet 2026) ; Insee Première n° 2018 (octobre 2024) ; commission d'enquête du Sénat (19 mai 2026) ; FMI (juin 2023).
+- `carte-invalidite-disparition` (trompeur, 7 sources) : service-public.fr (28 septembre 2026) ; décret n° 2016-1849 ; Mon Parcours Handicap (octobre 2026) ; CNSA (activité 2023 des MDPH).
+- `immigration-500000-par-an` (contredit, 8 sources) : AFP Factuel (25 novembre 2026, lu dans une republication) ; Insee Première n° 2107 (4 juin 2026) ; Insee (15 octobre 2026) ; DGEF (30 juin 2026).
+- `naturalisations-explosent` (contredit, 6 sources) : DGEF, Essentiels n° 147 (30 juin 2026) ; Vie publique (27 janvier 2026 et circulaire du 2 mai 2025) ; Eurostat (mars 2026).
+- `drogue-frontieres-fermer` (contredit, 10 sources) : Conseil d'État (7 mars 2025) ; AFP via Outremers360 (18 mars 2026) ; rapport de la commission d'enquête du Sénat n° 588 (mai 2024) ; plan Douane 2030 (juillet 2026) ; EUDA (2026) ; OFDT (décembre 2025).
+- `brigitte-macron-rumeur-transgenre` (contredit, 8 sources) : Le Club des juristes (6 janvier 2026) ; AP via PBS (5 janvier 2026) ; AFP via La Libre (14 juillet 2025) ; Reuters (28 octobre 2026) ; Conspiracy Watch (juillet 2026).
+- `lfi-obstruction-amendements` (trompeur, 8 sources) : Public Sénat (3 février 2023) ; LCP (février 2023) ; bilan officiel de la XVIe législature (Assemblée nationale) ; Vie publique.
+- `deputes-payes-rien-faire` (trompeur, 6 sources) : Règlement de l'Assemblée nationale (avril 2025) ; bilan de la XVIe législature ; rapport François-Rozenberg (14 juin 2019) ; Vie publique (9 novembre 2026).
+
+**Points fragiles signalés dans les limites des fiches :**
+- **Pages non lisibles ou lues via la presse :** vérification franceinfo des propos de David Lisnard (refus de lecture : seules des citations rapportées par une autre source sont reprises) ; original de l'AFP Factuel sur les 500 000 entrées (lu dans une republication) ; décisions de justice sur la rumeur visant Brigitte Macron (dépêches AFP, AP, Reuters reprises par la presse) ; retrait de la mesure sur les jours fériés (source secondaire) ; taux de marge de 48,5 % de l'Insee lu dans un rapport parlementaire ; décret de 2016 lu dans une copie préfectorale ; maintien de la demi-part fiscale (site commercial, à confirmer).
+- **Données anciennes :** études sur les causes de la désindustrialisation (2011) et comparaison européenne (2015) ; délais des MDPH (2023) ; rapport sur le travail des députés (2019) ; évaluation des ordonnances (2021).
+- **Discordances :** premiers titres de séjour 2025 (chiffres provisoires différents en janvier et juin 2026) ; saisies de cocaïne 2025 (84,3 t tous services selon le ministre, 31 t pour la douane seule) ; peines de prison ferme dans le procès pour cyberharcèlement (« au moins une »).
+- **Correction en cours de recherche :** l'obstruction record de 2006 (privatisation de GDF) venait de la gauche, pas de la droite ; la fiche `lfi-obstruction-amendements` le dit et cite à côté les 20 326 amendements de LR (2022-2024).
+- **Honnêteté envers la gauche :** `carte-invalidite-disparition` vérifie une inquiétude relayée à gauche (la date du 31 décembre 2026 est réelle, les droits ne disparaissent pas) ; aucune citation n'est attribuée à un député faute de source lisible. `lfi-obstruction-amendements` reconnaît que LFI a pratiqué l'obstruction en 2023.
+
+**Reconnaissance des questions.** Après génération, 4 questions menaient déjà à leur fiche (jour férié, 500 000 entrées, drogue, députés). `public/js/cartographie.js` reçoit 8 concepts (`code_travail_epais`, `industrie_france`, `shein_temu`, `prix_alimentation`, `carte_invalidite`, `naturalisations`, `rumeur_brigitte`, `lfi_obstruction`), leurs domaines et un argument placé en tête pour chacun. Comparaison avant/après sur 1 092 phrases de contrôle (affirmations de la bibliothèque et questions numérotées de ce journal) : seules changent les affirmations de 8 nouvelles fiches, qui mènent désormais à leur fiche. Variantes courtes vérifiées (toutes mènent à la bonne fiche) : « Le Code du travail fait des milliers de pages, en Suisse il est dix fois plus court » ; « Supprimer un jour férié rapporterait des milliards » ; « La France n'a plus d'industrie » ; « Shein et Temu détruisent le commerce français » ; « Les prix de l'alimentation ont explosé à cause des marges de la grande distribution » ; « La carte d'invalidité va disparaître au 31 décembre 2026 » ; « Bardella a raison, 500 000 étrangers arrivent chaque année » ; « Les naturalisations explosent en France » ; « La drogue entre par les frontières, il faut les fermer » ; « Brigitte Macron est un homme » ; « LFI bloque l'Assemblée avec des milliers d'amendements » ; « Les députés sont payés à ne rien faire ».
+
+**Fiches existantes adaptées aux deux publics : aucune.** Toutes les fiches ont déjà le champ `publics`, sauf les fiches « Science du dialogue » (`sci-…`), volontairement laissées sans.
+
+**Questions écartées pour sources invérifiables : aucune.**
+
+**Jauge Tipeee : non mise à jour.** L'API publique `https://api.tipeee.com/v2.0/projects/martyducanda` n'a pas pu être lue (demande d'accès restée sans réponse dans cette session automatique, comme aux passages précédents). Aucun chiffre relevé ; `public/js/soutien.js` est inchangé (571 € / mois et 77 tipeurs, relevé du 19 novembre).
+
+**Vérifications.** `npm test` : 544 tests, 544 réussis. Tests de bout en bout : 46 tests, 45 réussis, 1 échec **sans lien avec ce passage** : le test « bibliothèque : filtre, recherche, fiche à actualiser… » attend exactement une fiche « à actualiser » ; or la fiche `ukraine-negocier-poutine` l'est devenue le 15 décembre 2026 (date `a_actualiser_le`, « suite des pourparlers d'Abou Dhabi »), en plus de `chomeurs-travailler`. Ni le test ni la date n'ont été modifiés : il faut réactualiser cette fiche avec des sources lues sur l'état des négociations (à faire lors d'un prochain passage ou à la demande du propriétaire). Le flux « Publier sur GitHub Pages » ne lance que `npm test` et n'est pas bloqué. Les appels au Worker (`gauchise-direct…workers.dev`) sont refusés par le réseau de la session, comme d'habitude.

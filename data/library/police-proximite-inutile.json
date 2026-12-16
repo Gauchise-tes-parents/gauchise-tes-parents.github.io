@@ -231,12 +231,6 @@
       }
     ]
   },
-  "concepts": [
-    "police_proximite",
-    "delinquance",
-    "gauche",
-    "demographie"
-  ],
   "repond_a": [
     {
       "id": "police_proximite_q0212",
@@ -257,5 +251,11 @@
     "gauchos",
     "melenchon",
     "lfi"
+  ],
+  "concepts": [
+    "police_proximite",
+    "delinquance",
+    "gauche",
+    "demographie"
   ]
 }

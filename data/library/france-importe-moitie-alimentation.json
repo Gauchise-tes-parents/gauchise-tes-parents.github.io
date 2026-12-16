@@ -224,11 +224,6 @@
       }
     ]
   },
-  "concepts": [
-    "import_alimentation",
-    "europe",
-    "ecologie"
-  ],
   "repond_a": [
     {
       "id": "import_alimentation_q0212",
@@ -241,5 +236,10 @@
     "bruxelles",
     "union europeenne",
     "nucleaire"
+  ],
+  "concepts": [
+    "import_alimentation",
+    "europe",
+    "ecologie"
   ]
 }

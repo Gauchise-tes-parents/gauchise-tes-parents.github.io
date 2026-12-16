@@ -216,12 +216,6 @@
       }
     ]
   },
-  "concepts": [
-    "data_centers",
-    "penurie",
-    "demographie",
-    "statistiques"
-  ],
   "repond_a": [
     {
       "id": "data_centers_q0212",
@@ -242,5 +236,11 @@
     "population",
     "de plus en plus d",
     "trop d"
+  ],
+  "concepts": [
+    "data_centers",
+    "penurie",
+    "demographie",
+    "statistiques"
   ]
 }

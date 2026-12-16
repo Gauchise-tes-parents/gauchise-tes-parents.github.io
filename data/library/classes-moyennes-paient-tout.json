@@ -205,13 +205,6 @@
       }
     ]
   },
-  "concepts": [
-    "classes_moyennes",
-    "prestations",
-    "fiscalite",
-    "services_publics",
-    "statistiques"
-  ],
   "repond_a": [
     {
       "id": "classes_moyennes_q0212",
@@ -232,5 +225,12 @@
     "aide medicale",
     "qui profitent",
     "droit a tout"
+  ],
+  "concepts": [
+    "classes_moyennes",
+    "prestations",
+    "fiscalite",
+    "services_publics",
+    "statistiques"
   ]
 }

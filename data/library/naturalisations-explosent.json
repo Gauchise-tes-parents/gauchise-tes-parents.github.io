@@ -1,0 +1,251 @@
+{
+  "id": "naturalisations-explosent",
+  "type": "idee_recue",
+  "affirmation": "Les naturalisations explosent : on distribue la nationalité française à tour de bras.",
+  "volet": "immigration",
+  "sous_theme": "Nationalité et accès aux droits",
+  "rubriques": [],
+  "mots_cles": [
+    "naturalisations explosent",
+    "nationalite a tour de bras",
+    "acquisitions de nationalite 2025",
+    "naturalisation par decret baisse",
+    "circulaire retailleau naturalisation",
+    "niveau b2 naturalisation",
+    "examen civique nationalite",
+    "naturalisations eurostat 2024",
+    "nombre de naturalises par an",
+    "nationalite francaise distribuee"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Faux. Selon le ministère de l'Intérieur, 98 139 personnes ont acquis la nationalité française en 2025, 5 % de moins qu'en 2024, et les naturalisations par décret ont baissé de 13,5 %, à 42 246 : moins de la moitié de 2010. Les conditions ont été durcies en 2025-2026 (niveau B2, examen civique, emploi stable). Et en Europe, la France pèse moins de 9 % des acquisitions de citoyenneté, loin derrière l'Allemagne, l'Espagne et l'Italie.",
+  "contexte": "L'idée d'une nationalité « distribuée » revient régulièrement dans le débat sur l'immigration. Elle ignore les chiffres publiés chaque année par le ministère de l'Intérieur, qui montrent une baisse en 2025 après le durcissement décidé par Bruno Retailleau.",
+  "explication": "On regarde les chiffres annuels du ministère de l'Intérieur sur quinze ans, en distinguant naturalisations par décret et déclarations, puis les règles en vigueur depuis 2025-2026 et la comparaison européenne d'Eurostat.",
+  "faits": [
+    {
+      "fait": "Selon le ministère de l'Intérieur, 98 139 personnes ont acquis la nationalité française en 2025, soit 5,3 % de moins qu'en 2024 (103 661).",
+      "periode": "2024-2025",
+      "perimetre": "France",
+      "explication": "Le nombre d'acquisitions baisse : il n'y a pas d'explosion.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "98 139"
+    },
+    {
+      "fait": "Selon la même source, les naturalisations par décret sont tombées à 42 246 en 2025 (-13,5 %), contre 94 573 en 2010 ; le total des acquisitions atteignait 143 261 en 2010 et 113 608 en 2015.",
+      "periode": "2010-2025",
+      "perimetre": "France",
+      "explication": "Les naturalisations décidées par l'État sont deux fois moins nombreuses qu'il y a quinze ans.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "-13,5 %"
+    },
+    {
+      "fait": "Selon le ministère de l'Intérieur, la baisse des naturalisations par décret en 2025 « s'explique notamment par la mise en œuvre de la circulaire du 2 mai 2025 ».",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "La baisse résulte d'un choix politique de durcissement, pas d'une diminution des candidats.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "La circulaire du 2 mai 2025 exige notamment un emploi stable (CDI de plus d'un an ou CDD sur au moins deux ans), des ressources hors prestations sociales, un examen civique, et incite les préfets à rejeter les dossiers en cas de renseignements défavorables sur le comportement.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "La naturalisation reste une décision de l'État, et les critères sont plus stricts qu'avant.",
+      "source": 2,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Depuis le 1er janvier 2026, en application de la loi du 26 janvier 2024, la naturalisation comme la déclaration par mariage exigent un niveau de français B2, contre B1 auparavant.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "L'exigence de langue a été relevée : devenir français demande davantage qu'avant.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "B2"
+    },
+    {
+      "fait": "Selon Eurostat, la France a enregistré 103 700 acquisitions de citoyenneté en 2024, soit 8,8 % du total de l'UE, loin derrière l'Allemagne (288 700), l'Espagne (252 500) et l'Italie (217 400) ; elle ne figure pas parmi les pays aux taux de naturalisation les plus élevés (Suède 7,5 pour 100 résidents étrangers, moyenne de l'UE 2,7).",
+      "periode": "2024",
+      "perimetre": "Union européenne",
+      "explication": "La France n'est pas un pays qui naturalise plus que ses voisins.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "8,8 % du total UE"
+    },
+    {
+      "fait": "Selon le ministère de l'Intérieur, seuls 4 % des étudiants étrangers arrivés en 2015 étaient devenus Français dix ans plus tard.",
+      "periode": "2015-2025",
+      "perimetre": "France",
+      "explication": "Même pour des personnes diplômées et installées depuis longtemps, l'accès à la nationalité reste rare.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "4 %"
+    },
+    {
+      "fait": "Fait défavorable : les acquisitions avaient augmenté en 2024 (103 661 contre 97 288 en 2023, +6 400 selon Eurostat), et les déclarations par mariage progressent encore en 2025 (17 579, +10,5 %).",
+      "periode": "2023-2025",
+      "perimetre": "France",
+      "explication": "Les chiffres varient d'une année à l'autre, et certaines voies augmentent ; mais aucune tendance ne ressemble à une explosion : 2025 reste en dessous de 2015 et très en dessous de 2010.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "+10,5 % mariage"
+    }
+  ],
+  "argumentaires": {
+    "court": "Faux. En 2025, 98 139 personnes sont devenues françaises, 5 % de moins qu'en 2024, et les naturalisations par décret ont baissé de 13,5 % : moins de la moitié de 2010. Depuis 2026, il faut un français de niveau B2 et réussir un examen civique.",
+    "moyen": "Les chiffres du ministère de l'Intérieur disent l'inverse d'une explosion. En 2025, 98 139 personnes ont acquis la nationalité française, contre 103 661 en 2024 et 143 261 en 2010. Les naturalisations par décret, celles que l'État décide, sont tombées à 42 246 (-13,5 %), contre 94 573 en 2010.\n\nCette baisse est voulue : selon le ministère, elle s'explique par la circulaire du 2 mai 2025, qui exige un emploi stable, des ressources hors aides sociales et un examen civique. Depuis le 1er janvier 2026, il faut aussi un niveau de français B2. En Europe, la France représente 8,8 % des acquisitions de citoyenneté en 2024, loin derrière l'Allemagne, l'Espagne et l'Italie.",
+    "detaille": "Chaque année, le ministère de l'Intérieur publie le nombre de personnes devenues françaises. En 2025, elles étaient 98 139, soit 5,3 % de moins qu'en 2024. La série longue est sans ambiguïté : 143 261 acquisitions en 2010, 113 608 en 2015, 98 139 en 2025. Les naturalisations par décret, qui relèvent d'une décision de l'État, sont passées de 94 573 en 2010 à 42 246 en 2025, après une baisse de 13,5 % sur la seule dernière année.\n\nCette baisse est le résultat d'un choix politique. La circulaire signée par Bruno Retailleau le 2 mai 2025 demande aux préfets d'exiger un emploi stable (un CDI de plus d'un an ou des CDD sur au moins deux ans), des ressources suffisantes qui ne proviennent pas des aides sociales, un comportement irréprochable, et les incite à rejeter ou ajourner les dossiers en cas de renseignements défavorables. Le ministère attribue explicitement à cette circulaire la baisse des naturalisations. Depuis le 1er janvier 2026, en application de la loi immigration de janvier 2024, il faut en outre un niveau de français B2, contre B1 auparavant, et réussir un examen civique.\n\nLa comparaison européenne ne montre pas non plus une France généreuse. Selon Eurostat, 1,18 million de personnes ont acquis la citoyenneté d'un pays de l'UE en 2024 : 288 700 en Allemagne, 252 500 en Espagne, 217 400 en Italie et 103 700 en France. Les taux de naturalisation les plus élevés se trouvent en Suède, en Italie, en Espagne et aux Pays-Bas.\n\nLes chiffres varient d'une année sur l'autre : ils avaient augmenté en 2024, et les déclarations par mariage progressent encore. Mais la tendance de long terme est à la baisse, et les conditions ont été nettement durcies.",
+    "empathie": "Devenir français, ce n'est pas rien, et il est normal de vouloir que cela ait du sens. Les chiffres montrent justement que l'État contrôle et sélectionne de plus en plus, au point de refuser des personnes installées et qui travaillent depuis longtemps."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Il y a quand même près de 100 000 nouveaux Français par an.",
+      "reponse": "Oui, et c'est moins qu'en 2010 (143 261) ou en 2015 (113 608). Plus de la moitié sont des jeunes nés en France ou des conjoints de Français, pas des inconnus."
+    },
+    {
+      "objection": "Avec la loi immigration, ça va encore augmenter.",
+      "reponse": "C'est l'inverse : la loi de 2024 a relevé le niveau de français exigé à B2 depuis janvier 2026, et la circulaire de 2025 a déjà fait baisser les naturalisations par décret de 13,5 %."
+    },
+    {
+      "objection": "Les autres pays d'Europe sont plus stricts.",
+      "reponse": "Selon Eurostat, l'Allemagne, l'Espagne et l'Italie accordent chacune deux à près de trois fois plus de citoyennetés que la France, et la Suède a le taux de naturalisation le plus élevé de l'UE."
+    }
+  ],
+  "questions": [
+    "Savais-tu que la France naturalise deux fois moins par décret qu'en 2010 ?",
+    "Un étranger qui vit en France depuis dix ans, travaille et parle français, à quelle condition devrait-il pouvoir devenir français ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Les chiffres 2025 du ministère sont provisoires ; la page de la DGEF présente une incohérence sur les déclarations anticipées (32 923 ou 33 923 selon le texte et le tableau).",
+    "Les totaux de 2010 à 2020 ont été additionnés par l'outil de lecture à partir du tableau de la DGEF ; la série de l'Insee (2008-2025) n'a pas pu être ouverte.",
+    "Eurostat (103 700 pour 2024) et la DGEF (103 661) ne comptent pas exactement de la même façon ; le taux de naturalisation de la France n'a pas pu être lu.",
+    "Le taux de refus des demandes de naturalisation n'a pas été vérifié dans une source ouverte."
+  ],
+  "sources": [
+    {
+      "titre": "L'accès à la nationalité française pour l'année 2025 : moins d'acquisitions de la nationalité française par décret (Essentiels de l'immigration n° 147)",
+      "organisme": "Ministère de l'Intérieur (DGEF)",
+      "date_publication": "30 juin 2026",
+      "url": "https://www.immigration.interieur.gouv.fr/chiffres-de-limmigration-en-france/lacces-a-nationalite-francaise-pour-lannee-2025-moins-dacquisitions-de-nationalite-francaise-par",
+      "passage": "En 2025, 98 139 acquisitions de la nationalité française (-5,3 % par rapport à 103 661 en 2024). Par décret : 42 246 (-13,5 %), dont 9 196 enfants mineurs par effet collectif. Par déclaration : 53 912 (+2,3 %), dont mariage 17 579 (+10,5 %) et déclarations anticipées de jeunes nés en France environ 33 000. Sans formalité : 1 981. La baisse des décrets « s'explique notamment par la mise en œuvre de la circulaire du 2 mai 2025 ». Série longue (totaux) : 143 261 en 2010, 113 608 en 2015, 84 864 en 2020, 128 560 en 2021, 97 288 en 2023 ; décrets : 94 573 en 2010, 75 249 en 2021, 48 829 en 2024. Principales nationalités en 2025 : Marocains, Algériens, Tunisiens.",
+      "pertinence": "Publication statistique officielle (lue à travers un outil de lecture qui résume ; les totaux de 2010 à 2020 ont été additionnés par l'outil à partir du tableau).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Immigration : les chiffres 2025",
+      "organisme": "Vie publique (DILA)",
+      "date_publication": "27 janvier 2026",
+      "url": "https://www.vie-publique.fr/en-bref/301795-immigration-les-chiffres-2025",
+      "passage": "Selon les chiffres provisoires du ministère de l'Intérieur, 62 235 personnes ont acquis la nationalité française en 2025 par les voies relevant de ce ministère (décret et déclarations par mariage, ascendants et fratrie), soit -6,8 % ; la baisse est liée en partie à la circulaire du 2 mai 2025 sur les critères de naturalisation. 384 000 premiers titres de séjour ont été délivrés en 2025.",
+      "pertinence": "Synthèse officielle de la DILA (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Circulaire Retailleau sur la naturalisation des étrangers",
+      "organisme": "Vie publique (DILA)",
+      "date_publication": "12 mai 2025",
+      "url": "https://www.vie-publique.fr/en-bref/298439-circulaire-retailleau-sur-la-naturalisation-des-etrangers",
+      "passage": "La circulaire du 2 mai 2025 durcit les critères de naturalisation : niveau de français porté de B1 à B2 au plus tard le 1er janvier 2026 (loi du 26 janvier 2024), la langue étant « le premier vecteur d'assimilation » ; examen civique ; insertion professionnelle attendue (CDI de plus d'un an ou CDD sur au moins deux ans) ; « ressources stables et suffisantes » appréciées au regard du SMIC, hors prestations sociales ; contrôle du comportement, irrecevabilité étendue à l'aide au séjour irrégulier ; les préfets sont incités à rejeter ou ajourner en cas de « renseignements défavorables ».",
+      "pertinence": "Synthèse officielle de la DILA (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Nationalité française : comment justifier de votre niveau de français ?",
+      "organisme": "Service-public.fr (DILA)",
+      "date_publication": "1er janvier 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11926?lang=en",
+      "passage": "Pour la naturalisation par décret comme pour la déclaration de nationalité par mariage, le candidat doit justifier d'un niveau de français oral et écrit au moins égal au niveau B2 du cadre européen. Textes de référence : Code civil (articles 21-1 à 21-6 et 21-14-1 à 21-25-1), décret n° 93-1362 modifié par le décret du 15 juillet 2025, arrêtés des 22 et 30 décembre 2025 (niveau de langue, tests, examen civique).",
+      "pertinence": "Fiche pratique officielle (version anglaise lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Acquisition of citizenship statistics (Statistics Explained)",
+      "organisme": "Eurostat",
+      "date_publication": "mars 2026 (données extraites le 17 mars 2026)",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Acquisition_of_citizenship_statistics",
+      "passage": "En 2024, 1 177 232 personnes ont acquis la citoyenneté d'un pays de l'UE (+11,6 %). Allemagne 288 700 (24,5 %), Espagne 252 500 (21,4 %), Italie 217 400 (18,5 %), France 103 700 (8,8 %), en hausse de 6 400 sur un an. Taux de naturalisation de l'UE : 2,7 pour 100 résidents étrangers ; les plus élevés : Suède (7,5), Italie (4,1), Espagne et Pays-Bas (3,9) ; les plus bas : Lituanie (0,1), Bulgarie et Estonie (0,3). Le taux de la France n'apparaît pas dans le texte.",
+      "pertinence": "Statistique officielle européenne (en anglais, lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Profils et parcours des étudiants primo-arrivants : les générations plus récentes restent plus longtemps en France (Infos-migrations n° 128)",
+      "organisme": "Ministère de l'Intérieur (DGEF)",
+      "date_publication": "28 mai 2026",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/profils-et-parcours-des-etudiants-primo-arrivants-generations-plus-recentes-restent-plus-longtemps.html",
+      "passage": "« Deux étudiants étrangers sur trois sont toujours titulaires d'un titre de séjour valide un an après » (68 % pour la génération 2024) ; « cinq ans après l'obtention de leur premier titre, 60 % des étudiants disposent encore d'un titre de séjour valide » (génération 2020, la plus élevée) ; 4 % des étudiants de la génération 2015 sont devenus Français dans les dix ans suivant leur premier titre.",
+      "pertinence": "Étude statistique officielle (lue à travers un outil de lecture qui résume ; figures et tableur non consultés).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-16",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Publication des chiffres 2026 de l'accès à la nationalité (DGEF) et des données Eurostat 2025.",
+  "objections_legitimes": [
+    "Les acquisitions de nationalité ont augmenté certaines années, par exemple en 2021 et en 2024.",
+    "Les déclarations par mariage progressent en 2025.",
+    "Le niveau d'exigence pour devenir français relève d'un débat politique légitime."
+  ],
+  "publics": {
+    "convaincus": "Regarde les chiffres du ministère de l'Intérieur lui-même : 98 139 nouveaux Français en 2025, contre 143 261 en 2010, et des naturalisations par décret en baisse de 13,5 % en un an. Retailleau a durci les règles, et depuis 2026 il faut un français de niveau B2. On peut trouver ça encore trop, mais parler d'explosion, c'est dire le contraire de ce que publie le gouvernement.",
+    "indecis": "C'est une question qui compte, et les chiffres sont publics. Ils montrent une baisse : moins de 100 000 acquisitions en 2025, deux fois moins de naturalisations par décret qu'en 2010, avec des conditions de langue, d'emploi et de ressources plus strictes. En Europe, l'Allemagne, l'Espagne et l'Italie naturalisent bien davantage."
+  },
+  "lecture": {
+    "valeurs": [
+      "universalite",
+      "egalite",
+      "democratie",
+      "antiracisme"
+    ],
+    "mecanismes": "L’idée d’une nationalité distribuée sans compter inverse la réalité : les naturalisations reculent, et la baisse résulte d’un durcissement politique assumé des critères de langue, d’emploi et de ressources.",
+    "consequences": "Des personnes installées depuis longtemps, qui travaillent et parlent français, restent étrangères dans le pays où elles vivent, privées du droit de vote et de l’égalité pleine.",
+    "democratie": "Une république qui laisse durablement à l’écart une partie de ses habitants affaiblit sa propre démocratie : l’accès à la nationalité est une condition de l’égalité politique.",
+    "propositions": [
+      "Revenir sur les critères de ressources et de contrat de travail qui écartent les travailleurs précaires de la naturalisation.",
+      "Garantir des délais d’instruction courts et des motifs de refus transparents et contestables.",
+      "Accorder le droit de vote aux élections locales aux étrangers résidant durablement en France."
+    ],
+    "defavorables": [
+      {
+        "fait": "Le nombre de personnes devenant françaises a augmenté certaines années récentes, et les déclarations par mariage progressent.",
+        "integration": "Les chiffres varient d’une année sur l’autre ; la tendance longue reste à la baisse, et un pays d’immigration ancienne a intérêt à faire des citoyens de celles et ceux qui y vivent."
+      }
+    ]
+  },
+  "concepts": [
+    "naturalisations",
+    "prestations",
+    "nationalite"
+  ],
+  "repond_a": [
+    {
+      "id": "naturalisations_q1612",
+      "label": "Nombre de naturalisations"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "droits sociaux",
+    "rsa",
+    "caf",
+    "apl",
+    "minima sociaux",
+    "assistanat",
+    "vivent des",
+    "vivre des",
+    "ame",
+    "aide medicale",
+    "qui profitent",
+    "droit a tout"
+  ]
+}

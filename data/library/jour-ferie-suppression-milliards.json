@@ -1,0 +1,270 @@
+{
+  "id": "jour-ferie-suppression-milliards",
+  "type": "idee_recue",
+  "affirmation": "Supprimer un jour férié rapporterait des milliards et redresserait les comptes publics.",
+  "volet": "economie",
+  "sous_theme": "Déficit public",
+  "rubriques": [],
+  "mots_cles": [
+    "supprimer jour ferie",
+    "suppression deux jours feries",
+    "jours feries bayrou",
+    "lundi de paques 8 mai",
+    "4,2 milliards jours feries",
+    "journee de solidarite rendement",
+    "contribution solidarite autonomie",
+    "travailler plus sans gagner plus",
+    "nombre de jours feries europe",
+    "deficit public 2025"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "estimation",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. Supprimer des jours fériés peut rapporter quelques milliards : le gouvernement Bayrou en attendait 4,2 milliards pour deux jours, et la journée de solidarité rapporte 3,36 milliards en 2026. Mais c'est moins de 3 % du déficit public de 2025 (152,5 milliards), et ce rendement repose surtout sur une contribution des employeurs financée par du travail non payé des salariés. L'effet sur la production est incertain, la France n'a pas plus de jours fériés que ses voisins, et la mesure a été abandonnée en septembre 2025.",
+  "contexte": "En juillet 2025, François Bayrou a proposé de supprimer le lundi de Pâques et le 8 mai pour redresser les finances publiques. Rejetée par une large majorité de Français, la mesure a été retirée par son successeur Sébastien Lecornu, mais l'idée de « travailler plus » pour combler le déficit revient régulièrement.",
+  "explication": "On rapproche le rendement annoncé du montant du déficit mesuré par l'Insee, on regarde le mécanisme prévu (sur le modèle de la journée de solidarité, dont la CNSA publie le rendement) et ce que disent les économistes de l'effet réel d'un jour travaillé en plus.",
+  "faits": [
+    {
+      "fait": "Le 15 juillet 2025, François Bayrou a proposé de supprimer deux jours fériés, le lundi de Pâques et le 8 mai, dans un plan de 43,8 milliards d'euros d'économies visant un déficit de 4,6 % du PIB en 2026.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "La mesure n'était qu'une petite partie d'un plan d'économies bien plus large.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "43,8 milliards"
+    },
+    {
+      "fait": "Selon la lettre du gouvernement aux partenaires sociaux, les salariés ne seraient pas payés davantage pour ces jours travaillés, et les employeurs privés verseraient une contribution au budget de l'État sur le modèle de la journée de solidarité ; 4,2 milliards d'euros étaient visés dès 2026.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Le rendement reposait sur du travail gratuit des salariés, transformé en taxe versée par les employeurs : c'est un prélèvement sur le travail, pas un « miracle » de croissance.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "4,2 milliards"
+    },
+    {
+      "fait": "Les 4,2 milliards attendus représentent moins de 3 % du déficit public de 2025, qui s'élevait à 152,5 milliards d'euros (5,1 % du PIB) selon l'Insee.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Même en atteignant son objectif, la mesure n'aurait couvert qu'une petite fraction du déficit : elle ne pouvait pas « redresser les comptes ».",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "152,5 milliards"
+    },
+    {
+      "fait": "Fait défavorable : la journée de solidarité, travaillée sans salaire depuis la canicule de 2003, rapporte réellement des recettes : 3,36 milliards d'euros attendus en 2026 pour l'accompagnement des personnes âgées et handicapées, selon la CNSA.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Le mécanisme rapporte bien quelques milliards par an ; la question est de savoir qui paie : ici, les salariés par une journée non rémunérée.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "3,36 milliards"
+    },
+    {
+      "fait": "Le gouvernement attendait les 4,2 milliards d'un surcroît d'activité et des recettes fiscales induites ; la ministre Amélie de Montchalin a reconnu que l'estimation n'était pas « fondée sur une captation à 100 % » de la richesse créée.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Le chiffre était une hypothèse de travail, pas un résultat mesuré.",
+      "source": 2,
+      "fiabilite": "estimation"
+    },
+    {
+      "fait": "Selon l'économiste Clara Léonard, citée par Alternatives économiques, l'Insee estime l'effet d'un jour ouvré supplémentaire à « seulement 0,06 point de PIB » ; Xavier Timbeau (OFCE) rappelle que près d'un tiers des salariés travaillent déjà les jours fériés.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Si les clients ne sont pas là, travailler un jour de plus ne produit pas forcément plus : c'est la demande qui limite la production dans beaucoup de secteurs.",
+      "source": 5,
+      "fiabilite": "estimation",
+      "chiffre": "0,06 point de PIB"
+    },
+    {
+      "fait": "Selon les données du réseau européen EURES, la France compte 11 jours fériés, dans la moyenne européenne ; Chypre en compte 15, l'Allemagne (au niveau national), le Danemark et les Pays-Bas 9.",
+      "periode": "2025",
+      "perimetre": "Europe",
+      "explication": "La France n'est pas une exception : en supprimer deux la placerait parmi les pays qui en ont le moins.",
+      "source": 6,
+      "fiabilite": "etabli",
+      "chiffre": "11 jours fériés"
+    },
+    {
+      "fait": "Selon Previssima, le 13 septembre 2025, Sébastien Lecornu a annoncé : « J'ai décidé de retirer la suppression de deux jours fériés » ; la mesure n'a pas été reprise dans le budget 2026.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Face à l'opposition massive des salariés, des syndicats et d'une majorité de parlementaires, le gouvernement a renoncé.",
+      "source": 7,
+      "fiabilite": "etabli"
+    }
+  ],
+  "argumentaires": {
+    "court": "Quelques milliards, oui ; redresser les comptes, non. Le gouvernement Bayrou attendait 4,2 milliards de la suppression de deux jours fériés, soit moins de 3 % du déficit de 2025 (152,5 milliards). Et ce rendement reposait sur du travail non payé des salariés, transformé en taxe sur les employeurs.",
+    "moyen": "En juillet 2025, François Bayrou a proposé de supprimer le lundi de Pâques et le 8 mai. Le gouvernement en attendait 4,2 milliards d'euros : les salariés auraient travaillé sans être payés davantage, et les employeurs auraient versé une contribution à l'État, comme pour la journée de solidarité, qui rapporte 3,36 milliards en 2026. Ces sommes ne sont pas négligeables, mais le déficit public atteignait 152,5 milliards en 2025 : deux jours fériés en couvraient moins de 3 %.\n\nL'effet sur la production est en outre incertain : selon une économiste citant l'Insee, un jour ouvré supplémentaire ne pèse que 0,06 point de PIB, et un tiers des salariés travaillent déjà les jours fériés. Avec 11 jours fériés, la France est dans la moyenne européenne. La mesure a été retirée par Sébastien Lecornu en septembre 2025.",
+    "detaille": "L'idée a été mise sur la table le 15 juillet 2025 : dans un plan de 43,8 milliards d'euros d'économies, François Bayrou proposait de supprimer deux jours fériés, le lundi de Pâques et le 8 mai. Sa lettre aux partenaires sociaux, révélée en août, précisait le mécanisme : les salariés du privé et du public travailleraient ces jours-là sans être payés davantage, et les employeurs privés verseraient une contribution au budget de l'État, sur le modèle de la journée de solidarité. Objectif : 4,2 milliards d'euros dès 2026.\n\nCes milliards existent sur le papier, mais il faut les remettre à leur échelle. Selon l'Insee, le déficit public s'élevait à 152,5 milliards d'euros en 2025 : la mesure en aurait couvert moins de 3 %. Et le chiffre lui-même était une hypothèse : la ministre Amélie de Montchalin reconnaissait qu'il n'était pas « fondé sur une captation à 100 % » de la richesse supplémentaire. Plusieurs économistes doutent de cette richesse : selon Clara Léonard, l'Insee estime qu'un jour ouvré de plus ne pèse que 0,06 point de PIB, car c'est souvent la demande, et non le temps de travail, qui limite la production ; Xavier Timbeau (OFCE) rappelle que près d'un tiers des salariés travaillent déjà les jours fériés.\n\nLa journée de solidarité montre ce que rapporte vraiment ce type de mesure : 3,36 milliards d'euros attendus en 2026 pour l'autonomie des personnes âgées et handicapées, selon la CNSA. C'est utile, mais c'est un prélèvement financé par une journée de travail gratuite, qui pèse sur les seuls salariés et non sur les revenus du capital. Mathieu Plane (OFCE) parlait d'une « mini-réforme des retraites ».\n\nEnfin, la France n'est pas une exception : avec 11 jours fériés, elle se situe dans la moyenne européenne selon les données du réseau EURES, loin de Chypre (15). Rejetée par 77 % des Français selon un sondage Ifop, la mesure a été retirée par Sébastien Lecornu le 13 septembre 2025. Redresser les comptes publics demande des choix d'une autre ampleur, notamment sur les recettes, plutôt que de faire travailler gratuitement les salariés.",
+    "empathie": "La dette et le déficit inquiètent beaucoup de gens, et l'idée que chacun fasse un petit effort peut sembler juste et simple. On peut aussi avoir l'impression que la France travaille moins que ses voisins."
+  },
+  "contre_arguments": [
+    {
+      "objection": "4 milliards, c'est toujours ça de pris.",
+      "reponse": "C'est moins de 3 % du déficit, financé par du travail gratuit des salariés. D'autres mesures sur les hauts revenus ou les niches fiscales peuvent rapporter autant sans faire payer ceux qui travaillent."
+    },
+    {
+      "objection": "Les Français ont trop de jours fériés.",
+      "reponse": "Avec 11 jours fériés, la France est dans la moyenne européenne ; Chypre en a 15. En supprimer deux la placerait parmi les pays qui en ont le moins."
+    },
+    {
+      "objection": "Un jour travaillé de plus, c'est forcément plus de richesse.",
+      "reponse": "Pas si les clients ne suivent pas : selon une estimation citée de l'Insee, un jour ouvré supplémentaire pèse environ 0,06 point de PIB, et un tiers des salariés travaillent déjà les jours fériés."
+    }
+  ],
+  "questions": [
+    "Si tu travaillais un jour de plus sans être payé, trouverais-tu normal que l'argent aille à l'État par une taxe sur ton employeur ?",
+    "Pourquoi demander l'effort aux salariés plutôt qu'aux plus hauts revenus ou aux grandes entreprises ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Le chiffre de 0,06 point de PIB par jour ouvré est une estimation attribuée à l'Insee par une économiste citée dans la presse ; il n'a pas été vérifié directement dans une publication de l'Insee, dont les notes sur les effets calendaires ne donnent pas un effet « par jour » simple.",
+    "L'article d'Alternatives économiques a été lu dans une copie PDF hébergée par un syndicat.",
+    "Les 4,2 milliards sont un objectif gouvernemental, jamais mis en œuvre ni évalué.",
+    "Le nombre de jours fériés en Allemagne varie selon les Länder : le chiffre de 9 correspond aux jours fériés nationaux."
+  ],
+  "sources": [
+    {
+      "titre": "Dette et hausse de la production : les annonces de François Bayrou",
+      "organisme": "Gouvernement (info.gouv.fr)",
+      "date_publication": "15 juillet 2025 (modifiée le 17 juillet 2025)",
+      "url": "https://www.info.gouv.fr/actualite/dette-et-hausse-de-la-production-les-annonces-de-francois-bayrou",
+      "passage": "Plan « En avant la production ! » : proposition de supprimer deux jours fériés, « le lundi de Pâques et le 8 mai ». Effort total de « 43,8 milliards d'euros d'économies » ; objectif de ramener le déficit public à 4,6 % du PIB en 2026, puis 4,1 % en 2027, 3,4 % en 2028 et 2,8 % en 2029. La page ne chiffre pas le rendement de la mesure sur les jours fériés.",
+      "pertinence": "Page officielle du gouvernement (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Suppression de deux jours fériés : le gouvernement vise 4,2 milliards d'euros d'économies dès 2026",
+      "organisme": "Ouest-France (d'après un document révélé par Les Echos et consulté par l'AFP)",
+      "date_publication": "10 août 2025",
+      "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/suppression-de-deux-jours-feries-le-gouvernement-vise-4-2-milliards-deuros-deconomies-des-2026-0fdb2814-75c1-11f0-9d15-80a5c5d7922a",
+      "passage": "Lettre d'orientation du gouvernement aux partenaires sociaux : le lundi de Pâques et le 8 mai perdraient leur caractère férié pour les salariés du privé et du public ; les salariés ne seraient pas payés davantage ; les employeurs privés verseraient une contribution au budget de l'État, sur le modèle de la journée de solidarité ; 4,2 milliards d'euros visés dès 2026. Pétition syndicale de plus de 300 000 signatures ; 77 % des Français défavorables selon un sondage Ifop.",
+      "pertinence": "Presse régionale reprenant l'AFP (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "François Bayrou prêt à renoncer à la suppression de deux jours fériés sous condition de propositions alternatives",
+      "organisme": "Public Sénat",
+      "date_publication": "3 septembre 2025",
+      "url": "https://www.publicsenat.fr/actualites/politique/francois-bayrou-pret-a-renoncer-a-la-suppression-de-deux-jours-feries-sous-condition-de-propositions-alternatives",
+      "passage": "Le gouvernement attendait 4,2 milliards d'euros de la mesure grâce au surcroît d'activité et aux recettes fiscales induites ; Amélie de Montchalin a précisé que l'estimation n'était pas « fondée sur une captation à 100 % » de la richesse créée. Gabriel Attal s'y est opposé (« tout travail mérite salaire ») ; la gauche l'a jugée « inacceptable », Jordan Bardella une « provocation ».",
+      "pertinence": "Média parlementaire (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Journée de solidarité 2026 (communiqué de presse)",
+      "organisme": "Caisse nationale de solidarité pour l'autonomie (CNSA)",
+      "date_publication": "18 mai 2026",
+      "url": "https://www.cnsa.fr/sites/default/files/2026-05/CP_Journee-de-solidarite-2026.pdf",
+      "passage": "La journée de solidarité doit rapporter 3,36 milliards d'euros en 2026, au sein d'un effort national pour l'autonomie de 43,37 milliards ; ces fonds financent l'accompagnement des personnes âgées et des personnes handicapées.",
+      "pertinence": "Communiqué d'un établissement public (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "152,5 milliards d'euros de déficit public en 2025",
+      "organisme": "Vie publique (d'après l'Insee)",
+      "date_publication": "1er avril 2026",
+      "url": "https://www.vie-publique.fr/en-bref/302659-1525-milliards-deuros-de-deficit-public-en-2025",
+      "passage": "« Le déficit public pour 2025 s'établit à 152,5 milliards d'euros », soit 5,1 % du PIB, contre 5,8 % en 2024 ; dette publique de 115,6 % du PIB fin 2025 (3 460,5 milliards d'euros).",
+      "pertinence": "Site public d'information reprenant l'Insee (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Travailler plus sans gagner plus : pourquoi supprimer des jours fériés est une mauvaise idée",
+      "organisme": "Alternatives économiques (Audrey Fisné-Koch)",
+      "date_publication": "18 juillet 2025",
+      "url": "https://medias-wordpress-offload.storage.googleapis.com/cgtchampagnereims.fr/2025/07/18194802/Alternatives-economiques-Travailler-plus-sans-gagner-plus-pourquoi-supprimer-des-jours-feries-est-une-mauvaise-idee.pdf",
+      "passage": "Matignon attend 4,2 milliards d'euros ; la journée de solidarité fait travailler un jour non payé et les employeurs versent une contribution de 0,3 %. L'économiste Clara Léonard (Institut Avant-garde) rappelle que l'Insee estime l'effet d'un jour ouvré supplémentaire à « seulement 0,06 point de PIB » et que c'est la demande qui contraint la production. Xavier Timbeau (OFCE) note que près d'un tiers des salariés travaillent déjà les jours fériés ; Mathieu Plane (OFCE) parle d'une « mini-réforme des retraites ».",
+      "pertinence": "Magazine économique (copie PDF de l'article hébergée par un syndicat, lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Vérification des faits : quel pays européen compte le plus de jours fériés ?",
+      "organisme": "Euronews (EuroVerify), d'après le réseau européen EURES",
+      "date_publication": "21 juillet 2025",
+      "url": "https://fr.euronews.com/2025/07/21/verification-des-faits-quel-pays-europeen-compte-le-plus-de-jours-feries",
+      "passage": "La France compte 11 jours fériés, « dans la moyenne des pays européens », comme la Grèce, la Hongrie, le Luxembourg, la Slovénie et la Suède ; Chypre en compte 15 ; l'Allemagne (au niveau national), le Danemark et les Pays-Bas 9 ; l'Angleterre et le pays de Galles 8. En supprimer deux placerait la France parmi les pays qui en ont le moins.",
+      "pertinence": "Rubrique de vérification d'un média européen (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Renoncement à la suppression des deux jours fériés, fin des avantages à vie des ministres : les premières grandes annonces de Sébastien Lecornu",
+      "organisme": "Previssima",
+      "date_publication": "septembre 2025",
+      "url": "https://www.previssima.fr/actualite/renoncement-a-la-suppression-des-deux-jours-feries-fin-des-avantages-a-vie-des-ministres-les-premieres-grandes-annonces-de-sebas.html",
+      "passage": "Dans un entretien à La Provence publié le samedi 13 septembre 2025, Sébastien Lecornu déclare : « J'ai décidé de retirer la suppression de deux jours fériés » ; la mesure n'est pas reprise dans le projet de budget 2026.",
+      "pertinence": "Site d'information sur la protection sociale (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-16",
+  "a_actualiser_le": "2027-04-30",
+  "raison_actualisation": "Débats budgétaires de 2027 et nouvelles données de l'Insee sur le déficit public.",
+  "objections_legitimes": [
+    "Le déficit public français est élevé et pose une vraie question de financement.",
+    "La journée de solidarité rapporte effectivement plus de trois milliards d'euros par an.",
+    "Le volume de travail dans l'économie a un effet réel sur la production et les recettes, même s'il est difficile à chiffrer."
+  ],
+  "publics": {
+    "convaincus": "Deux jours fériés en moins, c'était 4,2 milliards espérés : moins de 3 % du déficit de 2025. Et l'argent ne venait pas d'un miracle de croissance, mais de deux journées de travail gratuit des salariés, transformées en taxe. Même le RN avait parlé de « provocation » : on peut vouloir des comptes en ordre sans faire payer d'abord ceux qui travaillent.",
+    "indecis": "C'est vrai que le déficit est préoccupant et que la journée de solidarité rapporte de l'argent. Mais deux jours fériés en moins n'auraient couvert qu'une toute petite part du déficit, en faisant travailler gratuitement les salariés, alors que la France n'a pas plus de jours fériés que ses voisins. C'est pour cela que la mesure a été abandonnée."
+  },
+  "lecture": {
+    "valeurs": [
+      "travailleurs",
+      "repartition",
+      "dignite",
+      "egalite"
+    ],
+    "mecanismes": "La mesure présente comme un effort collectif ce qui est en réalité du travail gratuit imposé aux salariés, transformé en taxe versée par les employeurs, tout en surestimant son poids face à l’ampleur du déficit.",
+    "consequences": "Le coût du redressement des comptes pèse sur ceux qui vivent de leur travail, tandis que les revenus du capital et les plus hauts patrimoines sont épargnés.",
+    "democratie": "Les jours fériés sont des conquêtes et des moments de mémoire collective ; les supprimer sans débat ni contrepartie a suscité un rejet massif qui a contraint le gouvernement à reculer.",
+    "propositions": [
+      "Chercher les recettes du côté des niches fiscales inefficaces, des très hauts revenus et des grands patrimoines plutôt que du travail gratuit.",
+      "Financer l’autonomie des personnes âgées et handicapées par une contribution juste de tous les revenus, y compris ceux du capital.",
+      "Mettre le temps de travail en débat par la négociation collective, avec une juste rémunération de chaque heure travaillée."
+    ],
+    "defavorables": [
+      {
+        "fait": "La journée de solidarité rapporte réellement plusieurs milliards par an, et le déficit public est élevé.",
+        "integration": "Le besoin de financement est réel ; la question est de savoir qui paie, et faire travailler gratuitement les salariés est le choix le plus injuste."
+      }
+    ]
+  },
+  "concepts": [
+    "emploi",
+    "travail_effort",
+    "solidarite",
+    "europe",
+    "cout",
+    "dette",
+    "temps_travail"
+  ],
+  "repond_a": [],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "travail",
+    "travailler",
+    "taf",
+    "bosser",
+    "marche du travail",
+    "pole emploi",
+    "france travail",
+    "on travaille toute",
+    "aider tout le monde",
+    "aider tous les",
+    "toute la misere du monde",
+    "pas les moyens d aider"
+  ]
+}

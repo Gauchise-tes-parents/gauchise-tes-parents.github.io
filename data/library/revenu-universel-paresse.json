@@ -222,13 +222,6 @@
       }
     ]
   },
-  "concepts": [
-    "revenu_universel",
-    "emploi",
-    "prestations",
-    "travail_effort",
-    "statistiques"
-  ],
   "repond_a": [
     {
       "id": "revenu_universel_q0212",
@@ -249,5 +242,12 @@
     "rsa",
     "caf",
     "apl"
+  ],
+  "concepts": [
+    "revenu_universel",
+    "emploi",
+    "prestations",
+    "travail_effort",
+    "statistiques"
   ]
 }

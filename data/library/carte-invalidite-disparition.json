@@ -1,0 +1,245 @@
+{
+  "id": "carte-invalidite-disparition",
+  "type": "idee_recue",
+  "affirmation": "La carte d'invalidité va disparaître au 31 décembre 2026 et les personnes handicapées vont perdre leurs droits.",
+  "volet": "droits",
+  "sous_theme": "Handicap et accessibilité",
+  "rubriques": [],
+  "mots_cles": [
+    "carte d invalidite 31 decembre 2026",
+    "fin carte d invalidite",
+    "carte mobilite inclusion",
+    "cmi invalidite",
+    "carte d invalidite a vie",
+    "mdph delai cmi",
+    "demi part fiscale carte invalidite",
+    "carte de stationnement handicape",
+    "carte de priorite",
+    "perte des droits handicap"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. Il est exact que les anciennes cartes d'invalidité, de priorité et de stationnement, même délivrées « à vie », ne seront plus valables après le 31 décembre 2026. Mais elles sont remplacées depuis 2017 par la carte mobilité inclusion (CMI), qui donne les mêmes avantages, et pour les titulaires d'une carte définitive le remplacement est « de droit ». Les droits ne disparaissent pas ; le vrai risque est une interruption pour ceux qui n'ont pas encore fait la demande, car les MDPH mettent en moyenne plusieurs mois à traiter les dossiers.",
+  "contexte": "À l'approche de l'échéance, de nombreux articles et messages alarmistes annoncent la « fin » de la carte d'invalidité, et des élus interpellent le gouvernement sur les retards de renouvellement. Beaucoup de titulaires de cartes « à vie » découvrent qu'ils doivent faire une démarche.",
+  "explication": "On vérifie le texte qui fixe l'échéance (décret de 2016), ce que disent les sites officiels sur la CMI et ses avantages, et les délais de traitement des MDPH publiés par la CNSA.",
+  "faits": [
+    {
+      "fait": "Le décret du 23 décembre 2016, pris en application de la loi pour une République numérique, prévoit que les titulaires à titre définitif des anciennes cartes d'invalidité, de priorité ou de stationnement doivent demander la carte mobilité inclusion au plus tard le 31 décembre 2026, et précise : « Cette substitution est de droit. »",
+      "periode": "2016-2026",
+      "perimetre": "France",
+      "explication": "L'échéance est connue depuis dix ans et le remplacement est garanti par le texte : il ne s'agit pas d'une suppression de droits.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "31 décembre 2026"
+    },
+    {
+      "fait": "Selon service-public.fr, la carte mobilité inclusion remplace l'ancienne carte d'invalidité depuis le 1er janvier 2017 ; l'ancienne carte ne pourra plus être utilisée après le 31 décembre 2026.",
+      "periode": "2017-2026",
+      "perimetre": "France",
+      "explication": "La première partie de l'affirmation est exacte : l'ancien document cesse bien d'être valable, y compris pour les cartes dites « à vie ».",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "La CMI mention « invalidité » est accordée, sans limite d'âge, en cas de taux d'incapacité d'au moins 80 % ou de majoration pour tierce personne d'une pension d'invalidité de 3e catégorie ; elle ouvre la priorité dans les transports et les files d'attente, des réductions tarifaires et une demi-part supplémentaire d'impôt sur le revenu.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Les conditions et les avantages sont ceux de l'ancienne carte : changer de document ne retire pas de droits à ceux qui remplissent les conditions.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "80 %"
+    },
+    {
+      "fait": "La CMI peut être attribuée de un à vingt ans, ou sans limite de durée si la situation ne doit pas évoluer ; elle est délivrée à titre définitif aux bénéficiaires de l'APA classés en GIR 1 ou 2.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Les personnes dont le handicap est stable n'auront pas à renouveler sans cesse leur carte.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "1 à 20 ans"
+    },
+    {
+      "fait": "Selon un article de Selectra s'appuyant sur le code général des impôts, la demi-part fiscale liée à la carte ne disparaît pas après le 31 décembre 2026 si la nouvelle carte est demandée au plus tard en 2027 et que les conditions restent remplies.",
+      "periode": "2026-2027",
+      "perimetre": "France",
+      "explication": "L'avantage fiscal, souvent cité comme le droit le plus menacé, peut être conservé par une demande tardive.",
+      "source": 5,
+      "fiabilite": "interpretation"
+    },
+    {
+      "fait": "Fait défavorable : selon la CNSA, les MDPH ont reçu 4,99 millions de demandes en 2023 et le délai moyen de traitement était de 4,7 mois ; l'association Valentin Haüy, citée par Handicap.fr, estime que les démarches pour la CMI peuvent prendre de 4 à 6 mois.",
+      "periode": "2023-2026",
+      "perimetre": "France",
+      "explication": "Ceux qui n'ont pas encore fait la demande risquent de se retrouver plusieurs mois sans carte valable : le risque de rupture est réel, même si les droits eux-mêmes ne sont pas supprimés.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "4,7 mois"
+    },
+    {
+      "fait": "Fait défavorable : selon Handicap.fr, utiliser une ancienne carte après le 31 décembre 2026 expose à une amende pouvant atteindre 135 € pour le stationnement et à la perte des avantages associés tant que la CMI n'est pas obtenue ; des députés ont interpellé le gouvernement sur le manque de communication, notamment pour les militaires invalides (question écrite n° 15899).",
+      "periode": "2026-2027",
+      "perimetre": "France",
+      "explication": "L'inquiétude est légitime pour les personnes mal informées : c'est l'information et la capacité des MDPH qui sont en cause, pas l'existence des droits.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "135 €"
+    }
+  ],
+  "argumentaires": {
+    "court": "En partie seulement. Les anciennes cartes d'invalidité ne seront plus valables après le 31 décembre 2026, mais elles sont remplacées depuis 2017 par la carte mobilité inclusion, qui donne les mêmes avantages, et le remplacement est « de droit ». Le vrai risque, c'est une interruption de quelques mois pour ceux qui n'ont pas encore fait la demande à la MDPH.",
+    "moyen": "La date est exacte : selon service-public.fr, l'ancienne carte d'invalidité ne pourra plus être utilisée après le 31 décembre 2026, même si elle avait été délivrée « à vie ». Mais elle n'est pas supprimée sans remplacement : depuis 2017, la carte mobilité inclusion (CMI) la remplace, avec les mêmes conditions (au moins 80 % d'incapacité) et les mêmes avantages (priorité, réductions, demi-part fiscale). Pour les titulaires d'une carte définitive, le décret de 2016 précise que le remplacement est « de droit ».\n\nLe problème est pratique : les MDPH mettaient en moyenne 4,7 mois à traiter une demande en 2023, selon la CNSA. Ceux qui n'ont pas fait la démarche risquent de passer plusieurs mois sans carte valable, avec un risque d'amende pour le stationnement. Il faut donc faire la demande sans attendre, et exiger des moyens pour les MDPH, plutôt que de croire que les droits vont disparaître.",
+    "detaille": "L'affirmation mélange une information exacte et une conclusion fausse. L'information exacte : depuis le 1er janvier 2017, la carte mobilité inclusion (CMI) a remplacé les anciennes cartes d'invalidité, de priorité et de stationnement, qui restent valables au plus tard jusqu'au 31 décembre 2026. Après cette date, comme le rappelle service-public.fr, on ne pourra plus les utiliser, même celles délivrées à titre définitif.\n\nLa conclusion fausse : les droits ne disparaissent pas. La CMI mention « invalidité » est accordée dans les mêmes conditions (taux d'incapacité d'au moins 80 %, ou majoration pour tierce personne d'une pension d'invalidité de 3e catégorie) et ouvre les mêmes avantages : priorité dans les transports et les files d'attente, réductions tarifaires, demi-part supplémentaire d'impôt sur le revenu. Le décret du 23 décembre 2016 prévoit que, pour les titulaires d'une carte définitive, « cette substitution est de droit ». Et la CMI peut être accordée sans limite de durée lorsque la situation n'a pas vocation à évoluer.\n\nL'inquiétude repose pourtant sur un vrai problème. Les MDPH sont débordées : selon la CNSA, elles ont reçu 4,99 millions de demandes en 2023, avec un délai moyen de traitement de 4,7 mois. Une personne qui n'a pas encore fait la démarche risque donc de se retrouver quelques mois sans carte valable, et l'usage d'une ancienne carte de stationnement après l'échéance expose à une amende. Selon un article spécialisé s'appuyant sur le code des impôts, la demi-part fiscale peut être conservée si la demande est faite au plus tard en 2027.\n\nLa bonne réponse n'est donc ni « tout va bien » ni « on nous retire nos droits » : il faut déposer sa demande de CMI auprès de la MDPH dès maintenant, et défendre des moyens suffisants pour les MDPH et une information claire des personnes concernées, en particulier les plus âgées et les plus isolées.",
+    "empathie": "Quand on vit avec un handicap, chaque démarche administrative est une épreuve, et apprendre qu'une carte « à vie » expire peut sembler injuste et angoissant. Il est normal de craindre de perdre des droits qu'on a mis des années à obtenir."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Le gouvernement en profite pour supprimer des droits aux handicapés.",
+      "reponse": "Les conditions et les avantages de la CMI sont ceux de l'ancienne carte, et pour les titulaires d'une carte définitive le remplacement est « de droit » selon le décret de 2016. Ce qui manque, ce sont des moyens pour les MDPH, pas les droits."
+    },
+    {
+      "objection": "Ma carte était à vie, je n'ai rien à faire.",
+      "reponse": "Si : même les cartes délivrées à titre définitif ne seront plus valables après le 31 décembre 2026. Il faut demander la CMI auprès de la MDPH, et elle peut être accordée sans limite de durée si la situation ne doit pas évoluer."
+    },
+    {
+      "objection": "De toute façon, c'est trop tard, j'ai perdu ma demi-part.",
+      "reponse": "Pas forcément : selon un article spécialisé s'appuyant sur le code des impôts, la demi-part peut être conservée si la demande de CMI est faite au plus tard en 2027 et que les conditions restent remplies. Mieux vaut déposer sa demande au plus vite."
+    }
+  ],
+  "questions": [
+    "Connais-tu des proches titulaires d'une ancienne carte qui n'ont pas encore fait leur demande de CMI ?",
+    "Qu'est-ce qui protégerait le mieux les personnes handicapées : annoncer la fin de leurs droits, ou exiger que les MDPH aient les moyens de traiter les demandes à temps ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "La vérification de franceinfo évoquée dans l'actualité n'a pas été trouvée ni lue, et aucune source lue ne rapporte les propos d'un élu sur ce sujet : la fiche n'attribue l'affirmation à personne ; la fiche service-public.fr F2446 n'a pas pu être ouverte non plus.",
+    "Le décret de 2016 a été lu dans une copie publiée par une préfecture, pas sur Légifrance ; d'éventuelles modifications ultérieures n'ont pas été vérifiées.",
+    "Le délai moyen de traitement des MDPH date de 2023 (rapport publié en 2025) ; aucune source lue ne donne le nombre d'anciennes cartes restant à remplacer ni les délais spécifiques aux CMI en 2026.",
+    "Le maintien de la demi-part fiscale en cas de demande en 2027 provient d'un site d'information commerciale citant le code général des impôts : à confirmer auprès de l'administration fiscale."
+  ],
+  "sources": [
+    {
+      "titre": "Perte d'autonomie : la carte d'invalidité ne sera plus valable après le 31 décembre 2026 (actualité)",
+      "organisme": "Service-public.fr (Direction de l'information légale et administrative)",
+      "date_publication": "28 septembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19074",
+      "passage": "Depuis le 1er janvier 2017, la carte mobilité inclusion (CMI) remplace l'ancienne carte d'invalidité, qui reste valable jusqu'au 31 décembre 2026 : « vous ne pourrez plus l'utiliser après le 31 décembre 2026 ». Elle est remplacée par la CMI mention « Invalidité », gratuite, accordée si le taux d'incapacité est supérieur ou égal à 80 % ou en cas de majoration pour tierce personne d'une pension d'invalidité de 3e catégorie. La demande se fait auprès de la MDPH, par formulaire papier ou en ligne, à faire « dès à présent ». Avantages : priorité d'accès aux places assises et dans les files d'attente (partagée avec l'accompagnant), dispositions pour les travailleurs handicapés sans démarche de RQTH, demi-part supplémentaire d'impôt sur le revenu, réductions tarifaires sous conditions.",
+      "pertinence": "Site officiel d'information administrative (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Décret n° 2016-1849 du 23 décembre 2016 relatif à la carte mobilité inclusion pour les personnes handicapées",
+      "organisme": "Premier ministre (Journal officiel ; copie publiée par la préfecture du Puy-de-Dôme)",
+      "date_publication": "23 décembre 2016",
+      "url": "https://www.puy-de-dome.gouv.fr/contenu/telechargement/12378/123135/file/decret_2016_1849_du_23122016_cmi.pdf",
+      "passage": "Décret pris en application de l'article 107 de la loi n° 2016-1321 du 7 octobre 2016 pour une République numérique, entré en vigueur le 1er janvier 2017. Article 8 : les titulaires à titre définitif des anciennes cartes d'invalidité, de priorité ou de stationnement doivent demander la CMI auprès de la MDPH ou du conseil départemental « au plus tard le 31 décembre 2026 » ; « Cette substitution est de droit. » Les mentions de la CMI peuvent être attribuées pour une durée de un à vingt ans ; la CMI invalidité et stationnement est délivrée à titre définitif aux bénéficiaires de l'APA classés en GIR 1 ou 2.",
+      "pertinence": "Texte réglementaire (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "La carte mobilité inclusion mention invalidité",
+      "organisme": "Mon Parcours Handicap (Caisse des dépôts et CNSA)",
+      "date_publication": "mis à jour le 9 octobre 2026",
+      "url": "https://www.monparcourshandicap.gouv.fr/aides/la-carte-mobilite-inclusion-mention-invalidite",
+      "passage": "Conditions : taux d'incapacité supérieur ou égal à 80 % ou majoration pour tierce personne d'une pension d'invalidité de 3e catégorie, sans limite d'âge. Avantages : priorité aux places assises et dans les files d'attente, réductions (transports, lieux culturels), « 1/2 part supplémentaire » d'impôt, dispositions pour les travailleurs handicapés sans RQTH. Durée de un à vingt ans, sans limite si la situation ne doit pas évoluer ou en cas d'APA en GIR 1 ou 2. Demande à la MDPH (Cerfa 15692 et certificat médical), renouvellement à demander 4 à 6 mois avant l'expiration. L'ancienne carte d'invalidité reste valable « jusqu'au 31 décembre 2026 ».",
+      "pertinence": "Portail public d'information sur le handicap (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Rapport d'activité des MDPH 2023 (synthèse)",
+      "organisme": "Caisse nationale de solidarité pour l'autonomie (CNSA)",
+      "date_publication": "septembre 2025",
+      "url": "https://www.cnsa.fr/sites/default/files/2025-09/PUB-RAMDPH-2023-synthese-vf_0.pdf",
+      "passage": "4,99 millions de demandes déposées en 2023 dans les MDPH par 1,8 million de personnes (+ 9,1 % par rapport à 2022) ; délai moyen de traitement de 4,7 mois tous dossiers confondus (4,6 mois en 2022), 4,7 mois pour les adultes et 4,6 mois pour les enfants ; 4 973 842 décisions et avis des CDAPH. La CMI est citée parmi les dossiers traités en circuit court ; pas de chiffre spécifique aux cartes.",
+      "pertinence": "Rapport d'activité d'un établissement public national (PDF lu à travers un outil de lecture qui résume) ; données 2023.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "CMI : anciennes cartes handicap à remplacer avant fin 2026",
+      "organisme": "Handicap.fr (Clotilde Costil)",
+      "date_publication": "21 août 2026",
+      "url": "https://informations.handicap.fr/a-cmi-anciennes-cartes-handicap-a-remplacer-avant-fin-2026-39573.php",
+      "passage": "Les cartes de priorité, d'invalidité et de stationnement délivrées avant 2017 doivent être remplacées par la CMI au plus tard le 31 décembre 2026 ; elles gardent leurs droits jusqu'à la fin de 2026. Selon l'association Valentin Haüy, les démarches peuvent prendre « entre 4 et 6 mois ». Après cette date, l'usage d'une ancienne carte expose à une amende pouvant atteindre 135 € (stationnement), jusqu'à 1 500 € en cas d'usage frauduleux, et à la perte des avantages associés tant que la CMI n'est pas obtenue.",
+      "pertinence": "Média spécialisé sur le handicap (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Carte d'invalidité au 31 décembre : ce qui se passe pour la demi-part d'impôt",
+      "organisme": "Selectra.info (Juliette Favre)",
+      "date_publication": "9 octobre 2026",
+      "url": "https://selectra.info/finance/actualites/marche/carte-invalidite-31-decembre-demi-part-impot",
+      "passage": "Les anciennes cartes cessent d'être valables au plus tard le 31 décembre 2026, mais « La demi-part fiscale qui y est attachée ne disparaît pas pour autant » : il suffit de demander la nouvelle carte, au plus tard en 2027, en remplissant toujours les conditions (article 195 du code général des impôts ; article L. 241-3 du code de l'action sociale et des familles). L'article conseille de déposer la demande de CMI avant le 31 décembre 2026, car les autres avantages en dépendent.",
+      "pertinence": "Site d'information commerciale reprenant service-public.fr et le code général des impôts (lu à travers un outil de lecture qui résume) ; point fiscal à confirmer auprès de l'administration.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Question écrite n° 15899 : renouvellement des cartes mobilité inclusion des militaires invalides",
+      "organisme": "Assemblée nationale (Jordan Guitton, député de l'Aube)",
+      "date_publication": "16 juin 2026",
+      "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE15899.pdf",
+      "passage": "Le député s'inquiète du renouvellement des cartes des militaires invalides membres de l'ONAC, qui doivent être « renouvelées impérativement avant le 31 décembre 2026 », et dénonce un manque de communication de l'administration ; pas de réponse du gouvernement à la date de lecture.",
+      "pertinence": "Question parlementaire publiée au Journal officiel (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-16",
+  "a_actualiser_le": "2027-03-31",
+  "raison_actualisation": "Bilan du remplacement des anciennes cartes après l'échéance du 31 décembre 2026 et éventuelles mesures de tolérance ou de prolongation.",
+  "objections_legitimes": [
+    "Des cartes présentées comme valables « à vie » doivent bien être remplacées, ce qui surprend et inquiète beaucoup de titulaires.",
+    "Les délais de traitement des MDPH sont longs et peuvent créer une période sans carte valable.",
+    "L'information des personnes concernées a été jugée insuffisante, y compris par des parlementaires."
+  ],
+  "publics": {
+    "convaincus": "C'est vrai : les anciennes cartes, même à vie, ne seront plus valables au 1er janvier, et c'est mal expliqué. Mais les droits ne disparaissent pas : la carte mobilité inclusion donne les mêmes avantages et le remplacement est de droit pour les cartes définitives. Le vrai scandale, ce sont les mois d'attente dans des MDPH débordées : c'est là-dessus qu'il faut se battre, et aider ses proches à déposer leur demande.",
+    "indecis": "La date du 31 décembre 2026 est réelle, mais il s'agit d'un changement de carte, pas d'une suppression de droits : la carte mobilité inclusion reprend les mêmes avantages. Le risque, c'est une interruption de quelques mois pour ceux qui n'ont pas fait la démarche, vu les délais des MDPH. Le bon réflexe : déposer sa demande dès maintenant, en ligne ou sur papier."
+  },
+  "lecture": {
+    "valeurs": [
+      "vulnerables",
+      "dignite",
+      "services_publics",
+      "egalite"
+    ],
+    "mecanismes": "L’affirmation confond un changement de carte, prévu de longue date et qui maintient les mêmes droits, avec une suppression de droits ; le vrai problème est la saturation des maisons départementales des personnes handicapées et le manque d’information.",
+    "consequences": "Les annonces alarmistes angoissent les personnes concernées sans les aider à agir, alors que le risque réel est une interruption de droits pour celles qui n’ont pas fait leur demande à temps.",
+    "democratie": "Vérifier aussi les affirmations venues de la gauche fait partie d’un débat public honnête : défendre les personnes handicapées, c’est leur donner une information exacte et exiger des services publics à la hauteur.",
+    "propositions": [
+      "Donner aux maisons départementales des personnes handicapées les moyens de traiter les demandes dans des délais raisonnables.",
+      "Prévoir une période de tolérance pour les personnes dont la demande est en cours d’instruction.",
+      "Informer directement, par courrier et par les caisses de retraite, chaque titulaire d’une ancienne carte."
+    ],
+    "defavorables": [
+      {
+        "fait": "Les délais de traitement des maisons départementales des personnes handicapées sont longs, et des personnes risquent de se retrouver sans carte valable pendant plusieurs mois.",
+        "integration": "C’est précisément ce qu’il faut dénoncer : les droits existent, mais un service public sous-doté peut en empêcher l’exercice."
+      }
+    ]
+  },
+  "concepts": [
+    "carte_invalidite",
+    "fiscalite",
+    "handicap"
+  ],
+  "repond_a": [
+    {
+      "id": "carte_invalidite_q1612",
+      "label": "Fin de la carte d’invalidité"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "taxer",
+    "isf",
+    "tva",
+    "aah",
+    "accessibilite"
+  ]
+}

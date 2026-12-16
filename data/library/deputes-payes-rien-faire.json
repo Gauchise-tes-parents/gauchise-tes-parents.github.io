@@ -1,0 +1,233 @@
+{
+  "id": "deputes-payes-rien-faire",
+  "type": "idee_recue",
+  "affirmation": "Les députés sont payés à ne rien faire, ils ne sont jamais dans l'hémicycle.",
+  "volet": "politique",
+  "sous_theme": "Institutions françaises",
+  "rubriques": [],
+  "mots_cles": [
+    "deputes absents hemicycle",
+    "hemicycle vide",
+    "absenteisme des deputes",
+    "deputes payes a ne rien faire",
+    "travail des deputes commissions",
+    "retenue indemnite absence depute",
+    "presence des deputes assemblee",
+    "deputes circonscription permanence",
+    "activite parlementaire statistiques",
+    "delegation de vote depute"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. L'hémicycle est souvent clairsemé, mais la séance publique n'est qu'une partie du travail : de 2022 à 2024, les commissions ont siégé plus longtemps que la séance (3 073 heures contre 2 185), souvent au même moment, sans compter les commissions d'enquête, les questions au gouvernement et le travail en circonscription. Des retenues sur l'indemnité sont prévues pour les absences en commission et aux votes. Il existe des députés peu assidus, et la présence reste mal mesurée, mais « payés à ne rien faire » ne correspond pas à l'activité réelle de l'Assemblée.",
+  "contexte": "Les images d'un hémicycle presque vide, diffusées sur les réseaux sociaux, nourrissent l'idée que les élus seraient des privilégiés oisifs. Cet argument antiparlementaire est régulièrement utilisé pour discréditer la démocratie représentative.",
+  "explication": "On compare le temps de séance publique au reste de l'activité parlementaire à partir des statistiques officielles de l'Assemblée, et on décrit les règles de présence à partir du règlement. La question de la rémunération elle-même est traitée dans la fiche « Les députés touchent 15 000 euros par mois ».",
+  "faits": [
+    {
+      "fait": "Du 22 juin 2022 au 9 juin 2024, l'Assemblée a tenu 603 séances publiques (2 185 heures), mais ses commissions permanentes et spéciales ont tenu 1 450 réunions (3 073 heures).",
+      "periode": "2022-2024",
+      "perimetre": "Assemblée nationale",
+      "explication": "Une grande partie du travail législatif se fait en commission, hors de l'hémicycle : ne regarder que la séance publique donne une image très incomplète.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "3 073 heures"
+    },
+    {
+      "fait": "Sur la même période, 19 commissions d'enquête ont tenu environ 564 réunions (environ 1 367 heures) ; les députés ont posé 1 951 questions au gouvernement et 18 710 questions écrites.",
+      "periode": "2022-2024",
+      "perimetre": "Assemblée nationale",
+      "explication": "Le contrôle du gouvernement, l'autre grande mission des députés, représente un volume de travail important et peu visible.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "18 710 questions écrites"
+    },
+    {
+      "fait": "Les commissions se réunissent souvent en même temps que la séance publique ; dans chaque groupe, des chefs de file défendent la position commune en séance, et les élus doivent aussi tenir des permanences en circonscription.",
+      "periode": "2023",
+      "perimetre": "Parlement",
+      "explication": "Un hémicycle clairsemé ne signifie pas que les députés absents ne travaillent pas : ils peuvent être en commission, en audition ou dans leur circonscription.",
+      "source": 2,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Le règlement de l'Assemblée prévoit une retenue de 25 % de l'indemnité mensuelle de fonction pour chaque absence non justifiée à la réunion de commission du mercredi matin au-delà de deux par mois, et une retenue du tiers de cette indemnité pour la session en cas de participation à moins des deux tiers des scrutins publics visés, doublée en dessous de la moitié.",
+      "periode": "2025",
+      "perimetre": "Assemblée nationale",
+      "explication": "L'absentéisme est encadré par des sanctions financières, contrairement à l'idée d'une impunité totale.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "25 %"
+    },
+    {
+      "fait": "Fait défavorable : la retenue liée aux votes porte sur des scrutins précis (en 2018, il était question des scrutins solennels, seulement 36 entre 2022 et 2024), les délégations de vote sont prises en compte, et des présidents de groupe ont dénoncé en 2018 les appels à appliquer strictement ces sanctions.",
+      "periode": "2018",
+      "perimetre": "Assemblée nationale",
+      "explication": "Les sanctions existent mais restent peu contraignantes ; aucune source lue ne dit combien de députés en ont réellement subi.",
+      "source": 4,
+      "fiabilite": "debat"
+    },
+    {
+      "fait": "Fait défavorable : selon un rapport universitaire remis à l'Assemblée en 2019, la présence en séance n'est mesurée qu'à travers les scrutins publics et le travail en circonscription est mal connu ; les auteurs recommandent un relevé de présence électronique et un agenda public par député.",
+      "periode": "2019",
+      "perimetre": "Assemblée nationale",
+      "explication": "Faute d'outil fiable, on ne peut ni prouver que tous les députés travaillent beaucoup, ni identifier précisément ceux qui travaillent peu : plus de transparence servirait la confiance.",
+      "source": 3,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Chaque député appartient à l'une des huit commissions permanentes, chargées de préparer le débat en séance publique ; les députés votent la loi, l'amendent et contrôlent le gouvernement.",
+      "periode": "2026",
+      "perimetre": "Assemblée nationale",
+      "explication": "Le travail parlementaire est organisé par spécialité : un député n'a pas vocation à assister à tous les débats de l'hémicycle.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "8 commissions"
+    }
+  ],
+  "argumentaires": {
+    "court": "L'hémicycle n'est qu'une partie du travail. De 2022 à 2024, les commissions ont siégé 3 073 heures, plus que la séance publique (2 185 heures), souvent en même temps. Des retenues sur l'indemnité punissent les absences en commission et aux votes. Il y a des députés peu assidus, mais « ne rien faire » est faux pour l'ensemble.",
+    "moyen": "Les photos d'hémicycle vide sont trompeuses. Selon les statistiques de l'Assemblée, de 2022 à 2024, les commissions ont tenu 1 450 réunions et siégé 3 073 heures, contre 2 185 heures de séance publique. Elles se réunissent souvent en même temps que la séance, et dans chaque groupe des chefs de file défendent la position commune dans l'hémicycle. S'y ajoutent les commissions d'enquête (près de 1 400 heures), les questions au gouvernement et les permanences en circonscription.\n\nLes absences ne sont pas sans conséquence : le règlement prévoit une retenue de 25 % de l'indemnité de fonction par absence injustifiée en commission le mercredi au-delà de deux par mois, et des retenues pour participation insuffisante aux votes. Ces sanctions restent peu contraignantes, et la présence est mal mesurée : un vrai relevé de présence serait utile. Mais l'idée que les députés sont payés à ne rien faire ne résiste pas aux chiffres.",
+    "detaille": "L'image d'un hémicycle presque vide est réelle, mais elle ne montre qu'une partie du travail parlementaire. Selon le bilan statistique de l'Assemblée nationale, entre juin 2022 et juin 2024, les députés ont tenu 603 séances publiques, soit 2 185 heures. Dans le même temps, les commissions permanentes et spéciales ont tenu 1 450 réunions, pour 3 073 heures : on travaille davantage en commission que dans l'hémicycle. Depuis la révision constitutionnelle de 2008, tout texte est d'abord examiné en commission,.\n\nIl faut y ajouter le contrôle du gouvernement : 19 commissions d'enquête ont siégé environ 1 367 heures, les députés ont posé 1 951 questions au gouvernement et 18 710 questions écrites. Enfin, chaque député a une circonscription, où il tient des permanences et participe à la vie locale, un travail que même les chercheurs peinent à mesurer. Comme les commissions se réunissent souvent pendant la séance, et que chaque groupe répartit les sujets entre spécialistes, il est normal que la plupart des députés ne soient pas dans l'hémicycle à un instant donné.\n\nLes absences ne sont pas totalement impunies. Le règlement prévoit une retenue de 25 % de l'indemnité mensuelle de fonction pour chaque absence injustifiée à la commission du mercredi matin au-delà de deux par mois, et une retenue du tiers de cette indemnité pour toute une session en cas de participation à moins des deux tiers des scrutins concernés, doublée en dessous de la moitié.\n\nCela ne veut pas dire que tout va bien. Ces sanctions portent sur un nombre limité de votes, tiennent compte des délégations de vote, et leur application a toujours suscité des résistances. Un rapport universitaire remis à l'Assemblée en 2019 constatait que la présence en séance n'est mesurée qu'à travers les votes et recommandait un relevé électronique de présence et un agenda public de chaque député. Certains élus sont réellement peu assidus. La bonne réponse est davantage de transparence et de contrôle citoyen, pas le discrédit global du Parlement, qui ne profite qu'à ceux qui veulent affaiblir la démocratie représentative.",
+    "empathie": "Quand on travaille dur pour un salaire modeste, voir des bancs vides à la télévision pendant un débat important peut choquer. Le sentiment que les élus sont loin de la vie des gens est très répandu, et il n'est pas sans fondement."
+  },
+  "contre_arguments": [
+    {
+      "objection": "J'ai vu des vidéos de l'hémicycle avec dix députés.",
+      "reponse": "C'est fréquent, surtout le soir ou sur des textes techniques : les autres sont souvent en commission au même moment, et les commissions ont siégé plus longtemps que la séance entre 2022 et 2024 (3 073 heures contre 2 185)."
+    },
+    {
+      "objection": "De toute façon, ils ne risquent rien s'ils sont absents.",
+      "reponse": "Le règlement prévoit des retenues sur l'indemnité de fonction : 25 % par absence injustifiée en commission le mercredi au-delà de deux par mois, et un tiers pour la session en cas de participation insuffisante aux votes. Ces sanctions sont limitées, mais elles existent."
+    },
+    {
+      "objection": "Tous les députés se valent, ce sont tous des planqués.",
+      "reponse": "Non : l'activité varie beaucoup d'un élu à l'autre. C'est justement pourquoi des chercheurs proposent un relevé de présence et un agenda public par député, pour juger chacun sur pièces."
+    }
+  ],
+  "questions": [
+    "Sais-tu dans quelle commission siège ton député, et as-tu déjà regardé son activité ?",
+    "Préférerais-tu un Parlement plus transparent ou un Parlement avec moins de pouvoir ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Aucune source lue ne donne le nombre de députés ayant réellement subi des retenues pour absence, ni la durée de travail hebdomadaire des députés.",
+    "Le champ exact des scrutins pris en compte par l'article 159 n'a pas pu être vérifié mot pour mot ; la mention des scrutins solennels vient d'une dépêche de 2018.",
+    "Les statistiques d'activité portent sur la XVIe législature (2022-2024), interrompue par la dissolution ; le rapport sur la mesure de l'activité date de 2019.",
+    "La rémunération des députés est traitée dans une autre fiche (« Les députés touchent 15 000 euros par mois »)."
+  ],
+  "sources": [
+    {
+      "titre": "Règlement de l'Assemblée nationale (édition d'avril 2025)",
+      "organisme": "Assemblée nationale",
+      "date_publication": "avril 2025",
+      "url": "https://www.assemblee-nationale.fr/dyn/15/divers/texte_reference/02_reglement_assemblee_nationale.pdf",
+      "passage": "Article 42 : au-delà de deux absences par mois, chaque absence d'un député à une réunion de sa commission convoquée le mercredi matin entraîne une « retenue de 25 % sur le montant mensuel de son indemnité de fonction », sauf exceptions (membres du Bureau, présidents de groupe, élus hors métropole hors Europe, absences justifiées). Article 159 : l'indemnité de fonction est versée aux députés qui prennent régulièrement part aux travaux ; un député qui a pris part à moins des deux tiers des scrutins publics visés par le règlement pendant une session subit une retenue du tiers de cette indemnité pour la session, doublée en dessous de la moitié ; les délégations de vote et excuses sont prises en compte.",
+      "pertinence": "Texte officiel (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Bilan de la XVIe législature (22 juin 2022 - 9 juin 2024) : statistiques de l'activité parlementaire",
+      "organisme": "Assemblée nationale",
+      "date_publication": "2024",
+      "url": "https://www2.assemblee-nationale.fr/content/download/839520/7991397/version/5/file/Bilan+de+la+XVIe+l%C3%A9gislature+%282%29.pdf",
+      "passage": "Du 22 juin 2022 au 9 juin 2024 : 603 séances publiques (2 185 heures) ; 1 450 réunions de commissions permanentes et spéciales (3 073 heures) ; 20 commissions d'enquête (environ 564 réunions et 1 367 heures pour 19 d'entre elles) ; 1 951 questions au gouvernement ; 18 710 questions écrites ; 4 070 scrutins publics, dont 36 solennels.",
+      "pertinence": "Statistiques officielles de l'Assemblée (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Absentéisme des parlementaires en séance : ne vous fiez pas aux hémicycles clairsemés",
+      "organisme": "Public Sénat",
+      "date_publication": "19 juillet 2023",
+      "url": "https://www.publicsenat.fr/actualites/institutions/absenteisme-des-parlementaires-en-seance-ne-vous-fiez-pas-aux-hemicycles-clairsemes",
+      "passage": "Chaque parlementaire siège dans une commission, dont les réunions se tiennent souvent en même temps que la séance ; depuis 2008, tout texte passe d'abord en commission. Les sujets sont répartis dans les groupes, où des chefs de file défendent la position commune en séance. Les élus doivent aussi assurer des permanences et des réunions en circonscription. Le travail en circonscription est un « angle mort » de la mesure de l'activité parlementaire, selon un rapport de 2019.",
+      "pertinence": "Média parlementaire public (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Étude pour une meilleure mesure de l'activité des députés",
+      "organisme": "Abel François (Université de Lille) et Olivier Rozenberg (Sciences Po), rapport pour l'Assemblée nationale",
+      "date_publication": "14 juin 2019",
+      "url": "https://www.dalloz-actualite.fr/sites/dalloz-actualite.fr/files/resources/2019/07/rapport_final_mesure_activite.pdf",
+      "passage": "La présence en commission est relevée au Journal officiel, mais en séance on ne dispose guère que de la participation aux scrutins publics ; le travail en circonscription et les temps de transport (plus longs pour les élus d'outre-mer ou de l'étranger) sont mal mesurés. Les auteurs recommandent notamment de relever la présence au Palais par signature électronique et de publier un agenda public par député.",
+      "pertinence": "Rapport universitaire commandé par l'Assemblée (PDF lu partiellement à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Absentéisme de députés : remous à l'Assemblée après des propos de Rugy sur des sanctions",
+      "organisme": "Public Sénat (dépêche AFP)",
+      "date_publication": "6 février 2018",
+      "url": "https://www.publicsenat.fr/actualites/non-classe/absenteisme-de-deputes-remous-a-l-assemblee-apres-des-propos-de-rugy-sur-des",
+      "passage": "Le président de l'Assemblée a demandé d'appliquer strictement les sanctions financières prévues contre les députés « multirécidivistes de l'absence », pouvant atteindre « 4.320 euros » en cas de présence à moins des deux tiers des scrutins solennels. Des présidents de groupe ont dénoncé des « méthodes de petit comptable » ou mis en garde contre un critère unique de présence.",
+      "pertinence": "Dépêche AFP reprise par un média parlementaire (lue à travers un outil de lecture qui résume) ; données de 2018.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Qu'est-ce qu'un député ?",
+      "organisme": "Vie publique (DILA)",
+      "date_publication": "mis à jour le 9 novembre 2026",
+      "url": "https://www.vie-publique.fr/node/19505",
+      "passage": "Les députés votent la loi, déposent des propositions de loi et des amendements, interrogent le gouvernement et peuvent le renverser par une motion de censure. Chaque député appartient à l'une des huit commissions permanentes, dont la fonction principale est de préparer le débat en séance publique. L'Assemblée compte 577 députés élus pour cinq ans.",
+      "pertinence": "Site officiel d'information publique (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-16",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Bilan statistique de la XVIIe législature et éventuelle réforme des règles de présence.",
+  "objections_legitimes": [
+    "L'hémicycle est réellement souvent clairsemé, y compris lors de débats importants.",
+    "Certains députés sont peu assidus, et les sanctions pour absence restent limitées.",
+    "La présence des députés est mal mesurée, ce qui empêche les citoyens de juger le travail de leur élu."
+  ],
+  "publics": {
+    "convaincus": "C'est vrai que l'hémicycle est souvent presque vide, et qu'il y a des députés qui en font peu. Mais la plupart du travail se fait ailleurs : entre 2022 et 2024, les commissions ont siégé plus longtemps que la séance, souvent en même temps. Et dire que tous les élus sont des planqués, c'est l'argument préféré de ceux qui veulent un pouvoir sans contre-pouvoir. Exige plutôt de savoir ce que fait ton député.",
+    "indecis": "Ton agacement est compréhensible : des bancs vides pendant un débat, ça choque. Mais la séance publique n'est qu'une partie du travail : commissions, enquêtes, questions au gouvernement, circonscription. Des retenues existent pour les absences, même si elles sont limitées. La vraie revendication, c'est plus de transparence sur la présence de chaque élu, pas moins de Parlement."
+  },
+  "lecture": {
+    "valeurs": [
+      "democratie",
+      "services_publics",
+      "libertes"
+    ],
+    "mecanismes": "L’argument prend l’image d’un hémicycle vide pour la totalité du travail parlementaire, en ignorant les commissions, les enquêtes, le contrôle du gouvernement et la circonscription. Il alimente un antiparlementarisme ancien.",
+    "consequences": "Discréditer en bloc les élus affaiblit le Parlement face à l’exécutif et prépare le terrain aux discours qui promettent de gouverner sans contre-pouvoirs.",
+    "democratie": "Les citoyens ont droit à la transparence sur le travail de leurs élus ; c’est par le contrôle démocratique, pas par le mépris des institutions, qu’on améliore la représentation.",
+    "propositions": [
+      "Instaurer un relevé public et fiable de la présence des députés en séance et en commission.",
+      "Publier un agenda public de chaque député, y compris en circonscription.",
+      "Appliquer réellement les retenues prévues pour absence et limiter les cumuls qui éloignent les élus de leur mandat."
+    ],
+    "defavorables": [
+      {
+        "fait": "Certains députés sont réellement peu assidus, et les sanctions financières pour absence restent limitées.",
+        "integration": "C’est une raison d’exiger plus de transparence et de contrôle des élus, pas de condamner l’ensemble du Parlement."
+      }
+    ]
+  },
+  "concepts": [
+    "emploi",
+    "statistiques",
+    "deputes_indemnite"
+  ],
+  "repond_a": [],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "travail",
+    "travailler",
+    "taf",
+    "bosser",
+    "marche du travail",
+    "pole emploi",
+    "france travail",
+    "pourcentage",
+    "insee",
+    "donnees"
+  ]
+}

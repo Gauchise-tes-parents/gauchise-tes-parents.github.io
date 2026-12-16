@@ -10,6 +10,15 @@
 // ─── Concepts ──────────────────────────────────────────────────────────────
 // central : concept qui porte le sujet (un concept non central ne suffit pas à choisir une fiche).
 export const CA_CONCEPTS = {
+  // fiches hebdomadaires (16 décembre 2026)
+  code_travail_epais: { label: 'Épaisseur du Code du travail', central: true, motifs: ['code du travail .*(pages?|epais\\w*|lourd\\w*|long\\w*|gros\\w*|complexe\\w*|suisse|broyeuse|simplifi\\w*)', '(pages?|epais\\w*|lourd\\w*) .*code du travail'] },
+  industrie_france: { label: 'Désindustrialisation de la France', central: true, motifs: ['(n a plus|plus d|il n y a plus) (d )?(industrie|usines?)', 'desindustrialis\\w*', '(industrie|usines?) .*(delocalis\\w*|disparu\\w*|ferm\\w* .*toutes|partie\\w* (en chine|a l etranger))', 'delocalis\\w* .*(industrie|usines?)'] },
+  shein_temu: { label: 'Shein, Temu et petits colis', central: true, motifs: ['\\bshein\\b', '\\btemu\\b', 'fast ?fashion', 'mode (ultra )?ephemere', 'petits? colis'] },
+  prix_alimentation: { label: 'Flambée des prix alimentaires', central: true, motifs: ['(prix|courses|caddies?|alimentation|nourriture|bouffe) .*(flamb\\w*|explos\\w*|augment\\w*|hausse) .*(marges?|normes?|taxes?|industriels?|grande distribution|supermarches?)', '(marges?|greedflation) .*(industriels?|grande distribution|supermarches?|agroalimentaire\\w*|alimentaire\\w*)', 'inflation alimentaire'] },
+  carte_invalidite: { label: 'Fin de la carte d’invalidité', central: true, motifs: ['cartes? (d )?invalidite', 'cartes? (de )?priorite', 'cartes? mobilite inclusion', '\\bcmi\\b'] },
+  naturalisations: { label: 'Nombre de naturalisations', central: true, motifs: ['naturalis\\w* .*(explos\\w*|augment\\w*|record|tour de bras|massiv\\w*|de plus en plus|chiffres?|combien)', '(explos\\w*|record|de plus en plus) .*naturalis\\w*'] },
+  rumeur_brigitte: { label: 'Rumeur sur Brigitte Macron', central: true, motifs: ['brigitte (macron|trogneux)', 'trogneux', '(femme|epouse) (de|du) (macron|president) .*(homme|transgenre|trans\\b|travesti)'] },
+  lfi_obstruction: { label: 'Obstruction parlementaire de LFI', central: true, motifs: ['(\\blfi\\b|insoumis\\w*|melenchon\\w*|france insoumise|la gauche|nupes|nfp) .*(amendements?|obstruction|bloqu\\w* (l )?assemblee|paralys\\w* (l )?assemblee)', '(amendements?|obstruction) .*(\\blfi\\b|insoumis\\w*|melenchon\\w*|france insoumise)'] },
   // fiches hebdomadaires (9 décembre 2026)
   terrorisme_ultradroite: { label: 'Terrorisme d’extrême droite', central: true, motifs: ['(terroris\\w*|attentats?) .*(extreme droite|ultra ?droite|suprem\\w*|neo ?nazi\\w*|racist\\w*)', '(extreme droite|ultra ?droite|racist\\w*) .*(terroris\\w*|attentats?)', 'trappes', 'la verriere'] },
   actes_antimusulmans: { label: 'Actes antimusulmans', central: true, motifs: ['(actes?|agressions?|violences?|haine) anti ?musulman\\w*', 'islamophob\\w*', 'racisme anti ?musulman\\w*', 'musulmans? .*(victimes?|discrimin\\w*|racisme)'] },
@@ -438,6 +447,9 @@ export const CA_CONCEPTS = {
 // Classification multiple : chaque concept relève d'un ou plusieurs domaines (volets de la taxonomie) ;
 // une phrase peut donc toucher plusieurs domaines à la fois (ex. immigration + social + sécurité).
 export const CA_DOMAINES = {
+  // fiches hebdomadaires (16 décembre 2026)
+  code_travail_epais: ['droits', 'economie'], industrie_france: ['economie', 'ecologie'], shein_temu: ['economie'], prix_alimentation: ['economie'], carte_invalidite: ['droits', 'social'],
+  naturalisations: ['immigration'], rumeur_brigitte: ['politique'], lfi_obstruction: ['politique'],
   // fiches hebdomadaires (9 décembre 2026)
   terrorisme_ultradroite: ['securite', 'politique'], actes_antimusulmans: ['immigration', 'droits'], jeux_video: ['securite'], logements_vides: ['social', 'economie'], meubles_touristiques: ['economie'],
   pfas: ['ecologie'], outre_mer: ['social', 'economie'], noel_interdit: ['droits'], lfi_prisons: ['politique', 'securite'], espagne_immigration: ['immigration', 'international'], syndicats_representativite: ['droits'],
@@ -530,6 +542,23 @@ export const CA_DOMAINES = {
 // signaux : formulations typiques (bonus) ; fiches : fiches qui répondent réellement, par ordre de pertinence ;
 // choisir : départage entre fiches selon des mots (facultatif) ; exclues : fiches voisines à ne PAS donner comme réponse.
 export const CA_ARGUMENTS = [
+  // fiches hebdomadaires (16 décembre 2026) — placées en tête
+  { id: 'code_travail_epais_q1612', label: 'Épaisseur du Code du travail', famille: 'Travail et droits sociaux', tous: ['code_travail_epais'], fiches: ['code-travail-trop-long'],
+    implicite: 'Le Code du travail serait trop épais, ce qui empêcherait d’embaucher.', verifier: 'Ce que contiennent les éditions commentées, le droit suisse et les évaluations des ordonnances de 2017.' },
+  { id: 'industrie_france_q1612', label: 'Désindustrialisation de la France', famille: 'Économie', tous: ['industrie_france'], fiches: ['france-plus-industrie'],
+    implicite: 'La France n’aurait plus aucune industrie.', verifier: 'Les comptes de l’Insee, les emplois industriels et le baromètre industriel de l’État.' },
+  { id: 'shein_temu_q1612', label: 'Shein, Temu et petits colis', famille: 'Économie et pouvoir d’achat', tous: ['shein_temu'], fiches: ['shein-temu-taxer-pauvres'],
+    implicite: 'Taxer les plateformes de mode à bas prix reviendrait à punir les ménages modestes.', verifier: 'Les données des douanes, le profil des acheteurs selon le Crédoc et les contrôles de conformité.' },
+  { id: 'prix_alimentation_q1612', label: 'Flambée des prix alimentaires', famille: 'Économie et pouvoir d’achat', tous: ['prix_alimentation'], fiches: ['prix-alimentation-marges'],
+    implicite: 'La hausse des prix alimentaires viendrait des normes et des taxes, pas des marges.', verifier: 'L’Observatoire de la formation des prix et des marges, l’Insee et la commission d’enquête du Sénat.' },
+  { id: 'carte_invalidite_q1612', label: 'Fin de la carte d’invalidité', famille: 'Droits et égalité', tous: ['carte_invalidite'], fiches: ['carte-invalidite-disparition'],
+    implicite: 'Les personnes handicapées perdraient leurs droits avec la fin de l’ancienne carte d’invalidité.', verifier: 'Le décret de 2016 sur la carte mobilité inclusion et les informations de service-public.fr.' },
+  { id: 'naturalisations_q1612', label: 'Nombre de naturalisations', famille: 'Nationalité et accès aux droits', tous: ['naturalisations'], fiches: ['naturalisations-explosent'],
+    implicite: 'Les naturalisations exploseraient.', verifier: 'Les statistiques annuelles du ministère de l’Intérieur et d’Eurostat sur l’acquisition de la nationalité.' },
+  { id: 'rumeur_brigitte_q1612', label: 'Rumeur sur Brigitte Macron', famille: 'Désinformation', tous: ['rumeur_brigitte'], fiches: ['brigitte-macron-rumeur-transgenre'],
+    implicite: 'On cacherait la véritable identité de l’épouse du président.', verifier: 'Les décisions de justice rapportées par l’AFP et les analyses de Conspiracy Watch.' },
+  { id: 'lfi_obstruction_q1612', label: 'Obstruction parlementaire de LFI', famille: 'Gauche et LFI', tous: ['lfi_obstruction'], fiches: ['lfi-obstruction-amendements'],
+    implicite: 'LFI paralyserait l’Assemblée par ses amendements.', verifier: 'Les statistiques officielles de l’Assemblée nationale sur les amendements par groupe.' },
   // fiches hebdomadaires (9 décembre 2026) — placées en tête
   { id: 'terrorisme_ultradroite_q0912', label: 'Terrorisme d’extrême droite', famille: 'Sécurité', tous: ['terrorisme_ultradroite'], fiches: ['terrorisme-ultradroite-existe'],
     implicite: 'Le terrorisme d’extrême droite n’existerait pas en France ; les attaques racistes seraient le fait de déséquilibrés.', verifier: 'Les communications du parquet national antiterroriste et le rapport TE-SAT d’Europol.' },

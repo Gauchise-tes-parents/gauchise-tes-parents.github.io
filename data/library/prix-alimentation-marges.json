@@ -1,0 +1,261 @@
+{
+  "id": "prix-alimentation-marges",
+  "type": "idee_recue",
+  "affirmation": "Si les courses ont flambé, c'est à cause des normes et des taxes, pas des marges des industriels.",
+  "volet": "economie",
+  "sous_theme": "Prix alimentaires",
+  "rubriques": [],
+  "mots_cles": [
+    "inflation alimentaire marges",
+    "prix des courses normes taxes",
+    "marges industriels agroalimentaires",
+    "taux de marge agroalimentaire 2023",
+    "greedflation",
+    "observatoire des prix et des marges",
+    "commission d enquete marges grande distribution",
+    "flambee prix alimentaires 2023",
+    "tva alimentation 5,5",
+    "profits inflation zone euro"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "interpretation",
+  "stabilite": "evolutive",
+  "resume": "Contredit. La flambée des prix alimentaires (+ 7 % en 2022, + 12 % en 2023) a été déclenchée par la hausse des matières premières agricoles, de l'énergie et des salaires, pas par de nouvelles normes ni par les taxes : la TVA sur l'alimentation reste au taux réduit de 5,5 %. Et les marges ont bien joué : le taux de marge de l'industrie agroalimentaire est passé d'environ 28 % fin 2021 à près de 49 % en 2023, ce qu'une commission d'enquête du Sénat décrit comme une « sur-répercussion » des coûts.",
+  "contexte": "Les prix alimentaires ont augmenté d'environ un cinquième en deux ans. Une partie de la classe politique impute cette hausse aux normes environnementales et sanitaires et à la fiscalité, en écartant le rôle des profits des industriels et des distributeurs, dont une commission d'enquête du Sénat a examiné les marges en 2026.",
+  "explication": "On compare les causes avancées (normes, taxes) avec les travaux de l'Observatoire de la formation des prix et des marges, de l'Insee, des commissions parlementaires et du FMI sur la décomposition de l'inflation.",
+  "faits": [
+    {
+      "fait": "Selon l'Observatoire de la formation des prix et des marges, après une inflation alimentaire moyenne de 1,3 % par an entre 2010 et 2021, les prix alimentaires ont augmenté de 7 % en 2022 et de 12 % en 2023, avant de ralentir (1,4 % en 2024, 1,2 % en 2025).",
+      "periode": "2010-2025",
+      "perimetre": "France",
+      "explication": "Le choc est concentré sur deux années, ce qui renvoie à une crise des coûts et des prix, pas à des normes ou des taxes qui évoluent lentement.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "+ 12 % en 2023"
+    },
+    {
+      "fait": "Fait défavorable : selon l'Insee, la hausse de 41 % du prix des intrants agricoles entre 2021 et 2023 explique environ 11 points sur les 26 % d'inflation des prix de production de l'industrie agroalimentaire, soit près de 42 % ; l'énergie, les emballages et la main-d'œuvre ont aussi renchéri.",
+      "periode": "2021-2023",
+      "perimetre": "France",
+      "explication": "Les coûts réels ont bien augmenté et expliquent une grosse partie de la hausse ; mais il s'agit de matières premières et d'énergie, pas de normes ni de taxes, et même une transmission complète de ces coûts agricoles n'expliquerait que 57 % de l'inflation observée.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "42 %"
+    },
+    {
+      "fait": "Selon l'Insee, cité par un rapport de l'Assemblée nationale, le taux de marge de l'industrie agroalimentaire est passé d'environ 28 % à 48,5 % entre le dernier trimestre 2021 et le deuxième trimestre 2023 ; la commission d'enquête du Sénat le situe habituellement près de 40 %, à 28,4 % en 2021 et jusqu'à 49 % vers 2023.",
+      "periode": "2021-2023",
+      "perimetre": "France",
+      "explication": "Après avoir absorbé le choc en 2021-2022, les industriels ont relevé leurs prix plus que leurs coûts : les marges ont nourri la deuxième vague d'inflation.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "49 %"
+    },
+    {
+      "fait": "La commission d'enquête du Sénat (mai 2026) ne parle pas de « sur-profits » opportunistes mais d'un décalage : une sous-répercussion des coûts, puis une sur-répercussion ; elle constate aussi que depuis 2021 les prix en magasin augmentent plus vite que les tarifs négociés avec les fournisseurs.",
+      "periode": "2021-2025",
+      "perimetre": "France",
+      "explication": "Même une commission transpartisane prudente reconnaît que les prix finaux ont augmenté plus que les coûts à certains moments de la chaîne.",
+      "source": 3,
+      "fiabilite": "interpretation"
+    },
+    {
+      "fait": "Selon l'Observatoire, les industriels et les distributeurs ont maintenu ou réduit leurs marges brutes en 2022, puis les ont reconstituées en 2023 ; en 2024 et 2025, la part de la matière première agricole dans le prix final a diminué. Les marges nettes des industriels ont baissé en 2022 et ne se sont nettement améliorées qu'en 2024.",
+      "periode": "2022-2025",
+      "perimetre": "France",
+      "explication": "Quand les prix agricoles ont reflué, les prix en rayon n'ont pas baissé d'autant : ce sont les maillons de l'aval qui ont récupéré la différence.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Fait défavorable : selon l'Insee, la hausse du taux de marge de l'industrie agroalimentaire entre 2019 et 2022 (31,2 % en 2022, + 2,7 points) est concentrée dans les groupes ; les entreprises indépendantes ont vu leur taux de marge baisser en 2022 ; la grande distribution affichait une marge nette après impôt de 0,7 % en 2023 selon le Sénat.",
+      "periode": "2019-2023",
+      "perimetre": "France",
+      "explication": "Toutes les entreprises n'ont pas profité de la crise : les petites ont souffert, ce sont surtout les grands groupes qui ont amélioré leurs marges.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "31,2 %"
+    },
+    {
+      "fait": "Selon des économistes du FMI, dans la zone euro, la hausse des profits explique environ 45 % de l'inflation depuis début 2022, le coût des importations environ 40 % et le coût du travail environ 25 %, tandis que les impôts ont eu un effet légèrement désinflationniste.",
+      "periode": "2022-2023",
+      "perimetre": "Zone euro (tous biens et services)",
+      "explication": "Au niveau européen, ce sont les profits, pas les taxes, qui ont le plus contribué à l'inflation de cette période.",
+      "source": 5,
+      "fiabilite": "estimation",
+      "chiffre": "45 %"
+    },
+    {
+      "fait": "La plupart des produits alimentaires achetés en magasin relèvent du taux réduit de TVA de 5,5 % ; aucune des sources consultées n'attribue la flambée de 2022-2023 à une hausse de taxes ou à de nouvelles normes.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "La TVA est proportionnelle au prix : elle suit l'inflation mais ne la crée pas ; l'argument des normes et des taxes n'est étayé par aucun des travaux officiels sur cette crise.",
+      "source": 6,
+      "fiabilite": "interpretation",
+      "chiffre": "5,5 %"
+    }
+  ],
+  "argumentaires": {
+    "court": "Non. La flambée de 2022-2023 a commencé avec la hausse des matières premières, de l'énergie et des salaires, pas avec des normes ou des taxes : la TVA alimentaire est restée à 5,5 %. Ensuite, les marges ont pris le relais : selon l'Insee, le taux de marge de l'agroalimentaire est passé d'environ 28 % à près de 49 % entre fin 2021 et 2023.",
+    "moyen": "Les prix alimentaires ont augmenté de 7 % en 2022 et de 12 % en 2023, selon l'Observatoire des prix et des marges. Le choc de départ est réel : l'Insee montre que la flambée des matières premières agricoles explique près de 42 % de la hausse des prix de production des industriels, avec aussi l'énergie, les emballages et les salaires. Mais ni les normes ni les taxes n'apparaissent dans ces analyses, et la TVA sur l'alimentation reste à 5,5 %.\n\nLes marges, elles, ont bien joué. Le taux de marge de l'industrie agroalimentaire est tombé à environ 28 % en 2021, puis a grimpé jusqu'à près de 49 % en 2023. La commission d'enquête du Sénat parle d'une « sur-répercussion » des coûts, et l'Observatoire constate que la part de l'agriculteur dans le prix a baissé en 2024-2025 : quand les cours agricoles ont reflué, les prix en rayon n'ont pas suivi.",
+    "detaille": "Entre 2010 et 2021, les prix alimentaires augmentaient en moyenne de 1,3 % par an. Puis, selon l'Observatoire de la formation des prix et des marges, ils ont bondi de 7 % en 2022 et de 12 % en 2023, soit environ un cinquième en deux ans.\n\nLe choc de départ est bien réel, et il faut le dire. Après la reprise post-Covid, les aléas climatiques et la guerre en Ukraine, les matières premières agricoles, l'énergie, les engrais et les emballages ont flambé. Selon une étude de l'Insee publiée en juillet 2026, la hausse des intrants agricoles explique à elle seule près de 42 % de l'inflation des prix de production des industriels entre 2021 et 2023. Dans un premier temps, industriels et distributeurs ont d'ailleurs absorbé une partie de ce choc : leurs marges ont baissé en 2022.\n\nMais ce sont des coûts, pas des normes ni des taxes. Aucun des travaux officiels consultés n'attribue la flambée à de nouvelles réglementations, et la TVA sur la plupart des aliments est restée au taux réduit de 5,5 %. Pour l'ensemble de la zone euro, des économistes du FMI estiment même que les impôts ont eu un léger effet désinflationniste, tandis que la hausse des profits expliquait environ 45 % de l'inflation depuis début 2022.\n\nEn France, les marges ont pris le relais en 2023. Selon l'Insee, le taux de marge de l'industrie agroalimentaire est passé d'environ 28 % fin 2021 à 48,5 % au deuxième trimestre 2023, bien au-dessus de son niveau habituel d'environ 40 %. La commission d'enquête du Sénat, présidée par une sénatrice centriste, refuse de parler de « sur-profits » opportunistes, mais décrit une « sur-répercussion » des coûts après une phase de sous-répercussion. L'Observatoire constate qu'en 2024 et 2025, la part de la matière première agricole dans le prix final a reculé : les agriculteurs n'ont pas récupéré la différence. Les gagnants ne sont pas toutes les entreprises : les petites indépendantes ont souffert, et la hausse des marges s'est concentrée dans les groupes. C'est un argument pour plus de transparence sur les marges et un meilleur partage de la valeur, pas pour moins de normes protégeant la santé et l'environnement.",
+    "empathie": "Voir le prix du caddie grimper semaine après semaine, c'est angoissant, surtout quand on a déjà retiré la viande ou les fruits de la liste. Il est normal de chercher un coupable, et les normes ou les taxes sont des cibles faciles parce qu'on en entend beaucoup parler."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Les normes environnementales font exploser les coûts de production.",
+      "reponse": "Les analyses de l'Insee et de l'Observatoire expliquent la hausse par les matières premières, l'énergie et les salaires ; aucune n'évoque les normes. Et le prix agricole a reflué dès 2023 sans que les prix en rayon baissent."
+    },
+    {
+      "objection": "Les supermarchés ne gagnent presque rien, 1 % de marge.",
+      "reponse": "La marge nette des distributeurs est faible (0,7 % en 2023 selon le Sénat), mais une partie de leur rentabilité passe par des revenus « hors marge ». Et c'est surtout le taux de marge des industriels qui a bondi, jusqu'à près de 49 % en 2023."
+    },
+    {
+      "objection": "Avec toutes les taxes, l'État s'enrichit sur notre dos.",
+      "reponse": "La TVA sur l'alimentation est au taux réduit de 5,5 % et n'a pas créé la flambée : elle suit les prix. Au niveau européen, le FMI estime que les impôts ont même légèrement freiné l'inflation, quand les profits en expliquaient environ 45 %."
+    }
+  ],
+  "questions": [
+    "Si les normes étaient en cause, pourquoi les prix ont-ils flambé en deux ans seulement, puis ralenti, alors que les normes n'ont pas changé aussi vite ?",
+    "Quand le prix du blé ou du lait payé à l'agriculteur baisse, as-tu vu les prix baisser autant en rayon ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Le taux de marge trimestriel de 48,5 % (Insee) a été lu à travers le rapport de l'Assemblée nationale, rédigé par un député de La France insoumise pour une proposition de loi de son groupe ; la commission d'enquête du Sénat, transpartisane, donne un ordre de grandeur cohérent (49 %).",
+    "Le rapport de l'Observatoire 2026 a été lu à travers son communiqué de présentation, qui ne donne pas les marges chiffrées par maillon ; la page de l'Insee Analyses n'a été lue qu'en version texte.",
+    "La décomposition du FMI porte sur l'ensemble des prix de la zone euro en 2022-2023, pas spécifiquement sur l'alimentation en France.",
+    "Le taux de marge (excédent brut d'exploitation rapporté à la valeur ajoutée) n'est pas un bénéfice net : il sert aussi à financer investissements, impôts et dettes, ce qui explique les débats sur le terme de « profits »."
+  ],
+  "sources": [
+    {
+      "titre": "Rapport 2026 de l'Observatoire de la formation des prix et des marges des produits alimentaires (communiqué de présentation)",
+      "organisme": "FranceAgriMer / Observatoire de la formation des prix et des marges des produits alimentaires (OFPM)",
+      "date_publication": "9 juillet 2026",
+      "url": "https://www.franceagrimer.fr/sites/default/files/2026-07/20260709%20CP%20FranceAgriMer%20-%20Rapport%20OFPM%202026.pdf",
+      "passage": "Après une inflation alimentaire moyenne de 1,3 % par an entre 2010 et 2021, les prix ont augmenté de 7 % en 2022 et de 12 % en 2023, puis de 1,4 % en 2024 et 1,2 % en 2025. En 2022, l'aval (transformation et distribution) a maintenu ou réduit ses marges brutes ; il les a progressivement reconstituées en 2023 ; en 2024, la part de la matière première agricole dans le prix a diminué, tendance poursuivie en 2025. Les marges nettes des industriels ont diminué en 2022 ; en 2023, malgré la hausse des marges brutes, le résultat ne s'est pas toujours amélioré ; l'amélioration apparaît en 2024. La hausse des engrais, de l'énergie et des salaires a pesé sur les marges nettes de tous les maillons.",
+      "pertinence": "Communiqué officiel de l'établissement public chargé de l'observatoire (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Transmission des hausses de coûts agricoles aux prix de production de l'industrie agroalimentaire (Insee Analyses n° 123)",
+      "organisme": "Insee (Swann Chelly)",
+      "date_publication": "juillet 2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9027653/ia123.pdf",
+      "passage": "Les intrants agricoles représentent en moyenne 35 % des coûts variables des industriels (2015-2023) ; leur prix a augmenté de 41 % entre 2021 et 2023, soit une hausse de 15 % des coûts. Avec une transmission de 76,5 % sur le marché français, ils expliquent environ 11 points sur les 26 % d'inflation des prix de production, soit près de 42 %. L'énergie, les emballages et la main-d'œuvre ont aussi renchéri ; même une transmission complète des coûts agricoles n'aurait expliqué que 57 % de l'inflation observée. Les hausses généralisées de prix pourraient avoir permis aux entreprises d'élargir leurs marges, sans que cet effet soit quantifié.",
+      "pertinence": "Étude de la statistique publique (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Une hausse du taux de marge de l'industrie agroalimentaire de 2019 à 2022 concentrée dans les groupes (Insee Première n° 2018)",
+      "organisme": "Insee",
+      "date_publication": "octobre 2024",
+      "url": "https://insee.fr/fr/statistiques/fichier/8260922/IP2018.pdf",
+      "passage": "Le taux de marge de l'industrie agroalimentaire atteint 31,2 % en 2022, en hausse de 2,7 points par rapport à 2019 ; la hausse est concentrée dans les groupes. Les entreprises indépendantes, plus dépendantes des prix de marché, ont eu plus de mal à répercuter la hausse des matières premières agricoles (reprise, aléas climatiques, guerre en Ukraine) et leur taux de marge a baissé en 2022. L'étude ne couvre pas 2023.",
+      "pertinence": "Publication de la statistique publique (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Guerre des prix : agriculture et industrie en danger (synthèse du rapport de la commission d'enquête sur les marges des industriels et de la grande distribution)",
+      "organisme": "Sénat (présidente Anne-Catherine Loisier, rapporteure Antoinette Guhl)",
+      "date_publication": "19 mai 2026",
+      "url": "https://www.senat.fr/rap/r25-632-1/r25-632-1-syn.pdf",
+      "passage": "Le taux de marge de l'industrie agroalimentaire (excédent brut d'exploitation rapporté à la valeur ajoutée), habituellement proche de 40 %, est tombé à 28,4 % en 2021 puis a grimpé jusqu'à 49 % vers 2023 ; la commission n'y voit pas de « sur-profits » opportunistes mais un décalage : sous-répercussion des coûts puis sur-répercussion. La grande distribution a joué un rôle d'amortisseur en 2022-2023 (marge nette après impôt de 0,7 % du chiffre d'affaires en 2023), mais une partie de sa rentabilité passe par des revenus « hors marge ». Depuis 2021, les prix de vente en magasin augmentent plus vite que les tarifs négociés avec les fournisseurs. Les coûts de main-d'œuvre et d'énergie de la transformation ont fortement augmenté en 2022-2023.",
+      "pertinence": "Synthèse officielle d'un rapport de commission d'enquête parlementaire transpartisane (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Rapport n° 1905 sur la proposition de loi visant à encadrer les marges de l'agroalimentaire, du raffinage et de la grande distribution",
+      "organisme": "Assemblée nationale, commission des affaires économiques (rapporteur Manuel Bompard)",
+      "date_publication": "22 novembre 2023",
+      "url": "https://www.assemblee-nationale.fr/dyn/16/rapports/cion-eco/l16b1905_rapport-fond.pdf",
+      "passage": "Les prix alimentaires ont augmenté d'environ 20 % entre août 2021 et août 2023 ; l'inflation alimentaire atteignait 9,6 % sur un an en septembre 2023. Selon l'Insee, le taux de marge de l'agroalimentaire est passé d'environ 28 % à 48,5 % entre le dernier trimestre 2021 et le deuxième trimestre 2023. Depuis juin 2022, les prix agricoles à la production baissent alors que les prix alimentaires à la consommation continuent de monter. Le rapport attribue le déclenchement de la crise à la hausse des matières premières et du transport, puis estime que la hausse des marges a prolongé l'inflation.",
+      "pertinence": "Rapport parlementaire accompagnant une proposition de loi de La France insoumise (PDF lu partiellement à travers un outil de lecture qui résume) ; chiffres attribués à l'Insee.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Europe's Inflation Outlook Depends on How Corporate Profits Absorb Wage Gains",
+      "organisme": "Fonds monétaire international (N.-J. Hansen, F. Toscani, J. Zhou)",
+      "date_publication": "26 juin 2023",
+      "url": "https://www.imf.org/en/blogs/articles/2023/06/26/europes-inflation-outlook-depends-on-how-corporate-profits-absorb-wage-gains",
+      "passage": "Dans la zone euro, depuis le début de 2022, la hausse des profits des entreprises explique environ 45 % de l'inflation, le coût des importations environ 40 % et le coût du travail environ 25 % ; les impôts ont eu un effet légèrement désinflationniste. Pas de détail par secteur.",
+      "pertinence": "Article d'économistes du FMI (en anglais, lu à travers un outil de lecture qui résume) ; porte sur l'ensemble des prix de la zone euro, pas sur l'alimentation française.",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Quel est le taux de TVA des produits alimentaires et boissons ?",
+      "organisme": "Justice.fr / service-public (Direction de l'information légale et administrative)",
+      "date_publication": "3 décembre 2025",
+      "url": "https://www.justice.fr/fiche/taux-tva-produits-alimentaires-boissons",
+      "passage": "Les aliments vendus pour une consommation différée (épicerie, boucherie, boulangerie, supermarché) et les boissons sans alcool en bouteille relèvent du taux réduit de TVA de 5,5 % ; 10 % pour la consommation immédiate ; 20 % pour les boissons alcoolisées et certaines confiseries.",
+      "pertinence": "Fiche pratique officielle (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-16",
+  "a_actualiser_le": "2027-07-31",
+  "raison_actualisation": "Rapport 2027 de l'Observatoire de la formation des prix et des marges et nouvelles données de l'Insee sur les marges de l'industrie agroalimentaire.",
+  "objections_legitimes": [
+    "Les coûts de l'énergie, des engrais et des matières premières agricoles ont réellement flambé en 2021-2022.",
+    "Les marges nettes de la grande distribution sont faibles, et beaucoup de petites entreprises agroalimentaires ont souffert.",
+    "Certaines normes ont un coût pour les producteurs, même si aucune étude consultée ne leur attribue la flambée de 2022-2023."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison de dire que les coûts ont vraiment explosé en 2022 : l'énergie et les matières premières agricoles ont flambé. Mais aucune étude officielle ne met en cause les normes ou les taxes, et la TVA sur la nourriture est restée à 5,5 %. En revanche, le taux de marge des industriels de l'agroalimentaire a grimpé jusqu'à près de 49 % en 2023, selon le Sénat : protéger le caddie, c'est aussi regarder de ce côté-là.",
+    "indecis": "La hausse des coûts était bien réelle au départ, et beaucoup de petites entreprises en ont souffert. Mais les travaux de l'Insee, de l'Observatoire des prix et du Sénat montrent qu'ensuite, les marges des industriels ont nettement augmenté, pendant que la part payée aux agriculteurs reculait. Exiger la transparence sur les marges est un repère plus solide que d'accuser les normes."
+  },
+  "lecture": {
+    "valeurs": [
+      "repartition",
+      "vulnerables",
+      "travailleurs",
+      "democratie"
+    ],
+    "mecanismes": "L’argument détourne la colère contre la vie chère vers les normes et l’impôt, alors que les études officielles montrent un choc de coûts suivi d’une remontée des marges des industriels, pendant que la part payée aux agriculteurs reculait.",
+    "consequences": "Accuser les normes conduit à affaiblir la protection de la santé et de l’environnement sans faire baisser les prix, tandis que les marges restent hors de tout contrôle.",
+    "democratie": "Les citoyens ont droit à la transparence sur la formation des prix de ce qu’ils mangent ; les négociations commerciales opaques entre géants de l’industrie et de la distribution échappent au débat public.",
+    "propositions": [
+      "Rendre publiques et contrôlables les marges des industriels et de la grande distribution, rayon par rayon.",
+      "Encadrer les marges sur les produits de première nécessité en période de crise.",
+      "Garantir aux agriculteurs des prix d’achat couvrant leurs coûts de production."
+    ],
+    "defavorables": [
+      {
+        "fait": "Les coûts de l’énergie, des engrais et des matières premières agricoles ont réellement flambé au début de la crise, et beaucoup de petites entreprises ont vu leurs marges baisser.",
+        "integration": "Reconnaître ce choc de coûts renforce l’analyse : ce sont surtout les grands groupes qui ont ensuite reconstitué leurs marges, d’où la nécessité de distinguer les petits producteurs des géants du secteur."
+      }
+    ]
+  },
+  "concepts": [
+    "prix_alimentation",
+    "fiscalite",
+    "pouvoir_achat"
+  ],
+  "repond_a": [
+    {
+      "id": "prix_alimentation_q1612",
+      "label": "Flambée des prix alimentaires"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "inflation alimentaire",
+    "taxer",
+    "isf",
+    "tva",
+    "fin de mois",
+    "fins de mois",
+    "pouvoir d achat",
+    "hausse des prix",
+    "inflation",
+    "courses",
+    "vie chere",
+    "essence"
+  ]
+}

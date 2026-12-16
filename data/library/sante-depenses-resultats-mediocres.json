@@ -213,12 +213,6 @@
       }
     ]
   },
-  "concepts": [
-    "sante_cout_resultats",
-    "prestations",
-    "secu_sociale",
-    "europe"
-  ],
   "repond_a": [
     {
       "id": "sante_cout_resultats_q0212",
@@ -239,5 +233,11 @@
     "aide medicale",
     "qui profitent",
     "droit a tout"
+  ],
+  "concepts": [
+    "sante_cout_resultats",
+    "prestations",
+    "secu_sociale",
+    "europe"
   ]
 }

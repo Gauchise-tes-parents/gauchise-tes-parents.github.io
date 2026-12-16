@@ -1,0 +1,252 @@
+{
+  "id": "code-travail-trop-long",
+  "type": "idee_recue",
+  "affirmation": "Le Code du travail français est trop épais : en Suisse il tient en quelques dizaines de pages, c'est pour ça qu'on n'embauche pas.",
+  "volet": "droits",
+  "sous_theme": "Droits des travailleurs",
+  "rubriques": [],
+  "mots_cles": [
+    "code du travail trop epais",
+    "code du travail 4000 pages",
+    "code du travail suisse 49 pages",
+    "droit du travail suisse",
+    "code des obligations suisse",
+    "loi sur le travail suisse",
+    "conventions collectives suisse",
+    "simplification du code du travail",
+    "code du travail embauche",
+    "protection de l emploi ocde",
+    "code du travail a la broyeuse"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. Les « 4 000 pages » sont celles d'éditions privées annotées (Dalloz, LexisNexis), gonflées par la jurisprudence et les commentaires. Les « 49 pages » suisses ne correspondent qu'à une seule loi, la loi sur le travail : le droit du travail suisse est éparpillé entre le Code des obligations, plusieurs lois, des ordonnances et 563 conventions collectives, et un juriste suisse estime qu'on arrive alors à « des milliers de pages ». La protection des salariés en CDI est en revanche réellement plus forte en France, mais aucune évaluation n'a démontré que l'épaisseur du Code expliquait le niveau des embauches.",
+  "contexte": "L'argument revient régulièrement : Pierre Gattaz (Medef) en 2017, Sarah Knafo (Reconquête) sur CNews en septembre 2026, et, dans la campagne présidentielle, David Lisnard, qui juge le Code « le plus lourd du monde » et veut le passer « à la broyeuse ». Il sert à justifier une baisse des protections des salariés au nom de la simplification.",
+  "explication": "On compare ce que mesurent vraiment les deux chiffres (éditions annotées françaises contre une seule loi suisse), on recense les sources du droit du travail suisse selon l'administration fédérale, puis on regarde ce que disent l'OCDE et les évaluations françaises sur le lien entre règles et embauches.",
+  "faits": [
+    {
+      "fait": "Il n'existe pas d'édition officielle imprimée du Code du travail : les volumes de 4 000 pages sont des éditions privées enrichies de jurisprudence et de doctrine (LexisNexis 2026 : 4 260 pages ; Dalloz 2024 : 4 020 pages).",
+      "periode": "2024-2026",
+      "perimetre": "France",
+      "explication": "Une grande partie de l'épaisseur vient des commentaires et des décisions de justice ajoutés par l'éditeur, pas des règles elles-mêmes.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "4 020 pages"
+    },
+    {
+      "fait": "Les « 49 pages » suisses correspondent à la seule loi fédérale sur le travail de 1964 (environ 32 pages en PDF), complétée par cinq ordonnances (environ 130 pages selon la Tribune de Genève en 2017) ; un juriste suisse estime qu'en ajoutant les autres textes « vous arrivez des milliers de pages ».",
+      "periode": "1964-2026",
+      "perimetre": "Suisse",
+      "explication": "On compare un code annoté à une seule loi parmi d'autres : la comparaison n'a pas de sens.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "49 pages"
+    },
+    {
+      "fait": "Selon l'administration fédérale suisse, le droit du travail y est réparti entre le Code des obligations (contrat de travail), la loi sur le travail et ses ordonnances, plusieurs autres lois (travail temporaire, formation professionnelle, égalité…), les lois d'assurances sociales, les conventions collectives et des contrats-types fixés par la Confédération ou les cantons.",
+      "periode": "2026",
+      "perimetre": "Suisse",
+      "explication": "La Suisse n'a pas de « Code du travail » unique : ses règles sont dispersées dans de nombreux textes, ce qui ne les rend pas plus simples.",
+      "source": 1,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon Office fédéral de la statistique, au 1er mars 2024, la Suisse comptait 563 conventions collectives de travail, auxquelles étaient assujettis 2 307 200 salariés (avec doubles comptes) ; au 1er juillet 2026, 84 conventions étaient étendues à toute une branche.",
+      "periode": "2024-2026",
+      "perimetre": "Suisse",
+      "explication": "Une grande partie des règles suisses (salaires, vacances, durée du travail) se trouve dans ces conventions, qui ne sont jamais comptées dans les « 49 pages ».",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "563 conventions"
+    },
+    {
+      "fait": "Fait défavorable : selon l'OCDE, la Suisse fait partie des pays où la régulation des licenciements individuels en CDI est faible, tandis que la France se classe dans la moitié des pays de l'OCDE où les CDI sont les plus protégés.",
+      "periode": "2026",
+      "perimetre": "Pays de l'OCDE",
+      "explication": "La différence réelle entre les deux pays n'est pas le nombre de pages mais le niveau de protection : il est plus facile de licencier en Suisse.",
+      "source": 4,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon le comité d'évaluation des ordonnances de 2017, il n'était pas possible d'identifier un effet du plafonnement des indemnités prud'homales sur les recrutements ou les licenciements, l'emploi dépendant de nombreux autres facteurs.",
+      "periode": "2017-2021",
+      "perimetre": "France",
+      "explication": "La principale réforme récente censée « libérer l'embauche » n'a pas produit d'effet mesurable sur les recrutements : le lien entre règles et emploi n'est pas démontré.",
+      "source": 5,
+      "fiabilite": "interpretation"
+    },
+    {
+      "fait": "Fait défavorable : l'idée d'un Code du travail trop complexe est largement partagée à droite et chez une partie des employeurs ; David Lisnard le juge « le plus lourd du monde » et veut le passer « à la broyeuse ».",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Le sentiment de complexité, surtout dans les petites entreprises, est réel et doit être entendu, même si les chiffres avancés sont faux.",
+      "source": 6,
+      "fiabilite": "etabli"
+    }
+  ],
+  "argumentaires": {
+    "court": "On compare des choses qui ne se comparent pas. Les « 4 000 pages » sont celles d'éditions privées bourrées de jurisprudence et de commentaires ; les « 49 pages » suisses ne sont qu'une seule loi parmi d'autres, sans le Code des obligations, les ordonnances ni les 563 conventions collectives. Et rien ne montre que l'épaisseur du Code freine les embauches.",
+    "moyen": "Le Code du travail n'a pas d'édition officielle imprimée : les volumes de plus de 4 000 pages (Dalloz, LexisNexis) ajoutent aux articles la jurisprudence et les commentaires. En face, les « 49 pages » suisses désignent la seule loi sur le travail de 1964. Or le droit du travail suisse se trouve aussi dans le Code des obligations, cinq ordonnances, plusieurs autres lois, et surtout dans 563 conventions collectives qui fixent salaires, vacances et horaires. Un juriste suisse résume : on arrive à « des milliers de pages ».\n\nLa vraie différence est ailleurs : selon l'OCDE, il est bien plus facile de licencier en Suisse qu'en France. Mais quand la France a plafonné les indemnités prud'homales en 2017 pour « libérer l'embauche », le comité d'évaluation n'a pu identifier aucun effet sur les recrutements.",
+    "detaille": "L'argument des pages revient sans cesse : 60 pages pour le « Code du travail suisse » selon Pierre Gattaz en 2017, 49 pages selon Sarah Knafo sur CNews en septembre 2026, et dans la campagne présidentielle David Lisnard dénonce un Code « le plus lourd du monde ». Les Surligneurs, avec un chercheur du CNRS en droit social, ont vérifié.\n\nCôté français, il n'existe pas d'édition officielle imprimée. Les codes de 4 020 pages (Dalloz 2024) ou 4 260 pages (LexisNexis 2026) sont des éditions privées qui ajoutent aux articles des décisions de justice, des références et des commentaires. Côté suisse, les 49 pages sont celles de la seule loi fédérale sur le travail de 1964, environ 32 pages en PDF. Elle est complétée par cinq ordonnances, et l'administration fédérale (SECO) énumère bien d'autres sources : le Code des obligations pour le contrat de travail, des lois sur le travail temporaire, la formation professionnelle ou l'égalité, les assurances sociales, des contrats-types fixés par les cantons. Surtout, une grande partie des règles se trouve dans les conventions collectives : 563 en 2024, auxquelles sont assujettis plus de deux millions de salariés selon l'Office fédéral de la statistique. En les additionnant, résume le juriste Jean-Philippe Dunand, « vous arrivez des milliers de pages ».\n\nIl y a en revanche une vraie différence de fond : selon l'OCDE, la Suisse protège peu les salariés contre le licenciement individuel, et la charge de la preuve d'un licenciement abusif repose sur le salarié, alors que la France figure parmi les pays qui protègent le plus les CDI. C'est ce niveau de protection, et non l'épaisseur d'un livre, que visent souvent les appels à « simplifier ».\n\nQuant au lien avec l'embauche, il n'est pas démontré. Après les ordonnances de 2017, qui ont plafonné les indemnités en cas de licenciement abusif, le comité d'évaluation placé auprès de France Stratégie n'a pas pu identifier d'effet sur les recrutements ou les licenciements. Le sentiment de complexité, notamment dans les petites entreprises, mérite des réponses concrètes : information accessible, accompagnement, Code du travail numérique. Il ne justifie pas de faire passer les droits des salariés « à la broyeuse ».",
+    "empathie": "Beaucoup de patrons de petites entreprises se sentent perdus face aux règles du droit du travail, et beaucoup de salariés ont entendu que la France serait une exception bureaucratique. Il est compréhensible de penser qu'un code plus mince faciliterait l'emploi."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Mais le Code suisse fait vraiment 49 pages, c'est vérifiable.",
+      "reponse": "C'est la seule loi sur le travail. Il faut y ajouter le Code des obligations, cinq ordonnances, d'autres lois et 563 conventions collectives : un juriste suisse parle de « milliers de pages »."
+    },
+    {
+      "objection": "Avec moins de règles, les patrons embaucheraient plus.",
+      "reponse": "Quand la France a plafonné les indemnités prud'homales en 2017, le comité d'évaluation n'a trouvé aucun effet mesurable sur les recrutements. Les entreprises embauchent d'abord quand elles ont des commandes."
+    },
+    {
+      "objection": "La Suisse a peu de chômage, c'est bien la preuve.",
+      "reponse": "La Suisse a aussi des conventions collectives qui fixent salaires et horaires pour plus de deux millions de salariés : son modèle n'est pas l'absence de règles, mais des règles négociées branche par branche."
+    }
+  ],
+  "questions": [
+    "Sais-tu ce qu'il y a dans les 4 000 pages d'un Code du travail Dalloz, entre les articles de loi et les commentaires de l'éditeur ?",
+    "Quelles règles précises du Code du travail empêchent selon toi une entreprise d'embaucher ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "La vérification de franceinfo consacrée en décembre 2026 aux déclarations de David Lisnard n'a pas pu être lue (accès automatique refusé) : la fiche ne lui attribue que les propos rapportés par Parlons Politique, sans comparaison avec la Suisse.",
+    "Le nombre de pages des ordonnances suisses (environ 130) provient d'une estimation de la Tribune de Genève de 2017 citée par Les Surligneurs.",
+    "Les scores chiffrés de l'OCDE sur la protection de l'emploi n'étaient pas lisibles dans la version consultée : seul le classement qualitatif est repris.",
+    "Le nombre exact d'articles législatifs et réglementaires du Code du travail n'a pas été vérifié ici.",
+    "Le rapport de France Stratégie date de 2021 et repose sur des données perturbées par la crise sanitaire."
+  ],
+  "sources": [
+    {
+      "titre": "Le Code du travail français fait 4 000 pages alors que le suisse n'en fait que 49 ?",
+      "organisme": "Les Surligneurs (Maïwenn Furic, relecture de Pascal Caillaud, chargé de recherche CNRS en droit social)",
+      "date_publication": "17 septembre 2026",
+      "url": "https://lessurligneurs.eu/le-code-du-travail-francais-fait-4-000-pages-alors-que-le-suisse-nen-fait-que-49/",
+      "passage": "Vérification d'une déclaration de Sarah Knafo (Reconquête) sur CNews le 2 septembre 2026 : « En France vous avez un Code du Travail qui fait 4 000 pages, en Suisse, le Code du travail fait 49 pages ». Pierre Gattaz, alors président du Medef, avançait en 2017 un « Code du travail suisse » de 60 pages. Il n'existe pas d'édition officielle imprimée du Code du travail français : les éditions des éditeurs privés ajoutent jurisprudence et doctrine (LexisNexis 2026 : 4 260 pages ; Dalloz 2024 : 4 020 pages). Les 49 pages correspondent à la seule loi fédérale sur le travail (LTr) de 1964 (environ 32 pages en PDF) ; cinq ordonnances la complètent (environ 130 pages selon la Tribune de Genève en 2017), auxquelles s'ajoutent le Code des obligations, la loi sur l'assurance-accidents et les conventions collectives, qui fixent la majorité des règles. Le juriste Jean-Philippe Dunand : en ajoutant ces textes « vous arrivez des milliers de pages » ; « on compare des choses qui ne sont pas comparables ». Pas de salaire minimum national en Suisse : il relève des cantons.",
+      "pertinence": "Média de vérification juridique universitaire (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Source du droit privé du travail (FAQ)",
+      "organisme": "Secrétariat d'État à l'économie (SECO, Confédération suisse)",
+      "date_publication": "non datée (consultée en décembre 2026)",
+      "url": "https://www.seco.admin.ch/fr/faq-source-du-droit-prive-du-travail",
+      "passage": "Le droit du travail suisse repose sur plusieurs textes : le Code des obligations (art. 319 à 362 pour le contrat individuel de travail, plus des contrats spéciaux : apprentissage, voyageurs de commerce, travail à domicile) ; la loi sur le travail (LTr) et ses ordonnances (santé, durée du travail, pauses, travail de nuit et du dimanche, protection des femmes enceintes et des jeunes) ; d'autres lois (location de services, formation professionnelle, étrangers, participation, égalité) et les lois d'assurances sociales ; les conventions collectives de travail (CCT), qui peuvent être étendues à toute une branche ; les contrats-types de travail édictés par la Confédération ou les cantons.",
+      "pertinence": "Page officielle de l'administration fédérale suisse (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Conventions collectives de travail : principes et informations générales",
+      "organisme": "Secrétariat d'État à l'économie (SECO, Confédération suisse)",
+      "date_publication": "données au 1er juillet 2026",
+      "url": "https://www.seco.admin.ch/fr/conventions-collectives-de-travail-principes",
+      "passage": "Au 1er juillet 2026, 84 CCT étendues en Suisse (46 au niveau fédéral, 38 au niveau cantonal) ; au niveau fédéral, environ 75 903 employeurs et 1 122 784 travailleurs ; au niveau cantonal, 8 623 employeurs et 72 018 travailleurs. Une CCT « réglemente les relations individuelles de travail » : salaire, vacances, durée du travail, résiliation ; l'extension la rend applicable à toute une branche.",
+      "pertinence": "Page officielle de l'administration fédérale suisse (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Conventions collectives de travail en Suisse en 2024 : résultats et informations sur l'enquête",
+      "organisme": "Office fédéral de la statistique (OFS, Suisse)",
+      "date_publication": "2026 (données au 1er mars 2024)",
+      "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36651233/master",
+      "passage": "563 CCT en Suisse au 1er mars 2024, dont 78 à champ d'application étendu ; 2 307 200 salariés assujettis (une personne peut être comptée plusieurs fois si elle relève de plusieurs CCT), dont 1 297 700 pour les CCT étendues.",
+      "pertinence": "Statistique publique suisse (document lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "OECD Employment Outlook 2026, chapitre « Recent trends in employment protection legislation »",
+      "organisme": "OCDE",
+      "date_publication": "7 juillet 2026",
+      "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2026_7e710f54-en/full-report/recent-trends-in-employment-protection-legislation-tackling-dualism-by-harmonising-and-strengthening-regulations_4e8d82f9.html",
+      "passage": "La Suisse fait partie des pays où la régulation des licenciements individuels en CDI est jugée faible ; la charge de la preuve du licenciement abusif y repose sur le salarié ; un CDD peut y être rompu à tout moment si le contrat le prévoit. La France fait partie des quatre pays (avec les Pays-Bas, le Portugal et l'Espagne) combinant délais avant la rupture et indemnités de licenciement, et se classe « in the top half of OECD countries » pour la régulation des contrats à durée indéterminée.",
+      "pertinence": "Rapport annuel de l'OCDE (en anglais, lu partiellement à travers un outil de lecture qui résume ; les scores chiffrés n'étaient pas lisibles).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Comité d'évaluation des ordonnances travail – Rapport 2021",
+      "organisme": "France Stratégie (comité coprésidé par Marcel Grignard et Jean-François Pilliard)",
+      "date_publication": "décembre 2021",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/283002.pdf",
+      "passage": "Après la réforme de 2017, les indemnités fixées en appel se situent entre le plancher et le plafond du barème dans 90 % des cas, contre 44 % avant. À ce stade, il n'est pas possible d'identifier un effet du barème sur les comportements de recrutement ou de licenciement des entreprises ; la mesure des effets des ordonnances sur l'emploi est nécessairement limitée, car l'emploi dépend de nombreux facteurs et la crise sanitaire a perturbé les données.",
+      "pertinence": "Rapport public d'évaluation (PDF lu partiellement à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Salariés et entreprises face au Code du travail : la présidentielle 2027 relance le débat sur protections et simplification",
+      "organisme": "Parlons Politique (rédaction)",
+      "date_publication": "22 novembre 2026",
+      "url": "https://www.parlons-politique.fr/elections/salaries-et-entreprises-face-au-code-du-travail-la-presidentielle-2027-relance-le-debat-sur-protections-et-simplification_31679/",
+      "passage": "David Lisnard juge le Code du travail « le plus lourd du monde » et estime qu'il pénalise les entreprises sans mieux protéger les salariés ; Marine Le Pen a critiqué sa volonté de passer le Code « à la broyeuse », formule employée en avril. L'article ne donne ni nombre de pages ni comparaison avec la Suisse.",
+      "pertinence": "Article de presse en ligne sur le débat politique (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-16",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Débat présidentiel sur le Code du travail et nouvelles éditions de l'OCDE sur la protection de l'emploi.",
+  "objections_legitimes": [
+    "Le droit du travail français est réellement dense et peut être difficile à maîtriser pour une petite entreprise sans service juridique.",
+    "La protection des salariés en CDI contre le licenciement est effectivement plus forte en France qu'en Suisse.",
+    "La Suisse connaît un taux de chômage faible, ce qui intrigue légitimement."
+  ],
+  "publics": {
+    "convaincus": "Les 49 pages, c'est une seule loi suisse sur une dizaine de textes, sans les 563 conventions collectives qui fixent les salaires et les horaires : en Suisse aussi, on arrive à des milliers de pages. Et nos 4 000 pages, ce sont surtout des commentaires d'éditeur. Quand on a déjà réduit les protections en 2017, l'évaluation n'a trouvé aucun effet sur les embauches : ceux qui promettent de l'emploi en passant le Code à la broyeuse ne l'ont jamais démontré.",
+    "indecis": "C'est vrai que le droit du travail est complexe, surtout pour une petite entreprise, et qu'on licencie plus facilement en Suisse. Mais la comparaison des pages est fausse : la Suisse a dispersé ses règles dans des lois, des ordonnances et des centaines de conventions collectives. Et aucune évaluation n'a montré que réduire les protections faisait embaucher davantage."
+  },
+  "lecture": {
+    "valeurs": [
+      "travailleurs",
+      "dignite",
+      "democratie",
+      "solidarite"
+    ],
+    "mecanismes": "L’argument compare des éditions privées annotées du Code du travail à une seule loi suisse, en oubliant que le droit suisse est dispersé entre de nombreux textes et des conventions collectives ; il transforme un débat sur le niveau de protection des salariés en querelle sur le nombre de pages.",
+    "consequences": "Au nom de la simplification, on réduit des protections conquises contre les licenciements abusifs, les horaires excessifs ou les risques pour la santé, sans preuve que cela crée des emplois.",
+    "democratie": "Le droit du travail est le fruit de luttes sociales et de lois votées ; le passer à la broyeuse reviendrait à renvoyer les salariés à un face-à-face inégal avec leur employeur.",
+    "propositions": [
+      "Rendre le droit du travail plus accessible par une information publique claire et un accompagnement des petites entreprises, sans baisser les protections.",
+      "Renforcer la négociation collective de branche pour adapter les règles aux métiers, comme le font les conventions collectives suisses.",
+      "Évaluer publiquement chaque réforme du Code du travail sur l’emploi réel avant d’en proposer de nouvelles."
+    ],
+    "defavorables": [
+      {
+        "fait": "Il est réellement plus facile de licencier en Suisse qu’en France, et beaucoup de petits employeurs trouvent le droit du travail complexe.",
+        "integration": "La protection contre le licenciement est un choix de société assumé ; la complexité ressentie appelle de l’accompagnement et de la clarté, pas la suppression de droits."
+      }
+    ]
+  },
+  "concepts": [
+    "code_travail_epais",
+    "emploi",
+    "accidents_travail"
+  ],
+  "repond_a": [
+    {
+      "id": "code_travail_epais_q1612",
+      "label": "Épaisseur du Code du travail"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "travail",
+    "travailler",
+    "taf",
+    "bosser",
+    "marche du travail",
+    "pole emploi",
+    "france travail",
+    "mortalite au travail",
+    "sante au travail",
+    "securite au travail",
+    "maladies professionnelles",
+    "meurent au travail"
+  ]
+}

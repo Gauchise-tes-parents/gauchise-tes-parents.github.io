@@ -1,0 +1,268 @@
+{
+  "id": "immigration-500000-par-an",
+  "type": "idee_recue",
+  "affirmation": "500 000 étrangers entrent en France chaque année.",
+  "volet": "immigration",
+  "sous_theme": "Immigration et démographie",
+  "rubriques": [],
+  "mots_cles": [
+    "500 000 etrangers par an",
+    "500 000 immigres chaque annee",
+    "demi-million d immigres",
+    "5 millions en dix ans",
+    "bardella bfmtv immigration",
+    "entrees d immigres insee 2024",
+    "titres de sejour delivres 2025",
+    "solde migratoire 2025",
+    "doubles comptes immigration",
+    "sorties et deces d immigres"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Faux. Le chiffre vient d'une addition de catégories qui se recoupent : titres de séjour, demandeurs d'asile, étudiants, mineurs isolés. Or beaucoup de demandeurs d'asile obtiennent ensuite un titre, et une partie des titres va à des personnes déjà en France. L'Insee compte 313 000 immigrés arrivés en 2024, l'OCDE 333 700 immigrés permanents en 2025. Et il faut retirer les départs et les décès : pour dix entrées, environ trois sorties et deux décès.",
+  "contexte": "Le 10 novembre 2026 sur BFMTV, Jordan Bardella a affirmé qu'un demi-million d'étrangers entraient chaque année en France, et approuvé l'idée de 5 millions d'arrivées en dix ans. AFP Factuel a vérifié ce chiffre, repris aussi par d'autres responsables de droite.",
+  "explication": "On refait l'addition annoncée avec les chiffres officiels, on repère les doubles comptes signalés par les chercheurs, puis on la compare aux mesures directes des entrées (Insee, OCDE) et au solde migratoire, qui retire les départs.",
+  "faits": [
+    {
+      "fait": "Selon AFP Factuel, Jordan Bardella dit additionner les titres de séjour, les étudiants, les demandeurs d'asile et les mineurs non accompagnés ; en 2025, 377 462 premiers titres (dont 116 835 pour des étudiants) et 145 270 demandes d'asile donnent un peu plus de 500 000.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "L'addition existe bien, mais elle ne mesure pas des personnes qui entrent : elle additionne des démarches administratives qui concernent souvent les mêmes personnes.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "un peu plus de 500 000"
+    },
+    {
+      "fait": "Selon le démographe François Héran, cité par l'AFP, les titres délivrés une année incluent les protections accordées à environ la moitié des demandes d'asile déposées les années précédentes : additionner demandes d'asile et titres revient à faire « des doubles, voire des triples comptes ».",
+      "periode": "2025-2026",
+      "perimetre": "France",
+      "explication": "Un demandeur d'asile reconnu réfugié est compté une fois quand il demande, puis une seconde fois quand il reçoit son titre.",
+      "source": 0,
+      "fiabilite": "interpretation"
+    },
+    {
+      "fait": "Selon le ministère de l'Intérieur, 27 819 premiers titres délivrés en 2025 sont des régularisations, et 88 001 relèvent de l'humanitaire (réfugiés et protection subsidiaire), souvent accordés à des personnes arrivées les années précédentes.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Une partie des premiers titres ne correspond pas à une entrée dans l'année, mais à un changement de situation de personnes déjà présentes.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "27 819 régularisations"
+    },
+    {
+      "fait": "Selon l'Insee, 313 000 immigrés sont entrés en France en 2024 pour y vivre au moins un an, soit 10 % de moins qu'en 2023 (environ 347 000) ; l'OCDE compte 333 700 immigrés permanents en 2025.",
+      "periode": "2023-2024",
+      "perimetre": "France",
+      "explication": "Les mesures directes des arrivées, qui comptent des personnes et non des dossiers, sont nettement inférieures à 500 000.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "313 000"
+    },
+    {
+      "fait": "Selon l'Insee, entre 2006 et 2022, on compte en moyenne chaque année 272 000 entrées, 90 000 sorties et 56 000 décès d'immigrés : « pour dix entrées d'immigrés une année donnée en France, on compte environ trois sorties et deux décès ».",
+      "periode": "2006-2022",
+      "perimetre": "France",
+      "explication": "Additionner les entrées sur dix ans pour parler de 5 millions de personnes en plus oublie ceux qui repartent ou meurent.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "3 sorties et 2 décès pour 10 entrées"
+    },
+    {
+      "fait": "Selon l'Insee, le nombre d'immigrés vivant en France a augmenté de 277 000 en 2022, 198 000 en 2023 et 221 000 en 2024 (estimations provisoires) ; le solde migratoire, tous habitants confondus, est estimé à +176 000 en 2025.",
+      "periode": "2022-2025",
+      "perimetre": "France",
+      "explication": "La population immigrée augmente réellement, mais d'environ deux fois moins que ce que suggère le chiffre de 500 000.",
+      "source": 3,
+      "fiabilite": "estimation",
+      "chiffre": "+221 000 en 2024"
+    },
+    {
+      "fait": "Selon le ministère de l'Intérieur, deux étudiants étrangers sur trois ont encore un titre de séjour valide un an après leur arrivée, et 60 % cinq ans après pour la génération 2020.",
+      "periode": "2015-2025",
+      "perimetre": "France",
+      "explication": "Une partie des étudiants repart après ses études : les compter tous comme des installations définitives gonfle encore le total.",
+      "source": 7,
+      "fiabilite": "etabli",
+      "chiffre": "60 % après cinq ans"
+    },
+    {
+      "fait": "Fait défavorable : selon l'Insee, les entrées d'immigrés restent historiquement élevées (313 000 en 2024 contre 234 000 en 2006), et la somme des premiers titres et des demandes d'asile dépassait déjà 500 000 en 2024 selon l'AFP.",
+      "periode": "2006-2024",
+      "perimetre": "France",
+      "explication": "L'immigration a bien augmenté en vingt ans, et la somme brute existe : c'est son usage comme nombre de personnes qui entrent chaque année qui est faux.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "234 000 en 2006"
+    }
+  ],
+  "argumentaires": {
+    "court": "Faux. Le chiffre de 500 000 additionne des dossiers qui concernent souvent les mêmes personnes : un demandeur d'asile reconnu réfugié est compté une fois quand il demande, une fois quand il reçoit son titre. L'Insee compte 313 000 immigrés arrivés en 2024, et pour dix entrées il y a environ trois départs et deux décès.",
+    "moyen": "Le chiffre de 500 000, avancé par Jordan Bardella sur BFMTV le 10 novembre 2026, vient d'une addition : titres de séjour, étudiants, demandeurs d'asile, mineurs isolés. En 2025, 377 462 premiers titres et 145 270 demandes d'asile font bien un peu plus de 500 000. Mais selon le démographe François Héran, cité par l'AFP, c'est faire « des doubles, voire des triples comptes » : les titres d'une année incluent les protections accordées à des demandeurs d'asile des années précédentes, et des régularisations de personnes déjà en France.\n\nLes mesures qui comptent des personnes donnent moins : 313 000 immigrés entrés en 2024 selon l'Insee, 333 700 immigrés permanents en 2025 selon l'OCDE. Et il faut retirer ceux qui partent ou meurent : selon l'Insee, pour dix entrées, environ trois sorties et deux décès. Le nombre d'immigrés a augmenté d'environ 221 000 en 2024 : une hausse réelle, mais loin de 500 000 par an.",
+    "detaille": "Le 10 novembre 2026 sur BFMTV, Jordan Bardella a affirmé qu'un demi-million d'étrangers entraient chaque année en France, et approuvé l'idée de 5 millions d'arrivées en dix ans. Il dit avoir additionné les titres de séjour, les étudiants, les demandeurs d'asile et les mineurs non accompagnés. AFP Factuel a refait le calcul : en 2025, 377 462 premiers titres de séjour (dont 116 835 pour des étudiants) et 145 270 demandes d'asile donnent bien un peu plus de 500 000.\n\nMais cette addition compte des dossiers, pas des personnes. Le démographe François Héran rappelle que les titres délivrés une année incluent les protections accordées à environ la moitié des demandes d'asile des années précédentes : la même personne est comptée comme demandeuse d'asile, puis comme titulaire d'un titre. Selon le ministère de l'Intérieur, 88 001 premiers titres de 2025 relèvent de l'humanitaire et 27 819 sont des régularisations, c'est-à-dire des personnes déjà présentes en France. Et une partie des étudiants repart : un an après leur arrivée, deux sur trois seulement ont encore un titre valide.\n\nLes mesures directes donnent d'autres ordres de grandeur. L'Insee compte 313 000 immigrés arrivés en 2024 pour au moins un an, en baisse de 10 % sur un an ; l'OCDE compte 333 700 immigrés permanents en 2025, Européens compris. Surtout, on ne peut pas additionner les entrées année après année : entre 2006 et 2022, selon l'Insee, il y a eu en moyenne 272 000 entrées, 90 000 sorties et 56 000 décès d'immigrés par an, soit environ trois sorties et deux décès pour dix entrées. Le nombre d'immigrés a ainsi augmenté de 221 000 en 2024, et le solde migratoire, tous habitants confondus, est estimé à +176 000 en 2025.\n\nL'immigration a bien progressé : les entrées d'immigrés sont passées de 234 000 en 2006 à 313 000 en 2024. On peut en débattre. Mais le chiffre de 500 000 par an, et plus encore celui de 5 millions en dix ans, repose sur des doubles comptes et sur l'oubli des départs.",
+    "empathie": "On entend des chiffres très différents selon les plateaux, et il est normal de ne plus savoir lesquels croire. Se demander combien de personnes arrivent réellement est une question légitime, qui mérite les chiffres de la statistique publique."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Il suffit d'additionner les titres et les demandeurs d'asile, ce sont des chiffres officiels.",
+      "reponse": "Les chiffres sont officiels, l'addition ne l'est pas : un demandeur d'asile reconnu réfugié reçoit ensuite un titre, et il est alors compté deux fois."
+    },
+    {
+      "objection": "Et les clandestins, ils ne sont dans aucun chiffre.",
+      "reponse": "L'enquête de l'Insee compte les personnes arrivées quel que soit leur statut administratif ; et une partie des sans-papiers apparaît plus tard dans les régularisations, ce qui crée justement des doubles comptes dans l'addition."
+    },
+    {
+      "objection": "500 000 par an, ça fait 5 millions en dix ans.",
+      "reponse": "Non : il faut retirer ceux qui repartent et ceux qui meurent. Selon l'Insee, pour dix entrées d'immigrés, on compte environ trois sorties et deux décès."
+    }
+  ],
+  "questions": [
+    "Si un demandeur d'asile obtient ensuite un titre de réfugié, faut-il le compter deux fois ?",
+    "Sais-tu que l'Insee compte environ trois départs et deux décès pour dix arrivées d'immigrés ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "La vérification d'AFP Factuel a été lue dans sa republication par l'observatoire De Facto et à travers un article de TSA ; la page originale de l'AFP n'a pas été trouvée.",
+    "Les chiffres 2025 du ministère de l'Intérieur sont provisoires : la publication de janvier 2026 donnait 384 230 premiers titres, celle de juin 2026 en donne 377 462 ; ils seront définitifs en janvier 2027.",
+    "Les sorties d'immigrés ne sont connues que jusqu'en 2021-2022 ; l'Insee signale une rupture de série liée à l'évolution du recensement.",
+    "Aucun chiffre officiel sur les mineurs non accompagnés n'a été lu pour cette fiche.",
+    "Le solde migratoire de +176 000 porte sur tous les habitants, Français compris, et reste provisoire."
+  ],
+  "sources": [
+    {
+      "titre": "500.000 nouveaux immigrés par an en France ? Attention à ce chiffre issu d'un calcul biaisé",
+      "organisme": "AFP Factuel (republié par De Facto)",
+      "date_publication": "25 novembre 2026",
+      "url": "https://defacto-observatoire.fr/Medias/Factuel/Fact-checks/500-000-nouveaux-immigres-par-an-en-France-Attention-a-ce-chiffre-issu-d-un-calcul-biaise",
+      "passage": "Sur BFMTV le 10 novembre 2026, Jordan Bardella affirme que 500 000 personnes arrivent chaque année pour s'installer en France ; il dit additionner les titres de séjour (262 000), les étudiants, les demandeurs d'asile (plus de 140 000) et les mineurs non accompagnés. En 2025, 377 462 premiers titres (dont 116 835 étudiants, chiffres provisoires du ministère de l'Intérieur) et 145 270 demandes d'asile (Ofpra) : la somme dépasse un peu 500 000, comme en 2024, mais l'AFP la juge non pertinente. François Héran (Collège de France) : « on fait des doubles, voire des triples comptes » ; les titres d'une année incluent les protections accordées à environ la moitié des demandes d'asile des années précédentes. Tania Racho : « Ce chiffre des 500.000 est totalement faux ». OCDE : 333 700 immigrés permanents en 2025 ; Insee : 313 000 immigrés arrivés en 2024. Sur 2006-2022, en moyenne 272 000 entrées, 90 000 sorties et 56 000 décès d'immigrés par an ; solde migratoire de +176 000 en 2025 (provisoire, Français compris).",
+      "pertinence": "Vérification de l'AFP sur la déclaration elle-même (republiée par l'observatoire De Facto, lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Immigration en France : l'AFP démonte le chiffre de 500.000 nouveaux arrivants par an",
+      "organisme": "TSA Algérie (rubrique Diasporas)",
+      "date_publication": "16 novembre 2026",
+      "url": "https://diasporas.tsa-algerie.com/france-le-chiffre-de-500-000-nouveaux-titres-de-sejour-par-an-contredit-par-des-experts/",
+      "passage": "Reprend la vérification d'AFP Factuel : Jordan Bardella dit sur BFMTV qu'un demi-million d'étrangers entrent chaque année depuis dix ans et acquiesce à l'idée de 5 millions en dix ans. Pour François Héran, c'est une « erreur classique » ; additionner sur plusieurs années sans tenir compte des départs et des décès produit une « distorsion ». Chiffres cités : OCDE 333 700 immigrés permanents en 2025 ; Insee 313 000 entrées en 2024 ; « pour dix entrées d'immigrés une année donnée en France, on compte environ trois sorties et deux décès ».",
+      "pertinence": "Article de presse résumant la vérification de l'AFP (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Flux migratoires : les entrées sur le territoire diminuent en 2024 et retrouvent leur niveau d'avant-crise sanitaire (Insee Première n° 2107)",
+      "organisme": "Insee",
+      "date_publication": "4 juin 2026",
+      "url": "https://www.insee.fr/fr/statistiques/8998082",
+      "passage": "En 2024, 438 000 personnes sont entrées en France pour y vivre au moins un an (-6 %), dont 313 000 immigrés (-10 % par rapport à environ 347 000 en 2023) et 125 000 non-immigrés (85 000 personnes nées en France et 40 000 nées françaises à l'étranger). Origine des immigrés entrés : Afrique 144 000, Europe 83 000, Asie 57 000, Amérique-Océanie 30 000. Environ un quart sont des enfants (69 000). Les sorties ne sont pas encore connues pour 2023 et 2024.",
+      "pertinence": "Statistique publique de référence fondée sur le recensement (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Immigration, intégration et discriminations (2027 : la statistique publique au service des débats)",
+      "organisme": "Insee",
+      "date_publication": "15 octobre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/8996938?sommaire=8996963",
+      "passage": "En 2024, 313 000 immigrés sont arrivés en France avec l'intention d'y résider au moins un an, contre 234 000 en 2006. Sur 2006-2022, en moyenne par an : 272 000 entrées, 90 000 sorties et 56 000 décès d'immigrés ; « pour dix entrées d'immigrés une année donnée en France, on compte environ trois sorties et deux décès ». Hausse annuelle du nombre d'immigrés : 277 000 (2022), 198 000 (2023), 221 000 (2024), estimations provisoires ; 8,0 millions d'immigrés en 2025, soit 11,6 % de la population.",
+      "pertinence": "Fiche de synthèse de l'Insee destinée au débat public (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Flux migratoires : des entrées sur le territoire en baisse en 2023, mais toujours à un niveau élevé (Insee Première n° 2050)",
+      "organisme": "Insee",
+      "date_publication": "22 mai 2025",
+      "url": "https://www.insee.fr/fr/statistiques/8570316",
+      "passage": "Tableau des entrées, sorties et soldes d'immigrés (en milliers) : 2006 : 234 entrées, 71 sorties ; 2019 : 307 entrées, 125 sorties, solde +182 ; 2021 : 283 entrées, 123 sorties, solde +159. « Entre 2006 et 2021, en moyenne, un immigré sort du territoire lorsque trois y entrent. »",
+      "pertinence": "Statistique publique (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Les titres de séjour en 2025 : les protections subsidiaires ont plus que doublé",
+      "organisme": "Ministère de l'Intérieur (DGEF, département des statistiques)",
+      "date_publication": "30 juin 2026",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/titres-de-sejour-en-2025-protections-subsidiaires-ont-plus-que-double.html",
+      "passage": "Chiffres provisoires (définitifs en janvier 2027) : 377 462 premiers titres de séjour en 2025 (+9,2 %) : étudiants 116 835, familial 90 959, humanitaire 88 001 (+56,8 %), économique 50 848 (-13,2 %), divers 30 819. Réfugiés et apatrides 52 191 (+39 %), protection subsidiaire 32 466 (+115,8 %). Régularisations (admission exceptionnelle au séjour et liens personnels et familiaux) : 27 819 (-11 %). Les changements de motif sont comptés comme des renouvellements, pas comme des premiers titres.",
+      "pertinence": "Publication statistique officielle (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Bilan démographique 2025 (Insee Première n° 2087)",
+      "organisme": "Insee",
+      "date_publication": "janvier 2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8719824/ip2087.pdf",
+      "passage": "Le solde migratoire est « estimé provisoirement à +176 000 personnes pour 2025 » ; le solde naturel est d'environ -6 000, premier solde naturel négatif depuis la fin de la Seconde Guerre mondiale ; 69,1 millions d'habitants au 1er janvier 2026.",
+      "pertinence": "Bilan démographique annuel de l'Insee (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Profils et parcours des étudiants primo-arrivants : les générations plus récentes restent plus longtemps en France (Infos-migrations n° 128)",
+      "organisme": "Ministère de l'Intérieur (DGEF)",
+      "date_publication": "28 mai 2026",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/profils-et-parcours-des-etudiants-primo-arrivants-generations-plus-recentes-restent-plus-longtemps.html",
+      "passage": "« Deux étudiants étrangers sur trois sont toujours titulaires d'un titre de séjour valide un an après » (68 % pour la génération 2024) ; « cinq ans après l'obtention de leur premier titre, 60 % des étudiants disposent encore d'un titre de séjour valide » (génération 2020, la plus élevée) ; 4 % des étudiants de la génération 2015 sont devenus Français dans les dix ans suivant leur premier titre.",
+      "pertinence": "Étude statistique officielle (lue à travers un outil de lecture qui résume ; figures et tableur non consultés).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-16",
+  "a_actualiser_le": "2027-01-31",
+  "raison_actualisation": "Publication des chiffres définitifs 2025 et provisoires 2026 des titres de séjour (DGEF) en janvier 2027, puis des flux migratoires 2025 de l'Insee.",
+  "objections_legitimes": [
+    "Les entrées d'immigrés sont plus élevées qu'il y a vingt ans.",
+    "La somme des premiers titres et des demandes d'asile dépasse effectivement 500 000 en 2024 et en 2025.",
+    "Les chiffres des sorties sont publiés avec plusieurs années de retard, ce qui nourrit la méfiance."
+  ],
+  "publics": {
+    "convaincus": "Je ne conteste pas que l'immigration a augmenté. Mais le chiffre de 500 000 compte des dossiers, pas des gens : le même réfugié est compté quand il demande l'asile puis quand il reçoit son titre. L'Insee, qui compte les personnes, en trouve 313 000 en 2024, et pour dix arrivées il y a environ trois départs et deux décès. Si l'on veut un vrai débat, autant partir des bons chiffres.",
+    "indecis": "C'est vrai que les entrées sont plus élevées qu'il y a vingt ans, et c'est une question légitime. Mais le chiffre de 500 000 vient d'une addition qui compte plusieurs fois les mêmes personnes. Les repères fiables sont ceux de l'Insee : 313 000 arrivées d'immigrés en 2024, et une population immigrée qui augmente d'environ 200 000 par an une fois les départs et les décès retirés."
+  },
+  "lecture": {
+    "valeurs": [
+      "antiracisme",
+      "dignite",
+      "democratie",
+      "internationalisme"
+    ],
+    "mecanismes": "Le chiffre additionne des démarches administratives qui concernent souvent les mêmes personnes, demande d’asile puis titre de réfugié, régularisation de personnes déjà présentes, et oublie ceux qui repartent ou meurent, pour fabriquer l’image d’un flot ininterrompu.",
+    "consequences": "Un chiffre gonflé, répété sur les plateaux, installe la peur d’une submersion et sert à justifier la remise en cause du droit d’asile et le durcissement des conditions de séjour.",
+    "democratie": "Un débat honnête sur l’immigration suppose de partir des mesures de la statistique publique, qui comptent des personnes et non des dossiers, et de corriger publiquement les chiffres faux.",
+    "propositions": [
+      "Publier chaque année un indicateur unique et lisible des entrées, des sorties et du solde migratoire.",
+      "Donner aux personnes protégées un accès rapide au logement, aux cours de français et à l’emploi.",
+      "Obliger les médias audiovisuels à corriger à l’antenne les chiffres faux avancés par leurs invités."
+    ],
+    "defavorables": [
+      {
+        "fait": "Les entrées d’immigrés sont nettement plus élevées qu’il y a une génération, et la somme brute des premiers titres et des demandes d’asile dépasse bien le chiffre avancé.",
+        "integration": "Reconnaître la hausse permet de débattre sérieusement des moyens d’accueil ; mais une somme de dossiers ne mesure pas des personnes, et les départs doivent être retirés."
+      }
+    ]
+  },
+  "concepts": [
+    "immigration",
+    "demographie",
+    "statistiques"
+  ],
+  "repond_a": [],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "faire venir",
+    "on fait venir",
+    "ils arrivent",
+    "arrivent encore",
+    "qui debarquent",
+    "ils prennent nos",
+    "natalite",
+    "enfants par femme",
+    "font des gosses",
+    "font plus d enfants",
+    "un tiers de la population",
+    "population"
+  ]
+}

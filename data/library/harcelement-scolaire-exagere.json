@@ -222,11 +222,6 @@
       }
     ]
   },
-  "concepts": [
-    "harcelement_scolaire",
-    "services_publics",
-    "statistiques"
-  ],
   "repond_a": [
     {
       "id": "harcelement_scolaire_q0212",
@@ -239,5 +234,10 @@
     "pourcentage",
     "insee",
     "donnees"
+  ],
+  "concepts": [
+    "harcelement_scolaire",
+    "services_publics",
+    "statistiques"
   ]
 }

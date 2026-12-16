@@ -222,13 +222,6 @@
       }
     ]
   },
-  "concepts": [
-    "ia_emplois",
-    "emploi",
-    "salaires",
-    "identite",
-    "fmi"
-  ],
   "repond_a": [
     {
       "id": "ia_emplois_q0212",
@@ -249,5 +242,12 @@
     "smic",
     "dumping",
     "baisser les salaires"
+  ],
+  "concepts": [
+    "ia_emplois",
+    "emploi",
+    "salaires",
+    "identite",
+    "fmi"
   ]
 }
