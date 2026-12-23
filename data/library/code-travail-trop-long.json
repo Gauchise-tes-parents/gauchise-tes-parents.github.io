@@ -223,11 +223,6 @@
       }
     ]
   },
-  "concepts": [
-    "code_travail_epais",
-    "emploi",
-    "accidents_travail"
-  ],
   "repond_a": [
     {
       "id": "code_travail_epais_q1612",
@@ -248,5 +243,10 @@
     "securite au travail",
     "maladies professionnelles",
     "meurent au travail"
+  ],
+  "concepts": [
+    "code_travail_epais",
+    "emploi",
+    "accidents_travail"
   ]
 }

@@ -1,0 +1,265 @@
+{
+  "id": "centres-retention-hotels",
+  "type": "idee_recue",
+  "affirmation": "Les centres de rétention administrative, c'est l'hôtel : les sans-papiers y sont mieux traités que nos SDF.",
+  "volet": "immigration",
+  "sous_theme": "Réfugiés et statuts administratifs",
+  "rubriques": [],
+  "mots_cles": [
+    "centres de retention hotel",
+    "centre de retention administrative",
+    "cra conditions de vie",
+    "retenus mieux traites que sdf",
+    "controleur general lieux privation liberte cra",
+    "rapport cimade retention",
+    "duree maximale retention 90 jours",
+    "retention 210 jours",
+    "zone de peur cra",
+    "taux d eloignement cra",
+    "sortants de prison retention"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Faux. Un centre de rétention n'est pas un hébergement mais un lieu d'enfermement, gardé par la police, où l'on est retenu contre son gré jusqu'à 90 jours (210 pour certains profils dangereux). Le Contrôleur général des lieux de privation de liberté y a constaté en 2025 des locaux insalubres où « les nuisibles pullulent », des sanitaires bouchés, un isolement « illégal », des violences entre retenus et un accès aux soins psychiatriques parfois impossible. Les associations relèvent punaises de lit et tentatives de suicide. La situation des sans-abri est elle aussi indigne : opposer les deux ne fait progresser ni l'un ni l'autre.",
+  "contexte": "L'image du « CRA-hôtel » circule sur les réseaux sociaux et dans des discours d'extrême droite, souvent à côté de celle des « prisons-hôtels », alors que le gouvernement veut porter le nombre de places de 2 187 à 3 000 en métropole et que la loi a allongé la rétention de certains étrangers condamnés en 2026.",
+  "explication": "On rappelle ce qu'est juridiquement la rétention (durée, contrôle du juge), puis on confronte l'affirmation aux constats de l'autorité indépendante qui visite ces lieux (CGLPL), à ceux des associations présentes sur place et aux données d'un rapport sénatorial favorable au renforcement de la rétention.",
+  "faits": [
+    {
+      "fait": "La rétention administrative dure 96 heures, prolongeable par le juge jusqu'à 90 jours ; depuis une décision du Conseil constitutionnel de juillet 2026, elle peut atteindre 210 jours, à titre exceptionnel, pour les condamnés pour terrorisme et certains crimes ou délits graves.",
+      "periode": "2025-2026",
+      "perimetre": "France",
+      "explication": "Les retenus ne sont pas « logés » : ils sont privés de liberté, sous le contrôle d'un juge, en attendant leur expulsion.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "90 jours"
+    },
+    {
+      "fait": "Selon Contrôleur général des lieux de privation de liberté, en 2025, le CGLPL a constaté dans les deux plus anciens CRA visités que « les nuisibles pullulent, les sanitaires sont hors d'usage, bouchés, humides », dans un environnement décrit comme « une forêt de grilles, de grillages et de concertina ».",
+      "periode": "2025",
+      "perimetre": "CRA de Rouen-Oissel, Olivet et Les Abymes",
+      "explication": "L'autorité indépendante chargée de contrôler ces lieux décrit l'inverse d'un hôtel.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Le CGLPL relève que l'accès aux soins de santé mentale est impossible dans deux centres et que des cellules de garde à vue servent à « une forme d'isolement sauvage, illégale » ; certains retenus disent : « La prison à côté, c'était le paradis ».",
+      "periode": "2025",
+      "perimetre": "CRA visités en 2025",
+      "explication": "Les manquements aux droits fondamentaux sont documentés par une institution de l'État, pas seulement par des militants.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon le rapport inter-associatif, au CRA de Bordeaux, situé au sous-sol d'un commissariat, il y avait « un seul sanitaire, qui se bouchait systématiquement, pour 20 personnes », et « pas moins de dix » tentatives de suicide en 2025 ; à Coquelles, des punaises de lit persistent et il n'y a plus de psychologue depuis mi-2025.",
+      "periode": "2025",
+      "perimetre": "CRA de Bordeaux et Coquelles",
+      "explication": "Les conditions matérielles et sanitaires sont dégradées dans plusieurs centres.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "10 tentatives de suicide"
+    },
+    {
+      "fait": "Selon La Cimade, en 2025, 16 467 personnes ont été enfermées en CRA dans l'Hexagone, pour une durée moyenne de 33,4 jours ; 36,1 % ont été éloignées et 60,8 % libérées.",
+      "periode": "2025",
+      "perimetre": "Hexagone",
+      "explication": "La majorité des retenus ressortent sans avoir été expulsés, souvent sur décision d'un juge : l'enfermement est long et son efficacité discutée.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "33,4 jours"
+    },
+    {
+      "fait": "Selon le Sénat, la durée moyenne de rétention en métropole est passée de 17,5 jours en 2019 à 34,5 jours en 2024, et le parc, occupé à 92,3 %, a dû refuser 3 624 admissions faute de place en 2024.",
+      "periode": "2019-2024",
+      "perimetre": "France métropolitaine",
+      "explication": "Des séjours deux fois plus longs dans des centres saturés accroissent tensions et détresse.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "34,5 jours"
+    },
+    {
+      "fait": "Selon Contrôleur général des lieux de privation de liberté, Fait défavorable : le CGLPL décrit des violences et des vols nocturnes entre retenus, une zone de vie surnommée « zone de peur », et des femmes qui doivent bloquer leur porte avec du mobilier ; en Guyane, un incendie a éclaté dans la zone hommes en février 2025.",
+      "periode": "2025",
+      "perimetre": "CRA visités en 2025",
+      "explication": "Des violences et dégradations viennent aussi de retenus. Elles rendent la vie plus dure pour tous, retenus compris, et confirment que ces lieux sont tout sauf confortables.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Fait défavorable : en 2024, 27,2 % des placements en CRA concernaient des sortants de prison et 86 % des retenus des CRA métropolitains avaient un profil « trouble à l'ordre public », contre 7,3 % en 2021.",
+      "periode": "2021-2024",
+      "perimetre": "France métropolitaine",
+      "explication": "La rétention est légale et vise l'éloignement, de plus en plus de personnes jugées dangereuses ; cela explique un régime plus sécuritaire, pas des conditions de vie indignes, que la loi ne permet pas.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "27,2 %"
+    }
+  ],
+  "argumentaires": {
+    "court": "Un centre de rétention, ce n'est pas un hôtel : c'est un lieu d'enfermement gardé par la police, jusqu'à 90 jours. Le Contrôleur général des lieux de privation de liberté y a trouvé en 2025 des nuisibles, des sanitaires bouchés, un isolement illégal, des violences entre retenus. Et la misère des SDF n'est pas réduite d'un centime par l'enfermement des sans-papiers.",
+    "moyen": "La rétention administrative permet d'enfermer un étranger en situation irrégulière en attendant son expulsion : 96 heures, prolongeables par un juge jusqu'à 90 jours, et 210 jours pour certains condamnés dangereux depuis 2026. On ne peut pas en sortir.\n\nLe Contrôleur général des lieux de privation de liberté, autorité indépendante, a visité trois CRA en 2025. Constat : « les nuisibles pullulent, les sanitaires sont hors d'usage », un environnement de « grilles, de grillages et de concertina », un accès aux soins psychiatriques parfois impossible, des cellules de garde à vue utilisées comme isolement « illégal ». Les associations présentes sur place décrivent un sanitaire pour 20 personnes à Bordeaux, des punaises de lit à Coquelles, des tentatives de suicide.\n\nIl y a aussi des violences entre retenus et des dégradations : le CGLPL parle d'une « zone de peur ». C'est une raison de plus de ne pas parler d'hôtel. Les sans-abri vivent eux aussi des situations indignes : ce n'est pas une compétition.",
+    "detaille": "Un centre de rétention administrative (CRA) n'héberge pas : il enferme. Un étranger en situation irrégulière peut y être placé par le préfet pour 96 heures, prolongeables par le juge jusqu'à 90 jours. En juillet 2026, le Conseil constitutionnel a validé une durée maximale de 210 jours, à titre exceptionnel, pour les condamnés pour terrorisme et certains crimes ou délits graves ; un an plus tôt, il avait censuré une première version au nom du principe selon lequel « nul ne peut être arbitrairement détenu ». Il y a 2 187 places théoriques dans 27 centres, occupées à plus de 92 %.\n\nL'autorité indépendante qui contrôle ces lieux, le Contrôleur général des lieux de privation de liberté, a visité trois CRA en 2025. Dans les deux plus anciens, « les nuisibles pullulent, les sanitaires sont hors d'usage, bouchés, humides ». Les chambres collectives ne protègent pas des regards. L'accès aux soins de santé mentale est impossible dans deux centres, où des cellules de garde à vue servent à « une forme d'isolement sauvage, illégale ». Les sorties sont menottées, les visites familiales parfois limitées à trente minutes. Certains retenus disent que « la prison à côté, c'était le paradis ».\n\nLes associations présentes dans les centres confirment : au CRA de Bordeaux, au sous-sol d'un commissariat, un seul sanitaire pour 20 personnes et au moins dix tentatives de suicide en 2025 ; à Coquelles, des punaises de lit et plus de psychologue. En 2025, 16 467 personnes ont été enfermées dans l'Hexagone, en moyenne 33,4 jours, deux fois plus longtemps qu'en 2019 selon le Sénat. Et seule une minorité est finalement expulsée (36,1 % selon les associations, 38,8 % en métropole en 2024 selon le Sénat).\n\nIl faut dire aussi ce qui dérange. Les violences ne viennent pas seulement de l'institution : le CGLPL décrit des bagarres et des vols nocturnes entre retenus, des femmes qui bloquent leur porte, et un incendie a ravagé la zone hommes en Guyane. Une part croissante des retenus sort de prison ou est jugée dangereuse pour l'ordre public. La rétention est légale et vise l'expulsion. Mais rien de tout cela ne ressemble à un hôtel, et la loi n'autorise pas l'enfermement dans des conditions indignes.\n\nQuant aux sans-abri, leur sort est lui aussi inacceptable. Mais le comparer à celui des retenus ne loge personne : c'est opposer deux formes de misère au lieu d'exiger de la dignité pour toutes et tous.",
+    "empathie": "Voir des personnes dormir dans la rue en plein hiver révolte, et on peut avoir le sentiment que l'État s'occupe mieux d'étrangers en situation irrégulière que de ses propres citoyens. Cette colère est compréhensible."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Ils sont nourris, logés, soignés gratuitement.",
+      "reponse": "Ils sont enfermés contre leur gré. Le CGLPL rapporte des retenus qui « ne mangent pas à leur faim », des sanitaires bouchés, des nuisibles et un accès aux soins psychiatriques parfois impossible."
+    },
+    {
+      "objection": "Ce sont des délinquants, ils n'ont qu'à rentrer chez eux.",
+      "reponse": "Une part croissante sort de prison, c'est vrai, et la rétention vise leur expulsion. Mais l'État a l'obligation de respecter la dignité des personnes qu'il enferme, quelle que soit leur situation."
+    },
+    {
+      "objection": "Les associations exagèrent pour empêcher les expulsions.",
+      "reponse": "Les constats les plus durs viennent du Contrôleur général des lieux de privation de liberté, une autorité indépendante de l'État, qui parle d'une « zone de peur » et d'isolement « illégal »."
+    }
+  ],
+  "questions": [
+    "Accepterais-tu de passer un mois dans une chambre collective sans verrou, avec des sanitaires bouchés, sans pouvoir sortir ?",
+    "En quoi enfermer plus durement des sans-papiers aiderait-il concrètement une personne qui dort dans la rue ?"
+  ],
+  "limites": [
+    "Les rapports du CGLPL et des associations (longs PDF) n'ont été lus que partiellement à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Le CGLPL n'a visité que trois CRA en 2025 : ses constats ne valent pas automatiquement pour tous les centres, dont certains sont récents.",
+    "Les associations présentes dans les CRA défendent les droits des retenus ; leurs constats sont recoupés ici par le CGLPL et par un rapport sénatorial favorable à la rétention.",
+    "Les chiffres du Sénat (taux d'éloignement, durées) portent sur 2024, ceux des associations sur 2025 ; leurs périmètres diffèrent.",
+    "La fiche ne contient pas de données chiffrées sur les sans-abri : voir la fiche « migrants-hotel-sdf ».",
+    "La date d'entrée en vigueur de la loi de 2026 portant la rétention à 210 jours n'a pas été vérifiée."
+  ],
+  "sources": [
+    {
+      "titre": "Rapport d'activité 2025",
+      "organisme": "Contrôleur général des lieux de privation de liberté (Dominique Simonnot)",
+      "date_publication": "2026 (éditions Dalloz)",
+      "url": "https://www.cglpl.fr/app/uploads/2026/05/cglpl_rapport-annuel-2025_web.pdf",
+      "passage": "Trois CRA visités en 2025 : Les Abymes (Guadeloupe), Rouen-Oissel (5e visite, « en raison de la convergence de la gravité des constats antérieurs ») et Olivet. Dans les deux plus anciens, locaux insalubres : « les nuisibles pullulent, les sanitaires sont hors d'usage, bouchés, humides » ; à Olivet, bâtiments neufs mal entretenus. Environnement carcéral : « une forêt de grilles, de grillages et de concertina ». Accès aux soins de santé mentale impossible dans deux centres ; cellules de garde à vue utilisées comme « une forme d'isolement sauvage, illégale et inapproprié ». Femmes obligées de placer du mobilier contre leur porte ; violences et vols nocturnes entre retenus pendant la visite ; dans l'avant-propos, une zone de vie surnommée « zone de peur », des retenus qui « ne mangent pas à leur faim » et sont « bourrés de cachets » ; certains disent : « La prison à côté, c'était le paradis ». Menottage systématique lors des sorties, visites parfois limitées à trente minutes. Nombre croissant de sortants de prison et de personnes interpellées pour trouble à l'ordre public : dans un centre, tous les hommes étaient classés « TOP », dont 57 % venaient directement de prison.",
+      "pertinence": "Rapport annuel de l'autorité administrative indépendante chargée de contrôler les lieux d'enfermement (long PDF lu partiellement à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Centres et locaux de rétention administrative – Rapport 2025 national et local (16e rapport commun)",
+      "organisme": "La Cimade, Groupe SOS Solidarités, France terre d'asile, Forum réfugiés (avec Solidarité Mayotte)",
+      "date_publication": "avril 2026",
+      "url": "https://www.groupe-sos.org/wp-content/uploads/2026/05/RA_CRA_2025_web.pdf",
+      "passage": "En 2025, 16 467 personnes enfermées en CRA dans l'Hexagone (+1,5 %) ; durée moyenne de rétention 33,4 jours ; 36,1 % éloignées, 60,8 % libérées ; plus de 2 000 personnes enfermées jusqu'à 90 jours. Outre-mer : 27 568 placements, dont 26 520 à Mayotte, où 3 074 mineurs ont été enfermés. Bordeaux : CRA au sous-sol du commissariat, « un seul sanitaire, qui se bouchait systématiquement, pour 20 personnes », « pas moins de dix » tentatives de suicide en 2025. Coquelles : punaises de lit persistantes, plus de psychologue depuis mi-2025, cellules d'isolement « exiguës, dégradées » ; un retenu soudanais agressé par un autre retenu lors d'un épisode raciste. Guyane : incendie dans la zone hommes le 20 février 2025, après la suppression d'assouplissements consécutive à une évasion ; « Les conditions d'hygiène sont très mauvaises ».",
+      "pertinence": "Rapport annuel des associations présentes dans les CRA au titre d'un marché public (long PDF lu partiellement à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Renforcer la rétention administrative pour garantir l'efficacité de la politique d'éloignement (L'essentiel, rapport d'information)",
+      "organisme": "Sénat, commission des finances (Marie-Carole Ciuntu, rapporteure spéciale, LR)",
+      "date_publication": "1er octobre 2025",
+      "url": "https://www.senat.fr/fileadmin/cru-1758178896/Commissions/Finances/2025-2026/Controles/Essentiel_post_commission_controle_CRA.pdf",
+      "passage": "2 187 places théoriques dans 27 CRA ; taux d'occupation de 92,3 % en 2024 ; 3 624 demandes d'admission refusées faute de place en 2024 ; objectif de 3 000 places en métropole d'ici 2029. Coût direct de la rétention : environ 265 millions d'euros en 2024. Taux d'éloignement 2024 : 53,8 % au total, 38,8 % en métropole. Rétention de 96 heures prolongeable par le juge jusqu'à 90 jours (180 pour les profils terroristes) ; durée moyenne en métropole passée de 17,5 jours (2019) à 34,5 jours (2024). Sortants de prison : 27,2 % des placements en 2024 ; profils « trouble à l'ordre public » : 86 % des retenus des CRA métropolitains en 2024, contre 7,3 % en 2021. 61 % des retenus de métropole non éloignés, dont 67 % libérés par décision du juge judiciaire.",
+      "pertinence": "Rapport parlementaire de contrôle favorable au renforcement de la rétention (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Loi visant à faciliter le maintien en rétention des personnes condamnées pour des faits d'une particulière gravité (communiqué)",
+      "organisme": "Ministère de l'Intérieur",
+      "date_publication": "8 août 2025",
+      "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/loi-visant-a-faciliter-maintien-en-retention-des-personnes-condamnees-pour-des-faits-dune",
+      "passage": "Réaction à la décision n° 2025-895 DC du 7 août 2025 : en principe, la rétention en CRA ne dépasse pas 90 jours, et peut aller jusqu'à 180 ou 210 jours dans certains cas de terrorisme. Le Conseil constitutionnel a censuré l'allongement à 210 jours pour des étrangers condamnés pour des faits graves et jugés dangereux. Le ministère rappelle que la directive européenne « Retour » permet jusqu'à 18 mois, appliqués par 14 pays dont l'Allemagne et la Belgique, et annonce un nouveau texte.",
+      "pertinence": "Communiqué officiel (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "L'allongement de la rétention des étrangers jugés dangereux censuré par le Conseil constitutionnel",
+      "organisme": "LCP (chaîne parlementaire)",
+      "date_publication": "7 août 2025",
+      "url": "https://lcp.fr/actualites/l-allongement-de-la-retention-des-etrangers-juges-dangereux-censure-par-le-conseil",
+      "passage": "Le Conseil constitutionnel juge l'allongement de la rétention « pas proportionné à l'objectif de lutte contre l'immigration irrégulière » et contraire à l'article 66 de la Constitution (« nul ne peut être arbitrairement détenu ») ; la rétention reste fixée à 90 jours ; l'appel suspensif contre une fin de rétention porte « une atteinte excessive à la liberté individuelle ».",
+      "pertinence": "Média parlementaire (lu à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Le Conseil constitutionnel valide l'allongement de la rétention d'étrangers jugés dangereux",
+      "organisme": "Public Sénat",
+      "date_publication": "24 juillet 2026",
+      "url": "https://www.publicsenat.fr/actualites/politique/le-conseil-constitutionnel-valide-lallongement-de-la-retention-detrangers-juges-dangereux",
+      "passage": "Le Conseil constitutionnel valide le passage de 180 à 210 jours de la durée maximale de rétention pour les étrangers condamnés pour terrorisme et pour ceux définitivement condamnés pour certains crimes ou délits punis d'au moins cinq ans d'emprisonnement, à titre exceptionnel, en cas de « menace réelle, actuelle et d'une particulière gravité pour l'ordre public ».",
+      "pertinence": "Média parlementaire (lu à travers un outil de lecture qui résume ; numéro de décision non indiqué).",
+      "type": "media",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-23",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Rapport inter-associatif 2026 sur les CRA, rapport d'activité 2026 du CGLPL et ouverture de nouveaux centres.",
+  "objections_legitimes": [
+    "La rétention coûte cher à la collectivité : environ 265 millions d'euros de coût direct en 2024 selon le Sénat.",
+    "Une part croissante des retenus sort de prison ou est considérée comme une menace pour l'ordre public, et des violences existent aussi de leur part.",
+    "Le sort des sans-abri est réellement indigne et insuffisamment pris en charge."
+  ],
+  "publics": {
+    "convaincus": "Le Contrôleur général des lieux de privation de liberté, une autorité de l'État, décrit des nuisibles, des sanitaires bouchés, une « zone de peur » où les retenus se battent la nuit, et des gens qui disent préférer la prison. Ce n'est pas un hôtel, c'est un enfermement qui peut durer trois mois. Et ce discours ne loge aucun SDF : il sert juste à opposer les pauvres entre eux.",
+    "indecis": "C'est vrai que la rétention coûte cher et qu'une partie des retenus sort de prison. Mais les rapports officiels décrivent des lieux enfermés, saturés, parfois insalubres, sans soins psychiatriques. La situation des sans-abri est elle aussi indigne, et c'est en exigeant de la dignité pour tous qu'on l'améliore, pas en comparant les misères."
+  },
+  "lecture": {
+    "valeurs": [
+      "dignite",
+      "libertes",
+      "antiracisme",
+      "vulnerables",
+      "universalite"
+    ],
+    "mecanismes": "L’image du « centre-hôtel » transforme un lieu d’enfermement en privilège imaginaire, puis oppose les sans-papiers aux sans-abri pour détourner la colère légitime contre la misère vers des personnes encore plus vulnérables.",
+    "consequences": "Ce discours prépare l’opinion à accepter des conditions d’enfermement indignes, des durées toujours plus longues et des atteintes aux droits fondamentaux, sans apporter le moindre logement aux personnes qui dorment dehors.",
+    "democratie": "Un État de droit se juge à la manière dont il traite les personnes qu’il prive de liberté : les constats de l’autorité indépendante de contrôle doivent être entendus et suivis d’effets.",
+    "propositions": [
+      "Appliquer les recommandations du Contrôleur général des lieux de privation de liberté sur l’hygiène, la sécurité et l’accès aux soins dans les centres.",
+      "Privilégier les alternatives à l’enfermement, comme l’assignation à résidence, quand l’éloignement n’est pas réaliste à court terme.",
+      "Garantir un hébergement d’urgence inconditionnel et digne pour toutes les personnes sans abri."
+    ],
+    "defavorables": [
+      {
+        "fait": "Des violences, des vols et des dégradations sont aussi commis par des retenus, et une part croissante d’entre eux sort de prison ou est jugée dangereuse pour l’ordre public.",
+        "integration": "Le reconnaître sans détour : la sécurité de tous, retenus compris, exige des centres moins saturés, mieux encadrés et plus humains, pas des conditions dégradées."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "cra_hotel_q2312_sdf",
+      "label": "Centres de rétention administrative"
+    },
+    {
+      "id": "cra_hotel_q2312_immigration",
+      "label": "Centres de rétention administrative"
+    },
+    {
+      "id": "cra_hotel_q2312",
+      "label": "Centres de rétention administrative"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "retention administrative",
+    "faire venir",
+    "on fait venir",
+    "ils arrivent",
+    "arrivent encore",
+    "qui debarquent",
+    "ils prennent nos",
+    "loger",
+    "se loger",
+    "hlm",
+    "logement social",
+    "appart"
+  ],
+  "concepts": [
+    "cra_hotel",
+    "assos_retention",
+    "immigration",
+    "logement",
+    "prison",
+    "expulsion",
+    "sdf_migrants"
+  ]
+}

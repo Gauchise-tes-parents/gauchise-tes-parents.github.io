@@ -231,13 +231,6 @@
       }
     ]
   },
-  "concepts": [
-    "lfi_obstruction",
-    "patriotisme",
-    "melenchon_lfi",
-    "gauche",
-    "retraite"
-  ],
   "repond_a": [
     {
       "id": "lfi_obstruction_q1612",
@@ -258,5 +251,12 @@
     "france insoumise",
     "nupes",
     "nfp"
+  ],
+  "concepts": [
+    "lfi_obstruction",
+    "patriotisme",
+    "melenchon_lfi",
+    "gauche",
+    "retraite"
   ]
 }

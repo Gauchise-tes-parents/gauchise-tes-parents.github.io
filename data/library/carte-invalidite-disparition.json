@@ -223,11 +223,6 @@
       }
     ]
   },
-  "concepts": [
-    "carte_invalidite",
-    "fiscalite",
-    "handicap"
-  ],
   "repond_a": [
     {
       "id": "carte_invalidite_q1612",
@@ -241,5 +236,10 @@
     "tva",
     "aah",
     "accessibilite"
+  ],
+  "concepts": [
+    "carte_invalidite",
+    "fiscalite",
+    "handicap"
   ]
 }

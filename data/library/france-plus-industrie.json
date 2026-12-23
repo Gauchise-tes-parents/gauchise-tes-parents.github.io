@@ -226,11 +226,6 @@
       }
     ]
   },
-  "concepts": [
-    "industrie_france",
-    "emploi",
-    "riches_entreprises"
-  ],
   "repond_a": [
     {
       "id": "industrie_france_q1612",
@@ -250,5 +245,10 @@
     "grands groupes",
     "creent les emplois",
     "creent l emploi"
+  ],
+  "concepts": [
+    "industrie_france",
+    "emploi",
+    "riches_entreprises"
   ]
 }

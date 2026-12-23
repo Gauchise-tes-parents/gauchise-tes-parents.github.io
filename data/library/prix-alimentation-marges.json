@@ -232,11 +232,6 @@
       }
     ]
   },
-  "concepts": [
-    "prix_alimentation",
-    "fiscalite",
-    "pouvoir_achat"
-  ],
   "repond_a": [
     {
       "id": "prix_alimentation_q1612",
@@ -257,5 +252,10 @@
     "courses",
     "vie chere",
     "essence"
+  ],
+  "concepts": [
+    "prix_alimentation",
+    "fiscalite",
+    "pouvoir_achat"
   ]
 }

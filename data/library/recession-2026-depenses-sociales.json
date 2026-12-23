@@ -1,0 +1,270 @@
+{
+  "id": "recession-2026-depenses-sociales",
+  "type": "idee_recue",
+  "affirmation": "La France est en récession parce qu'elle dépense trop pour le social et taxe trop.",
+  "volet": "economie",
+  "sous_theme": "Déficit public",
+  "rubriques": [],
+  "mots_cles": [
+    "recession france 2026",
+    "recession technique insee",
+    "pib recule troisieme trimestre",
+    "recession depenses sociales",
+    "recession trop d impots",
+    "choc energetique proche orient",
+    "consolidation budgetaire croissance",
+    "taux d epargne des menages",
+    "incertitude politique croissance",
+    "exportations aeronautiques",
+    "note de conjoncture decembre 2026",
+    "morosite persistante"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "interpretation",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. La récession est réelle mais légère : le PIB a reculé de 0,2 % au 1er trimestre, stagné au 2e et reculé de 0,2 % au 3e trimestre 2026. Mais l'Insee, la Banque de France et l'OFCE l'expliquent par le choc pétrolier lié à la guerre au Proche-Orient, la chute des exportations aéronautiques, le recul de l'investissement, une épargne des ménages très élevée et l'incertitude politique. Les dépenses publiques et sociales n'ont pas soudain augmenté : elles étaient déjà élevées quand la croissance atteignait 0,9 % en 2025. Selon l'OFCE, c'est au contraire la réduction du déficit (économies et hausses d'impôts) qui retire 0,4 point de croissance en 2026. Le niveau de dette pèse en revanche bien sur les taux d'intérêt.",
+  "contexte": "Fin novembre 2026, l'Insee a révisé ses chiffres : la France est en « récession technique », deux trimestres de baisse du PIB. Dans un débat budgétaire tendu et à quelques mois de la présidentielle, une partie de la droite et de l'extrême droite y voit la preuve que le « modèle social » et la fiscalité étouffent l'économie.",
+  "explication": "On regarde d'abord ce qu'a mesuré l'Insee (quels postes du PIB ont reculé), puis comment les prévisionnistes publics (Insee, Banque de France) et l'OFCE décomposent les causes du ralentissement, et enfin si les dépenses publiques et les impôts ont changé au point d'expliquer un retournement.",
+  "faits": [
+    {
+      "fait": "Après révision, le PIB a reculé de 0,2 % au 1er trimestre 2026, est resté stable (0,0 %) au 2e et a reculé de 0,2 % au 3e ; en niveau, il est passé de 665,7 milliards d'euros fin 2025 à 662,6 milliards au 3e trimestre 2026.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "La récession est réelle mais de faible ampleur : moins d'un demi-point de PIB perdu en neuf mois.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "-0,2 %"
+    },
+    {
+      "fait": "Au 3e trimestre 2026, la consommation des ménages et celle des administrations publiques ont progressé de 0,3 % chacune ; le recul vient du commerce extérieur (-0,6 point de croissance) et de l'investissement (-0,9 %).",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Ce ne sont ni les dépenses publiques ni la consommation qui ont fait baisser le PIB : elles l'ont plutôt soutenu.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "-0,6 point"
+    },
+    {
+      "fait": "Selon l'Insee, la guerre au Proche-Orient a fait passer le prix du Brent de 69 dollars en moyenne en 2025 à 90-100 dollars depuis le 2e trimestre 2026 ; ce choc coûterait 0,2 point de croissance en 2026 et 0,5 point en 2027.",
+      "periode": "2025-2027",
+      "perimetre": "France",
+      "explication": "Le choc énergétique, venu de l'extérieur, est l'une des causes principales identifiées par la statistique publique.",
+      "source": 3,
+      "fiabilite": "estimation",
+      "chiffre": "0,2 point"
+    },
+    {
+      "fait": "Le taux d'épargne des ménages s'est stabilisé à 17,4 % au 3e trimestre 2026, un niveau que la Banque de France qualifie d'historiquement élevé ; le pouvoir d'achat recule de 0,1 % sur l'année selon l'Insee.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Les ménages épargnent par précaution au lieu de consommer : c'est un problème de demande et de confiance, pas d'excès de prestations.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "17,4 %"
+    },
+    {
+      "fait": "Selon l'OFCE, sans les chocs de 2026, la croissance aurait été de 1,4 % ; la politique budgétaire (réduction du déficit) retirerait 0,4 point de PIB en 2026, l'incertitude 0,3 point et l'énergie 0,2 point.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "L'effort budgétaire pèse sur l'activité : couper davantage dans les dépenses sociales aggraverait le ralentissement à court terme au lieu de le corriger. Les économistes discutent toutefois l'ampleur exacte de ces effets.",
+      "source": 5,
+      "fiabilite": "debat",
+      "chiffre": "-0,4 point"
+    },
+    {
+      "fait": "En 2025, la dépense publique représentait 57,3 % du PIB (57,0 % en 2024) et les prestations sociales ont ralenti (+3,2 % après +5,4 %), alors que la croissance atteignait 0,9 %.",
+      "periode": "2024-2025",
+      "perimetre": "France",
+      "explication": "Le niveau des dépenses a très peu bougé : il ne peut pas expliquer à lui seul un passage d'une croissance de 0,9 % à une récession en 2026.",
+      "source": 6,
+      "fiabilite": "etabli",
+      "chiffre": "57,3 %"
+    },
+    {
+      "fait": "Fait défavorable : le taux de prélèvements obligatoires a augmenté de 0,9 point en 2025, à 43,6 % du PIB, et la dette atteint 115,7 % du PIB.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Les hausses d'impôts font partie de la réduction du déficit qui, selon l'OFCE, freine l'activité : l'argument fiscal contient une part de vrai, mais il vise l'effort de redressement, pas le modèle social.",
+      "source": 6,
+      "fiabilite": "etabli",
+      "chiffre": "43,6 %"
+    },
+    {
+      "fait": "Fait défavorable : selon l'Insee, les taux d'intérêt à 10 ans ont grimpé d'environ 110 points de base en septembre 2026, dont la moitié environ spécifique à la France, liée à l'instabilité politique et à la trajectoire des finances publiques.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Le niveau de la dette et le déficit, estimé à 5,4 % du PIB en 2026, ont un coût réel : ils renchérissent le crédit et pèseraient sur la croissance en 2027.",
+      "source": 3,
+      "fiabilite": "estimation",
+      "chiffre": "110 points de base"
+    }
+  ],
+  "argumentaires": {
+    "court": "La récession existe, mais ses causes sont ailleurs. Au 3e trimestre, la consommation des ménages et les dépenses publiques ont progressé ; ce sont les exportations aéronautiques et l'investissement qui ont reculé, sur fond de choc pétrolier et d'incertitude politique. Les dépenses sociales n'ont pas bougé d'un coup. Et selon l'OFCE, c'est la cure d'économies qui retire 0,4 point de croissance.",
+    "moyen": "L'Insee a confirmé fin novembre une récession technique : -0,2 % au 1er trimestre 2026, 0,0 % au 2e, -0,2 % au 3e. En regardant le détail, la consommation des ménages (+0,3 %) et celle des administrations (+0,3 %) ont progressé. Le PIB a reculé à cause du commerce extérieur (-0,6 point), notamment de l'aéronautique, et de l'investissement (-0,9 %).\n\nL'Insee et la Banque de France pointent le choc pétrolier lié à la guerre au Proche-Orient, une épargne des ménages historiquement élevée (17,4 %) et l'incertitude politique. L'OFCE estime que sans ces chocs la croissance aurait atteint 1,4 %, et que la politique budgétaire de réduction du déficit en retire 0,4 point.\n\nOn ne peut pas expliquer un retournement par un niveau de dépenses qui n'a presque pas changé : 57,0 % du PIB en 2024, 57,3 % en 2025, avec une croissance de 0,9 % cette année-là. La dette pèse en revanche bien sur les taux d'intérêt.",
+    "detaille": "Le 27 novembre 2026, l'Insee a publié ses résultats détaillés : le PIB a reculé de 0,2 % au 1er trimestre, stagné au 2e et reculé de 0,2 % au 3e trimestre. En niveau, il est passé de 665,7 milliards d'euros fin 2025 à 662,6 milliards. C'est une « récession technique », réelle mais de faible ampleur.\n\nQu'est-ce qui a reculé ? Au 3e trimestre, pas la consommation : celle des ménages a progressé de 0,3 %, celle des administrations publiques aussi. Le commerce extérieur a retranché 0,6 point de croissance, avec une chute des exportations de matériel de transport, surtout aéronautique, selon la direction générale du Trésor. L'investissement a reculé de 0,9 %. La sécheresse a réduit la production d'énergie. Le ministre de l'Économie lui-même cite « choc énergétique, canicules et sécheresse, cycle électoral ».\n\nLes prévisionnistes publics convergent. Pour l'Insee (note de conjoncture du 16 décembre), la guerre au Proche-Orient a porté le baril de Brent de 69 dollars en moyenne en 2025 à 90-100 dollars, ce qui coûte 0,2 point de croissance en 2026 et 0,5 point en 2027 ; le pouvoir d'achat recule et l'épargne « campe à un niveau élevé ». La Banque de France relève un taux d'épargne de 17,4 %, historiquement élevé, et une incertitude liée aux élections de 2027. L'OFCE chiffre les chocs : sans eux, la croissance aurait été de 1,4 % ; la politique budgétaire en retire 0,4 point, l'incertitude 0,3, l'énergie 0,2.\n\nC'est le point décisif : selon l'OFCE, c'est la réduction du déficit (économies et hausses d'impôts) qui freine l'activité, pas le niveau des dépenses sociales. Ce niveau a d'ailleurs très peu bougé : 57,0 % du PIB en 2024, 57,3 % en 2025, et les prestations sociales ont ralenti. Il ne peut pas expliquer à lui seul le passage d'une croissance de 0,9 % en 2025 à une récession en 2026.\n\nIl faut être honnête sur deux points. Les prélèvements obligatoires ont augmenté de 0,9 point en 2025 : la hausse d'impôts fait partie de ce qui freine. Et la dette (115,7 % du PIB) et l'instabilité politique ont fait monter les taux d'intérêt, ce qui pèsera sur 2027. Mais en déduire qu'il faut couper dans le social, c'est ajouter de l'austérité à un ralentissement que l'austérité contribue déjà à créer, au moment où les ménages épargnent par peur de l'avenir.",
+    "empathie": "Entendre que le pays est « en récession » inquiète, surtout quand les prix ont augmenté et que le chômage remonte. Il est naturel de chercher un coupable simple, et le poids des impôts se ressent chaque mois sur la fiche de paie."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Avec moins de dépenses sociales, on aurait plus de croissance.",
+      "reponse": "Selon l'OFCE, la réduction du déficit retire déjà 0,4 point de croissance en 2026. Couper les prestations réduirait le pouvoir d'achat, donc la consommation, au moment où les ménages épargnent déjà beaucoup."
+    },
+    {
+      "objection": "Les impôts ont augmenté, c'est bien la preuve.",
+      "reponse": "C'est en partie vrai : les prélèvements ont augmenté en 2025 pour réduire le déficit, et cet effort freine l'activité. Mais c'est un argument contre l'austérité rapide, pas contre le modèle social, dont le poids n'a presque pas changé."
+    },
+    {
+      "objection": "La dette fait fuir les investisseurs.",
+      "reponse": "La dette et l'instabilité politique ont bien fait monter les taux d'intérêt, selon l'Insee. Mais le recul du PIB au 3e trimestre vient surtout de l'aéronautique, du choc pétrolier et de l'investissement, pas d'une explosion des dépenses."
+    }
+  ],
+  "questions": [
+    "Si les dépenses sociales étaient la cause, pourquoi la croissance était-elle de 0,9 % en 2025 avec un niveau de dépenses presque identique ?",
+    "Que se passe-t-il pour les commerces si on réduit les prestations au moment où les ménages épargnent déjà par précaution ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "La note de conjoncture de l'Insee (long PDF) n'a été lue que partiellement ; elle ne donnait pas de chiffre de taux d'épargne, repris de l'Insee et de la Banque de France.",
+    "La prévision de l'OFCE date d'octobre 2026 (modifiée le 27 novembre) et prévoyait 0,4 % de croissance en 2026, avant la révision du 3e trimestre ; la décomposition des chocs est une estimation fondée sur un modèle et des multiplicateurs discutés.",
+    "Le 2e trimestre est arrondi à 0,0 % : la baisse en niveau (de 664,4 à 664,2 milliards d'euros) est très faible ; parler de « deux trimestres de baisse » repose sur ce chiffre arrondi.",
+    "Les projections de la Banque de France n'intègrent pas les versions révisées du budget 2027 adoptées par le gouvernement après leur finalisation.",
+    "La page de l'OFCE sur les ménages (épargne de précaution) n'a pas pu être lue (accès refusé)."
+  ],
+  "sources": [
+    {
+      "titre": "In Q3 2026, GDP fell (-0.2% after 0.0%), and household purchasing power rebounded (Informations rapides n° 292, résultats détaillés)",
+      "organisme": "Insee",
+      "date_publication": "27 novembre 2026",
+      "url": "https://www.insee.fr/en/statistiques/9167414",
+      "passage": "PIB en volume : -0,2 % au 1er trimestre 2026, 0,0 % au 2e, -0,2 % au 3e (révisé de -0,1 point). Contributions au 3e trimestre : demande intérieure finale hors stocks 0,0 point, commerce extérieur -0,6 point, variations de stocks +0,3 point. Consommation des ménages +0,3 % ; consommation des administrations publiques +0,3 % ; investissement (FBCF) -0,9 %. Pouvoir d'achat par unité de consommation : 0,0 %, -0,5 %, +0,2 % sur les trois trimestres. Taux d'épargne des ménages : 17,9 %, 17,4 %, 17,4 %.",
+      "pertinence": "Comptes trimestriels officiels (version anglaise, lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "La France est entrée en récession",
+      "organisme": "AFP (dépêche reprise par La Libre Belgique)",
+      "date_publication": "27 novembre 2026",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/11/27/la-france-est-entree-en-recession-VPIGBUNOZBDZZP72UO2NEJCTZQ/",
+      "passage": "Selon les résultats détaillés de l'Insee, la France est en récession technique depuis le deuxième trimestre. PIB en milliards d'euros : 665,7 au 4e trimestre 2025, puis 664,4, 664,2 et 662,6 au 3e trimestre 2026 (première estimation -0,1 %, révisée à -0,2 %). Exportations -1,6 %, pénalisées par l'aéronautique et les produits agricoles ; investissement -0,9 %. Le ministre de l'Économie Roland Lescure cite « choc énergétique, canicules et sécheresse, cycle électoral ». Marie Leclair (Insee) estime que le recul « ne change quand même pas vraiment le tableau général ». Le ministre des Comptes publics David Amiel reconnaît que les chiffres « sont mauvais ».",
+      "pertinence": "Dépêche AFP (lue à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Flash conjoncture France – Le PIB recule légèrement au 3e trimestre",
+      "organisme": "Direction générale du Trésor (Martin Albouy)",
+      "date_publication": "30 octobre 2026",
+      "url": "https://www.tresor.economie.gouv.fr/Articles/2026/10/30/flash-conjoncture-france-le-pib-recule-legerement-au-3e-trimestre",
+      "passage": "Sur la première estimation de l'Insee : « Le PIB français se replie légèrement au 3e trimestre 2026 (−0,1 %, après +0,0 % au 2e trimestre) ». Consommation des ménages +0,4 % ; investissement -0,6 % ; consommation des administrations +0,3 % ; commerce extérieur -0,6 point, exportations -1,7 %, dont matériel de transport -9,1 % (aéronautique) ; production manufacturière -1,4 % ; production d'énergie réduite par une moindre disponibilité de centrales « sous l'effet de la sécheresse ».",
+      "pertinence": "Analyse de l'administration économique sur la première estimation, depuis révisée (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Embellie passagère, morosité persistante (Note de conjoncture)",
+      "organisme": "Insee",
+      "date_publication": "16 décembre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9204521/ndc-dec-2026.pdf",
+      "passage": "Croissance 2026 estimée à +0,2 % (après +0,9 % en 2025). La guerre au Proche-Orient a porté le Brent de 69 dollars en moyenne en 2025 à 90-100 dollars depuis le deuxième trimestre : le choc coûterait 0,2 point de croissance en 2026 et 0,5 point en 2027. Taux à 10 ans en hausse d'environ 110 points de base en septembre, dont environ la moitié spécifique à la France (instabilité politique, trajectoire des finances publiques). Pouvoir d'achat -0,1 % en 2026 ; épargne des ménages qui « campe à un niveau élevé » ; investissement des entreprises en baisse depuis quatre trimestres, investissement des ménages -2,3 % en 2026. Les entreprises jugent l'incertitude plus élevée qu'ailleurs en Europe. Déficit public estimé à 5,4 % du PIB en 2026. Près de 120 000 emplois salariés privés détruits sur un an d'ici juin 2027 ; chômage de 8,2 % à 8,5 %.",
+      "pertinence": "Prévision de la statistique publique (long PDF lu partiellement à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Projections macroéconomiques – Décembre 2026",
+      "organisme": "Banque de France",
+      "date_publication": "18 décembre 2026",
+      "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026",
+      "passage": "Croissance de 0,2 % en 2026 (0,9 % en 2025), environ 0,5 % en 2027, 1,0 % en 2028. « Le choc énergétique éroderait le pouvoir d'achat en début d'année et pèserait sur la consommation des ménages. » Investissement des entreprises redressé seulement à partir de 2028 ; investissement des ménages déprimé. Hausse des taux longs, dont l'écart avec l'Allemagne reflète en partie les incertitudes budgétaires ; incertitude liée aux échéances électorales de 2027. « Le taux d'épargne des ménages s'est stabilisé à 17,4 % au troisième trimestre 2026 », niveau historiquement élevé. Déficit public de 5,5 % du PIB en 2026 ; dette à 126 % du PIB en 2029.",
+      "pertinence": "Prévision de la banque centrale (lue à travers un outil de lecture qui résume ; hypothèses arrêtées au 27 novembre 2026).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "2026-2027 : le mauvais alignement des planètes. Perspectives 2026-2027 pour l'économie française",
+      "organisme": "IFE-OFCE (Sciences Po)",
+      "date_publication": "14 octobre 2026 (modifié le 27 novembre 2026)",
+      "url": "https://ife.eco/ofce/prev/prev2609/france/ife-ofce-prev2609-france-cadrage.pdf",
+      "passage": "Croissance prévue à 0,4 % en 2026 et 0,5 % en 2027 ; « hors chocs », elle serait de 1,4 % par an. Décomposition des chocs en points de PIB pour 2026 : énergie -0,2 ; politique budgétaire -0,4 ; incertitude -0,3 (dont -0,2 pour l'incertitude liée à la politique nationale) ; autres effets (approvisionnements, canicules) -0,2. « La politique budgétaire réduirait l'activité de −0,4 point de PIB en 2026 et en 2027. » Chômage prévu à 8,3 % en 2026 et 8,7 % en 2027.",
+      "pertinence": "Institut de conjoncture universitaire (PDF lu à travers un outil de lecture qui résume ; prévision antérieure à la révision du 3e trimestre).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Le compte des administrations publiques en 2025 (Insee Première n° 2106)",
+      "organisme": "Insee",
+      "date_publication": "mai 2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8997691/ip2106.pdf",
+      "passage": "« Baisse du déficit avec des recettes croissantes et des dépenses en ralentissement ». Dépense publique : 57,3 % du PIB en 2025 (57,0 % en 2024) ; taux de prélèvements obligatoires : 43,6 % du PIB, en hausse de 0,9 point ; déficit : 152,5 milliards d'euros, soit 5,1 % du PIB (5,8 % en 2024) ; dette : 115,7 % du PIB ; prestations sociales +3,2 % (après +5,4 % en 2024).",
+      "pertinence": "Comptes nationaux officiels (lus à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-23",
+  "a_actualiser_le": "2027-03-31",
+  "raison_actualisation": "Comptes du 4e trimestre 2026 (fin janvier 2027) et note de conjoncture de mars 2027 : sortie ou non de récession.",
+  "objections_legitimes": [
+    "La France a bien un niveau de dépenses publiques et de dette parmi les plus élevés d'Europe, et la charge de la dette coûte cher.",
+    "Les prélèvements obligatoires ont augmenté en 2025, ce qui a pesé sur les revenus de certains ménages et entreprises.",
+    "Les causes d'une récession se discutent entre économistes, et l'ampleur exacte de l'effet des politiques budgétaires est débattue."
+  ],
+  "publics": {
+    "convaincus": "Regarde les chiffres de l'Insee : au 3e trimestre, la consommation et les dépenses publiques ont augmenté, ce sont l'aéronautique, le pétrole et l'investissement qui ont plongé. Les dépenses sociales n'ont presque pas bougé entre 2024 et 2025, quand on avait encore de la croissance. Et ceux qui veulent couper dans le social oublient que, selon l'OFCE, les économies déjà faites retirent 0,4 point de croissance : on soignerait le malade en le saignant.",
+    "indecis": "Ton inquiétude sur la dette est légitime : elle fait monter les taux d'intérêt, l'Insee le dit. Mais les institutions publiques expliquent surtout la récession par le choc pétrolier, la chute des exportations aéronautiques, l'investissement en berne et des ménages qui épargnent par peur de l'avenir. Le poids du social n'a pas changé brusquement ; réduire encore les dépenses freinerait la consommation au pire moment."
+  },
+  "lecture": {
+    "valeurs": [
+      "solidarite",
+      "services_publics",
+      "travailleurs",
+      "repartition"
+    ],
+    "mecanismes": "La récession sert de prétexte pour accuser le modèle social, alors que les institutions publiques l’expliquent d’abord par un choc pétrolier venu de l’extérieur, la chute des exportations, le recul de l’investissement, une épargne de précaution très forte et l’incertitude politique. Le poids des dépenses sociales, lui, n’a presque pas bougé.",
+    "consequences": "Répondre à un ralentissement par des coupes dans les prestations réduirait le pouvoir d’achat des ménages modestes, donc la consommation, et aggraverait le chômage qui remonte déjà. L’austérité freine elle-même l’activité selon les économistes de l’OFCE.",
+    "democratie": "Le choix entre réduire vite le déficit ou soutenir l’activité est un choix politique qui doit être débattu ouvertement, et non présenté comme une évidence comptable imposée par la conjoncture.",
+    "propositions": [
+      "Étaler la réduction du déficit pour ne pas casser la demande en pleine récession.",
+      "Chercher des recettes du côté des hauts patrimoines et des aides aux entreprises non conditionnées plutôt que dans les prestations.",
+      "Protéger le pouvoir d’achat des ménages modestes face au choc énergétique."
+    ],
+    "defavorables": [
+      {
+        "fait": "La dette publique est élevée et l’instabilité politique a fait monter les taux d’intérêt ; les hausses d’impôts récentes pèsent aussi sur l’activité.",
+        "integration": "Reconnaître le coût réel de la dette et des hausses d’impôts mal ciblées, tout en montrant que couper dans le social aggraverait le ralentissement au lieu de le guérir."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "recession_2026_q2312",
+      "label": "Récession de 2026"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "taxer",
+    "isf",
+    "tva",
+    "fin de mois",
+    "fins de mois",
+    "pouvoir d achat",
+    "hausse des prix",
+    "inflation",
+    "courses",
+    "vie chere",
+    "essence",
+    "tout augmente"
+  ],
+  "concepts": [
+    "recession_2026",
+    "fiscalite",
+    "pouvoir_achat",
+    "demographie",
+    "statistiques",
+    "cout",
+    "dette"
+  ]
+}

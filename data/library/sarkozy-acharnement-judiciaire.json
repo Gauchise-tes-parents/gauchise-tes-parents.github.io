@@ -1,0 +1,318 @@
+{
+  "id": "sarkozy-acharnement-judiciaire",
+  "type": "idee_recue",
+  "affirmation": "Nicolas Sarkozy est victime d'un acharnement des juges.",
+  "volet": "securite",
+  "sous_theme": "Justice pénale",
+  "rubriques": [],
+  "mots_cles": [
+    "acharnement judiciaire sarkozy",
+    "sarkozy financement libyen appel",
+    "sarkozy association de malfaiteurs",
+    "sarkozy cinq ans de prison",
+    "affaire bismuth ecoutes",
+    "affaire bygmalion cassation",
+    "immunite presidentielle sarkozy",
+    "pourvoi en cassation sarkozy",
+    "independance du parquet",
+    "juges politises",
+    "attaques contre les magistrats"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "interpretation",
+  "stabilite": "evolutive",
+  "resume": "Non. Nicolas Sarkozy a déjà deux condamnations définitives, validées par la Cour de cassation : les « écoutes » (décembre 2024) et Bygmalion (novembre 2025). Dans l'affaire libyenne, des juges différents, en première instance puis en appel, l'ont reconnu coupable d'association de malfaiteurs, après des années d'enquête. Mais ils l'ont aussi relaxé de plusieurs chefs, et la cour d'appel ne l'a pas renvoyé en prison. Ce n'est pas le profil d'un acharnement. Il s'est pourvu en cassation : dans ce dossier, la condamnation n'est donc pas encore définitive. Le vrai débat porte sur le statut du parquet, qui dépend du ministre de la Justice.",
+  "contexte": "Le 30 novembre 2026, la cour d'appel de Paris a confirmé la peine de cinq ans de prison pour association de malfaiteurs dans l'affaire du financement libyen de la campagne de 2007. Depuis 2021, chaque condamnation de l'ancien président relance à droite l'accusation d'« acharnement » ou de « jugement politique ». L'extrême droite tient le même discours contre les juges qui ont condamné Marine Le Pen.",
+  "explication": "On recense les décisions rendues dans les trois affaires, avec les juridictions et les voies de recours. On regarde ce que les juges ont retenu et écarté. Puis on décrit les garanties du système (collégialité, appel, cassation, CSM) et ses limites réelles, en particulier le statut du parquet.",
+  "faits": [
+    {
+      "fait": "Le 30 novembre 2026, la cour d'appel de Paris a condamné Nicolas Sarkozy à cinq ans de prison pour association de malfaiteurs, 100 000 euros d'amende et cinq ans de privation du droit de vote avec exécution provisoire, sans mandat de dépôt.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Une deuxième juridiction, composée d'autres magistrats, arrive à la même peine que le tribunal de 2025 : l'accusation repose sur deux examens successifs du dossier.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "5 ans"
+    },
+    {
+      "fait": "La cour a relaxé Nicolas Sarkozy du chef de corruption, couvert par l'immunité présidentielle, et a jugé que « la procédure ne permet pas de démontrer que les fonds » libyens ont été utilisés pour la campagne.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Des juges qui voudraient « avoir » un homme à tout prix n'écarteraient pas eux-mêmes une partie des accusations.",
+      "source": 2,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "La cour d'appel a réduit la demande du parquet général, qui avait requis sept ans de prison, et n'a pas délivré de mandat de dépôt : Nicolas Sarkozy reste libre pendant l'examen de son pourvoi.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "La cour a choisi la mesure la moins dure sur l'incarcération : l'inverse d'un acharnement.",
+      "source": 1,
+      "fiabilite": "etabli",
+      "chiffre": "7 ans requis"
+    },
+    {
+      "fait": "La condamnation dans l'affaire des « écoutes » (corruption et trafic d'influence, trois ans dont un ferme sous bracelet électronique) est devenue définitive le 18 décembre 2024 ; celle de Bygmalion (financement illégal de la campagne de 2012, un an dont six mois ferme) le 26 novembre 2025.",
+      "periode": "2024-2025",
+      "perimetre": "France",
+      "explication": "Ces deux dossiers sont allés jusqu'à la Cour de cassation : toutes les voies de recours françaises ont été utilisées et ont confirmé les condamnations.",
+      "source": 5,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Nicolas Sarkozy s'est pourvu en cassation dans l'affaire libyenne ; le pourvoi suspend la peine de prison, sauf la privation des droits civiques, et la Cour de cassation ne jugera que le respect du droit.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "Dans ce dossier, la condamnation n'est pas définitive : il bénéficie encore de la présomption d'innocence, et le système lui offre un dernier recours.",
+      "source": 4,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Le terme « acharnement » a été employé dès 2021 par Christian Jacob, président de LR ; en 2025, des élus LR ont parlé de « jugement politique » ou de « volonté d'humilier », tandis que Marine Le Pen affirmait que « l'Etat de droit a été totalement violé » après sa propre condamnation.",
+      "periode": "2021-2025",
+      "perimetre": "France",
+      "explication": "La droite et l'extrême droite utilisent le même registre contre les juges, quel que soit le dossier.",
+      "source": 7,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Fait défavorable : les attaques contre la justice ne viennent pas que de la droite : dans l'affaire Urba, des dirigeants socialistes avaient dénoncé un « complot », et Jean-Luc Mélenchon a lancé « La République, c'est moi » lors d'une perquisition en 2018.",
+      "periode": "1990-2018",
+      "perimetre": "France",
+      "explication": "La tentation de crier au complot quand un responsable de son camp est poursuivi traverse tous les partis : il faut la refuser partout.",
+      "source": 9,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Fait défavorable : le parquet français est placé sous l'autorité du garde des Sceaux, le CSM ne rend qu'un avis simple sur la nomination des procureurs, et la CEDH a jugé en 2010 qu'il ne présentait pas les garanties d'indépendance requises ; une réforme constitutionnelle adoptée en 2016 n'a jamais été promulguée.",
+      "periode": "2010-2026",
+      "perimetre": "France",
+      "explication": "Le débat sur l'indépendance de la justice est légitime. Mais il porte sur la dépendance du parquet envers le pouvoir politique, pas sur des juges du siège qui s'acharneraient contre un ancien président.",
+      "source": 11,
+      "fiabilite": "etabli"
+    }
+  ],
+  "argumentaires": {
+    "court": "Deux condamnations de Nicolas Sarkozy sont définitives, confirmées par la Cour de cassation : les écoutes et Bygmalion. Dans l'affaire libyenne, deux juridictions différentes l'ont jugé coupable d'association de malfaiteurs. Mais elles l'ont relaxé de plusieurs chefs, et la cour d'appel l'a laissé libre. Ce n'est pas un acharnement : c'est une justice qui juge à plusieurs niveaux et qui écarte ce qui n'est pas prouvé.",
+    "moyen": "Nicolas Sarkozy a été condamné définitivement deux fois : en décembre 2024 pour corruption et trafic d'influence (les « écoutes »), puis en novembre 2025 pour le financement illégal de sa campagne de 2012 (Bygmalion). Dans les deux cas, la Cour de cassation a rejeté ses pourvois.\n\nDans l'affaire libyenne, le tribunal en 2025 puis la cour d'appel le 30 novembre 2026 l'ont condamné à cinq ans de prison pour association de malfaiteurs. Mais les juges l'ont relaxé de corruption et de financement illégal. La cour d'appel a aussi reconnu qu'on ne pouvait pas prouver que l'argent libyen avait servi à la campagne, et elle ne l'a pas renvoyé en prison. Il s'est pourvu en cassation : la condamnation n'est donc pas définitive.\n\nLe débat sérieux porte ailleurs : le parquet dépend du ministre de la Justice, ce que la Cour européenne des droits de l'homme critique.",
+    "detaille": "L'accusation d'« acharnement » accompagne chaque décision. En 2021, après la première condamnation dans l'affaire des écoutes, Christian Jacob, alors président de LR, dénonçait « l'acharnement judiciaire d'une institution déjà très contestée ». En 2025, des élus LR ont parlé de « jugement politique » ou de « volonté d'humilier ». Le même vocabulaire sert à l'extrême droite : après la condamnation de Marine Le Pen, elle affirmait que « l'Etat de droit a été totalement violé », et Jordan Bardella parlait de « tyrannie des juges ».\n\nLes faits racontent autre chose. Dans l'affaire des écoutes, la condamnation prononcée en 2021 a été confirmée jusqu'en cassation : elle est définitive depuis le 18 décembre 2024. Dans Bygmalion, la condamnation de la cour d'appel est devenue définitive le 26 novembre 2025. Une tribune parue dans une revue juridique rappelle que cinq tribunaux différents, avec des magistrats distincts, ont eu à juger Nicolas Sarkozy.\n\nDans l'affaire libyenne, la cour d'appel de Paris a confirmé le 30 novembre 2026 la peine de cinq ans de prison pour association de malfaiteurs. Selon l'arrêt cité par l'AFP, il était le « seul bénéficiaire » des démarches faites auprès du régime de Kadhafi. Mais la cour l'a relaxé de corruption, à cause de l'immunité présidentielle. Elle a jugé que la procédure ne permettait pas de démontrer que les fonds avaient servi à la campagne. Elle a prononcé une peine inférieure aux sept ans requis, sans mandat de dépôt : il reste libre. Un tribunal qui s'acharne ne fait pas ce tri.\n\nNicolas Sarkozy s'est pourvu en cassation. Le pourvoi suspend la peine de prison, et la Cour de cassation vérifiera que le droit a été respecté. Dans ce dossier, il garde donc la présomption d'innocence. Lui-même écrit que proclamer son innocence « n'est pas contester l'indépendance de l'institution ».\n\nLa justice française a de vraies faiblesses. Le parquet est placé sous l'autorité du garde des Sceaux, le CSM ne rend qu'un avis simple sur la nomination des procureurs, et la Cour européenne des droits de l'homme estime qu'il manque d'indépendance. Une réforme pour renforcer cette indépendance, adoptée en 2016, n'a jamais été promulguée. Ironie : ce statut place les procureurs sous le pouvoir politique, pas contre lui. Les juges qui ont condamné Nicolas Sarkozy, eux, sont des magistrats du siège, statuant à plusieurs.\n\nCrier au complot quand un responsable de son camp est condamné n'est pas propre à la droite : des socialistes l'ont fait dans l'affaire Urba, et Jean-Luc Mélenchon s'en est pris aux enquêteurs en 2018. Mais ces attaques ont un coût : après le jugement de 2025, la présidente du tribunal a été menacée, et le CSM a rappelé qu'on peut critiquer une décision, pas s'en prendre aux juges.",
+    "empathie": "Beaucoup de gens ont de l'estime pour Nicolas Sarkozy, et voir un ancien président condamné à de la prison peut choquer. On peut aussi trouver que la justice est lente, ou que certaines peines sont plus sévères pour les puissants. Ces sentiments méritent d'être entendus."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Il n'y a aucune preuve de financement libyen, la cour l'a reconnu.",
+      "reponse": "La cour a dit qu'on ne pouvait pas prouver que l'argent avait servi à la campagne, et l'a donc relaxé sur ce point. Elle l'a condamné pour autre chose : avoir participé à une entente pour solliciter ce financement auprès du régime de Kadhafi."
+    },
+    {
+      "objection": "Les juges sont de gauche et veulent abattre la droite.",
+      "reponse": "Il a été jugé par des magistrats différents dans cinq tribunaux, et deux condamnations ont été validées par la Cour de cassation. Ces mêmes juges l'ont relaxé de plusieurs chefs et ne l'ont pas renvoyé en prison en appel."
+    },
+    {
+      "objection": "On a vu la même chose avec Marine Le Pen : c'est un système.",
+      "reponse": "Dans les deux cas, des juridictions successives ont examiné les dossiers, et les peines ont été ajustées en appel. Que deux personnalités de droite et d'extrême droite crient au complot de la même façon montre une stratégie politique, pas une preuve."
+    }
+  ],
+  "questions": [
+    "Si les juges voulaient vraiment l'abattre, pourquoi l'auraient-ils relaxé de corruption et laissé libre en appel ?",
+    "Accepterais-tu l'argument de l'acharnement si un responsable politique que tu n'aimes pas l'utilisait après sa condamnation ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "L'arrêt de la cour d'appel lui-même n'a pas été lu : ses motifs sont connus par la dépêche AFP qui l'a consulté.",
+    "La condamnation dans l'affaire libyenne n'est pas définitive : un pourvoi en cassation est en cours, et la fiche devra être mise à jour après la décision.",
+    "La durée de la détention de 2025 varie selon les sources (vingt jours selon LCP, 21 jours selon Public Sénat).",
+    "Aucune réaction politique à l'arrêt d'appel du 30 novembre 2026 parlant d'« acharnement » n'a été trouvée dans les sources lues : les citations sur l'acharnement datent de 2021 et 2025.",
+    "La fiche ne se prononce pas sur le fond du dossier libyen au-delà de ce qu'ont jugé les juridictions."
+  ],
+  "sources": [
+    {
+      "titre": "Affaire du financement libyen : Nicolas Sarkozy condamné à cinq ans de prison en appel",
+      "organisme": "Public Sénat",
+      "date_publication": "30 novembre 2026 (mis à jour le 1er décembre 2026)",
+      "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel",
+      "passage": "La cour d'appel de Paris condamne Nicolas Sarkozy à cinq ans de prison pour association de malfaiteurs, 100 000 euros d'amende et cinq ans de privation du droit de vote avec exécution provisoire ; aucun mandat de dépôt. Relaxe du chef de corruption passive au titre de son « immunité présidentielle ». Le président de la cour évoque « l'exceptionnelle gravité des faits unique sous la Vème République ». Pourvoi en cassation annoncé : il est suspensif et la décision devrait prendre plus d'un an. Éric Woerth, relaxé en première instance, est condamné en appel à six mois ; Brice Hortefeux à deux ans aménageables ; Claude Guéant à cinq ans. En septembre 2025, le tribunal correctionnel avait prononcé cinq ans pour association de malfaiteurs avec mandat de dépôt différé, en écartant corruption passive et financement illégal ; Nicolas Sarkozy avait ensuite passé 21 jours à la prison de la Santé.",
+      "pertinence": "Média parlementaire (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Financement libyen de la campagne de 2007 : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme",
+      "organisme": "LCP (Assemblée nationale), d'après l'AFP",
+      "date_publication": "30 novembre 2026",
+      "url": "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans",
+      "passage": "Condamnation pour « association de malfaiteurs » : cinq ans de prison ferme, 100 000 euros d'amende, cinq ans d'inéligibilité ; le parquet général avait requis sept ans le 13 mai. Corruption et financement illégal non retenus en raison de l'immunité liée à la fonction présidentielle. Pas de mandat de dépôt ; un pourvoi en cassation suspend la condamnation, sauf la privation des droits civiques. L'avocat Christophe Ingrain annonce saisir la Cour de cassation. En première instance, l'exécution provisoire avait conduit à vingt jours de détention à la Santé. L'enquête avait été ouverte en 2012 après les révélations de Mediapart.",
+      "pertinence": "Chaîne parlementaire reprenant l'AFP (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Affaire libyenne : pourquoi la cour d'appel a condamné Nicolas Sarkozy",
+      "organisme": "AFP (dépêche reprise par La DH / dhnet.be)",
+      "date_publication": "1er décembre 2026",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/affaire-libyenne-pourquoi-la-cour-dappel-a-condamne-nicolas-sarkozy-QVR7QDJUSBHVXB4A27LD43IUFE/",
+      "passage": "D'après l'arrêt consulté par l'AFP : Nicolas Sarkozy, Claude Guéant et Brice Hortefeux ont sollicité le régime de Kadhafi pour un financement occulte de la campagne de 2007 ; Nicolas Sarkozy était le « seul bénéficiaire ». Les explications sur les rencontres de Tripoli de fin 2005 sont jugées « dénuées de toute crédibilité ». Les actes de contrepartie relèvent des fonctions présidentielles couvertes par l'immunité : relaxe de corruption, infraction non prise en compte dans la peine. Les carnets de Choukri Ghanem corroborent l'envoi de six millions d'euros, mais « la procédure ne permet pas de démontrer que les fonds » ont été utilisés pour la campagne. La cour évoque l'« extrême gravité de ces faits » ; « les trois magistrats ».",
+      "pertinence": "Dépêche d'agence reprise par un quotidien belge (lue à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Financement libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme, un verdict historique",
+      "organisme": "Le360, avec AFP",
+      "date_publication": "1er décembre 2026",
+      "url": "https://fr.le360.ma/monde/financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme-un-verdict_D4RUAYB7UZGLJCFCIIQBWJGCII/",
+      "passage": "Peine identique à la première instance ; condamnation solidaire avec Claude Guéant et Brice Hortefeux à verser près de cinq millions d'euros à l'État libyen ; privation du droit de vote pendant cinq ans avec exécution provisoire. Le président de la cour, Olivier Géron, affirme que l'immunité « ne fait pas disparaître l'infraction ». Sherpa, Anticor et Transparency International saluent un arrêt « historique pour la démocratie ». Pourvoi en cassation : pas de mandat de dépôt, il reste libre ; la Cour de cassation ne jugera que le droit. Les condamnations dans les affaires des écoutes et Bygmalion sont rappelées.",
+      "pertinence": "Site d'information reprenant l'AFP (lu à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Affaire libyenne : Sarkozy n'acceptera « jamais » qu'on l'accuse « d'avoir trahi » les Français",
+      "organisme": "Belga (dépêche reprise par La DH / dhnet.be)",
+      "date_publication": "4 décembre 2026",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/affaire-libyenne-sarkozy-nacceptera-jamais-quon-laccuse-davoir-trahi-les-francais-OPD6HLPH6FB5BLFWIDQ44UKDQU/",
+      "passage": "Première réaction de Nicolas Sarkozy, sur X : « Je suis innocent et, jusqu'à mon dernier souffle, ce sera mon cri ». Il écrit que répéter son innocence « n'est pas contester l'indépendance de l'institution ». Il s'est pourvu en cassation ; la Cour de cassation ne se prononcera que sur le respect des règles de droit.",
+      "pertinence": "Dépêche d'agence (lue à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Affaire des écoutes : Nicolas Sarkozy condamné définitivement à un an sous bracelet électronique, une première pour un ex-président",
+      "organisme": "Public Sénat (avec AFP)",
+      "date_publication": "18 décembre 2024",
+      "url": "https://www.publicsenat.fr/actualites/societe/affaire-des-ecoutes-nicolas-sarkozy-condamne-definitivement-a-un-an-sous-bracelet-electronique-une-premiere-pour-un-ex-president",
+      "passage": "La Cour de cassation rejette les pourvois le 18 décembre 2024 : la condamnation pour corruption et trafic d'influence (trois ans d'emprisonnement dont un an ferme sous bracelet électronique, trois ans d'inéligibilité) devient définitive. Selon son avocat Patrice Spinosi, il « se conformera évidemment à cette condamnation, mais il saisit la Cour européenne des droits de l'Homme ».",
+      "pertinence": "Média parlementaire (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Affaire Bygmalion : la Cour de cassation rejette le pourvoi de Nicolas Sarkozy",
+      "organisme": "Le Club des juristes",
+      "date_publication": "26 novembre 2025",
+      "url": "https://www.leclubdesjuristes.com/en-bref/affaire-bygmalion-la-cour-de-cassation-rejette-le-pourvoi-de-nicolas-sarkozy-13123/",
+      "passage": "Le 26 novembre 2025, la Cour de cassation rejette le pourvoi : la condamnation prononcée par la cour d'appel de Paris le 14 février 2024 pour financement illégal de la campagne de 2012 (« dépassement massif des dépenses de campagne ») devient définitive : « un an d'emprisonnement, dont six mois ferme ». L'avocate générale avait demandé le rejet.",
+      "pertinence": "Site d'information juridique (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "« Acharnement », décision « extrêmement sévère » : au groupe LR, le choc de la condamnation de Nicolas Sarkozy",
+      "organisme": "Public Sénat",
+      "date_publication": "1er mars 2021",
+      "url": "https://www.publicsenat.fr/actualites/politique/acharnement-decision-extremement-severe-au-groupe-lr-le-choc-de-la-condamnation-de",
+      "passage": "Après la condamnation en première instance dans l'affaire des « écoutes » (trois ans dont un ferme), Christian Jacob, président de LR, dénonce « l'acharnement judiciaire d'une institution déjà très contestée » ; la sénatrice Valérie Boyer évoque aussi un « acharnement ».",
+      "pertinence": "Média parlementaire (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "« Volonté d'humilier », « jugement politique », « décision insensée » : chez LR, des voix s'élèvent contre le juge",
+      "organisme": "Public Sénat",
+      "date_publication": "25 septembre 2025",
+      "url": "https://www.publicsenat.fr/actualites/politique/volonte-dhumilier-jugement-politique-decision-insensee-chez-lr-des-voix-selevent-contre-le-juge",
+      "passage": "Après le jugement du 25 septembre 2025 (cinq ans pour association de malfaiteurs, mandat de dépôt différé, exécution provisoire, relaxe des trois autres chefs) : François-Xavier Bellamy dénonce un « jugement politique », Geoffroy Didier une « volonté d'humilier », Stéphane Le Rudulier une « décision insensée » ; Laurence Garnier met en cause « le syndicalisme de nos juges » ; Bruno Retailleau rappelle la présomption d'innocence et l'appel ; Gérard Larcher doute de l'exécution provisoire tout en « prenant acte ».",
+      "pertinence": "Média parlementaire (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "De l'affaire Urba à la condamnation de Nicolas Sarkozy, les magistrats à l'épreuve des attaques politiques",
+      "organisme": "Public Sénat (Romain David)",
+      "date_publication": "29 septembre 2025",
+      "url": "https://www.publicsenat.fr/actualites/institutions/de-laffaire-urba-a-la-condamnation-de-nicolas-sarkozy-les-magistrats-a-lepreuve-des-attaques-politiques",
+      "passage": "Emmanuel Macron dénonce « les attaques et menaces de mort » contre des magistrats. Historique : dans l'affaire Urba, des dirigeants socialistes accusent la justice, Roland Dumas parle d'« un véritable complot mené contre la République » ; François Fillon en 2017 : « On veut m'abattre et abattre la droite » ; Jean-Luc Mélenchon en 2018 : « La République, c'est moi » ; Marine Le Pen en 2025 : « l'Etat de droit a été totalement violé », Jordan Bardella parle de « tyrannie des juges ». L'historien Jean Garrigues juge l'idée d'un détournement démocratique par les juges « pernicieuse » ; Ludovic Friat (USM) : cela leur « met une cible dans le dos ».",
+      "pertinence": "Média parlementaire (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Communiqué du Conseil supérieur de la magistrature après la décision du tribunal correctionnel de Paris du 25 septembre 2025",
+      "organisme": "Conseil supérieur de la magistrature (CSM)",
+      "date_publication": "27 septembre 2025",
+      "url": "https://prod.conseil-superieur-magistrature.fr/sites/default/files/publication/communique_csm_delibere_financement_libyen_27092025_sans_contact_presse.pdf",
+      "passage": "Le CSM « condamne fermement les menaces et attaques personnelles » visant les magistrats ayant rendu la décision, qui « fragilisent gravement les fondements de notre démocratie ». Il rappelle que la liberté d'expression permet de commenter et de critiquer les décisions de justice, mais que « les invectives contre les magistrats et leurs décisions ne peuvent être admises ».",
+      "pertinence": "Communiqué officiel (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Le parquet français : missions, évolutions et indépendance",
+      "organisme": "Vie publique",
+      "date_publication": "3 avril 2026",
+      "url": "https://www.vie-publique.fr/eclairage/302461-le-parquet-francais-missions-evolutions-et-independance",
+      "passage": "Les magistrats du parquet sont placés sous l'autorité du garde des Sceaux (« double hiérarchie ») ; le ministre peut donner des instructions générales de politique pénale ; depuis la loi du 25 juillet 2013, « il est strictement interdit au ministre de la justice de donner des instructions sur les dossiers judiciaires ». Le CSM ne rend qu'un avis simple sur leur nomination, contrairement aux juges du siège. Le Conseil constitutionnel a jugé cette subordination conforme (QPC du 8 décembre 2017) ; la CEDH (Medvedyev, 2008 ; Moulin, 2010) estime que le parquet français ne présente pas les garanties d'indépendance requises pour exercer des fonctions judiciaires. Une révision constitutionnelle rendant l'avis du CSM contraignant, adoptée en avril 2016, n'a jamais été promulguée faute de Congrès. Le parquet national financier a été créé par la loi du 6 décembre 2013.",
+      "pertinence": "Site public d'information (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Condamnation de Nicolas Sarkozy : justice politique ou justice indépendante ?",
+      "organisme": "Actu-Juridique (tribune de Julien Sapori, commissaire divisionnaire honoraire)",
+      "date_publication": "1er octobre 2025",
+      "url": "https://www.actu-juridique.fr/institution-judiciaire/condamnation-de-nicolas-sarkozy-justice-politique-ou-justice-independante/",
+      "passage": "Les critiques de « justice politique » ne se fondent sur « aucun argument factuel » et font « fi des 380 pages qui motivent la condamnation » ; l'exécution provisoire est prévue par la loi et concernait 4,7 % des décisions en 2023 ; l'idée de « juges rouges » ignore que cinq tribunaux différents, avec des magistrats distincts, ont été saisis dans les affaires de Nicolas Sarkozy.",
+      "pertinence": "Tribune d'opinion dans une revue juridique (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-23",
+  "a_actualiser_le": "2027-12-31",
+  "raison_actualisation": "Décision de la Cour de cassation sur le pourvoi dans l'affaire libyenne et éventuelle requête devant la CEDH.",
+  "objections_legitimes": [
+    "Le parquet français dépend hiérarchiquement du ministre de la Justice, ce que critique la Cour européenne des droits de l'homme : le débat sur l'indépendance de la justice est légitime.",
+    "L'exécution provisoire, qui a envoyé Nicolas Sarkozy en prison avant l'appel en 2025, est contestée par des responsables politiques, y compris le président du Sénat.",
+    "Les procédures sont très longues : l'enquête libyenne a été ouverte en 2012."
+  ],
+  "publics": {
+    "convaincus": "Si les juges voulaient abattre Nicolas Sarkozy, pourquoi l'auraient-ils relaxé de corruption et de financement illégal, et laissé libre en appel ? Deux de ses condamnations ont été confirmées jusqu'à la Cour de cassation, par des magistrats différents. Crier à l'acharnement, c'est ce que font tous les responsables condamnés, de la droite au RN : ça ne remplace pas une réponse sur les faits.",
+    "indecis": "C'est vrai que la justice est lente et que le parquet dépend du ministre, ce qui pose un vrai problème. Mais Nicolas Sarkozy a été jugé par plusieurs tribunaux, qui ont écarté une partie des accusations et l'ont laissé libre en appel. Il a encore un recours devant la Cour de cassation : c'est le signe d'une justice qui offre des garanties, pas d'un acharnement."
+  },
+  "lecture": {
+    "valeurs": [
+      "democratie",
+      "egalite",
+      "libertes"
+    ],
+    "mecanismes": "Crier à l’acharnement transforme une affaire judiciaire en combat politique : on ne discute plus des faits jugés, on désigne les juges comme des adversaires. La droite et l’extrême droite emploient le même procédé, de Nicolas Sarkozy à Marine Le Pen.",
+    "consequences": "Ce discours abîme la confiance dans la justice, expose les magistrats à des menaces et installe l’idée que les puissants devraient échapper à la loi commune.",
+    "democratie": "L’égalité devant la loi suppose qu’un ancien président soit jugé comme n’importe quel citoyen, avec les mêmes garanties : collégialité, appel, cassation, présomption d’innocence tant que la décision n’est pas définitive.",
+    "propositions": [
+      "Garantir l’indépendance du parquet en rendant contraignant l’avis du Conseil supérieur de la magistrature sur la nomination des procureurs.",
+      "Donner à la justice financière les moyens humains de juger plus vite les atteintes à la probité.",
+      "Protéger les magistrats menacés et défendre le droit de critiquer une décision sans attaquer les personnes."
+    ],
+    "defavorables": [
+      {
+        "fait": "Le parquet français dépend hiérarchiquement du ministre de la Justice, et la Cour européenne des droits de l’homme estime qu’il ne présente pas les garanties d’indépendance requises.",
+        "integration": "Ce défaut réel plaide pour plus d’indépendance de la justice vis-à-vis du pouvoir, pas pour l’idée d’un complot des juges contre un ancien président."
+      },
+      {
+        "fait": "Des responsables de gauche ont aussi accusé la justice de complot, dans l’affaire Urba ou lors de perquisitions visant leur parti.",
+        "integration": "La défense de la justice doit valoir pour tous les camps : refuser le discours du complot, y compris quand il vient de la gauche."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "sarkozy_justice_q2312",
+      "label": "Nicolas Sarkozy et la justice"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "taule",
+    "zonzon",
+    "barreaux",
+    "justice",
+    "syndicat de la magistrature",
+    "mur des cons",
+    "gouvernement des juges"
+  ],
+  "concepts": [
+    "sarkozy_justice",
+    "prison",
+    "justice",
+    "juges_rouges"
+  ]
+}

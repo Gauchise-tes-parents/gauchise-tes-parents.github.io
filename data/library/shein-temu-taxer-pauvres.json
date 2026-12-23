@@ -254,14 +254,6 @@
       }
     ]
   },
-  "concepts": [
-    "shein_temu",
-    "fiscalite",
-    "riches_entreprises",
-    "pouvoir_achat",
-    "pauvrete",
-    "dangerosite"
-  ],
   "repond_a": [
     {
       "id": "shein_temu_q1612",
@@ -282,5 +274,13 @@
     "pouvoir d achat",
     "hausse des prix",
     "inflation"
+  ],
+  "concepts": [
+    "shein_temu",
+    "fiscalite",
+    "riches_entreprises",
+    "pouvoir_achat",
+    "pauvrete",
+    "dangerosite"
   ]
 }

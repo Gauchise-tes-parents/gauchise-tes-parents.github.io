@@ -10,6 +10,18 @@
 // ─── Concepts ──────────────────────────────────────────────────────────────
 // central : concept qui porte le sujet (un concept non central ne suffit pas à choisir une fiche).
 export const CA_CONCEPTS = {
+  // fiches hebdomadaires (23 décembre 2026)
+  lfi_noel: { label: 'LFI et les fêtes de Noël', central: true, motifs: ['(\\blfi\\b|insoumis\\w*|melenchon\\w*|france insoumise|panot) .*(noel|creches?|sapins?)', '(noel|creches?) .*(\\blfi\\b|insoumis\\w*|melenchon\\w*|france insoumise|panot)'] },
+  vaccin_grippe: { label: 'Vaccin contre la grippe', central: true, motifs: ['vaccin\\w* .*(grippe|antigrippal\\w*)', '(grippe|grippal\\w*) .*vaccin\\w*', 'vaccin antigrippal'] },
+  chlordecone: { label: 'Chlordécone aux Antilles', central: true, motifs: ['chlordecone', 'pesticide\\w* .*(antilles|martinique|guadeloupe|bananes?)'] },
+  sarkozy_justice: { label: 'Nicolas Sarkozy et la justice', central: true, motifs: ['sarkozy\\w* .*(juges?|justice|acharn\\w*|innocent\\w*|condamn\\w*|proces|libye\\w*|libyen\\w*|prison|victime)', '(juges?|justice|acharn\\w*|condamn\\w*) .*sarkozy'] },
+  marches_publics: { label: 'Priorité nationale dans les marchés publics', central: true, motifs: ['marches? publics?', 'commande publique', 'appels? d offres? publics?'] },
+  csg_suppression: { label: 'Suppression de la CSG', central: true, motifs: ['(supprim\\w*|suppression|abolir|abolition|enlever|retirer) .*\\bcsg\\b', '\\bcsg\\b .*(supprim\\w*|suppression|salaires?|net|revenus? (du travail|d activite))'] },
+  russie_menace: { label: 'Menace russe sur la France', central: true, motifs: ['(russie|russes?|poutine|kremlin) .*(menac\\w*|attaqu\\w*|envahi\\w*|dangereu\\w*|danger)', '(menace|danger) (russe|de la russie|de poutine)'] },
+  groenland: { label: 'Le Groenland et Trump', central: true, motifs: ['groenland\\w*'] },
+  usaid: { label: 'Les « USAID Files »', central: true, motifs: ['\\busaid\\b'] },
+  recession_2026: { label: 'Récession de 2026', central: true, motifs: ['recession\\w*', 'pib .*(recul\\w*|baisse|negatif)'] },
+  cra_hotel: { label: 'Centres de rétention administrative', central: true, motifs: ['centres? de retention', '\\bcra\\b', 'retention administrative'] },
   // fiches hebdomadaires (16 décembre 2026)
   code_travail_epais: { label: 'Épaisseur du Code du travail', central: true, motifs: ['code du travail .*(pages?|epais\\w*|lourd\\w*|long\\w*|gros\\w*|complexe\\w*|suisse|broyeuse|simplifi\\w*)', '(pages?|epais\\w*|lourd\\w*) .*code du travail'] },
   industrie_france: { label: 'Désindustrialisation de la France', central: true, motifs: ['(n a plus|plus d|il n y a plus) (d )?(industrie|usines?)', 'desindustrialis\\w*', '(industrie|usines?) .*(delocalis\\w*|disparu\\w*|ferm\\w* .*toutes|partie\\w* (en chine|a l etranger))', 'delocalis\\w* .*(industrie|usines?)'] },
@@ -447,6 +459,9 @@ export const CA_CONCEPTS = {
 // Classification multiple : chaque concept relève d'un ou plusieurs domaines (volets de la taxonomie) ;
 // une phrase peut donc toucher plusieurs domaines à la fois (ex. immigration + social + sécurité).
 export const CA_DOMAINES = {
+  // fiches hebdomadaires (23 décembre 2026)
+  lfi_noel: ['droits', 'politique'], vaccin_grippe: ['services'], chlordecone: ['ecologie', 'social'], sarkozy_justice: ['securite', 'politique'], marches_publics: ['politique', 'economie'],
+  csg_suppression: ['economie', 'social'], russie_menace: ['international'], groenland: ['international'], usaid: ['politique'], recession_2026: ['economie'], cra_hotel: ['immigration'],
   // fiches hebdomadaires (16 décembre 2026)
   code_travail_epais: ['droits', 'economie'], industrie_france: ['economie', 'ecologie'], shein_temu: ['economie'], prix_alimentation: ['economie'], carte_invalidite: ['droits', 'social'],
   naturalisations: ['immigration'], rumeur_brigitte: ['politique'], lfi_obstruction: ['politique'],
@@ -542,6 +557,37 @@ export const CA_DOMAINES = {
 // signaux : formulations typiques (bonus) ; fiches : fiches qui répondent réellement, par ordre de pertinence ;
 // choisir : départage entre fiches selon des mots (facultatif) ; exclues : fiches voisines à ne PAS donner comme réponse.
 export const CA_ARGUMENTS = [
+  // fiches hebdomadaires (23 décembre 2026) — placées en tête
+  { id: 'lfi_noel_q2312_lfi', label: 'LFI et les fêtes de Noël', famille: 'Gauche et LFI', tous: ['lfi_noel', 'melenchon_lfi'], fiches: ['lfi-supprimer-noel-laicite'],
+    implicite: 'La France insoumise voudrait supprimer Noël au nom de la laïcité.', verifier: 'Ce que dit vraiment le plan laïcité de LFI, le démenti vérifié par Les Surligneurs et la jurisprudence sur les crèches.' },
+  { id: 'marches_publics_q2312_priorite', label: 'Priorité nationale dans les marchés publics', famille: 'Rassemblement national', tous: ['marches_publics', 'priorite_nationale'], fiches: ['priorite-nationale-marches-publics'],
+    implicite: 'On pourrait réserver les marchés publics aux entreprises françaises.', verifier: 'Le droit européen et international de la commande publique, et le texte déposé par le RN lui-même.' },
+  { id: 'cra_hotel_q2312_sdf', label: 'Centres de rétention administrative', famille: 'Immigration', tous: ['cra_hotel', 'sdf_migrants', 'immigration'], fiches: ['centres-retention-hotels'],
+    implicite: 'Les étrangers en rétention seraient mieux traités que les sans-abri.', verifier: 'Les constats du Contrôleur général des lieux de privation de liberté et le rapport annuel sur les CRA.' },
+  { id: 'cra_hotel_q2312_immigration', label: 'Centres de rétention administrative', famille: 'Immigration', tous: ['cra_hotel', 'immigration'], fiches: ['centres-retention-hotels'],
+    implicite: 'Les centres de rétention seraient confortables comme des hôtels.', verifier: 'Les constats du Contrôleur général des lieux de privation de liberté et le rapport annuel sur les CRA.' },
+  { id: 'lfi_noel_q2312', label: 'LFI et les fêtes de Noël', famille: 'Gauche et LFI', tous: ['lfi_noel'], fiches: ['lfi-supprimer-noel-laicite'],
+    implicite: 'La France insoumise voudrait supprimer Noël au nom de la laïcité.', verifier: 'Ce que dit vraiment le plan laïcité de LFI, le démenti vérifié par Les Surligneurs et la jurisprudence sur les crèches.' },
+  { id: 'vaccin_grippe_q2312', label: 'Vaccin contre la grippe', famille: 'Services publics', tous: ['vaccin_grippe'], fiches: ['vaccin-grippe-inefficace'],
+    implicite: 'Le vaccin contre la grippe ne servirait à rien.', verifier: 'Les mesures d’efficacité de Santé publique France, saison par saison, et les hospitalisations évitées.' },
+  { id: 'chlordecone_q2312', label: 'Chlordécone aux Antilles', famille: 'Écologie', tous: ['chlordecone'], fiches: ['chlordecone-exagere'],
+    implicite: 'Le scandale du chlordécone serait exagéré.', verifier: 'L’expertise de l’Inserm, l’étude Kannari de Santé publique France et les décisions de justice.' },
+  { id: 'sarkozy_justice_q2312', label: 'Nicolas Sarkozy et la justice', famille: 'Institutions et justice', tous: ['sarkozy_justice'], fiches: ['sarkozy-acharnement-judiciaire'],
+    implicite: 'Nicolas Sarkozy serait victime d’un acharnement des juges.', verifier: 'Les motifs des décisions rapportés par l’AFP, les voies de recours et les garanties d’indépendance.' },
+  { id: 'marches_publics_q2312', label: 'Priorité nationale dans les marchés publics', famille: 'Rassemblement national', tous: ['marches_publics'], fiches: ['priorite-nationale-marches-publics'],
+    implicite: 'On pourrait réserver les marchés publics aux entreprises françaises.', verifier: 'Le droit européen et international de la commande publique, et le texte déposé par le RN lui-même.' },
+  { id: 'csg_suppression_q2312', label: 'Suppression de la CSG', famille: 'Économie', tous: ['csg_suppression'], fiches: ['supprimer-csg-salaires'],
+    implicite: 'Supprimer la CSG augmenterait les salaires sans rien coûter.', verifier: 'Le rendement de la CSG, ce qu’elle finance et les chiffrages des propositions.' },
+  { id: 'russie_menace_q2312', label: 'Menace russe sur la France', famille: 'International', tous: ['russie_menace'], fiches: ['russie-pas-menace-france'],
+    implicite: 'La menace russe serait une invention pour justifier la guerre.', verifier: 'La Revue nationale stratégique, les rapports de Viginum et les attributions officielles de cyberattaques.' },
+  { id: 'groenland_q2312', label: 'Le Groenland et Trump', famille: 'International', tous: ['groenland'], fiches: ['groenland-trump-raison'],
+    implicite: 'Les États-Unis auraient raison de vouloir prendre le Groenland.', verifier: 'Le statut d’autonomie du Groenland, l’avis des Groenlandais et les accords de 2026.' },
+  { id: 'usaid_q2312', label: 'Les « USAID Files »', famille: 'Désinformation', tous: ['usaid'], fiches: ['usaid-files-complot'],
+    implicite: 'Des documents de l’USAID prouveraient que médias et ONG sont payés pour manipuler.', verifier: 'Ce que contiennent réellement les documents publiés, selon CBS, NPR et l’OCCRP.' },
+  { id: 'recession_2026_q2312', label: 'Récession de 2026', famille: 'Économie', tous: ['recession_2026'], fiches: ['recession-2026-depenses-sociales'],
+    implicite: 'La récession viendrait des dépenses sociales et des impôts.', verifier: 'Les comptes trimestriels de l’Insee, la Banque de France et l’OFCE sur les causes du recul.' },
+  { id: 'cra_hotel_q2312', label: 'Centres de rétention administrative', famille: 'Immigration', tous: ['cra_hotel'], fiches: ['centres-retention-hotels'],
+    implicite: 'Les centres de rétention seraient confortables comme des hôtels.', verifier: 'Les constats du Contrôleur général des lieux de privation de liberté et le rapport annuel sur les CRA.' },
   // fiches hebdomadaires (16 décembre 2026) — placées en tête
   { id: 'code_travail_epais_q1612', label: 'Épaisseur du Code du travail', famille: 'Travail et droits sociaux', tous: ['code_travail_epais'], fiches: ['code-travail-trop-long'],
     implicite: 'Le Code du travail serait trop épais, ce qui empêcherait d’embaucher.', verifier: 'Ce que contiennent les éditions commentées, le droit suisse et les évaluations des ordonnances de 2017.' },

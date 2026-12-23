@@ -1,0 +1,259 @@
+{
+  "id": "vaccin-grippe-inefficace",
+  "type": "idee_recue",
+  "affirmation": "Le vaccin contre la grippe ne sert à rien, il est inefficace.",
+  "volet": "services",
+  "sous_theme": "Accès aux soins",
+  "rubriques": [],
+  "mots_cles": [
+    "vaccin grippe inefficace",
+    "efficacite vaccin antigrippal",
+    "vaccin grippe ne sert a rien",
+    "grippe hospitalisations evitees",
+    "grippe reanimation non vaccines",
+    "couverture vaccinale grippe seniors",
+    "immunosenescence vaccin",
+    "vaccin grippe haute dose",
+    "sous-clade k h3n2",
+    "bilan grippe 2025-2026"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Faux. Le vaccin contre la grippe n'est pas efficace à 100 % : selon les saisons, il évite 40 à 60 % des grippes avec symptômes, et seulement 30 % environ en 2025-2026, moins encore chez les plus âgés. Mais il réduit les formes graves : selon Santé publique France, il a évité environ 9 000 hospitalisations par an chez les 65 ans et plus ces trois dernières saisons, et 71 % des malades en réanimation au statut connu n'étaient pas vaccinés en 2025-2026. Une protection partielle contre une maladie qui a tué 4 389 personnes l'hiver dernier n'est pas « rien ».",
+  "contexte": "Chaque hiver, au moment de la campagne de vaccination, des publications affirment que le vaccin antigrippal est inutile. En 2025-2026, une nouvelle souche (A(H3N2) sous-clade K) a provoqué une épidémie précoce, et la couverture vaccinale reste loin de l'objectif de 75 % fixé pour les personnes à risque.",
+  "explication": "On distingue l'efficacité contre l'infection (variable et modérée) de l'efficacité contre les formes graves, à partir du bilan et des études de Santé publique France, des recommandations de la HAS et de l'OMS, et de la vérification des Surligneurs.",
+  "faits": [
+    {
+      "fait": "Selon Santé publique France, le vaccin prévient l'infection grippale symptomatique dans 40 à 60 % des cas, selon les saisons et les virus en circulation.",
+      "periode": "plusieurs saisons",
+      "perimetre": "France",
+      "explication": "Le vaccin protège partiellement : il ne garantit pas de ne pas attraper la grippe, mais il diminue nettement le risque.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "40 à 60 %"
+    },
+    {
+      "fait": "Fait défavorable : en 2025-2026, l'efficacité du vaccin contre les virus de type A a été estimée à environ 30 % tous âges confondus, jugée « modérée », et à 23 % seulement chez les 65 ans et plus.",
+      "periode": "2025-2026",
+      "perimetre": "France",
+      "explication": "Certaines saisons, quand le virus évolue, la protection contre l'infection est faible, surtout chez les plus âgés : c'est réel et il faut le dire.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "30 %"
+    },
+    {
+      "fait": "Une étude intermédiaire sur la saison 2025-2026 trouve une efficacité significative dans toutes les tranches d'âge : 57 % chez les 0-17 ans, 45 % chez les 18-64 ans, 28 % chez les 65 ans et plus.",
+      "periode": "2025-2026",
+      "perimetre": "France",
+      "explication": "Même lors d'une saison difficile, le vaccin réduit le risque de grippe à tous les âges, plus fortement chez les jeunes.",
+      "source": 3,
+      "fiabilite": "estimation",
+      "chiffre": "28 %"
+    },
+    {
+      "fait": "Chez les 65 ans et plus, la vaccination a évité environ 9 000 hospitalisations par an en moyenne sur les saisons 2023-2024 à 2025-2026, sur environ 44 000 hospitalisations pour grippe par saison.",
+      "periode": "2023-2026",
+      "perimetre": "France",
+      "explication": "Une protection partielle, appliquée à des millions de personnes, évite des milliers d'hospitalisations chaque hiver.",
+      "source": 1,
+      "fiabilite": "estimation",
+      "chiffre": "9 000 hospitalisations"
+    },
+    {
+      "fait": "En 2025-2026, la grippe a causé 4 389 décès et 1 382 cas graves en réanimation ; parmi les 943 patients de réanimation dont le statut vaccinal était connu, 71 % n'étaient pas vaccinés.",
+      "periode": "2025-2026",
+      "perimetre": "France",
+      "explication": "Les formes graves touchent surtout des personnes non vaccinées.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "4 389 décès"
+    },
+    {
+      "fait": "Fait défavorable : la réponse immunitaire diminue avec l'âge ; en 2023-2024, l'efficacité du vaccin standard était de 59 % avant 65 ans mais de 38 % après, d'où la recommandation de vaccins renforcés (haute dose ou adjuvanté) pour les plus âgés.",
+      "periode": "2023-2025",
+      "perimetre": "France",
+      "explication": "Les personnes âgées sont moins bien protégées par le vaccin, mais ce sont aussi elles qui risquent le plus : la réponse est un vaccin adapté, pas l'abandon de la vaccination.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "38 %"
+    },
+    {
+      "fait": "De 2000 à 2009, la vaccination aurait évité environ 2 500 décès par an chez les 65 ans et plus, avec une efficacité sur la mortalité estimée à 27 % chez les 80 ans et plus et 49 % chez les 65-79 ans.",
+      "periode": "2000-2009",
+      "perimetre": "France",
+      "explication": "Même une efficacité modeste sauve des vies chez les plus fragiles, parce que la grippe y est souvent mortelle.",
+      "source": 5,
+      "fiabilite": "estimation",
+      "chiffre": "2 500 décès évités par an"
+    },
+    {
+      "fait": "Seuls 56,7 % des 65 ans et plus et 28,9 % des moins de 65 ans à risque ont été vaccinés en 2025-2026, loin de l'objectif de 75 %.",
+      "periode": "2025-2026",
+      "perimetre": "France",
+      "explication": "Le vrai problème de santé publique est la faible couverture, qui laisse sans protection une grande partie des personnes fragiles.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "56,7 %"
+    }
+  ],
+  "argumentaires": {
+    "court": "Le vaccin n'est pas parfait : il évite 40 à 60 % des grippes selon les années, et seulement 30 % environ l'hiver dernier. Mais il réduit les formes graves : environ 9 000 hospitalisations évitées par an chez les seniors, et 71 % des malades en réanimation au statut connu n'étaient pas vaccinés. Partiel ne veut pas dire inutile.",
+    "moyen": "Il faut distinguer deux choses. Contre l'infection, le vaccin protège partiellement : 40 à 60 % selon les saisons, et environ 30 % en 2025-2026, une année marquée par une nouvelle souche. Chez les plus âgés, la protection est plus faible, parce que le système immunitaire vieillit.\n\nMais contre les formes graves, le bénéfice est net. Selon Santé publique France, la vaccination a évité environ 9 000 hospitalisations par an chez les 65 ans et plus ces trois dernières saisons. En 2025-2026, 71 % des malades en réanimation au statut connu n'étaient pas vaccinés, et la grippe a causé 4 389 décès. C'est pourquoi la HAS recommande des vaccins renforcés pour les seniors, et l'OMS la vaccination des plus fragiles.",
+    "detaille": "L'idée que le vaccin contre la grippe « ne sert à rien » part d'une observation juste : on peut être vacciné et attraper la grippe. Le vaccin est préparé chaque année à partir des souches attendues ; quand le virus évolue, comme avec le sous-clade K de A(H3N2) apparu en 2025, la protection contre l'infection baisse. Selon Santé publique France, elle varie entre 40 et 60 % selon les saisons. En 2025-2026, elle a été estimée à environ 30 % contre les virus de type A, et à 23 % chez les 65 ans et plus.\n\nCette faiblesse chez les plus âgés est connue. La HAS rappelle que la réponse immunitaire diminue avec l'âge : en 2023-2024, le vaccin standard était efficace à 59 % avant 65 ans, mais à 38 % après. C'est pourquoi elle recommande, depuis 2025, des vaccins haute dose ou adjuvantés pour les seniors, qui réduisent encore de 15 à 25 % les grippes confirmées.\n\nMais l'efficacité contre l'infection ne dit pas tout. Le vaccin réduit aussi la gravité. Santé publique France estime qu'il a évité environ 9 000 hospitalisations par an chez les 65 ans et plus sur les trois dernières saisons. Une étude plus ancienne estimait à environ 2 500 par an le nombre de décès évités chez les seniors entre 2000 et 2009. Pendant la saison 2025-2026, la grippe a causé 4 389 décès et 1 382 cas graves en réanimation ; parmi ceux dont on connaissait le statut vaccinal, 71 % n'étaient pas vaccinés. L'OMS rappelle que le vaccin ne prévient pas toujours l'infection mais réduit le risque de formes graves.\n\nLe vrai problème est ailleurs : seule une personne âgée sur deux environ se fait vacciner, et moins d'une personne à risque sur trois avant 65 ans, loin de l'objectif de 75 %. Améliorer l'accès à la vaccination, en pharmacie, en Ehpad, auprès des personnes isolées, et développer des vaccins plus efficaces, protège d'abord les plus fragiles. Dire que le vaccin ne sert à rien les en détourne.",
+    "empathie": "Beaucoup de gens ont été vaccinés et ont quand même eu la grippe, ou connaissent quelqu'un dans ce cas : il est normal de douter. La méfiance envers les laboratoires et les autorités sanitaires s'est aussi renforcée ces dernières années."
+  },
+  "contre_arguments": [
+    {
+      "objection": "J'ai été vacciné et j'ai eu la grippe quand même.",
+      "reponse": "C'est possible : le vaccin évite 40 à 60 % des grippes selon les saisons. Mais il réduit aussi le risque de forme grave : en 2025-2026, 71 % des malades en réanimation au statut connu n'étaient pas vaccinés."
+    },
+    {
+      "objection": "Cette année il n'était efficace qu'à 30 %, c'est rien.",
+      "reponse": "Appliqué à des millions de personnes, 30 % de grippes en moins, c'est beaucoup. Chez les seniors, Santé publique France estime à environ 9 000 par an les hospitalisations évitées."
+    },
+    {
+      "objection": "Chez les vieux il ne marche pas.",
+      "reponse": "Il marche moins bien, c'est vrai. C'est pour ça que la HAS recommande des vaccins renforcés pour les 65 ans et plus. Et une étude a estimé à environ 2 500 par an les décès évités chez les seniors."
+    }
+  ],
+  "questions": [
+    "Si un vaccin réduit d'un tiers ton risque d'aller en réanimation, est-ce que tu dirais qu'il ne sert à rien ?",
+    "Sais-tu combien de personnes la grippe a tuées en France l'hiver dernier ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Le bilan officiel de la saison 2025-2026 (Santé publique France, 17 avril 2026) a été lu à travers l'article de VIDAL qui le reprend, et non directement.",
+    "Les estimations d'efficacité 2025-2026 diffèrent selon la source (étude intermédiaire : 28 % chez les 65 ans et plus ; bilan de fin de saison : 23 %) : méthodes et périodes différentes.",
+    "La proportion de non-vaccinés en réanimation est un indicateur parlant mais ne mesure pas à elle seule l'efficacité du vaccin (elle dépend aussi de la couverture vaccinale).",
+    "L'estimation des décès évités (2 500 par an) date de 2015 et porte sur 2000-2009.",
+    "Les données de la saison 2026-2027, entrée en phase épidémique mi-décembre 2026, n'étaient pas encore disponibles."
+  ],
+  "sources": [
+    {
+      "titre": "Le vaccin contre la grippe est-il inefficace ?",
+      "organisme": "Les Surligneurs (Maylis Ygrand, relecture Nicolas Turcev)",
+      "date_publication": "21 décembre 2026",
+      "url": "https://lessurligneurs.eu/le-vaccin-contre-la-grippe-est-il-inefficace/",
+      "passage": "Verdict « Faux ». Vérification d'une publication Facebook du 28 novembre 2026. Le vaccin, conçu à partir des souches attendues, ne prévient pas toutes les infections mais réduit le risque de forme grave. Selon Santé publique France, il prévient l'infection symptomatique dans 40 % à 60 % des cas selon les saisons et les virus ; une étude néo-zélandaise (2012-2015) trouve 59 % de risque en moins d'admission en soins intensifs chez les hospitalisés. Saison 2025-2026 : 70 % des cas de grippe en réanimation dont le statut était connu n'étaient pas vaccinés (Assurance maladie). Une étude américaine relayée par les internautes (vaccination des âgés passée de 15 % à 65 % en vingt ans sans baisse de mortalité) ne démontre pas l'inefficacité du vaccin ; l'article évoque l'immunosénescence.",
+      "pertinence": "Média de vérification juridique universitaire (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Vaccination contre la grippe chez les seniors : 9 000 hospitalisations évitées par an",
+      "organisme": "Santé publique France",
+      "date_publication": "19 novembre 2026",
+      "url": "https://www.santepubliquefrance.fr/presse/vaccination-contre-la-grippe-chez-les-seniors-9-000-hospitalisations-evitees-par",
+      "passage": "Chez les 65 ans et plus, sur les saisons 2023-2024, 2024-2025 et 2025-2026, « la vaccination contre la grippe a permis d'éviter environ 9 000 hospitalisations en moyenne par an », sur environ 44 000 hospitalisations pour grippe par saison, dont près de 75 % chez les 75 ans et plus. Couverture vaccinale des seniors : 57 % en 2025-2026, pour un objectif de santé publique d'au moins 75 %.",
+      "pertinence": "Communiqué de l'agence nationale de santé publique (lu à travers un outil de lecture qui résume ; l'étude détaillée du 18 novembre 2026 n'a pas été lue).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Saison grippale 2025-2026 : la couverture vaccinale gagne des points",
+      "organisme": "VIDAL (David Paitraud), d'après le bilan de Santé publique France du 17 avril 2026",
+      "date_publication": "21 avril 2026",
+      "url": "https://www.vidal.fr/actualites/37739-saison-grippale-2025-2026-la-couverture-vaccinale-gagne-des-points.html",
+      "passage": "Épidémie de dix semaines (début décembre 2025 à mi-février 2026), dominée par A(H3N2) sous-clade K. 114 827 passages aux urgences pour grippe, dont 23 989 hospitalisations ; 1 382 cas graves en réanimation (56 % de 65 ans et plus, 88 % avec comorbidité) ; sur 943 au statut vaccinal connu, 71 % non vaccinés. 4 389 décès liés à la grippe ; excès de mortalité toutes causes d'environ 12 700 décès. Couverture : 56,7 % chez les 65 ans et plus, 28,9 % chez les moins de 65 ans à risque. Efficacité contre les virus A : environ 30 % (IC 95 % : 25-36), « modérée », comparable à 2024-2025 ; 67 % chez les 0-17 ans, 34 % chez les 18-64 ans, 23 % chez les 65 ans et plus.",
+      "pertinence": "Média médical professionnel reprenant le bilan officiel (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "Interim vaccine effectiveness against influenza virus among outpatients, France, October 2025 to January 2026",
+      "organisme": "Santé publique France (A. De Clercq, B. Lina, V. Enouf et al.)",
+      "date_publication": "2026",
+      "url": "https://www.santepubliquefrance.fr/grippe/article/interim-vaccine-effectiveness-against-influenza-virus-among-outpatients-france-october-2025-january",
+      "passage": "Estimation intermédiaire chez des patients consultant en ville (5 451 positifs, 18 816 négatifs), saison 2025-2026 marquée par la co-circulation de A(H3N2) et A(H1N1)pdm09 : efficacité vaccinale de 57 % chez les 0-17 ans, 45 % chez les 18-64 ans et 28 % (IC 95 % : 17-37) chez les 65 ans et plus. Efficacité significative dans toutes les tranches d'âge ; les auteurs jugent nécessaire de renforcer la couverture vaccinale.",
+      "pertinence": "Article scientifique (en anglais) référencé par Santé publique France (résumé lu à travers un outil de lecture qui résume ; revue et date exacte non indiquées sur la page).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Grippe saisonnière : la HAS précise la place des vaccins Efluelda et Fluad dans la stratégie vaccinale",
+      "organisme": "Haute Autorité de santé",
+      "date_publication": "9 mai 2025",
+      "url": "https://has-sante.fr/jcms/p_3604208/fr/grippe-saisonniere-la-has-precise-la-place-des-vaccins-efluelda-et-fluad-dans-la-strategie-vaccinale",
+      "passage": "Pour les 65 ans et plus, la HAS recommande d'utiliser de préférence les vaccins haute dose (Efluelda) ou adjuvanté (Fluad), car « la capacité de réponse immunitaire diminue avec l'âge (immunosénescence) ». En 2023-2024, l'efficacité du vaccin standard était de 59 % chez les moins de 65 ans et de 38 % chez les 65 ans et plus. Ces vaccins réduisent de 15 à 25 % les grippes confirmées par rapport au vaccin standard, ce qui pourrait éviter chaque année entre 750 et 8 410 hospitalisations chez les 65 ans et plus.",
+      "pertinence": "Communiqué de l'autorité sanitaire indépendante (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Impact de la vaccination contre la grippe saisonnière sur la mortalité des personnes âgées en France",
+      "organisme": "Santé publique France (I. Bonmarin, E. Belchior, D. Lévy-Bruhl, BEH n° 32-33)",
+      "date_publication": "13 octobre 2015 (mis à jour le 6 septembre 2019)",
+      "url": "https://www.santepubliquefrance.fr/index.php/grippe/article/impact-de-la-vaccination-contre-la-grippe-saisonniere-sur-la-mortalite-des-personnes-agees-en-france",
+      "passage": "De novembre 2000 à avril 2009, la vaccination aurait évité environ 2 500 décès par an chez les 65 ans et plus. Hypothèse d'efficacité sur la mortalité grippale de 35 %, plus faible chez les 80 ans et plus (27 %) que chez les 65-79 ans (49 %) ; environ 1 400 vaccinations nécessaires pour éviter un décès chez les 80 ans et plus.",
+      "pertinence": "Étude publiée au Bulletin épidémiologique hebdomadaire (lue à travers un outil de lecture qui résume) ; données anciennes.",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Plus de la moitié de la Région européenne de l'OMS connaît une saison grippale intense et précoce due à une nouvelle souche",
+      "organisme": "Organisation mondiale de la santé (Bureau régional de l'Europe)",
+      "date_publication": "17 décembre 2025",
+      "url": "https://www.who.int/europe/fr/news/item/17-12-2025-more-than-half-of-who-european-region-experiencing-intense--early-influenza-season-driven-by-new-strain",
+      "passage": "Une nouvelle souche, le sous-clade K de A(H3N2), représente jusqu'à 90 % des cas confirmés dans la Région ; « rien n'indique qu'elle provoque une maladie plus grave ». Le vaccin saisonnier ne prévient pas l'infection, mais des premières données du Royaume-Uni montrent qu'il réduit le risque de formes graves ; la vaccination reste la mesure la plus importante pour les personnes âgées, les malades chroniques, les femmes enceintes, les enfants et les soignants. Les 65 ans et plus représentent la majorité des cas graves hospitalisés.",
+      "pertinence": "Communiqué de l'OMS Europe (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-23",
+  "a_actualiser_le": "2027-04-30",
+  "raison_actualisation": "Bilan de la saison grippale 2026-2027 et nouvelles estimations d'efficacité vaccinale.",
+  "objections_legitimes": [
+    "Le vaccin ne protège pas à 100 % : on peut l'avoir reçu et attraper la grippe.",
+    "Son efficacité varie beaucoup d'une saison à l'autre et elle est plus faible chez les personnes âgées.",
+    "Il est légitime d'attendre des autorités qu'elles publient honnêtement ces chiffres, y compris quand ils sont décevants."
+  ],
+  "publics": {
+    "convaincus": "Personne ne prétend que le vaccin est parfait : les chiffres officiels disent qu'il a été efficace à environ 30 % l'hiver dernier, et les autorités le publient. Mais sept malades sur dix en réanimation n'étaient pas vaccinés, et des milliers d'hospitalisations sont évitées chaque année chez les seniors. Ceux qui disent qu'il ne sert à rien ne seront pas à côté de tes parents à l'hôpital.",
+    "indecis": "C'est vrai, le vaccin ne protège pas à tous les coups, et moins bien chez les plus âgés. Mais il réduit fortement le risque de finir à l'hôpital ou en réanimation, et il existe des vaccins renforcés pour les 65 ans et plus. Si tu as un doute, ton médecin ou ton pharmacien peut t'aider à décider selon ton âge et ta santé."
+  },
+  "lecture": {
+    "valeurs": [
+      "vulnerables",
+      "services_publics",
+      "solidarite",
+      "egalite"
+    ],
+    "mecanismes": "L’argument part d’une expérience réelle, tomber malade malgré le vaccin, pour en conclure à une inutilité totale, en confondant protection contre l’infection et protection contre les formes graves.",
+    "consequences": "Détourner les gens du vaccin expose d’abord les personnes âgées, les malades chroniques et les plus isolés, qui remplissent les urgences et les services de réanimation chaque hiver.",
+    "democratie": "La confiance dans la santé publique repose sur la transparence : publier les chiffres d’efficacité, même décevants, permet un choix éclairé plutôt qu’une défiance alimentée par les rumeurs.",
+    "propositions": [
+      "Rendre la vaccination antigrippale accessible partout, gratuitement et sans démarche, notamment en pharmacie, en établissement pour personnes âgées et à domicile.",
+      "Investir dans la recherche publique pour des vaccins plus efficaces chez les personnes âgées et moins dépendants des prévisions de souches.",
+      "Renforcer les moyens de l’hôpital public pour faire face aux pics épidémiques de l’hiver."
+    ],
+    "defavorables": [
+      {
+        "fait": "L’efficacité du vaccin contre l’infection est modérée certaines saisons et nettement plus faible chez les personnes âgées.",
+        "integration": "Le reconnaître renforce la crédibilité du message : une protection partielle contre les formes graves reste précieuse pour les plus fragiles, et justifie des vaccins renforcés plutôt que l’abandon de la vaccination."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "vaccin_grippe_q2312",
+      "label": "Vaccin contre la grippe"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "vaccin antigrippal",
+    "trop vieux",
+    "fin de carriere",
+    "arn messager",
+    "arnm",
+    "pfizer",
+    "moderna"
+  ],
+  "concepts": [
+    "vaccin_grippe",
+    "seniors",
+    "vaccin"
+  ]
+}

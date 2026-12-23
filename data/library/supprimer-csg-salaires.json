@@ -1,0 +1,289 @@
+{
+  "id": "supprimer-csg-salaires",
+  "type": "idee_recue",
+  "affirmation": "Supprimer la CSG sur les salaires augmenterait le salaire net sans rien coûter à personne.",
+  "volet": "economie",
+  "sous_theme": "Fiscalité",
+  "rubriques": [],
+  "mots_cles": [
+    "supprimer la csg",
+    "csg sur les salaires",
+    "csg revenus d activite",
+    "knafo csg",
+    "attal csg",
+    "salaire net hausse csg",
+    "rendement de la csg",
+    "financement securite sociale csg",
+    "branche autonomie csg",
+    "csg progressive",
+    "michel rocard csg"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Non. Supprimer la CSG sur les revenus d'activité augmenterait bien le salaire net. Mais elle a rapporté 131 milliards d'euros en 2025, et les revenus d'activité en fournissent environ les deux tiers. C'est l'argent de l'assurance maladie, des allocations familiales et surtout de la branche autonomie, financée à 89 % par la CSG, alors que la Sécurité sociale est déjà en déficit. Il faudrait le trouver ailleurs : Sarah Knafo prévoit de supprimer des centaines de milliers de postes de fonctionnaires et de réduire les aides. Quelqu'un paierait donc : les patients, les familles, les personnes âgées, les usagers des services publics.",
+  "contexte": "En octobre 2026, Sarah Knafo (Reconquête) a proposé de supprimer la CSG sur les revenus d'activité pour augmenter les salaires de 10 %, financée par 140 milliards d'euros d'économies. En novembre, Gabriel Attal a lui aussi proposé de supprimer la CSG pour augmenter les salaires. La mesure est présentée comme un gain de pouvoir d'achat sans perdant.",
+  "explication": "On mesure ce que rapporte la CSG et la part payée sur les revenus d'activité, à partir des comptes de la Sécurité sociale. On regarde ce qu'elle finance, puis comment les promoteurs de la mesure comptent compenser la perte. On rappelle enfin pourquoi elle a été créée et les critiques qui viennent aussi de la gauche.",
+  "faits": [
+    {
+      "fait": "Sarah Knafo propose de supprimer la CSG sur les revenus d'activité pour augmenter de 10 % les revenus de tous les actifs, en finançant la mesure par un plan d'économies de 140 milliards d'euros par an, dont la suppression de 800 000 postes de fonctionnaires sur cinq ans.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "La proposition elle-même reconnaît un coût : il serait payé par des coupes dans les services publics et les aides.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "140 milliards"
+    },
+    {
+      "fait": "En 2025, la CSG a rapporté 131 milliards d'euros, soit 20,2 % des recettes de la sécurité sociale.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "C'est la deuxième ressource de la Sécurité sociale après les cotisations : on ne peut pas la supprimer sans conséquence.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "131 milliards"
+    },
+    {
+      "fait": "Les revenus d'activité fournissent 67,1 % du rendement de la CSG, contre 21,8 % pour les revenus de remplacement et 10,7 % pour le patrimoine et les placements ; un point de CSG rapporte 17,9 milliards d'euros.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Supprimer la CSG sur les salaires, c'est retirer environ les deux tiers de son produit.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "67,1 %"
+    },
+    {
+      "fait": "En 2025, la sécurité sociale a déjà enregistré un déficit de 21,6 milliards d'euros, dont 15,9 milliards pour la seule branche maladie ; la Cour des comptes demande un plan de retour à l'équilibre d'ici 2030.",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "La Sécurité sociale n'a aucune marge : chaque euro de CSG supprimé devrait être compensé.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "21,6 milliards"
+    },
+    {
+      "fait": "Le HCFiPS juge « inopportun » de priver la sécurité sociale de recettes de CSG au vu de sa situation financière, en rappelant qu'il s'agit d'« une recette affectée à la sécurité sociale ».",
+      "periode": "2025",
+      "perimetre": "France",
+      "explication": "Les experts du financement de la protection sociale alertent déjà contre de petits transferts de CSG ; une suppression massive irait bien plus loin.",
+      "source": 6,
+      "fiabilite": "interpretation"
+    },
+    {
+      "fait": "La CSG a été créée par la loi de finances pour 1991 ; Michel Rocard la justifiait par la volonté de répartir le financement social « sur tous les revenus », y compris ceux du patrimoine et du capital, plutôt que sur les seuls revenus du travail.",
+      "periode": "1990-1991",
+      "perimetre": "France",
+      "explication": "La CSG a été créée pour faire contribuer aussi les revenus du capital : la supprimer sur les seuls salaires ne toucherait pas à cette part.",
+      "source": 7,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Fait défavorable : la CSG est un impôt proportionnel, de 9,2 % sur les revenus d'activité, avec peu de modulation selon le revenu, et la gauche la critique aussi : le programme du Nouveau Front populaire de 2024 proposait de la rendre plus progressive.",
+      "periode": "2024",
+      "perimetre": "France",
+      "explication": "Réformer la CSG est un débat légitime. Mais la gauche propose de mieux la répartir, pas de la supprimer en coupant dans les services publics.",
+      "source": 8,
+      "fiabilite": "etabli",
+      "chiffre": "9,2 %"
+    },
+    {
+      "fait": "Fait défavorable : la suppression de la CSG pour augmenter les salaires n'est pas portée que par l'extrême droite : Gabriel Attal (Renaissance) l'a aussi proposée lors du débat présidentiel du 16 novembre 2026.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "L'idée séduit au-delà de Reconquête, ce qui rend d'autant plus nécessaire de demander à chacun comment il compenserait la perte.",
+      "source": 1,
+      "fiabilite": "etabli"
+    }
+  ],
+  "argumentaires": {
+    "court": "Le salaire net augmenterait, oui. Mais la CSG a rapporté 131 milliards en 2025, dont les deux tiers sur les revenus d'activité. Cet argent finance l'assurance maladie, les familles et presque toute la branche autonomie. Sarah Knafo veut le compenser par la suppression de centaines de milliers de postes de fonctionnaires : ce qu'on gagne sur la fiche de paie, on le perd à l'hôpital, à l'école ou en maison de retraite.",
+    "moyen": "Supprimer la CSG sur les salaires augmenterait bien le net : son taux est de 9,2 % sur les revenus d'activité. Mais elle a rapporté 131 milliards d'euros en 2025, et les revenus d'activité en fournissent 67,1 %. Elle finance 89 % de la branche autonomie, environ un quart des branches famille et maladie.\n\nOr la Sécurité sociale est déjà en déficit de 21,6 milliards. Il faudrait donc trouver l'argent ailleurs. Sarah Knafo le dit elle-même : elle veut « baisser les dépenses publiques », avec 140 milliards d'économies, dont 800 000 postes de fonctionnaires en moins et des aides réduites. Ce coût serait payé par les patients, les familles et les usagers des services publics, en particulier ceux qui ont les plus petits salaires.",
+    "detaille": "L'idée revient dans la campagne : Sarah Knafo (Reconquête) promet « 10 % de salaire en plus pour tous » en supprimant la CSG sur les revenus d'activité, et Gabriel Attal a aussi proposé de supprimer la CSG pour augmenter les salaires lors du débat du 16 novembre 2026.\n\nL'effet sur la fiche de paie est réel : la CSG prélève 9,2 % sur les revenus d'activité. Mais ce n'est pas de l'argent perdu. En 2025, elle a rapporté 131 milliards d'euros, soit un cinquième des recettes de la Sécurité sociale. Selon la Direction de la sécurité sociale, les revenus d'activité fournissent 67,1 % de son rendement. Elle finance 89 % de la branche autonomie, qui paie l'accompagnement des personnes âgées dépendantes et des personnes handicapées, 24 % de la branche famille et 23 % de l'assurance maladie.\n\nSupprimer cette recette sans la remplacer creuserait un déficit déjà lourd : 21,6 milliards en 2025, dont 15,9 milliards pour la maladie, selon la Cour des comptes. Le Haut Conseil du financement de la protection sociale juge déjà « inopportun » de priver la Sécurité sociale de recettes de CSG. Il faudrait donc soit augmenter un autre impôt, soit couper dans les dépenses. Sarah Knafo choisit la seconde voie : 140 milliards d'économies, dont 800 000 postes de fonctionnaires en moins sur cinq ans, la fin des aides non contributives pour les étrangers et un RSA limité à trois ans. Le « sans rien coûter à personne » ne tient pas : le coût serait reporté sur les malades, les familles, les personnes âgées et les usagers des services publics. Les salariés modestes, qui gagneraient peu en euros, perdraient beaucoup en services.\n\nLa CSG mérite pourtant un débat. Créée par la loi de finances pour 1991, elle visait, selon Michel Rocard, à répartir le financement social « sur tous les revenus », y compris ceux du capital, alors qu'il pesait surtout sur le travail. Mais elle est proportionnelle : le même taux s'applique au salarié modeste et au cadre supérieur. C'est pourquoi la gauche, avec le programme du Nouveau Front populaire en 2024, propose de la rendre progressive. La différence est nette : mieux répartir l'effort, pas supprimer les ressources de la protection sociale.",
+    "empathie": "Quand les salaires stagnent et que les prix montent, voir une ligne de prélèvement disparaître de sa fiche de paie fait rêver. La CSG est un prélèvement mal connu, et il est normal de se demander à quoi il sert."
+  },
+  "contre_arguments": [
+    {
+      "objection": "On la financera en supprimant les gaspillages de l'État.",
+      "reponse": "La proposition chiffrée de Sarah Knafo, c'est 800 000 postes de fonctionnaires en moins : des soignants, des enseignants, des agents de services publics. Ce ne sont pas des gaspillages abstraits, ce sont des services que vous utilisez."
+    },
+    {
+      "objection": "Avant 1991, la CSG n'existait pas et la Sécu fonctionnait.",
+      "reponse": "Elle était financée surtout par les cotisations sur les salaires. La CSG a été créée pour faire contribuer aussi les revenus du capital. La supprimer sur les seuls salaires ne touche pas aux revenus du patrimoine."
+    },
+    {
+      "objection": "Même Gabriel Attal le propose, c'est donc raisonnable.",
+      "reponse": "Le fait qu'une idée soit partagée ne dit pas comment on compense la perte. La question à poser à chaque candidat est la même : quelle dépense supprimez-vous, ou quel impôt créez-vous à la place ?"
+    }
+  ],
+  "questions": [
+    "Si la CSG disparaît, qui paiera l'accompagnement des personnes âgées dépendantes, financé à près de 90 % par elle ?",
+    "Préfères-tu un peu plus sur ta fiche de paie ou un hôpital et une école avec assez de personnel ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "La proposition de Sarah Knafo est connue par un article de Capital reprenant son intervention sur franceinfo ; la vérification de franceinfo sur ses chiffres n'a pas pu être lue (accès automatique refusé).",
+    "Le rendement total (131 milliards, Sénat) et la répartition par assiette (67,1 %, Direction de la sécurité sociale, régime général) viennent de deux documents distincts : « environ les deux tiers » est un ordre de grandeur, pas un montant exact du coût de la mesure.",
+    "Le REPSS n'a été lu que partiellement ; la part de la CSG affectée à la CADES et à l'Unédic n'a pas été vérifiée.",
+    "Aucun chiffrage indépendant de la proposition (par la Cour des comptes, l'OFCE ou l'Institut des politiques publiques) n'a été trouvé.",
+    "Les modalités exactes de la proposition de Gabriel Attal ne sont pas détaillées dans la dépêche lue."
+  ],
+  "sources": [
+    {
+      "titre": "10 % de salaire en plus pour tous, la promesse de Sarah Knafo qui veut supprimer la CSG",
+      "organisme": "Capital (Sébastien Salpietro), repris par Yahoo Finance",
+      "date_publication": "28 octobre 2026",
+      "url": "https://fr.finance.yahoo.com/actualites/10-salaire-promesse-sarah-knafo-094042693.html",
+      "passage": "Sur franceinfo, Sarah Knafo (eurodéputée Reconquête) propose de supprimer la CSG sur les revenus d'activité pour augmenter de 10 % le salaire de tous (salariés, indépendants, fonctionnaires). Elle avance un plan d'économies de 140 milliards d'euros par an, dont la suppression de 800 000 postes de fonctionnaires sur cinq ans, la fin des aides non contributives pour les étrangers et la limitation du RSA à trois ans : « Ce que je propose, c'est donc de baisser les dépenses publiques pour pouvoir baisser massivement les impôts. » L'article ne contient pas de contre-expertise.",
+      "pertinence": "Magazine économique (lu à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Impôts, logement, Smic : ce qu'il faut retenir du débat entre candidats à la présidentielle",
+      "organisme": "AFP (dépêche reprise par Connaissance des énergies)",
+      "date_publication": "16 novembre 2026",
+      "url": "https://www.connaissancedesenergies.org/afp/impots-logement-smic-ce-quil-faut-retenir-du-debat-entre-candidats-a-la-presidentielle-261116",
+      "passage": "Débat entre Marine Le Pen, Jean-Luc Mélenchon, Bruno Retailleau, Gabriel Attal et Raphaël Glucksmann. Gabriel Attal propose de supprimer la CSG pour augmenter les salaires, en alternative à la baisse de TVA de Marine Le Pen, qu'il juge « Inefficace ».",
+      "pertinence": "Dépêche d'agence (lue à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Qu'est-ce que la CSG (contribution sociale généralisée) ?",
+      "organisme": "Vie publique",
+      "date_publication": "dernière modification le 5 novembre 2026",
+      "url": "https://www.vie-publique.fr/fiches/21973-quest-ce-que-la-csg-contribution-sociale-generalisee",
+      "passage": "Créée par la loi de finances pour 1991, la CSG est « un impôt assis sur l'ensemble des revenus des personnes résidant en France » : revenus d'activité, de remplacement, du patrimoine, de placement et jeux. Taux de 9,2 % sur les revenus d'activité et du patrimoine ; 8,3 % sur les pensions de retraite (taux réduits selon le revenu) ; 6,2 % sur les allocations chômage et indemnités journalières. Elle rapporte « plus de 100 milliards d'euros chaque année » et vise à diversifier le financement de la protection sociale, jusque-là fondé surtout sur les cotisations.",
+      "pertinence": "Site public d'information (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Avis n° 747 (2025-2026) sur le projet de loi d'approbation des comptes de la sécurité sociale 2025 – II. Des recettes qui ralentissent",
+      "organisme": "Sénat, commission des finances (rapporteur Vincent Delahaye)",
+      "date_publication": "16 juin 2026",
+      "url": "https://www.senat.fr/rap/a25-747/a25-7473.html",
+      "passage": "En 2025, la CSG a rapporté 131 milliards d'euros, soit 20,2 % des recettes de la sécurité sociale, en hausse de 2,2 % après 6,2 % en 2024 ; les cotisations sociales représentent 48,7 % des recettes (316 milliards).",
+      "pertinence": "Rapport parlementaire (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Rapport d'évaluation des politiques de sécurité sociale (REPSS) « Financement », annexe 1 au PLACSS 2025",
+      "organisme": "Direction de la sécurité sociale (document annexé au projet de loi, Assemblée nationale)",
+      "date_publication": "édition 2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/dyn/contenu/visualisation/1113000/file/PLACSS%202025%20Annexe%201%20-%20REPSS%20Financement%202026.pdf",
+      "passage": "Rendement d'un point de CSG : 17,9 milliards d'euros en 2025. Répartition du rendement par assiette : revenus d'activité 67,1 %, revenus de remplacement 21,8 %, patrimoine et placements 10,7 %, jeux 0,5 %. La CSG représente 23 % des ressources de la branche maladie, 24 % de la branche famille, 89 % des recettes de la branche autonomie (2024) et 7 % des recettes de la branche vieillesse (via le FSV).",
+      "pertinence": "Annexe officielle au projet de loi (PDF de plus de 400 000 caractères, lu partiellement à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Comptes de la sécurité sociale 2025 : déficit de 21,6 milliards d'euros",
+      "organisme": "Vie publique (d'après la Cour des comptes)",
+      "date_publication": "1er juin 2026",
+      "url": "https://www.vie-publique.fr/en-bref/303417-comptes-de-la-securite-sociale-2025-deficit-de-216-millliards-deuros",
+      "passage": "Déficit de 21,6 milliards d'euros en 2025 (régimes de base et FSV), dont 15,9 milliards pour la branche maladie et 7,1 milliards pour la vieillesse ; la Cour des comptes demande un plan de retour à l'équilibre d'ici 2030, soit environ 6 milliards d'euros d'effort par an en plus des 4 milliards déjà programmés.",
+      "pertinence": "Site public d'information reprenant la Cour des comptes (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Communiqué de presse du HCFiPS sur trois articles du PLFSS pour 2026",
+      "organisme": "Haut Conseil du financement de la protection sociale (HCFiPS)",
+      "date_publication": "novembre 2025 (date figurant dans l'adresse du document)",
+      "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-11-19%20-%20HCFiPS%20-%20Communiqu%C3%A9%20de%20presse/Communiqu%C3%A9%20de%20presse%20du%20HCFiPS_0.pdf",
+      "passage": "Le HCFiPS rappelle que la CSG est « une recette affectée à la sécurité sociale » et un élément central de son pilotage ; au vu de la situation financière de la sécurité sociale, il juge « inopportun » de la priver de recettes (à propos d'un transfert de CSG vers les départements).",
+      "pertinence": "Communiqué d'une instance publique d'expertise (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Interview de Michel Rocard, Premier ministre, dans Le Figaro, sur la politique gouvernementale et la CSG",
+      "organisme": "Vie publique (discours publics)",
+      "date_publication": "16 octobre 1990",
+      "url": "https://www.vie-publique.fr/discours/232427-michel-rocard-16101990-politique-gouvernementale-csg",
+      "passage": "Michel Rocard défend la CSG, critiquée « du PC au RPR en passant par le PS » : elle doit « donner une assiette plus juste au prélèvement social en le répartissant sur tous les revenus », alors que le financement reposait surtout sur les revenus du travail, ce qui n'était « pas très juste » ; elle touche aussi les revenus du patrimoine et du capital et est « proportionnelle et déplafonnée ».",
+      "pertinence": "Archive officielle d'un entretien de presse (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Programme du Nouveau Front populaire : les pistes de la gauche pour augmenter les recettes fiscales et redistribuer les richesses",
+      "organisme": "Public Sénat",
+      "date_publication": "19 juin 2024",
+      "url": "https://www.publicsenat.fr/actualites/politique/programme-du-nouveau-front-populaire-les-pistes-de-la-gauche-pour-augmenter-les-recettes-fiscales-et-redistribuer-les-richesses",
+      "passage": "Le NFP veut rendre la CSG plus progressive, sans détail sur les tranches à ce stade ; il propose aussi quatorze tranches d'impôt sur le revenu, le rétablissement de l'ISF, la suppression de la flat tax et une imposition plus progressive de l'héritage.",
+      "pertinence": "Média parlementaire (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-23",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Programmes présidentiels de 2027, PLFSS 2027 et nouveaux comptes de la sécurité sociale.",
+  "objections_legitimes": [
+    "La CSG pèse réellement sur le salaire net, au même taux pour tous les salariés, quel que soit leur niveau de revenu.",
+    "Le pouvoir d'achat des salariés est une préoccupation légitime après plusieurs années d'inflation.",
+    "La gauche aussi juge la CSG injuste dans sa forme actuelle et propose de la rendre progressive."
+  ],
+  "publics": {
+    "convaincus": "Votre salaire net augmenterait, c'est vrai. Mais la CSG paie presque toute la prise en charge de la dépendance et une bonne part de l'assurance maladie, et Sarah Knafo veut compenser en supprimant 800 000 postes de fonctionnaires. Ce que vous gagneriez sur la fiche de paie, vous le perdriez en attente aux urgences, en classes surchargées ou en reste à charge pour l'Ehpad de vos parents. Rien n'est gratuit : il faut savoir qui paie.",
+    "indecis": "C'est vrai que la CSG pèse sur les salaires et qu'elle frappe au même taux le salarié modeste et le cadre. Mais elle a rapporté 131 milliards en 2025 et finance la santé, les familles et la dépendance, dans une Sécurité sociale déjà en déficit. La vraie question est de savoir qui paierait à la place : la gauche propose une CSG progressive plutôt qu'une suppression financée par des coupes."
+  },
+  "lecture": {
+    "valeurs": [
+      "solidarite",
+      "services_publics",
+      "repartition",
+      "vulnerables"
+    ],
+    "mecanismes": "La promesse met en avant le gain visible sur la fiche de paie et cache le coût : la perte d’une ressource majeure de la Sécurité sociale, compensée par des coupes dans les services publics et les aides.",
+    "consequences": "Les premiers perdants seraient les malades, les familles, les personnes âgées dépendantes et les salariés modestes, qui gagneraient peu en salaire et perdraient beaucoup en services.",
+    "democratie": "Un débat honnête sur les impôts doit toujours dire qui paie et ce qu’on finance ; présenter une baisse massive de recettes comme gratuite prive les citoyens de ce choix.",
+    "propositions": [
+      "Rendre la CSG progressive, pour alléger les petits et moyens salaires et faire davantage contribuer les hauts revenus.",
+      "Augmenter les salaires par la négociation et la hausse du salaire minimum plutôt qu’en vidant les caisses de la protection sociale.",
+      "Faire davantage contribuer les revenus du capital au financement de la Sécurité sociale."
+    ],
+    "defavorables": [
+      {
+        "fait": "La CSG est un impôt proportionnel qui frappe au même taux le salarié modeste et le cadre supérieur, et la gauche elle-même la juge injuste dans sa forme actuelle.",
+        "integration": "Reconnaître ce défaut conduit à réformer la CSG pour la rendre progressive, pas à la supprimer en reportant le coût sur les services publics."
+      },
+      {
+        "fait": "L’idée de supprimer la CSG pour augmenter les salaires est aussi défendue par un candidat du camp présidentiel, pas seulement par l’extrême droite.",
+        "integration": "Quel que soit son promoteur, la question reste la même : quelle dépense supprimer ou quel impôt créer pour compenser."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "csg_suppression_q2312",
+      "label": "Suppression de la CSG"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "paient moins",
+    "payent moins",
+    "smic",
+    "dumping",
+    "baisser les salaires",
+    "casser les salaires",
+    "bon marche",
+    "travaillent pour rien",
+    "au noir",
+    "taxer",
+    "isf",
+    "tva"
+  ],
+  "concepts": [
+    "csg_suppression",
+    "salaires",
+    "fiscalite",
+    "secu_sociale",
+    "cout",
+    "rocard"
+  ]
+}

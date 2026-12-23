@@ -1,0 +1,276 @@
+{
+  "id": "russie-pas-menace-france",
+  "type": "idee_recue",
+  "affirmation": "La Russie ne menace pas la France : c'est de la propagande pour justifier la guerre.",
+  "volet": "international",
+  "sous_theme": "Russie",
+  "rubriques": [],
+  "mots_cles": [
+    "menace russe",
+    "revue nationale strategique 2025",
+    "guerre hybride russie",
+    "storm-1516",
+    "matriochka",
+    "portal kombat",
+    "apt28 gru",
+    "faux appel macron burnham",
+    "charge d affaires russe convoque",
+    "newsguard presidentielle 2027",
+    "propagande de guerre russie"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Faux. La menace russe contre la France est documentée par des faits, pas seulement par des discours : cyberattaques du renseignement militaire russe contre une dizaine d'entités françaises, 77 campagnes de désinformation Storm-1516 depuis 2023, faux sites Portal Kombat, faux médias Matriochka, et en décembre 2026 un faux appel Macron-Burnham qui a conduit Paris à convoquer le chargé d'affaires russe. Cette menace est surtout hybride : la Revue nationale stratégique n'annonce pas d'invasion de la France, mais un risque de guerre majeure en Europe d'ici 2030. Le montant des budgets militaires qu'il faut en tirer reste, lui, un vrai débat.",
+  "contexte": "L'idée que la menace russe serait inventée circule dans une partie de l'extrême droite et de la gauche, souvent en réaction à l'annonce de hausses du budget militaire. Elle se nourrit d'une vraie inquiétude : que la peur serve à imposer l'austérité sociale au nom du réarmement. En décembre 2026, en pleine précampagne présidentielle, Paris a convoqué le chargé d'affaires russe après un faux document attribuant à Emmanuel Macron le souhait de prolonger la guerre en Ukraine.",
+  "explication": "On sépare deux questions : la menace existe-t-elle (faits attribués par l'État, ses services techniques et des observateurs indépendants) et quelle forme prend-elle (hybride ou militaire, selon la Revue nationale stratégique) ; puis on signale ce qui relève du débat politique (le niveau des dépenses militaires).",
+  "faits": [
+    {
+      "fait": "Selon la Revue nationale stratégique publiée le 14 juillet 2025, « la Russie, en particulier, menace le plus directement aujourd'hui et pour les années à venir les intérêts de la France ».",
+      "periode": "2025-2030",
+      "perimetre": "France",
+      "explication": "C'est l'évaluation officielle de l'État, fondée sur le travail des services de renseignement et de défense.",
+      "source": 1,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Depuis 2021, le mode opératoire APT28, attribué par la France au renseignement militaire russe (GRU), a visé ou compromis une dizaine d'entités françaises, dont des services publics, des entreprises et une organisation liée aux Jeux de 2024 ; il avait déjà saboté TV5Monde en 2015.",
+      "periode": "2015-2025",
+      "perimetre": "France",
+      "explication": "Il ne s'agit pas d'une hypothèse : la France a publiquement attribué ces attaques, avec un rapport technique de l'ANSSI.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "une dizaine d'entités"
+    },
+    {
+      "fait": "Selon Viginum, le mode opératoire Storm-1516 a été utilisé dans 77 campagnes informationnelles russes depuis 2023, visant notamment la France, dont les législatives anticipées de juin 2024.",
+      "periode": "2023-2025",
+      "perimetre": "France et pays occidentaux",
+      "explication": "Les campagnes de désinformation russes visent directement le débat démocratique français.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "77 campagnes"
+    },
+    {
+      "fait": "Selon Euronews, le 4 décembre 2026, la France a convoqué le chargé d'affaires russe après la diffusion d'une fausse retranscription d'un appel Macron-Burnham, présentée comme authentique par des responsables russes ; l'auteur du faux n'est pas identifié publiquement.",
+      "periode": "décembre 2026",
+      "perimetre": "France",
+      "explication": "Des responsables russes ont relayé un faux grossier visant le président français ; son origine exacte reste toutefois inconnue.",
+      "source": 5,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon NewsGuard, cité par Public Sénat, 230 fausses informations russes ont visé en cinq mois des candidats favorables à l'Ukraine (Glucksmann, Philippe, Attal), dont plus de 90 % issues de l'opération Matriochka.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "La campagne présidentielle de 2027 est déjà une cible des opérations russes.",
+      "source": 7,
+      "fiabilite": "estimation",
+      "chiffre": "230 fausses informations"
+    },
+    {
+      "fait": "Fait défavorable : la Revue nationale stratégique envisage une guerre majeure « en dehors du territoire national en Europe » d'ici 2030, accompagnée d'« actions hybrides massives » contre la France, et non une invasion du territoire français.",
+      "periode": "2025-2030",
+      "perimetre": "France et Europe",
+      "explication": "La menace est réelle mais surtout hybride (cyber, désinformation, sabotage) : parler d'invasion imminente serait exagéré.",
+      "source": 1,
+      "fiabilite": "interpretation"
+    },
+    {
+      "fait": "Fait défavorable : la Revue s'accompagne d'une hausse des budgets militaires (6,5 milliards d'euros supplémentaires sur deux ans annoncés par Emmanuel Macron), dont le niveau deviendra un enjeu de débat selon le directeur de l'Ifri, qui pointe aussi le risque de prendre des intentions pour des actes.",
+      "periode": "2025-2027",
+      "perimetre": "France",
+      "explication": "Reconnaître la menace n'oblige pas à approuver n'importe quel budget : le montant et les priorités se discutent.",
+      "source": 1,
+      "fiabilite": "debat",
+      "chiffre": "6,5 milliards d'euros"
+    },
+    {
+      "fait": "Fait défavorable : selon NewsGuard, la campagne russe vise « dans le but apparent » de favoriser les candidats d'extrême droite et de gauche radicale en tête des sondages.",
+      "periode": "2026",
+      "perimetre": "France",
+      "explication": "La gauche aussi doit regarder en face le fait qu'elle peut être instrumentalisée par ces opérations, même sans les avoir demandées.",
+      "source": 7,
+      "fiabilite": "interpretation"
+    }
+  ],
+  "argumentaires": {
+    "court": "La menace russe n'est pas un slogan : la France a attribué au renseignement militaire russe des cyberattaques contre une dizaine d'organisations françaises, et Viginum a documenté des dizaines de campagnes de désinformation. Mais c'est surtout une menace hybride, pas une invasion annoncée. Le vrai débat, c'est le montant des budgets militaires, pas l'existence de la menace.",
+    "moyen": "Les faits sont publics et précis. En avril 2025, la France a attribué au GRU, le renseignement militaire russe, des cyberattaques contre une dizaine d'entités françaises depuis 2021, après le sabotage de TV5Monde en 2015. En mai 2025, Viginum a recensé 77 campagnes de désinformation Storm-1516 depuis 2023, dont des tentatives d'ingérence dans les législatives de 2024. En décembre 2026, Paris a convoqué le chargé d'affaires russe après un faux appel Macron-Burnham relayé par des responsables russes.\n\nLa Revue nationale stratégique de 2025 désigne la Russie comme la menace la plus directe. Mais elle ne prévoit pas d'invasion de la France : elle redoute une guerre en Europe d'ici 2030 et des « actions hybrides massives » sur notre territoire. On peut donc reconnaître la menace tout en discutant le montant et les priorités du réarmement.",
+    "detaille": "Dire que la menace russe est inventée revient à ignorer des faits établis par l'État et vérifiables.\n\nCyberattaques : le 29 avril 2025, le ministère des Affaires étrangères a attribué au renseignement militaire russe (GRU), via le mode opératoire APT28, des attaques ayant visé ou compromis une dizaine d'entités françaises depuis 2021 : services publics, entreprises, et une organisation liée aux Jeux de 2024. Le même groupe avait saboté TV5Monde en 2015 et tenté de déstabiliser la présidentielle de 2017. L'ANSSI a publié un rapport technique.\n\nDésinformation : selon Viginum, le service de l'État chargé des ingérences numériques, le mode opératoire Storm-1516 a servi dans 77 campagnes russes depuis 2023. En 2024, Viginum a détecté 25 manœuvres visant les scrutins français ; le réseau Portal Kombat comptait 193 faux sites ; Matriochka usurpe l'identité de médias occidentaux. En décembre 2026, NewsGuard, cité par Public Sénat, a compté 230 fausses informations visant des candidats favorables à l'Ukraine en cinq mois. Le 4 décembre, Paris a convoqué le chargé d'affaires russe après la diffusion d'une fausse retranscription d'appel entre Emmanuel Macron et Andy Burnham, présentée comme authentique par des responsables russes.\n\nQuelle menace, alors ? La Revue nationale stratégique de juillet 2025 juge que la Russie « menace le plus directement » les intérêts de la France. Mais elle parle d'un risque de guerre de haute intensité en Europe, hors du territoire national, d'ici 2030, accompagnée d'actions hybrides contre la France. Ce n'est pas l'annonce d'une invasion.\n\nC'est là que le débat est légitime. La peur peut servir à faire passer des hausses de budget militaire au détriment d'autres dépenses ; même le directeur de l'Ifri avertit du risque de prendre des intentions pour des actes et prévoit un débat sur le niveau de dépense. Reconnaître la menace n'oblige pas à tout accepter : on peut exiger d'abord de protéger les hôpitaux et les collectivités contre les cyberattaques, de financer la lutte contre la désinformation et de refuser que le réarmement se paie par l'austérité sociale.",
+    "empathie": "Beaucoup de gens se méfient quand on leur parle de menace extérieure au moment même où l'on annonce des milliards pour l'armée et des économies ailleurs. Cette méfiance envers la propagande de guerre est saine : l'histoire a montré qu'on peut fabriquer la peur."
+  },
+  "contre_arguments": [
+    {
+      "objection": "C'est le gouvernement qui le dit, donc c'est de la propagande.",
+      "reponse": "Les attributions s'appuient sur des rapports techniques publics (ANSSI, Viginum) et sont recoupées par d'autres pays et des observateurs indépendants comme NewsGuard. Le faux appel Macron-Burnham a d'ailleurs été relayé par des responsables russes eux-mêmes."
+    },
+    {
+      "objection": "La Russie n'a jamais attaqué la France.",
+      "reponse": "Pas avec des chars, mais ses services ont saboté TV5Monde en 2015 et visé une dizaine d'organisations françaises depuis 2021. Les attaques informatiques contre des services publics ont des effets bien réels."
+    },
+    {
+      "objection": "On dit ça pour nous faire accepter la guerre et l'austérité.",
+      "reponse": "On peut reconnaître la menace et refuser l'austérité : ce sont deux questions différentes. Le montant du budget militaire et ce qu'on sacrifie pour lui se débattent, l'existence des cyberattaques et des campagnes de désinformation, non."
+    }
+  ],
+  "questions": [
+    "Si les campagnes de désinformation russes n'existent pas, comment expliques-tu les faux sites imitant des médias français recensés par Viginum ?",
+    "Peut-on à la fois reconnaître une menace et refuser que la réponse se paie par des coupes dans les services publics ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "La Revue nationale stratégique n'a pas été lue directement : elle est citée d'après la page du gouvernement et l'analyse de l'Ifri.",
+    "Le rapport Viginum sur Storm-1516 n'a pas pu être ouvert (page protégée) : ses éléments viennent du communiqué du ministère des Affaires étrangères.",
+    "Le rapport NewsGuard n'a pas été consulté directement ; Public Sénat signale des formulations ambiguës sur le nombre de vues.",
+    "L'auteur du faux appel Macron-Burnham n'est pas identifié publiquement : la fiche ne l'attribue pas à un service russe.",
+    "Les sabotages physiques attribués à la Russie en France ne sont pas documentés ici faute de source lue."
+  ],
+  "sources": [
+    {
+      "titre": "Revue nationale stratégique : préparer la France à l'éventualité d'un conflit majeur en Europe",
+      "organisme": "Gouvernement (info.gouv.fr), d'après la Revue nationale stratégique du SGDSN",
+      "date_publication": "14 juillet 2025 (modifiée le 5 décembre 2025)",
+      "url": "https://www.info.gouv.fr/actualite/revue-nationale-strategique-preparer-la-france-a-leventualite-dune-conflit-majeur-en-europe",
+      "passage": "La Revue nationale stratégique fixe les grands axes de la défense française « à horizon 2030 ». La Russie y est la menace centrale : il s'agit de « dissuader la Russie de mener une nouvelle agression sur le continent ». Ses actions hostiles sont énumérées : intimidation, cyberattaques, sabotages et manipulations de l'information. Mesures : hausse des budgets pour accélérer le réarmement engagé en 2017, quatre priorités et onze objectifs stratégiques (dissuasion nucléaire, résilience, « Hybridité », « Résilience cyber », économie prête pour la guerre, capacités européennes).",
+      "pertinence": "Page officielle du gouvernement présentant le document stratégique (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Que retenir de la Revue nationale stratégique ?",
+      "organisme": "Ifri (chronique de Thomas Gomart, directeur de l'Ifri, parue dans la revue Études)",
+      "date_publication": "4 septembre 2025",
+      "url": "https://www.ifri.org/fr/presse-contenus-repris-sur-le-site/que-retenir-de-la-revue-nationale-strategique",
+      "passage": "La RNS, rendue publique le 14 juillet 2025, insiste sur la menace russe, « longtemps sous-estimée par les autorités françaises » : « La Russie, en particulier, menace le plus directement aujourd'hui et pour les années à venir les intérêts de la France ». Elle évoque « un risque particulièrement élevé d'une guerre majeure de haute intensité en dehors du territoire national en Europe » à « l'horizon 2030 », qui « verrait notre territoire visé en même temps par des actions hybrides massives ». L'Iran est la menace étatique n° 2. Critiques : risque de prendre des intentions pour des actes, décalage entre le modèle d'armée visé et les forces actuelles ; Thomas Gomart anticipe que le niveau de la dépense militaire deviendra un enjeu de débat, notamment pour la présidentielle (Emmanuel Macron a annoncé 6,5 milliards d'euros supplémentaires sur deux ans).",
+      "pertinence": "Analyse d'un institut de recherche en relations internationales (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "La France condamne fermement les acteurs russes et leurs relais impliqués dans les manœuvres du mode opératoire Storm-1516",
+      "organisme": "Ministère de l'Europe et des Affaires étrangères",
+      "date_publication": "6 mai 2025",
+      "url": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/la-france-condamne-fermement-les-acteurs-russes-et-leurs-relais-impliques-dans-les-manoeuvres-du",
+      "passage": "Viginum publie le même jour un rapport sur Storm-1516, utilisé dans 77 campagnes informationnelles russes depuis 2023, qui visent la France, l'Ukraine et l'ensemble des pays occidentaux, et qui a tenté d'interférer dans des scrutins, dont les législatives anticipées de juin 2024. Le mode opératoire serait lié à un réseau d'individus et d'organisations agissant depuis le territoire russe, certains « particularly close to the Russian Government ». La France « strongly condemns Russia's destabilizing activities », jugées « unworthy of a permanent member of the United Nations Security Council ».",
+      "pertinence": "Communiqué officiel (version anglaise, lue à travers un outil de lecture qui résume ; le rapport Viginum lui-même n'a pas pu être ouvert).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Russie – Attribution de cyberattaques contre la France au service de renseignement militaire russe (APT28)",
+      "organisme": "Ministère de l'Europe et des Affaires étrangères",
+      "date_publication": "29 avril 2025",
+      "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/russie-attribution-de-cyberattaques-contre-la-france-au-service-de-renseignement-militaire-russe",
+      "passage": "La France attribue au renseignement militaire russe (GRU), via le mode opératoire APT28, des cyberattaques ayant visé ou compromis depuis 2021 « une dizaine d'entités françaises » : services publics, entreprises privées et une organisation sportive liée aux Jeux olympiques et paralympiques de 2024. Antécédents rappelés : sabotage de TV5Monde en 2015, tentative de déstabilisation de l'élection présidentielle de 2017. « La France condamne avec la plus grande fermeté » ces activités. L'ANSSI publie le même jour un rapport technique sur la menace APT28.",
+      "pertinence": "Communiqué officiel (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Rapport d'activité VIGINUM 2024",
+      "organisme": "SGDSN / Viginum (publié sur Vie publique)",
+      "date_publication": "hiver 2025",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/301522.pdf",
+      "passage": "En 2024, Viginum a détecté 259 phénomènes inauthentiques, dont 174 liés à une ingérence numérique étrangère, 25 manœuvres ciblant les scrutins français et 43 les Jeux olympiques et paralympiques. Portal Kombat : réseau initial de 193 faux sites d'information relayant des contenus prorusses, dénoncé par la France, l'Allemagne et la Pologne le 12 février 2024. Matriochka : actif depuis au moins septembre 2023, il diffuse de faux contenus usurpant des médias occidentaux et vise « plusieurs centaines de comptes ciblés dans plus d'une soixantaine de pays » ; il utilise désormais l'IA générative.",
+      "pertinence": "Rapport officiel (PDF lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "France summons Russian envoy over « crude forgery » of Macron-Burnham call",
+      "organisme": "Euronews",
+      "date_publication": "4 décembre 2026",
+      "url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
+      "passage": "La France convoque le chargé d'affaires russe (la Russie n'a plus d'ambassadeur à Paris), après la circulation sur les réseaux sociaux russes d'une prétendue retranscription d'un appel entre Emmanuel Macron et le Premier ministre britannique Andy Burnham, où Macron souhaiterait que la guerre en Ukraine dure « until at least 2029 ». L'Élysée parle d'un « crude forgery » ; plusieurs responsables russes ont suggéré que le document était authentique et le Kremlin dit ne pas croire aux démentis. La page indique qu'on ignore qui a créé le document.",
+      "pertinence": "Média européen (article en anglais, lu à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Fake news sur un échange entre Paris et Londres : la France convoque le chargé d'affaires russe",
+      "organisme": "Euronews (Simon Ormiston)",
+      "date_publication": "4 décembre 2026",
+      "url": "https://fr.euronews.com/video/2026/12/04/fake-news-sur-un-echange-entre-paris-et-londres-la-france-convoque-le-charge-daffaires-rus",
+      "passage": "« Des responsables russes laissent entendre » que la retranscription est authentique ; les administrations de Macron et de Burnham ont « démenti l'appel » et affirment qu'il est faux.",
+      "pertinence": "Vidéo d'un média européen : seuls le titre, le chapô et les légendes ont pu être lus.",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Présidentielle : les candidats pro-Ukraine ciblés par plus de 200 fake news en cinq mois par la Russie",
+      "organisme": "Public Sénat (d'après un rapport de NewsGuard)",
+      "date_publication": "10 décembre 2026",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-candidats-pro-ukraine-cibles-par-plus-de-200-fake-news-en-cinq-mois-par-la-russie",
+      "passage": "Selon NewsGuard, 230 fausses informations (« plus de 200 » selon le titre) ont visé en cinq mois Raphaël Glucksmann, Edouard Philippe et Gabriel Attal pour leur soutien à l'Ukraine ; plus de 90 % viennent de l'opération Matriochka ; Storm-1516 a créé en novembre 2026 un faux site de campagne attribué à Edouard Philippe. Gabriel Attal a été visé par 88 infox en août. Selon NewsGuard, la campagne vise « dans le but apparent » de favoriser les candidats d'extrême droite et de gauche radicale en tête des sondages ; l'article rappelle les liens passés de Marine Le Pen avec Moscou et les prêts russes du RN en 2014. Les chiffres de vues sont formulés de façon ambiguë.",
+      "pertinence": "Média parlementaire reprenant un rapport privé de NewsGuard non consulté directement (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-23",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Campagne présidentielle de 2027 (ingérences), nouveaux rapports Viginum et ANSSI, évolution de la guerre en Ukraine.",
+  "objections_legitimes": [
+    "La peur d'une guerre peut être instrumentalisée pour justifier des choix budgétaires au détriment des dépenses sociales.",
+    "Aucun document officiel n'annonce une invasion militaire de la France : la menace décrite est surtout hybride.",
+    "Le niveau des dépenses militaires est un vrai sujet de débat démocratique."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison de te méfier de la propagande de guerre. Mais le sabotage de TV5Monde, les cyberattaques contre une dizaine d'organisations françaises et des dizaines de campagnes de faux médias ne sont pas des slogans : ce sont des faits attribués et documentés. Et ces campagnes cherchent aussi à manipuler ton vote : se méfier de la propagande, c'est se méfier de toutes, y compris celle de Moscou.",
+    "indecis": "La crainte d'être manipulé par la peur est légitime, surtout quand on annonce des milliards pour l'armée. Les faits, eux, sont clairs : cyberattaques et désinformation russes contre la France sont documentés par des services spécialisés. Mais aucun document officiel n'annonce une invasion : on peut donc prendre la menace au sérieux tout en discutant du budget et des priorités."
+  },
+  "lecture": {
+    "valeurs": [
+      "democratie",
+      "libertes",
+      "paix",
+      "services_publics"
+    ],
+    "mecanismes": "Le pouvoir russe mène contre la France une guerre hybride : cyberattaques contre des services publics et des entreprises, faux sites d’information, faux médias, faux documents attribués à des dirigeants. Ces opérations coûtent peu, se nient facilement et visent à diviser, à décourager le soutien à l’Ukraine et à peser sur les élections.",
+    "consequences": "Des hôpitaux, des collectivités ou des médias paralysés par une cyberattaque, ce sont des usagers privés de services et des salariés en difficulté. La désinformation abîme la confiance entre citoyens et nourrit la haine en ligne.",
+    "democratie": "Une élection où des acteurs étrangers fabriquent de fausses citations et de faux médias n’est plus un débat libre. Protéger le débat public, c’est protéger la souveraineté populaire, pas restreindre la liberté d’expression.",
+    "propositions": [
+      "Financer la cybersécurité des hôpitaux, des collectivités et des services publics plutôt que de tout miser sur l’armement lourd.",
+      "Renforcer les moyens et la transparence de Viginum, avec un contrôle parlementaire et des rapports publics réguliers.",
+      "Refuser que le réarmement soit payé par l’austérité sociale : la sécurité commence par des services publics solides."
+    ],
+    "defavorables": [
+      {
+        "fait": "La Revue nationale stratégique ne prévoit pas d’invasion de la France : elle décrit une guerre possible ailleurs en Europe et des actions hybrides sur notre territoire.",
+        "integration": "Reconnaître la menace telle qu’elle est, surtout hybride, sans céder au catastrophisme qui sert parfois à imposer n’importe quel budget."
+      },
+      {
+        "fait": "Selon NewsGuard, les campagnes russes cherchent aussi à favoriser des candidats de gauche radicale en tête des sondages.",
+        "integration": "La gauche doit refuser clairement d’être instrumentalisée : son internationalisme passe par la solidarité avec les peuples agressés, pas par la complaisance envers un régime autoritaire."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "russie_menace_q2312",
+      "label": "Menace russe sur la France"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "fierte",
+    "haine de la france",
+    "drapeau",
+    "marseillaise",
+    "de droite",
+    "merdias",
+    "tele",
+    "presse",
+    "cachent la verite",
+    "nous cachent",
+    "on nous cache",
+    "propagande"
+  ],
+  "concepts": [
+    "russie_menace",
+    "patriotisme",
+    "medias",
+    "russie"
+  ]
+}

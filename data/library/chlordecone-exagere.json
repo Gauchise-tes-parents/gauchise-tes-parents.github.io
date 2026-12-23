@@ -1,0 +1,275 @@
+{
+  "id": "chlordecone-exagere",
+  "type": "idee_recue",
+  "affirmation": "Le chlordécone aux Antilles, c'est exagéré : aucun lien prouvé avec les cancers.",
+  "volet": "ecologie",
+  "sous_theme": "Pesticides",
+  "rubriques": [],
+  "mots_cles": [
+    "chlordecone cancer prostate",
+    "chlordecone exagere",
+    "chlordecone antilles",
+    "kannari 2 impregnation",
+    "expertise inserm pesticides 2021",
+    "maladie professionnelle chlordecone",
+    "fonds indemnisation victimes pesticides",
+    "loi chlordecone 2026",
+    "non-lieu chlordecone",
+    "prejudice d anxiete chlordecone",
+    "bananeraies martinique guadeloupe"
+  ],
+  "verdict": "contredit",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Faux. L'Inserm retient depuis 2021 une présomption forte de lien entre le chlordécone et le cancer de la prostate, et juge la causalité probable ; l'État a reconnu ce cancer comme maladie professionnelle dès décembre 2021. En 2026, 81 % des adultes de Guadeloupe et 86 % de Martinique ont encore du chlordécone dans le sang. La justice administrative a reconnu des fautes de l'État (2025), et la loi du 12 juin 2026 reconnaît sa « part de responsabilité ». Ce qui manque n'est pas la preuve d'un danger, mais une preuve pénale : l'enquête s'est soldée par un non-lieu, confirmé en appel en juin 2026.",
+  "contexte": "Le chlordécone, insecticide utilisé dans les bananeraies de Guadeloupe et de Martinique de 1972 à 1993, a durablement pollué les sols et les eaux. Le sujet est revenu dans l'actualité en 2026 : loi de reconnaissance en juin, confirmation du non-lieu pénal le même mois, puis déplacement d'Emmanuel Macron aux Antilles en décembre, où il a évoqué des « avancées ».",
+  "explication": "On reprend ce que disent les expertises scientifiques (Inserm, Anses), les mesures d'imprégnation (Santé publique France), les décisions de l'État (maladie professionnelle, loi de 2026) et de la justice (non-lieu pénal, faute reconnue par la cour administrative d'appel), en distinguant preuve scientifique et preuve pénale.",
+  "faits": [
+    {
+      "fait": "L'expertise collective de l'Inserm (2021) retient une présomption forte de lien entre l'exposition au chlordécone et le cancer de la prostate, et juge la relation causale probable.",
+      "periode": "2021",
+      "perimetre": "Antilles françaises",
+      "explication": "Le lien n'est pas une rumeur : c'est la conclusion de l'expertise scientifique publique de référence.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "L'Anses a conclu en 2021 à une « relation causale probable » entre cancer de la prostate et exposition aux pesticides, dont le chlordécone ; un décret du 22 décembre 2021 a reconnu ce cancer comme maladie professionnelle pour les travailleurs exposés au moins dix ans.",
+      "periode": "2021",
+      "perimetre": "France",
+      "explication": "L'État lui-même a tiré les conséquences de ce lien en ouvrant un droit à réparation pour les travailleurs agricoles.",
+      "source": 2,
+      "fiabilite": "etabli",
+      "chiffre": "10 ans d'exposition"
+    },
+    {
+      "fait": "Selon l'étude Kannari 2 (2024), le chlordécone est détectable dans le sang de 81,3 % des adultes en Guadeloupe et 85,5 % en Martinique ; 14,3 % et 18,7 % dépassent la valeur au-delà de laquelle un risque pour la santé ne peut être exclu.",
+      "periode": "2024",
+      "perimetre": "Guadeloupe et Martinique",
+      "explication": "Plus de trente ans après l'arrêt de son usage, la contamination reste générale.",
+      "source": 3,
+      "fiabilite": "etabli",
+      "chiffre": "85,5 %"
+    },
+    {
+      "fait": "Fait défavorable : les niveaux moyens d'imprégnation ont baissé depuis 2013, date à laquelle plus de neuf Antillais sur dix étaient imprégnés, ce qui suggère une réduction de l'exposition.",
+      "periode": "2013-2024",
+      "perimetre": "Guadeloupe et Martinique",
+      "explication": "La baisse est une bonne nouvelle, mais l'imprégnation reste généralisée et les plus exposés (pêcheurs, agriculteurs) restent au-dessus des seuils.",
+      "source": 3,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Selon Cour administrative d'appel de Paris, en 2025, la cour administrative d'appel de Paris a jugé que l'État avait commis plusieurs fautes (autorisations et homologations sans garantie d'innocuité, usage toléré jusqu'en 1993, information et contrôles tardifs) et a indemnisé onze personnes pour préjudice d'anxiété.",
+      "periode": "1972-2025",
+      "perimetre": "Antilles françaises",
+      "explication": "La responsabilité de l'État n'est plus une hypothèse militante : elle a été reconnue par un juge.",
+      "source": 4,
+      "fiabilite": "etabli",
+      "chiffre": "11 requérants indemnisés"
+    },
+    {
+      "fait": "Selon Cour administrative d'appel de Paris, Fait défavorable : la même cour a jugé que la simple résidence aux Antilles ou la consommation de produits locaux ne suffisait pas à prouver un préjudice d'anxiété, et n'a indemnisé que les personnes établissant une exposition personnelle et un risque élevé de maladie grave.",
+      "periode": "2025",
+      "perimetre": "Antilles françaises",
+      "explication": "La réparation reste très restrictive : la reconnaissance de principe ne vaut pas indemnisation de tous.",
+      "source": 4,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "Fait défavorable : la justice pénale a prononcé un non-lieu en janvier 2023, en reconnaissant un « scandale sanitaire » mais l'impossibilité de « caractériser une infraction pénale » ; la cour d'appel de Paris l'a confirmé le 22 juin 2026.",
+      "periode": "2023-2026",
+      "perimetre": "France",
+      "explication": "C'est la principale base de l'idée « rien n'est prouvé » : mais une absence de coupable pénal, liée au temps écoulé et à la preuve individuelle, n'est pas une absence de danger.",
+      "source": 7,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "La loi du 12 juin 2026, adoptée à l'unanimité, reconnaît la part de responsabilité de l'État dans les préjudices sanitaires, moraux, écologiques et économiques liés au chlordécone et fixe l'objectif d'indemniser toutes les victimes.",
+      "periode": "2026",
+      "perimetre": "Guadeloupe et Martinique",
+      "explication": "Le Parlement, toutes tendances confondues, a reconnu le préjudice : on ne peut plus parler d'exagération.",
+      "source": 5,
+      "fiabilite": "etabli"
+    }
+  ],
+  "argumentaires": {
+    "court": "Ce n'est pas exagéré. L'Inserm juge probable le lien entre chlordécone et cancer de la prostate, reconnu comme maladie professionnelle depuis 2021. Plus de 80 % des adultes antillais en ont encore dans le sang. La justice a reconnu des fautes de l'État et une loi de 2026 sa responsabilité. Seule la justice pénale n'a pas trouvé de coupable.",
+    "moyen": "Le chlordécone a été utilisé dans les bananeraies antillaises de 1972 à 1993, par dérogation après son interdiction dans l'Hexagone en 1990. En 2021, l'expertise de l'Inserm a retenu une présomption forte de lien avec le cancer de la prostate et une causalité probable ; l'Anses a conclu de même, et l'État a reconnu ce cancer comme maladie professionnelle en décembre 2021.\n\nSelon Santé publique France, 81 % des adultes en Guadeloupe et 86 % en Martinique ont encore du chlordécone dans le sang. En 2025, la cour administrative d'appel de Paris a jugé que l'État avait commis plusieurs fautes, et la loi du 12 juin 2026 reconnaît sa « part de responsabilité ». La seule chose qui manque, c'est une condamnation pénale : l'enquête a abouti à un non-lieu, faute de pouvoir prouver une infraction des décennies plus tard.",
+    "detaille": "Le chlordécone est un insecticide utilisé contre le charançon du bananier en Guadeloupe et en Martinique à partir de 1972. Classé agent possiblement cancérogène dès 1979, interdit dans l'Hexagone en 1990, il a pourtant continué à être utilisé aux Antilles par dérogation jusqu'en 1993. Il peut rester jusqu'à 600 ans dans les sols.\n\nSur la santé, les expertises publiques sont claires. En 2021, l'expertise collective de l'Inserm a retenu une présomption forte de lien entre l'exposition au chlordécone et le cancer de la prostate, et juge la relation causale probable. L'Anses a conclu la même année à une « relation causale probable » et recommandé un tableau de maladie professionnelle. Le gouvernement l'a créé par décret le 22 décembre 2021 pour les travailleurs agricoles exposés au moins dix ans, avec un fonds d'indemnisation des victimes de pesticides doté de 92 millions d'euros.\n\nLa contamination, elle, est mesurée. L'étude Kannari 2 de Santé publique France, menée en 2024, trouve du chlordécone dans le sang de 81,3 % des adultes en Guadeloupe et 85,5 % en Martinique ; 14,3 % et 18,7 % dépassent la valeur au-delà de laquelle un risque ne peut être exclu. Les niveaux ont baissé depuis 2013, mais les plus exposés restent les hommes âgés travaillant dans la pêche ou l'agriculture.\n\nLa justice a suivi deux voies. Au pénal, les juges ont reconnu en 2023 un « scandale sanitaire » mais prononcé un non-lieu, faute de pouvoir caractériser une infraction pour des faits anciens ; la cour d'appel de Paris l'a confirmé le 22 juin 2026, et les parties civiles veulent saisir la Cour de cassation. Sur le plan administratif, la cour administrative d'appel de Paris a jugé en mars 2025 que l'État avait commis plusieurs fautes : autorisations sans garantie d'innocuité, usage toléré jusqu'en 1993, contrôles et information tardifs. Elle n'a toutefois indemnisé que onze personnes, celles qui prouvaient une exposition personnelle et un risque élevé.\n\nEnfin, la loi du 12 juin 2026, votée à l'unanimité, reconnaît la part de responsabilité de l'État et fixe l'objectif d'indemniser toutes les victimes. En décembre 2026, en Martinique, Emmanuel Macron a évoqué des « avancées » et promis de « continuer de s'améliorer » sur l'indemnisation. L'enjeu n'est donc plus de savoir s'il y a un problème, mais si la réparation, la dépollution et la recherche seront à la hauteur.",
+    "empathie": "Le dossier est technique, et l'on entend souvent que « rien n'est prouvé » parce que personne n'a été condamné. Il est aussi compréhensible de se méfier des sujets qui semblent instrumentalisés politiquement."
+  },
+  "contre_arguments": [
+    {
+      "objection": "La justice a dit qu'il n'y avait rien.",
+      "reponse": "La justice pénale a dit qu'elle ne pouvait pas prouver une infraction, des décennies après les faits, tout en parlant de « scandale sanitaire ». La justice administrative, elle, a reconnu des fautes de l'État en 2025."
+    },
+    {
+      "objection": "Le cancer de la prostate, ça arrive à tout le monde.",
+      "reponse": "Oui, il a plusieurs causes. Mais l'Inserm juge le lien avec le chlordécone probable, et l'État l'a reconnu comme maladie professionnelle en 2021 : on ne fait pas ça sans base scientifique."
+    },
+    {
+      "objection": "C'est une vieille histoire, c'est fini.",
+      "reponse": "Selon Santé publique France, plus de 80 % des adultes antillais en ont encore dans le sang en 2024, et le produit peut rester des siècles dans les sols."
+    }
+  ],
+  "questions": [
+    "Si l'État lui-même reconnaît sa responsabilité par une loi votée à l'unanimité, sur quoi s'appuie l'idée que c'est exagéré ?",
+    "Accepterais-tu que plus de huit adultes sur dix de ta région aient dans le sang un pesticide interdit depuis plus de trente ans ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Le lien entre chlordécone et cancer de la prostate est qualifié de « présomption forte » et de causalité « probable » : la fiche ne parle pas de certitude absolue.",
+    "L'expertise Inserm a été lue à travers son communiqué en anglais, et l'avis de l'Anses à travers sa présentation sur Vie publique, pas dans leur version intégrale ; les études épidémiologiques sources (Karuprostate) n'ont pas été lues.",
+    "Les décisions pénales (non-lieu de 2023, arrêt d'appel du 22 juin 2026) sont connues par des dépêches AFP reprises par la presse, pas par leur texte.",
+    "Le nombre de personnes indemnisées par le fonds d'indemnisation des victimes de pesticides n'a pas été vérifié.",
+    "La date exacte de l'ordonnance de non-lieu de janvier 2023 n'est pas donnée par la source lue (publication de la décision rapportée le 6 janvier 2023)."
+  ],
+  "sources": [
+    {
+      "titre": "Inserm publishes its latest collective expert review on the health effects of pesticides",
+      "organisme": "Inserm (communiqué sur l'expertise collective « Pesticides et effets sur la santé : nouvelles données »)",
+      "date_publication": "30 juin 2021",
+      "url": "https://presse.inserm.fr/en/inserm-publishes-its-latest-collective-expert-review-on-the-health-effects-of-pesticides/60325/",
+      "passage": "Pour le chlordécone et le cancer de la prostate, l'expertise retient « a strong presumed link (++) » (présomption forte) et juge que la relation causale « is considered likely » (probable). Autres présomptions fortes en exposition professionnelle aux pesticides : lymphomes non hodgkiniens, myélome multiple, cancer de la prostate, maladie de Parkinson, troubles cognitifs, BPCO ; chez l'enfant, leucémies et tumeurs du système nerveux central en cas d'exposition pendant la grossesse.",
+      "pertinence": "Communiqué de l'institut public de recherche médicale (en anglais, lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Cancer de la prostate en lien avec les pesticides incluant le chlordécone – Avis de l'Anses – Rapport d'expertise collective",
+      "organisme": "Anses (publié par Vie publique)",
+      "date_publication": "15 mars 2021",
+      "url": "https://www.vie-publique.fr/rapport/280723-cancer-de-la-prostate-en-lien-avec-les-pesticides-incluant-chlordecone",
+      "passage": "S'appuyant sur l'actualisation de l'expertise collective de l'Inserm, l'Anses conclut à « une relation causale probable entre le risque de survenue du cancer de la prostate et l'exposition aux pesticides » et estime que les données sont en faveur de la création d'un tableau de maladie professionnelle dans les régimes agricole et général. Le chlordécone a été utilisé de 1972 à 1993 en Martinique et en Guadeloupe.",
+      "pertinence": "Avis d'agence sanitaire nationale (présentation lue à travers un outil de lecture qui résume ; rapport de 368 pages non lu en entier).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Chlordécone : les cancers de la prostate reconnus comme maladie professionnelle",
+      "organisme": "Gouvernement (info.gouv.fr)",
+      "date_publication": "23 décembre 2021 (modifié le 23 février 2022)",
+      "url": "https://www.info.gouv.fr/actualite/chlordecone-les-cancers-de-la-prostate-reconnus-comme-maladie-professionnelle",
+      "passage": "Un décret publié au Journal officiel le 22 décembre 2021 crée un tableau de maladie professionnelle (régime agricole) pour le cancer de la prostate lié à l'exposition au chlordécone, dans le cadre du plan chlordécone IV. Conditions : avoir « travaillé pendant au moins 10 ans au contact du chlordécone », moins de 40 ans entre la dernière exposition et le diagnostic. Le fonds d'indemnisation des victimes de pesticides est doté de 92 millions d'euros ; un accompagnement spécifique est organisé aux Antilles.",
+      "pertinence": "Page officielle du gouvernement (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Imprégnation de la population antillaise au chlordécone : Santé publique France publie les premiers résultats de l'étude Kannari 2",
+      "organisme": "Santé publique France",
+      "date_publication": "24 juin 2026",
+      "url": "https://www.santepubliquefrance.fr/presse/impregnation-de-la-population-antillaise-au-chlordecone-sante-publique-france-publie-les",
+      "passage": "Étude menée de janvier à juillet 2024. Chlordécone détectable dans le sang de 81,3 % des adultes en Guadeloupe et 85,5 % en Martinique ; 14,3 % et 18,7 % dépassent la valeur toxicologique de référence interne de l'Anses (0,4 µg/L), au-delà de laquelle un risque pour la santé « ne peut être exclu ». 5 % des adultes ont des niveaux 20 fois supérieurs à la moyenne ; les plus exposés sont les hommes de 50 ans et plus en zone contaminée travaillant dans la pêche ou l'agriculture. Environ 10 % des femmes de 18-49 ans en Martinique et près de 6 % en Guadeloupe dépassent la valeur de référence. Niveaux moyens plus bas qu'en 2013 (Kannari 1 : plus de 9 Antillais sur 10 imprégnés) : « diminution globale ». Imprégnation associée à la consommation de produits de la mer et aux circuits informels.",
+      "pertinence": "Communiqué de l'agence nationale de santé publique (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Décision n° 22PA03906 (préjudice d'anxiété lié au chlordécone)",
+      "organisme": "Cour administrative d'appel de Paris (8e chambre)",
+      "date_publication": "11 mars 2025",
+      "url": "https://www.conseil-etat.fr/fr/arianeweb/CAA/decision/2025-03-11/22PA03906",
+      "passage": "La cour retient plusieurs fautes de l'État : renouvellements d'autorisation de 1974 et 1976 sans contrôle des résidus, autorisations de 1981 et homologations de 1986 alors que l'innocuité n'était pas établie, usage du Curlone jusqu'au 30 septembre 1993, absence de collecte des stocks avant 2002, contrôles et information tardifs, disparition d'archives. Le préjudice d'anxiété suppose une exposition effective et personnelle et un risque élevé de pathologie grave (pour les hommes, cancer de la prostate) ; la seule résidence aux Antilles ou la consommation locale ne suffisent pas. Onze requérants indemnisés (5 000 à 10 000 euros chacun, 78 000 euros au total) ; le surplus des demandes est rejeté.",
+      "pertinence": "Décision de justice administrative (texte intégral lu en deux parties à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Loi du 12 juin 2026 visant à reconnaître la responsabilité de l'État et à indemniser les victimes du chlordécone",
+      "organisme": "Vie publique",
+      "date_publication": "juin 2026",
+      "url": "https://www.vie-publique.fr/loi/293225-chlordecone-antilles-responsabilite-de-letat-loi-du-12-juin-2026",
+      "passage": "Loi n° 2026-491 du 12 juin 2026, adoptée définitivement à l'unanimité par l'Assemblée nationale le 2 juin 2026. L'État reconnaît sa part de responsabilité dans les préjudices sanitaires, moraux, écologiques et économiques subis par la Guadeloupe, la Martinique et leurs habitants. Objectifs : dépolluer, faire de la recherche une priorité nationale, indemniser toutes les victimes (professionnelles ou non), étudier les pathologies des femmes. L'OPECST doit rendre un premier rapport un an après la promulgation ; le gouvernement doit faire rapport sur l'extension du fonds d'indemnisation des victimes de pesticides (créé en 2020) à toutes les personnes malades du chlordécone. Pesticide utilisé massivement de 1972 à 1993 ; dangerosité connue depuis 1969.",
+      "pertinence": "Site public d'information sur la loi (lu à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    },
+    {
+      "titre": "Chlordécone : pour la justice, un « scandale sanitaire »… mais pas de coupable",
+      "organisme": "Maire-info (d'après l'AFP)",
+      "date_publication": "6 janvier 2023",
+      "url": "https://www.maire-info.com/sante-publique/chlordecone-pour-la-justice-un-scandale-sanitaire-...-mais-pas-de-coupable-article-27065",
+      "passage": "Les juges d'instruction du tribunal judiciaire de Paris ont prononcé un non-lieu sur la pollution au chlordécone en Martinique et en Guadeloupe : ils reconnaissent un « scandale sanitaire » mais jugent impossible de « caractériser une infraction pénale ». Le parquet avait requis le non-lieu en novembre 2022 (prescription, impossibilité d'identifier des coupables). Plaintes déposées depuis 2006.",
+      "pertinence": "Quotidien d'information des élus locaux reprenant l'AFP (lu à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "La cour d'appel de Paris confirme le non-lieu dans le scandale sanitaire du chlordécone",
+      "organisme": "Les Nouvelles calédoniennes (dépêche AFP)",
+      "date_publication": "23 juin 2026",
+      "url": "https://www.lnc.nc/article/la-cour-d-appel-de-paris-confirme-le-non-lieu-dans-le-scandale-sanitaire-du-chlordecone",
+      "passage": "Le lundi 22 juin 2026, la cour d'appel de Paris a confirmé le non-lieu de 2023 : pas de réouverture de l'enquête pénale. Les juges de 2023 avaient reconnu un « scandale sanitaire » mais souligné la difficulté de « rapporter la preuve pénale » de faits anciens. Les parties civiles prévoient de saisir la Cour de cassation. Rappels : chlordécone classé agent possiblement cancérogène depuis 1979 ; utilisé aux Antilles dès 1972, puis par dérogation jusqu'en 1993 alors qu'interdit dans l'Hexagone dès 1990 ; peut rester jusqu'à 600 ans dans les sols ; le 3 juin, le Parlement a adopté définitivement une loi reconnaissant la « part de responsabilité » de l'État.",
+      "pertinence": "Dépêche AFP reprise par un quotidien (lue à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Déclaration de M. Emmanuel Macron, président de la République, à l'aéroport Aimé-Césaire (Martinique)",
+      "organisme": "Vie publique (discours)",
+      "date_publication": "11 décembre 2026",
+      "url": "https://www.vie-publique.fr/discours/305767-emmanuel-macron-11122026-antilles",
+      "passage": "Lors de son déplacement aux Antilles, le président évoque « les questions des sargasses, de la chlordécone », affirme qu'« on a eu beaucoup d'avancées sur le plan de la chlordécone », rappelle que « pour la première fois en 2018, on a reconnu une part de responsabilité de l'État » et qu'« on a commencé à indemniser, on va continuer de s'améliorer ». Le discours ne parle ni de cancer, ni de recherche, ni de dépollution.",
+      "pertinence": "Transcription officielle d'un discours (lue à travers un outil de lecture qui résume).",
+      "type": "primaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-23",
+  "a_actualiser_le": "2027-06-30",
+  "raison_actualisation": "Premier rapport de l'OPECST prévu un an après la loi du 12 juin 2026, pourvoi en cassation sur le non-lieu et évolution du fonds d'indemnisation.",
+  "objections_legitimes": [
+    "La justice pénale n'a condamné personne, et le non-lieu a été confirmé en appel.",
+    "Le cancer de la prostate a plusieurs causes, et le lien avec le chlordécone est jugé « probable », pas certain au sens absolu.",
+    "Les niveaux d'imprégnation ont baissé depuis 2013."
+  ],
+  "publics": {
+    "convaincus": "Ce ne sont pas des militants qui le disent : c'est l'Inserm, l'Anses, une cour administrative d'appel et une loi votée à l'unanimité à l'Assemblée. Plus de huit adultes antillais sur dix ont encore ce pesticide dans le sang, alors qu'il était interdit en métropole depuis 1990. Si c'était dans le sang des habitants d'un département de l'Hexagone, personne ne parlerait d'exagération.",
+    "indecis": "C'est vrai que personne n'a été condamné au pénal, et que le cancer de la prostate a plusieurs causes. Mais les expertises publiques jugent le lien probable, l'État a reconnu ce cancer comme maladie professionnelle et sa propre responsabilité dans une loi de 2026. La question qui reste est celle de la réparation et de la dépollution."
+  },
+  "lecture": {
+    "valeurs": [
+      "egalite",
+      "dignite",
+      "travailleurs",
+      "antiracisme"
+    ],
+    "mecanismes": "L’argument confond l’absence de condamnation pénale, liée au temps écoulé et à la difficulté de prouver une faute individuelle, avec l’absence de danger, alors que les expertises publiques jugent le lien avec le cancer probable.",
+    "consequences": "Minimiser le scandale retarde la réparation des victimes, la dépollution des sols et des eaux, et prolonge l’exposition des pêcheurs, des agriculteurs et des familles antillaises.",
+    "democratie": "Un pesticide toléré aux Antilles après son interdiction dans l’Hexagone pose une question d’égalité entre citoyens ; la reconnaissance par la loi et par le juge doit maintenant se traduire en réparation effective.",
+    "propositions": [
+      "Étendre l’indemnisation à toutes les personnes malades du chlordécone, sans conditions d’exposition impossibles à prouver.",
+      "Financer massivement la dépollution des sols et des eaux et la recherche publique sur les effets sanitaires.",
+      "Garantir aux pêcheurs et agriculteurs touchés un accompagnement et des revenus de transition."
+    ],
+    "defavorables": [
+      {
+        "fait": "La justice pénale n’a désigné aucun coupable, le lien avec le cancer est jugé probable et non certain, et l’imprégnation de la population a baissé.",
+        "integration": "Ces nuances sont réelles, mais elles ne remettent pas en cause les fautes reconnues de l’État ni la contamination encore générale : elles montrent surtout combien le droit peine à réparer les pollutions anciennes."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "chlordecone_q2312",
+      "label": "Chlordécone aux Antilles"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "chlordecone",
+    "antilles",
+    "la reunion",
+    "nucleaire",
+    "glyphosate",
+    "roundup"
+  ],
+  "concepts": [
+    "chlordecone",
+    "outre_mer",
+    "ecologie",
+    "glyphosate"
+  ]
+}

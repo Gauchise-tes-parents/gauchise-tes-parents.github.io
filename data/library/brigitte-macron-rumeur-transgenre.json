@@ -240,11 +240,6 @@
       }
     ]
   },
-  "concepts": [
-    "rumeur_brigitte",
-    "medias",
-    "desinformation"
-  ],
   "repond_a": [
     {
       "id": "rumeur_brigitte_q1612",
@@ -264,5 +259,10 @@
     "desinformation",
     "fake news",
     "manipulation de l information"
+  ],
+  "concepts": [
+    "rumeur_brigitte",
+    "medias",
+    "desinformation"
   ]
 }

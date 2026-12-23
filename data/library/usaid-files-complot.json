@@ -1,0 +1,271 @@
+{
+  "id": "usaid-files-complot",
+  "type": "idee_recue",
+  "affirmation": "Les « USAID Files » prouvent que les médias et les ONG sont payés pour manipuler l'opinion.",
+  "volet": "politique",
+  "sous_theme": "Désinformation",
+  "rubriques": [],
+  "mots_cles": [
+    "usaid files",
+    "usaid medias payes",
+    "usaid ong financement",
+    "mike benz usaid",
+    "usaid desinformation plateformes",
+    "usaid politico abonnements",
+    "demantelement usaid",
+    "samantha power cherry-picked",
+    "juge mehta usaid",
+    "aide americaine medias independants",
+    "complot medias finances"
+  ],
+  "verdict": "trompeur",
+  "fiabilite": "etabli",
+  "stabilite": "evolutive",
+  "resume": "Trompeur. Les « USAID Files » sont environ 2 000 pages de documents internes choisis et publiés fin novembre 2026 par l'administration Trump, qui a démantelé l'agence. Ils montrent des échanges avec les grandes plateformes sur la désinformation à l'étranger, mais ne prouvent ni retraits de contenus imposés, ni médias « payés pour manipuler ». L'USAID finançait bien des médias indépendants et des ONG hors des États-Unis, mais publiquement, sur crédits votés par le Congrès. Et l'histoire des millions versés à Politico était fausse : il s'agissait d'abonnements.",
+  "contexte": "Depuis le 24 novembre 2026, le site de l'USAID, fermée en 2025, publie des documents internes dont la mise en ligne a été annoncée par l'influenceur Mike Benz. Elon Musk et d'autres comptes y voient la preuve d'un vaste système de censure ou de manipulation. En France, Conspiracy Watch y a consacré deux vidéos début décembre. Le 7 décembre, un juge fédéral a suspendu les publications non caviardées pour protéger les partenaires de l'agence.",
+  "explication": "On regarde ce que contiennent réellement les documents selon des médias qui les ont examinés, ce qu'ils ne montrent pas, puis ce qu'était le financement de médias par l'USAID et ce que valaient les accusations de 2025.",
+  "faits": [
+    {
+      "fait": "Les « USAID Files » sont plus de 2 000 pages (248 documents selon Samantha Power) publiées sur le site de l'agence fermée : e-mails, notes, présentations et webinaires de 2021 à 2024, portant surtout sur la lutte contre la désinformation à l'étranger.",
+      "periode": "2021-2024",
+      "perimetre": "États-Unis et pays aidés",
+      "explication": "Il s'agit d'une sélection faite par une administration hostile à l'agence, pas d'une enquête indépendante.",
+      "source": 0,
+      "fiabilite": "etabli",
+      "chiffre": "2 000 pages"
+    },
+    {
+      "fait": "Selon CBS News, les documents montrent des contacts fréquents avec Meta, Google et d'autres plateformes, mais ne prouvent pas que des contenus ont été retirés à la suite de ces échanges ; les juristes de l'agence insistaient sur la neutralité et sur le fait de ne pas dire aux entreprises quoi faire.",
+      "periode": "2021-2024",
+      "perimetre": "Monde",
+      "explication": "Des échanges et des propositions ne sont pas une preuve de censure ni de manipulation.",
+      "source": 0,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "L'ancienne administratrice Samantha Power parle de « 248 cherry-picked files » alors que des centaines de milliers de fichiers étaient accessibles ; selon la Freedom of the Press Foundation, la publication est « more performative than informative ».",
+      "periode": "2026",
+      "perimetre": "États-Unis",
+      "explication": "Une sélection triée sur le volet montre ce que l'éditeur veut montrer, pas le fonctionnement d'ensemble de l'agence.",
+      "source": 2,
+      "fiabilite": "interpretation",
+      "chiffre": "248 documents"
+    },
+    {
+      "fait": "Le 7 décembre 2026, un juge fédéral a interdit temporairement la publication de nouveaux documents non caviardés, jugeant que d'anciens employés et partenaires locaux, dont une fondation soutenant des dissidents russes, risquaient un « préjudice immédiat et irréparable ».",
+      "periode": "décembre 2026",
+      "perimetre": "États-Unis",
+      "explication": "La publication a exposé des noms de personnes engagées dans des pays autoritaires.",
+      "source": 1,
+      "fiabilite": "etabli"
+    },
+    {
+      "fait": "En février 2025, l'affirmation selon laquelle l'USAID versait des millions à Politico était fausse : il s'agissait d'abonnements de plusieurs agences fédérales à des services professionnels ; la part de l'USAID était de 24 000 dollars en 2024.",
+      "periode": "2024-2025",
+      "perimetre": "États-Unis",
+      "explication": "Acheter un abonnement à un service d'information n'est pas financer un média.",
+      "source": 5,
+      "fiabilite": "etabli",
+      "chiffre": "24 000 dollars"
+    },
+    {
+      "fait": "Selon Reporters sans frontières, Fait défavorable : l'USAID finançait réellement des médias et des ONG à l'étranger : environ 268 millions de dollars étaient prévus en 2025 pour les médias indépendants, et en 2023 l'agence a soutenu 6 200 journalistes et 707 médias non étatiques dans plus de 30 pays.",
+      "periode": "2023-2025",
+      "perimetre": "Plus de 30 pays",
+      "explication": "Ce financement existait, mais il était public, voté par le Congrès, et visait des médias indépendants dans des pays où la presse est menacée, comme l'Ukraine ou les médias en exil.",
+      "source": 7,
+      "fiabilite": "etabli",
+      "chiffre": "268 millions de dollars"
+    },
+    {
+      "fait": "Fait défavorable : les documents montrent une volonté d'encourager les plateformes à signaler et retirer des contenus jugés « nuisibles » à l'étranger, ce que des critiques considèrent comme une extension excessive de la notion de désinformation.",
+      "periode": "2021-2024",
+      "perimetre": "Monde",
+      "explication": "Le rôle d'un État dans la modération des plateformes pose de vraies questions de liberté d'expression, à examiner sur pièces, sans en faire un complot.",
+      "source": 0,
+      "fiabilite": "debat"
+    }
+  ],
+  "argumentaires": {
+    "court": "Les « USAID Files » sont une sélection de documents internes publiée par l'administration qui a fermé l'agence. Ils montrent des échanges avec les plateformes sur la désinformation à l'étranger, pas des médias payés pour manipuler. L'USAID aidait bien des médias indépendants hors des États-Unis, mais publiquement, sur budget voté. Et les « millions pour Politico » étaient des abonnements.",
+    "moyen": "Fin novembre 2026, l'administration Trump a mis en ligne sur le site de l'USAID, qu'elle a démantelée en 2025, plus de 2 000 pages de documents internes de 2021 à 2024. CBS News, qui les a examinés, y trouve des contacts fréquents avec Meta ou Google pour lutter contre la désinformation à l'étranger, mais aucune preuve que des contenus aient été retirés à la suite de ces échanges. L'ancienne patronne de l'agence parle de fichiers triés sur le volet (« cherry-picked »), et un juge a suspendu les publications qui exposaient des noms de partenaires.\n\nL'USAID finançait bien des médias indépendants à l'étranger : environ 268 millions de dollars prévus en 2025, plus de 700 médias aidés en 2023. Mais c'était public, voté par le Congrès, et destiné notamment à des médias ukrainiens ou en exil. Quant aux « 8 millions pour Politico » dénoncés en 2025, il s'agissait d'abonnements de plusieurs agences : 24 000 dollars pour l'USAID.",
+    "detaille": "Que sont les « USAID Files » ? Depuis le 24 novembre 2026, le site de l'USAID, agence d'aide au développement démantelée à l'été 2025, publie des documents internes. Leur mise en ligne a été annoncée par Mike Benz, influenceur de la droite américaine ; le Département d'État dit ne pas y avoir participé mais s'en félicite. Il s'agit de plus de 2 000 pages : e-mails, discussions, notes, présentations et webinaires de 2021 à 2024, portant surtout sur les programmes de lutte contre la désinformation à l'étranger.\n\nQue montrent-ils ? Selon CBS News, des contacts fréquents avec Meta, Google et d'autres plateformes, une note qualifiant les entreprises technologiques de « partenaires », des échanges pour signaler des publications menaçantes. Mais rien ne prouve que des contenus aient été retirés à la suite de ces échanges, et les juristes de l'agence recommandaient d'agir avec prudence (« tread lightly ») et de ne pas dicter leur conduite aux plateformes. Selon OCCRP, les fichiers portent surtout sur le soutien aux médias et à la démocratie, alors que l'essentiel du budget allait à la santé et à l'aide humanitaire.\n\nQui a choisi ? L'ancienne administratrice Samantha Power parle de 248 fichiers triés sur le volet (« cherry-picked ») parmi des centaines de milliers. La Freedom of the Press Foundation juge la publication plus spectaculaire qu'informative. Le 7 décembre, un juge fédéral a suspendu les publications non caviardées, qui exposaient des partenaires, notamment des soutiens de dissidents russes.\n\nL'USAID payait-elle des médias ? Oui, des médias indépendants à l'étranger, et ce n'était pas secret : le Congrès avait prévu environ 268 millions de dollars en 2025 pour les médias indépendants ; en 2023, l'agence a soutenu 6 200 journalistes et 707 médias non étatiques, par exemple en Ukraine ou des médias iraniens et biélorusses en exil. En revanche, l'affirmation de 2025 selon laquelle elle finançait Politico était fausse : il s'agissait d'abonnements à un service professionnel, 24 000 dollars pour l'USAID.\n\nLe vrai débat existe : jusqu'où un État peut-il pousser les plateformes à modérer des contenus ? Il mérite un examen sérieux, sur l'ensemble des documents. Mais transformer une sélection partielle en preuve d'un complot mondial, c'est exactement ce que fait la désinformation, que Conspiracy Watch voit d'ailleurs reprise par la propagande russe.",
+    "empathie": "Beaucoup de gens ont le sentiment que les médias leur racontent tous la même histoire et se demandent qui les finance. La question des liens entre gouvernements, ONG et grandes plateformes est légitime : on a le droit de savoir."
+  },
+  "contre_arguments": [
+    {
+      "objection": "Les documents sont officiels, ils prouvent tout.",
+      "reponse": "Ils sont authentiques, mais choisis par une administration qui voulait justifier la fermeture de l'agence : 248 fichiers sur des centaines de milliers. Et selon CBS News, ils ne montrent pas de retraits de contenus imposés."
+    },
+    {
+      "objection": "L'USAID payait Politico et les grands médias.",
+      "reponse": "C'était faux : les « millions » étaient des abonnements de plusieurs agences à un service professionnel, 24 000 dollars pour l'USAID. Acheter un abonnement, ce n'est pas financer un média."
+    },
+    {
+      "objection": "Si l'USAID finançait des médias, c'est qu'ils sont achetés.",
+      "reponse": "Elle soutenait des médias indépendants dans des pays où la presse est menacée, comme l'Ukraine ou l'Iran, sur un budget public voté par le Congrès. Depuis la coupure, ce sont surtout ces médias qui ont disparu, au profit de la propagande des régimes autoritaires."
+    }
+  ],
+  "questions": [
+    "Qui a choisi les documents publiés, et pourquoi seulement ceux-là ?",
+    "À qui profite la disparition des médias indépendants ukrainiens ou en exil que finançait l'USAID ?"
+  ],
+  "limites": [
+    "Les pages ont été lues à travers un outil de lecture qui résume : les citations sont courtes et à revérifier mot pour mot.",
+    "Les documents eux-mêmes n'ont pas été lus : la fiche s'appuie sur ce qu'en disent CBS News, NPR, OCCRP et Devex ; d'autres lots pourraient être publiés.",
+    "OCCRP a lui-même reçu des subventions de l'USAID, ce qu'il signale : ses appréciations sont à lire avec cette réserve.",
+    "L'article de Devex était en grande partie réservé aux abonnés.",
+    "Aucune vérification de l'AFP ou de Reuters spécifiquement consacrée aux « USAID Files » n'a été trouvée ; les vérifications de 2025 sur Politico viennent de NPR et d'Euronews.",
+    "Les chiffres de RSF sur les médias soutenus datent de 2023."
+  ],
+  "sources": [
+    {
+      "titre": "USAID documents show agency's contacts with tech companies over disinformation",
+      "organisme": "CBS News (Anna Schecter, Rachel Gold)",
+      "date_publication": "1er décembre 2026",
+      "url": "https://cbsnews.com/news/usaid-documents-tech-companies-disinformation",
+      "passage": "Plus de 2 000 pages publiées sur le site de l'USAID, qui ne fonctionne plus : une sélection d'e-mails, discussions, notes, présentations et webinaires de 2021 à 2024 sur la lutte contre la désinformation à l'étranger. Exemples : une note de 2021 qualifiant les entreprises technologiques de « partenaires » ; des échanges de décembre 2022 avec Meta pour créer des canaux directs afin de signaler des publications menaçantes ; une note juridique de juillet 2024 conseillant de « tread lightly » avec les plateformes. Les documents montrent des contacts fréquents avec les plateformes, mais ne prouvent pas que des contenus ont été retirés à la suite de ces échanges ; les conseils juridiques internes insistent sur la neutralité et sur le fait que l'USAID ne doit pas dire aux entreprises quoi faire. Une note interne indique qu'après 2014 l'USAID a soutenu des médias locaux et des initiatives de vérification face à la désinformation russe. Samantha Power parle d'un « baffling hodge-podge » ; des élus démocrates d'une publication « cherry-picked ».",
+      "pertinence": "Média américain (lu à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Federal court blocks Trump administration's posting of unredacted « USAID files »",
+      "organisme": "NPR (Durrie Bouscaren), repris par OPB",
+      "date_publication": "8 décembre 2026",
+      "url": "https://www.opb.org/article/2026/12/08/court-blocks-trump-administration-from-posting-usaid-files/",
+      "passage": "Le juge fédéral Amit Mehta interdit temporairement la publication de nouveaux documents non caviardés, à la demande de l'USAID Alumni Association et de la Free Russia Foundation (qui soutient des dissidents russes en exil), en raison d'un « immediate and irreparable harm » pour d'anciens employés et des partenaires locaux. Plus de 2 000 pages, dont des courriels non caviardés avec des noms, ont été publiées en deux semaines ; la majorité concerne les programmes contre la désinformation à l'étranger. L'administration y voit la preuve que l'agence a été « weaponized to advance a radical agenda ».",
+      "pertinence": "Radio publique américaine (lue à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "Right-Wing Influencer Involved in « Reckless » Release of USAID Files",
+      "organisme": "OCCRP",
+      "date_publication": "26 novembre 2026",
+      "url": "https://www.occrp.org/en/feature/right-wing-influencer-involved-in-reckless-release-of-usaid-files",
+      "passage": "Les fichiers sont apparus sur le site de l'USAID, fermé après la fin de l'essentiel de l'aide étrangère américaine à l'été 2025 ; l'influenceur Mike Benz a annoncé leur mise en ligne. Samantha Power parle de « 248 cherry-picked files » alors que des centaines de milliers de fichiers étaient accessibles, et affirme que rien ne soutient les accusations de fraude. Les documents portent surtout sur le soutien aux médias, la démocratie et la lutte contre la corruption, et non sur la santé et l'aide humanitaire, qui constituaient l'essentiel du budget. Lauren Harper (Freedom of the Press Foundation) juge la publication « more performative than informative ». Le Département d'État dit ne pas y avoir participé mais « welcomes this release ». OCCRP précise avoir lui-même reçu des subventions de l'USAID.",
+      "pertinence": "Consortium de journalisme d'investigation, lui-même ancien bénéficiaire de l'USAID (lu à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "USAID files go public, igniting a firestorm over disinformation work",
+      "organisme": "Devex (Elissa Miolene)",
+      "date_publication": "25 novembre 2026",
+      "url": "https://www.devex.com/news/usaid-files-go-public-igniting-a-firestorm-over-disinformation-work-113981",
+      "passage": "Le site usaid.gov a été remis en ligne avec des centaines de documents (1,1 Go) : webinaires, courriels et notes de concept liés aux activités de lutte contre la désinformation, autrefois menées par le Bureau for Democracy, Human Rights, and Governance. Le site annonce : « we are publishing files, memos, and internal communications detailing how the agency operated ». L'administration Trump affirme que l'agence a été « weaponized ».",
+      "pertinence": "Média spécialisé dans l'aide au développement (lu partiellement, page en grande partie réservée aux abonnés).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "[RÉPLIK] « USAID Files » : la preuve d'un complot mondial ?",
+      "organisme": "Conspiracy Watch",
+      "date_publication": "décembre 2026",
+      "url": "https://www.conspiracywatch.info/cw_video/replik-usaid-files-la-preuve-dun-complot-mondial",
+      "passage": "Depuis le 24 novembre, l'administration Trump publie des centaines de documents internes de l'USAID. Le démantèlement de l'agence a eu, selon les experts, des conséquences humaines catastrophiques ; la publication servirait à le justifier a posteriori. Aucune preuve n'existe à ce jour des accusations de censure mondiale ou de financement de recherches meurtrières ; la publication a probablement mis des personnes en danger. Dans une autre vidéo, Tristan Mendès France estime que ces documents « alimentent un fantasme complotiste, aussitôt repris par la propagande russe ».",
+      "pertinence": "Observatoire du conspirationnisme (textes de présentation de deux vidéos, lus à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    },
+    {
+      "titre": "How conspiracy theories about Politico led Trump to cancel subscriptions",
+      "organisme": "NPR",
+      "date_publication": "février 2025",
+      "url": "https://www.npr.org/2025/02/07/nx-s1-5290282/politico-subscriptions-usaid-x-musk-trump",
+      "passage": "Des utilisateurs de X, puis la porte-parole de la Maison-Blanche, ont affirmé que l'USAID finançait Politico. En réalité, les agences fédérales ont payé plus de 8 millions de dollars d'abonnements à des services de Politico ; l'USAID a payé 24 000 dollars en 2024 pour un abonnement au service E&E. Ce sont des achats d'abonnements, pas des subventions ; Politico affirme n'avoir reçu « a dime » de subvention fédérale. Une experte des marchés publics : « Gaining access to knowledge networks, electronic news, and print media is not — in any way — a form of assistance. »",
+      "pertinence": "Radio publique américaine (lue à travers un outil de lecture qui résume ; date exacte déduite de l'URL).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "White House repeats false claims about USAID funding media outlets",
+      "organisme": "Euronews (Andrew Naughtie)",
+      "date_publication": "6 février 2025",
+      "url": "https://www.euronews.com/2025/02/06/white-house-repeats-false-claims-about-usaid-funding-media-outlets",
+      "passage": "La Maison-Blanche a affirmé à tort que l'USAID avait dépensé 8 millions de dollars en abonnements Politico Pro ; il s'agissait d'abonnements achetés collectivement par plusieurs agences via des procédures publiques. Politico affirme n'avoir « jamais reçu de financement gouvernemental » : « This is not funding. It is a transaction. »",
+      "pertinence": "Média européen (lu à travers un outil de lecture qui résume).",
+      "type": "media",
+      "consultee": true
+    },
+    {
+      "titre": "États-Unis : le gel de l'aide internationale américaine par Donald Trump plonge le journalisme mondial dans le chaos",
+      "organisme": "Reporters sans frontières",
+      "date_publication": "3 février 2025 (mis à jour le 6 février 2025)",
+      "url": "https://rsf.org/fr/états-unis-le-gel-de-l-aide-internationale-américaine-par-donald-trump-plonge-le-journalisme",
+      "passage": "Le budget d'aide étrangère 2025 prévoyait environ 268 millions de dollars votés par le Congrès pour « les médias indépendants et la libre circulation de l'information ». En 2023, l'USAID a formé et soutenu 6 200 journalistes, aidé 707 médias non étatiques et 279 organisations de la société civile, dans plus de 30 pays. En Ukraine, l'USAID était le premier bailleur des médias indépendants ; le gel a contraint des médias en exil (Biélorussie, Iran) à suspendre leurs activités. RSF craint que ce vide profite à la propagande.",
+      "pertinence": "ONG de défense de la liberté de la presse (lue à travers un outil de lecture qui résume).",
+      "type": "secondaire",
+      "consultee": true
+    }
+  ],
+  "derniere_verification": "2026-12-23",
+  "a_actualiser_le": "2027-03-31",
+  "raison_actualisation": "Nouveaux lots de documents éventuels, décision de justice sur le caviardage, analyses indépendantes de l'ensemble des archives.",
+  "objections_legitimes": [
+    "L'USAID finançait réellement des médias et des ONG à l'étranger.",
+    "Les documents montrent des échanges suivis entre une agence gouvernementale et les grandes plateformes sur la modération des contenus.",
+    "Le rôle des États dans la lutte contre la désinformation pose de vraies questions de liberté d'expression."
+  ],
+  "publics": {
+    "convaincus": "Tu as raison de vouloir savoir qui finance qui. Mais ces documents ont été triés par l'administration qui a fermé l'agence, et même eux ne montrent pas de médias payés pour te manipuler : ils montrent des réunions avec Facebook ou Google sur la désinformation à l'étranger. Et l'histoire des millions pour Politico, c'étaient des abonnements. Ceux qui t'ont vendu ce complot t'ont caché ce détail.",
+    "indecis": "La question du financement des médias et des liens entre États et plateformes est légitime. Les faits : l'USAID aidait publiquement des médias indépendants à l'étranger, surtout dans des pays où la presse est menacée, et ces documents ne montrent pas de médias achetés pour manipuler l'opinion. Méfie-toi des sélections de documents présentées comme des révélations : demande toujours qui a choisi et ce qui manque."
+  },
+  "lecture": {
+    "valeurs": [
+      "libertes",
+      "democratie",
+      "solidarite",
+      "internationalisme"
+    ],
+    "mecanismes": "Une administration qui a démantelé une agence publie une sélection de ses documents internes, choisie pour confirmer son récit. Des influenceurs transforment des réunions et des propositions en preuves d’un complot, et la confusion entre abonnement, subvention publique et corruption fait le reste.",
+    "consequences": "Le démantèlement de l’aide américaine a privé de soins et d’aide des populations parmi les plus pauvres du monde, et fait taire des médias indépendants en Ukraine ou en exil. La publication de noms non caviardés a exposé des militants et des journalistes à des régimes autoritaires.",
+    "democratie": "Discréditer en bloc les médias et les ONG, c’est affaiblir les contre-pouvoirs dont une démocratie a besoin. Le vrai débat sur les relations entre États et plateformes mérite la transparence complète, pas des révélations triées.",
+    "propositions": [
+      "Exiger la publication intégrale et caviardée des archives, sous contrôle indépendant, plutôt que des extraits choisis.",
+      "Garantir un financement public des médias indépendants transparent, pluraliste et protégé de toute ingérence éditoriale.",
+      "Encadrer démocratiquement les relations entre gouvernements et plateformes numériques, avec contrôle parlementaire et recours pour les citoyens."
+    ],
+    "defavorables": [
+      {
+        "fait": "L’USAID finançait réellement des médias et des organisations de la société civile à l’étranger.",
+        "integration": "Assumer ce financement public et transparent de la presse indépendante dans les pays où elle est menacée, et le distinguer clairement d’une manipulation."
+      },
+      {
+        "fait": "Les documents montrent que l’agence encourageait les plateformes à signaler et retirer des contenus jugés nuisibles à l’étranger.",
+        "integration": "Prendre au sérieux la question de la liberté d’expression face aux États et aux plateformes, sans la laisser à ceux qui l’utilisent pour bâtir un complot."
+      }
+    ]
+  },
+  "repond_a": [
+    {
+      "id": "usaid_q2312",
+      "label": "Les « USAID Files »"
+    }
+  ],
+  "ne_repond_pas": [],
+  "synonymes": [
+    "deliveroo",
+    "droits sociaux",
+    "rsa",
+    "caf",
+    "apl",
+    "minima sociaux",
+    "assistanat",
+    "vivent des",
+    "vivre des",
+    "ame",
+    "aide medicale",
+    "qui profitent"
+  ],
+  "concepts": [
+    "usaid",
+    "livreurs",
+    "prestations",
+    "justice",
+    "medias",
+    "desinformation",
+    "mer"
+  ]
+}

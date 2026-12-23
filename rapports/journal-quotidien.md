@@ -2509,3 +2509,129 @@ Sources principales :
 **Jauge Tipeee : non mise à jour.** L'API publique `https://api.tipeee.com/v2.0/projects/martyducanda` n'a pas pu être lue (demande d'accès restée sans réponse dans cette session automatique, comme aux passages précédents). Aucun chiffre relevé ; `public/js/soutien.js` est inchangé (571 € / mois et 77 tipeurs, relevé du 19 novembre).
 
 **Vérifications.** `npm test` : 544 tests, 544 réussis. Tests de bout en bout : 46 tests, 45 réussis, 1 échec **sans lien avec ce passage** : le test « bibliothèque : filtre, recherche, fiche à actualiser… » attend exactement une fiche « à actualiser » ; or la fiche `ukraine-negocier-poutine` l'est devenue le 15 décembre 2026 (date `a_actualiser_le`, « suite des pourparlers d'Abou Dhabi »), en plus de `chomeurs-travailler`. Ni le test ni la date n'ont été modifiés : il faut réactualiser cette fiche avec des sources lues sur l'état des négociations (à faire lors d'un prochain passage ou à la demande du propriétaire). Le flux « Publier sur GitHub Pages » ne lance que `npm test` et n'est pas bloqué. Les appels au Worker (`gauchise-direct…workers.dev`) sont refusés par le réseau de la session, comme d'habitude.
+
+## Semaine du 23 décembre 2026 — passage hebdomadaire du mercredi
+
+**Moteur interne.** `data/moteur/file.json` est toujours vide et `data/moteur/pistes.md` n'existe pas (dernier passage du moteur : 19 novembre). Aucune piste du moteur n'a donc pu servir. Les questions viennent de la recherche de la semaine. `file.json` et `questions.txt` sont inchangés.
+
+**Questions testées : 11 nouvelles**, plus l'actualisation d'une fiche. Toutes menaient à une « LACUNE » ou à une fiche hors sujet avant ce passage.
+1. La France insoumise veut supprimer les fêtes et les chants de Noël au nom de la laïcité.
+2. Le vaccin contre la grippe ne sert à rien, il est inefficace.
+3. Le chlordécone aux Antilles, c'est exagéré : aucun lien prouvé avec les cancers.
+4. Nicolas Sarkozy est victime d'un acharnement des juges.
+5. Avec la priorité nationale, on pourra réserver les marchés publics aux entreprises françaises.
+6. Supprimer la CSG sur les salaires augmenterait le salaire net sans rien coûter à personne.
+7. La Russie ne menace pas la France : c'est de la propagande pour justifier la guerre.
+8. Trump a raison de vouloir le Groenland : c'est une colonie danoise qui serait mieux chez les Américains.
+9. Les « USAID Files » prouvent que les médias et les ONG sont payés pour manipuler l'opinion.
+10. La France est en récession parce qu'elle dépense trop pour le social et taxe trop.
+11. Les centres de rétention administrative, c'est l'hôtel : les sans-papiers y sont mieux traités que nos SDF.
+
+**Avant ce passage :**
+- *LACUNE :* CSG, Russie (forme courte), récession (forme courte), centres de rétention (forme courte), Sarkozy (forme courte).
+- *Fiches hors sujet :*
+  - Noël et LFI → `melenchon-crie` ;
+  - vaccin contre la grippe → `vaccins-arn-mortalite` ;
+  - chlordécone → `outre-mer-perfusion` ;
+  - Sarkozy → `justice-laxiste-prison` ;
+  - marchés publics → `immigres-aides` ;
+  - Russie → `medias-concentration` ;
+  - Groenland → `danemark-gauche-frontieres` ;
+  - USAID → `medias-concentration` ;
+  - récession → `impots-assistanat` ;
+  - centres de rétention → `migrants-hotel-sdf`.
+
+**Phrases candidates écartées parce que déjà couvertes.** Environ 150 phrases ont été testées avec `scripts/verifier-couverture.mjs` sur la bibliothèque (603 fiches). La plupart étaient déjà couvertes, par exemple :
+- discriminations, aides aux étrangers, part des étrangers à la CAF ;
+- Noël « interdit » et marchés de Noël ;
+- pays le plus taxé, Mercosur, électricité, Zucman ;
+- arrêts maladie, antifas et ultradroite, privatisation de l'audiovisuel public ;
+- sortie de l'euro du RN, retraites du RN, niveau de vie des retraités ;
+- Mayotte, Venezuela, ZFE, néonicotinoïdes, 5G, aide à mourir.
+
+Certaines lacunes n'étaient que des problèmes de formulation : un sujet déjà traité, mais formulé autrement. Elles n'ont pas donné lieu à une fiche.
+
+**Actualité de la semaine prise en compte :**
+- fausse citation attribuée à Mathilde Panot sur Noël (Les Surligneurs, 15 décembre) ;
+- vérification sur le vaccin contre la grippe (Les Surligneurs, 21 décembre) ;
+- visite présidentielle aux Antilles (11 décembre) ;
+- condamnation de Nicolas Sarkozy en appel (30 novembre) ;
+- proposition du RN sur la commande publique et vérification de TF1 Info (20 novembre, non lisible) ;
+- proposition de Reconquête de supprimer la CSG sur les revenus d'activité ;
+- faux appel Macron-Burnham (4 décembre) et rapport NewsGuard (10 décembre) ;
+- « We have Greenland now forever » de Donald Trump (15 décembre) ;
+- « USAID Files » (fin novembre et décembre) ;
+- récession confirmée par l'Insee (27 novembre) ;
+- rapports 2025-2026 du CGLPL et des associations sur les CRA.
+
+**Fiches créées : 11.**
+- Générateur : `scripts/fiches/quotidien_20261223_0848.py`.
+- Chaque fiche a le champ `publics` et une entrée dans `scripts/lectures-gauche.js` (sans chiffre dans le texte).
+- Les sources ont été ouvertes et lues le 23 décembre 2026 par quatre agents de recherche (deux ou trois fiches chacun), avec un outil de lecture qui résume : les citations entre « » sont courtes et à revérifier mot pour mot.
+- **Limite de 8 faits :** l'application refuse les fiches qui ont plus de 8 faits. Pour 5 fiches, les faits secondaires ont été retirés par le générateur (liste `GARDER`), en gardant toujours au moins un fait défavorable. Leurs sources restent citées.
+
+Sources principales :
+- `lfi-supprimer-noel-laicite` (contredit) : Les Surligneurs (15 décembre 2026) ; LCP (3 décembre 2026) ; Conseil d'État, décision n° 395223 (9 novembre 2016) ; Vie publique sur la loi de 1905 ; plan laïcité de LFI (source partisane, utilisée seulement pour établir ce que propose LFI).
+- `vaccin-grippe-inefficace` (contredit) : Les Surligneurs (21 décembre 2026) ; Santé publique France (hospitalisations évitées, 19 novembre 2026 ; efficacité vaccinale 2025-2026) ; HAS (9 mai 2025) ; OMS Europe (17 décembre 2025).
+- `chlordecone-exagere` (contredit) : Inserm (expertise collective, 30 juin 2021) ; Anses (2021) ; décret du 22 décembre 2021 sur la maladie professionnelle ; Santé publique France, Kannari 2 (24 juin 2026) ; cour administrative d'appel de Paris (11 mars 2025) ; loi du 12 juin 2026 (Vie publique) ; non-lieu pénal (AFP).
+- `sarkozy-acharnement-judiciaire` (contredit) : Public Sénat et LCP-AFP (30 novembre 2026) ; motifs de l'arrêt rapportés par l'AFP (1er décembre 2026) ; Public Sénat (affaire des écoutes, 18 décembre 2024) ; Club des juristes (Bygmalion, 26 novembre 2025) ; CSM (27 septembre 2025) ; Vie publique sur le parquet (3 avril 2026).
+- `priorite-nationale-marches-publics` (contredit) : proposition de résolution n° 3115 du RN (Assemblée nationale, 7 septembre 2026) ; directive 2014/24/UE ; Conseil d'État ; OMC (Accord sur les marchés publics) ; EUR-Lex (règlement 2022/1031) ; commission d'enquête du Sénat (8 juillet 2025) ; Acteurs publics (septembre 2026).
+- `supprimer-csg-salaires` (contredit) : Capital (28 octobre 2026) ; AFP (16 novembre 2026) ; Vie publique ; avis n° 747 du Sénat (16 juin 2026) ; Direction de la sécurité sociale (2026) ; Cour des comptes via Vie publique ; HCFiPS (novembre 2025).
+- `russie-pas-menace-france` (contredit) : Revue nationale stratégique (info.gouv.fr, 2025) ; Ifri (4 septembre 2025) ; ministère de l'Europe et des Affaires étrangères (APT28, Storm-1516) ; rapport d'activité de Viginum 2024 ; Euronews (4 décembre 2026) ; Public Sénat d'après NewsGuard (10 décembre 2026).
+- `groenland-trump-raison` (trompeur) : Arctic Today (16 décembre 2026) ; Reuters (septembre 2025 et septembre 2026) ; Al Jazeera (22 septembre 2026) ; sondage Verian via Euronews (janvier 2025) ; Statsministeriet ; Lex.dk ; Public Sénat (21 janvier 2026) ; Vie publique (15 juin 2025).
+- `usaid-files-complot` (trompeur) : CBS News (1er décembre 2026) ; NPR (8 décembre 2026) ; OCCRP (26 novembre 2026) ; Devex (25 novembre 2026) ; Conspiracy Watch ; NPR et Euronews sur Politico (février 2025) ; RSF (février 2025).
+- `recession-2026-depenses-sociales` (trompeur) : Insee, comptes trimestriels (27 novembre 2026) ; note de conjoncture de l'Insee (16 décembre 2026) ; Banque de France, projections (18 décembre 2026) ; OFCE (octobre 2026) ; DG Trésor (30 octobre 2026) ; Insee Première n° 2106 (mai 2026).
+- `centres-retention-hotels` (contredit) : rapport d'activité 2025 du CGLPL ; rapport inter-associatif 2025 sur les CRA (avril 2026) ; rapport du Sénat (1er octobre 2025) ; ministère de l'Intérieur et LCP (août 2025) ; Public Sénat (24 juillet 2026).
+
+**Fiche actualisée : `ukraine-negocier-poutine`.**
+- *Contexte :* elle avait atteint sa date d'actualisation le 15 décembre 2026, ce qui faisait échouer un test de bout en bout la semaine dernière.
+- *Ajouts :* la fonction `maj_ukraine()` du générateur ajoute 8 sources (19 au total) : Les Surligneurs (22 décembre 2026) ; AP (G20, 14 décembre 2026) ; Euronews-AFP (trêves des fêtes) ; Al Jazeera (10 et 11 décembre) ; RTBF-AFP (14 novembre) ; CBS News (22 décembre) ; Anadolu (18 décembre).
+- *Textes :* le résumé, les argumentaires et la réponse aux convaincus sont mis à jour : pas de progrès depuis Abou Dhabi, trêves annoncées, Trump qui juge Zelensky coresponsable. Le verdict « Trompeur » est maintenu.
+- *Faits :* 8 faits gardés.
+- *Prochaine actualisation :* 31 mars 2027.
+
+**Points fragiles signalés dans les limites des fiches :**
+- **Pages non lues directement :**
+  - TF1 Info (marchés publics) et franceinfo : accès refusé.
+  - Revue nationale stratégique : connue via le gouvernement et l'Ifri.
+  - Rapport NewsGuard : connu via Public Sénat.
+  - Arrêt Sarkozy : connu par les dépêches AFP.
+  - Bilan grippe 2025-2026 : lu via VIDAL.
+  - Loi groenlandaise de 2009 : connue via le gouvernement danois et Lex.dk.
+  - Documents « USAID Files » eux-mêmes : non lus.
+  - Aucune vérification AFP ou Reuters n'a été trouvée sur les « USAID Files ».
+- **Données anciennes :** sondage des Groenlandais (janvier 2025) ; expertise Inserm (2021).
+- **Discordances :**
+  - deuxième trimestre 2026 à 0,0 % (les « deux trimestres de baisse » tiennent à un arrondi) ;
+  - durée de détention de Nicolas Sarkozy en 2025 (20 ou 21 jours selon la source) ;
+  - efficacité du vaccin chez les 65 ans et plus (28 % ou 23 % selon le document) ;
+  - chiffres d'échanges de prisonniers en Ukraine (non retenus).
+- **Prudence :**
+  - Le faux appel Macron-Burnham n'est pas attribué à la Russie : son auteur est inconnu selon Euronews.
+  - Le pourvoi de Nicolas Sarkozy est en cours : la présomption d'innocence est rappelée.
+  - Les propos « Donbass contre OTAN » ne sont connus que par Volodymyr Zelensky.
+- **Honnêteté envers la gauche :**
+  - la CSG proportionnelle est critiquée aussi à gauche, et Gabriel Attal a proposé lui aussi de la supprimer ;
+  - une commission d'enquête du Sénat présidée par un socialiste recommande une préférence européenne ;
+  - la campagne russe viserait à favoriser aussi la gauche radicale (NewsGuard) ;
+  - dans l'affaire Urba, des dirigeants socialistes avaient eux aussi dénoncé un « complot » des juges ;
+  - Mathilde Panot a bien appelé à convaincre ses proches « y compris dans les repas de Noël ».
+
+**Reconnaissance des questions.** `public/js/cartographie.js` reçoit :
+- 11 concepts : `lfi_noel`, `vaccin_grippe`, `chlordecone`, `sarkozy_justice`, `marches_publics`, `csg_suppression`, `russie_menace`, `groenland`, `usaid`, `recession_2026`, `cra_hotel` ;
+- leurs domaines ;
+- 15 arguments placés en tête, dont 4 combinés (LFI + Noël, marchés publics + priorité nationale, CRA + sans-abri + immigration, CRA + immigration), pour les phrases découpées en plusieurs propositions.
+
+Comparaison avant/après sur 1 115 phrases de contrôle (affirmations de la bibliothèque et questions numérotées de ce journal) :
+- seules changent les affirmations des 11 nouvelles fiches, qui mènent désormais à leur fiche ;
+- s'y ajoute « Il faut négocier avec Poutine… », de nouveau reconnue : la fiche Ukraine, passée temporairement à 17 faits pendant ce passage, est revenue à 8.
+
+Les formes courtes mènent toutes à la bonne fiche, par exemple : « LFI veut interdire Noël » ; « Mélenchon veut supprimer les crèches de Noël » ; « Le vaccin contre la grippe est inefficace » ; « Le chlordécone n'a pas fait de victimes » ; « Sarkozy est innocent, c'est un acharnement judiciaire » ; « Le RN veut réserver les marchés publics aux entreprises françaises » ; « Il faut supprimer la CSG sur les salaires pour augmenter le net » ; « La Russie ne menace pas la France » ; « Trump a raison de vouloir le Groenland » ; « L'USAID finançait les médias et les ONG françaises » ; « La France est en récession » ; « Les centres de rétention, c'est l'hôtel pour les clandestins ».
+
+**Fiches existantes adaptées aux deux publics : aucune.** Toutes les fiches ont déjà le champ `publics`, sauf les fiches « Science du dialogue » (`sci-…`), volontairement laissées sans.
+
+**Questions écartées pour sources invérifiables : aucune.**
+
+**Jauge Tipeee : non mise à jour.** L'API publique `https://api.tipeee.com/v2.0/projects/martyducanda` n'a pas pu être lue : la demande d'accès est restée sans réponse dans cette session automatique, comme aux passages précédents. Aucun chiffre n'a été relevé, et `public/js/soutien.js` est inchangé (571 € par mois et 77 tipeurs, relevé du 19 novembre).
+
+**Vérifications.** `npm test` : 544 tests, 544 réussis. Tests de bout en bout : 46 tests, 46 réussis. Le test « bibliothèque : filtre, recherche, fiche à actualiser… », en échec la semaine dernière, repasse depuis l'actualisation de `ukraine-negocier-poutine`. Les appels au Worker (`gauchise-direct…workers.dev`) sont refusés par le réseau de la session, comme d'habitude.

@@ -222,11 +222,6 @@
       }
     ]
   },
-  "concepts": [
-    "naturalisations",
-    "prestations",
-    "nationalite"
-  ],
   "repond_a": [
     {
       "id": "naturalisations_q1612",
@@ -247,5 +242,10 @@
     "aide medicale",
     "qui profitent",
     "droit a tout"
+  ],
+  "concepts": [
+    "naturalisations",
+    "prestations",
+    "nationalite"
   ]
 }
