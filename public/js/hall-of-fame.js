@@ -7,11 +7,13 @@ const h = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ESC[c]);
 
 const LISTE_1 = ['Amelie.thevenot', 'Bruno Valibouse', 'Delphine', 'Eileene', 'Elisemarimad', 'Françoise R', 'Ka-tanna', 'Lahoud.aime', 'Remi N Chalaux', 'Robinho', 'Rodolphe Chauvel', 'Zac abaddon', 'Zoehuy'];
 const LISTE_2 = ['Anna Nas', 'Anna nourric', 'Baptou', 'Bryan emery', 'C.miq', 'Charlyzore', 'Clapoule', 'Clara Bourbousse', 'Clem333', 'Delph', 'Delphine.aliaga', 'Eileene', 'Elsa _s', 'Emile Osouf', 'Erwanorain', 'Evers.hugues', 'Garoune', 'Jason', 'Juliebelmonte', 'Lahoud.aime', 'Laurent Fattet', 'Lo Frier', 'Louis', 'Lucie Peyret', 'MaBZHbro', 'Maël Dejoux', 'Magali Roberto', 'Marion', 'Maxime Thierry', 'Melissa', 'Michael Millet', 'Noemiec148', 'Ophelie', 'Paolo', 'Prin', 'Quentin.ledoux', 'Raven', 'Rodolphe Chauvel', 'Soufiane Faouzi mrani', 'Zac abaddon'];
+// Fondatrices et fondateurs arrivés après les deux premières listes (pseudo choisi pour le Hall of Fame).
+const NOUVEAUX = ['Neetny']; // 26/12/2026
 
 const cle = (n) => n.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
 
 /** Fondatrices et fondateurs, sans doublon, par ordre alphabétique (sans tenir compte des majuscules ni des accents). */
-export const FONDATEURS = [...new Map([...LISTE_1, ...LISTE_2].map((n) => [cle(n), n.trim()])).values()]
+export const FONDATEURS = [...new Map([...LISTE_1, ...LISTE_2, ...NOUVEAUX].map((n) => [cle(n), n.trim()])).values()]
   .sort((a, b) => cle(a).localeCompare(cle(b)));
 
 /** Initiale affichée dans la médaille (première lettre ou chiffre). */

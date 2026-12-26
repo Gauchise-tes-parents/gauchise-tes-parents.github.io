@@ -4,11 +4,11 @@ import assert from 'node:assert/strict';
 import { FONDATEURS, hofInitiale, hofTeinte, viewHallOfFame } from '../../public/js/hall-of-fame.js';
 
 test('les deux listes sont fusionnées sans doublon', () => {
-  assert.equal(FONDATEURS.length, 49);
+  assert.equal(FONDATEURS.length, 50);
   for (const nom of ['Eileene', 'Lahoud.aime', 'Rodolphe Chauvel', 'Zac abaddon']) {
     assert.equal(FONDATEURS.filter((n) => n === nom).length, 1, nom);
   }
-  assert.ok(FONDATEURS.includes('Françoise R') && FONDATEURS.includes('Maël Dejoux'));
+  assert.ok(FONDATEURS.includes('Françoise R') && FONDATEURS.includes('Maël Dejoux') && FONDATEURS.includes('Neetny'));
 });
 
 test('initiale et teinte stables', () => {

@@ -2635,3 +2635,7 @@ Les formes courtes mènent toutes à la bonne fiche, par exemple : « LFI veut i
 **Jauge Tipeee : non mise à jour.** L'API publique `https://api.tipeee.com/v2.0/projects/martyducanda` n'a pas pu être lue : la demande d'accès est restée sans réponse dans cette session automatique, comme aux passages précédents. Aucun chiffre n'a été relevé, et `public/js/soutien.js` est inchangé (571 € par mois et 77 tipeurs, relevé du 19 novembre).
 
 **Vérifications.** `npm test` : 544 tests, 544 réussis. Tests de bout en bout : 46 tests, 46 réussis. Le test « bibliothèque : filtre, recherche, fiche à actualiser… », en échec la semaine dernière, repasse depuis l'actualisation de `ukraine-negocier-poutine`. Les appels au Worker (`gauchise-direct…workers.dev`) sont refusés par le réseau de la session, comme d'habitude.
+
+## 26/12/2026 — Hall of Fame : une nouvelle fondatrice
+
+- Ajout du pseudo « Neetny » (nouveau soutien « Fondateur » Tipeee, pseudo demandé pour le Hall of Fame) dans `public/js/hall-of-fame.js` (liste `NOUVEAUX`) : 50 fondatrices et fondateurs. Test unitaire mis à jour. Aucune autre donnée de la personne n'est publiée.
